@@ -37,3 +37,36 @@ for card in ["Qwen2.5-0.5B-Instruct", "Qwen2.5-1.5B-Instruct"]:
     print(f"{card:22s} card params {snap['params_b']:.2f}B  counted {n / 1e9:.3f}B   card context {snap['context_k']}k  "
           f"config max_position_embeddings {cfg.max_position_embeddings:,}")
 # [/listing]
+# [listing: verify]
+print("== verify ==")
+for p in sorted((DATA / "model_cards").glob("*.json")):
+    c = json.load(open(p))
+    print(f"{c['name']:22s} {c['params_b']:5.2f}B  {c.get('verification_note', 'config matches the card')}")
+# [/listing]
+# [listing: units]
+print("== units ==")
+notes60 = [r["text"] for r in load("test")[:60]]
+with torch.no_grad():
+    nats = ntok = 0
+    for t in notes60:
+        ids = tok(t, return_tensors="pt").input_ids
+        nats += F.cross_entropy(m(ids).logits[0, :-1], ids[0, 1:], reduction="sum").item(); ntok += ids.shape[1] - 1
+nbytes = sum(len(t.encode()) for t in notes60)
+print(f"{name}: {nats:,.0f} nats over {ntok:,} predicted tokens and {nbytes:,} bytes")
+print(f"nats/token {nats / ntok:.3f}   perplexity {torch.tensor(nats / ntok).exp():.1f}   bits/token {nats / ntok / 0.6931:.3f}   "
+      f"bytes/token {nbytes / ntok:.2f}   bits/byte {nats / nbytes / 0.6931:.3f}")
+# [/listing]
+# [listing: dirichlet]
+import sys; sys.path.insert(0, "ch07")
+import shortlist_eval as S
+from collections import Counter
+print("== dirichlet ==")
+import numpy as np
+rng = np.random.default_rng(0); base = dict(S.W); top3, first = Counter(), Counter()
+alpha = np.array([base[k] for k in base]) * 20                       # centred on the agreed weights
+for _ in range(1000):
+    w = rng.dirichlet(alpha); S.W.update(dict(zip(base, w.tolist())))
+    r = [n for _, n, _ in S.rank()]; first[r[0]] += 1; top3.update(r[:3])
+S.W.update(base)
+for n, k in top3.most_common(): print(f"{n:22s} in top 3: {k / 10:5.1f}%   ranked first: {first[n] / 10:5.1f}%")
+# [/listing]

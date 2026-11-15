@@ -1,7 +1,7 @@
 ######## ch02/baseline_prompted.py
 == prompted (Qwen2.5-0.5B-Instruct, CPU, n=60) ==
-zero-shot macro-F1 0.367  9.6s/note  predicted {'routine': 30, 'urgent': 30, 'emergency': 0}
-few-shot  macro-F1 0.452  4.4s/note  predicted {'routine': 30, 'urgent': 3, 'emergency': 27}
+zero-shot macro-F1 0.367  0.3s/note  predicted {'routine': 30, 'urgent': 30, 'emergency': 0}
+few-shot  macro-F1 0.452  0.4s/note  predicted {'routine': 30, 'urgent': 3, 'emergency': 27}
 ######## ch02/knowledge_vs_behaviour.py
 == knowledge ==
   closed  meloxicam/dog: model said '0.25', formulary 0.1
@@ -37,3 +37,11 @@ macro-F1 on training notes 0.918   on held-out notes 0.797   gap +0.121
 35 0.768
 == try3: notes with a negation ==
 69 0.698
+######## ch02/extras.py
+== noise ==
+extra label noise 0%: test macro-F1 0.797
+extra label noise 10%: test macro-F1 0.762
+extra label noise 20%: test macro-F1 0.718
+extra label noise 30%: test macro-F1 0.700
+== bootstrap ==
+logistic regression macro-F1 0.797  95% interval [0.755, 0.833]  (1,000 resamples of 450 notes)

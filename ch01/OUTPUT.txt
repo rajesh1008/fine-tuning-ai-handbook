@@ -41,3 +41,17 @@ $20.99
 == try3: utilisation 0.15 versus 0.8 for the owned 4B ==
 util 0.15: $18.61
 util 0.8: $3.49
+######## ch01/extras.py
+== caching ==
+calls  1: no cache $  20.61   cached prefix $  12.51 per 1k tasks
+calls  6: no cache $ 161.91   cached prefix $ 113.31 per 1k tasks
+== sensitivity ==
+fixed $/month   API x0.25   API x0.5   API x1   API x2   (break-even tasks/month)
+     2,000     133,836     61,893     29,827     14,648
+     4,000     267,671    123,787     59,654     29,297
+     8,000     535,343    247,573    119,307     58,594
+    16,000   1,070,685    495,146    238,615    117,187
+== latency ==
+calls 1: hosted API (ttft 0.8s, 60 tok/s)   5.0s   owned 4B (ttft 0.15s, 120 tok/s)   2.2s
+calls 3: hosted API (ttft 0.8s, 60 tok/s)  14.9s   owned 4B (ttft 0.15s, 120 tok/s)   6.7s
+calls 6: hosted API (ttft 0.8s, 60 tok/s)  29.8s   owned 4B (ttft 0.15s, 120 tok/s)  13.4s

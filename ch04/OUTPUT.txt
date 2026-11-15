@@ -51,3 +51,39 @@ forget bias 3.0: |grad step 0| 2.31e-01
 1.0 0.0
 == try3: gradient clipping at 1.0 with lr=0.05 SGD ==
 1.7745
+######## ch04/extras.py
+== init ==
+std 0.01          activation std after layers 1/5/10/20: 0.156 / 0.000103 / 1.1e-08 / 1.12e-16
+std 1.0           activation std after layers 1/5/10/20: 0.974 / 0.974 / 0.974 / 0.974
+Xavier 1/sqrt(n)  activation std after layers 1/5/10/20: 0.627 / 0.317 / 0.231 / 0.169
+== gradcheck ==
+autograd [-0.631772, 0.702619, -1.010538]   largest |numerical - autograd| 3.35e-11
+== seeds ==
+5 seeds: macro-F1 0.873 +/- 0.004 (min 0.869, max 0.879);  emergency recall 0.879 +/- 0.014
+== threshold ==
+chosen on the 450-note dev split:
+  p(emergency) >= 0.5 : dev emergency recall 0.876  dev macro-F1 0.846
+  p(emergency) >= 0.3 : dev emergency recall 0.954  dev macro-F1 0.839
+  p(emergency) >= 0.2 : dev emergency recall 0.954  dev macro-F1 0.809
+  p(emergency) >= 0.1 : dev emergency recall 0.967  dev macro-F1 0.772
+  p(emergency) >= 0.05: dev emergency recall 0.980  dev macro-F1 0.704
+chosen threshold 0.3; on the untouched test split: emergency recall 0.941  macro-F1 0.847  false emergencies 35/450
+== calibration ==
+test expected calibration error: raw 0.062   temperature 1.0 (fitted on dev) 0.062
+mean confidence raw 0.822   scaled 0.822   test accuracy 0.871
+== dropout ==
+dropout 0.0, 30 epochs: train macro-F1 0.987   test 0.845   gap +0.142
+dropout 0.2, 30 epochs: train macro-F1 0.980   test 0.856   gap +0.124
+dropout 0.5, 30 epochs: train macro-F1 0.974   test 0.873   gap +0.101
+== logsumexp ==
+naive softmax [nan, nan, nan]   shifted softmax [0.731034, 0.268933, 3.3e-05]
+torch.float32   1 + 1e-3 = 1.001000   1 + 1e-4 = 1.000100   largest finite 3.4e+38
+torch.float16   1 + 1e-3 = 1.000977   1 + 1e-4 = 1.000000   largest finite 6.55e+04
+torch.bfloat16  1 + 1e-3 = 1.000000   1 + 1e-4 = 1.000000   largest finite 3.39e+38
+== lrsweep ==
+AdamW lr 1e-05   after 3 epochs: dev loss 1.092
+AdamW lr 0.0001  after 3 epochs: dev loss 1.023
+AdamW lr 0.001   after 3 epochs: dev loss 0.497
+AdamW lr 0.01    after 3 epochs: dev loss 0.422
+AdamW lr 0.1     after 3 epochs: dev loss 0.497
+AdamW lr 1       after 3 epochs: dev loss 1.184

@@ -22,22 +22,22 @@ KV heads 1:  1024 bytes/token  params 738,432
 ######## ch05/train_wren.py
 == wren ==
 parameters 771,200  training bytes 1,830,411
-step  200  train 0.274  val 0.259  (101s)
-step  400  train 0.212  val 0.211  (225s)
-step  600  train 0.192  val 0.201  (281s)
-step  800  train 0.193  val 0.192  (337s)
+step  200  train 0.290  val 0.249  (54s)
+step  400  train 0.212  val 0.208  (112s)
+step  600  train 0.194  val 0.197  (170s)
+step  800  train 0.194  val 0.189  (253s)
 == sample ==
-'Mrs Patel called: 9yo Ragdoll cat, limping on the left hind, for the last hour, temp 39.9C.\nMrs Lindqvist'
+'Mrs Patel called: 9yo Ragdoll cat, limping on the left hind, for two days, temp 38.4C.\nMrs Patel called: '
 == kv-cache ==
-identical outputs: True   with cache 0.11s   without 0.24s
+identical outputs: True   with cache 0.10s   without 0.23s
 figure wren_loss.png
 ######## ch05/probe_layers.py
 == probe ==
-layer 0 (embeddings): probe macro-F1 0.203
-layer 1 (after block 1): probe macro-F1 0.620
-layer 2 (after block 2): probe macro-F1 0.629
-layer 3 (after block 3): probe macro-F1 0.655
-layer 4 (after block 4): probe macro-F1 0.682
+layer 0 (embeddings): probe macro-F1 0.208
+layer 1 (after block 1): probe macro-F1 0.614
+layer 2 (after block 2): probe macro-F1 0.639
+layer 3 (after block 3): probe macro-F1 0.668
+layer 4 (after block 4): probe macro-F1 0.660
 figure probe.png
 figure attention_map.png
 ######## ch05/inject.py
@@ -53,10 +53,47 @@ causal=False train-mode val loss 0.018   loss with mask restored 3.446
 8 128 1,509,504
 4 256 3,016,960
 == try2: RoPE makes q.k depend only on relative offset ==
-3 1 -4.71898
-10 8 -4.71898
-100 98 -4.71898
+3 1 6.63592
+10 8 6.63592
+100 98 6.63592
 == try3: why divide by sqrt(d) ==
 d= 16  largest weight unscaled 0.985  scaled 0.422
 d= 64  largest weight unscaled 0.564  scaled 0.186
 d=256  largest weight unscaled 0.999  scaled 0.244
+######## ch05/extras.py
+== config ==
+layers 24  hidden 896  heads 14/2 KV  head_dim 64  ffn 4864  vocab 151936  tied True
+parameters from the formula 494,032,768   counted in PyTorch 494,032,768   difference 0
+feed-forward share of block parameters 87.7%   embedding share of model 27.6%
+KV cache 12,288 bytes/token in bf16
+== sampling ==
+temperature 0.0: well-formed 1/1  distinct 1/1  e.g. 'Pt: 1yo Border Collie dog; limping on the left hind; for two days; tem'
+temperature 0.5: well-formed 16/20  distinct 18/20  e.g. "Mr O'Brien called: 3yo Cocker Spaniel dog, limping on the left hind, f"
+temperature 1.0: well-formed 11/20  distinct 19/20  e.g. 'Ms Novak called: 13yo Ragdoll cat, limping on the left hind, for two d'
+temperature 1.5: well-formed 2/20  distinct 13/20  e.g. '(no complete note)'
+== entropy ==
+layer 1: mean attention entropy 1.27 nats  (uniform attention over the visible bytes: 3.96)
+layer 2: mean attention entropy 2.28 nats  (uniform attention over the visible bytes: 3.96)
+layer 3: mean attention entropy 2.85 nats  (uniform attention over the visible bytes: 3.96)
+layer 4: mean attention entropy 2.29 nats  (uniform attention over the visible bytes: 3.96)
+== layerdrop ==
+all 4 blocks: val loss 0.189 nats/byte
+block 1 removed: val loss 7.920
+block 2 removed: val loss 0.321
+block 3 removed: val loss 0.239
+block 4 removed: val loss 0.306
+== lengthgen ==
+                   no change  all /4  all /4 +60 steps  slow pairs /4  slow /4 +60 steps
+positions   0-127    0.184   5.411          0.356          0.240          0.192
+positions 128-255    1.736   5.467          0.285          0.349          0.161
+positions 256-511    3.604   5.459          0.267          0.423          0.163
+== sinks ==
+layer 1: weight on the first byte 0.002 (uniform 0.011)   mean largest weight 0.618
+layer 2: weight on the first byte 0.005 (uniform 0.011)   mean largest weight 0.390
+layer 3: weight on the first byte 0.006 (uniform 0.011)   mean largest weight 0.230
+layer 4: weight on the first byte 0.004 (uniform 0.011)   mean largest weight 0.400
+residual-stream RMS: emb 0.10  after block 1 0.94  after block 2 1.15  after block 3 1.47  after block 4 3.14
+== kvheads ==
+KV heads 4: params 836,736  KV bytes/token 4,096  val loss after 200 steps 0.319
+KV heads 2: params 771,200  KV bytes/token 2,048  val loss after 200 steps 0.297
+KV heads 1: params 738,432  KV bytes/token 1,024  val loss after 200 steps 0.280

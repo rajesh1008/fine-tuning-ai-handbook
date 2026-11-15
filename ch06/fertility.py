@@ -34,6 +34,6 @@ Scoreboard().record(6, "fertility_drugs_qwen25", round(table["Qwen2.5 (151k, mul
 f, ax = plots.fig(6.5, 4)
 w = 0.25
 for i, (name, row) in enumerate(table.items()):
-    ax.bar([j + i * w for j in range(len(row))], list(row.values()), w, label=name, color=str(0.2 + 0.3 * i), edgecolor="0", hatch=plots.HATCH[i])
+    ax.bar([j + i * w for j in range(len(row))], list(row.values()), w, label=name, color=plots.PALETTE[i], edgecolor="0.2", hatch=plots.HATCH[i])
 ax.set_xticks([j + w for j in range(len(sets))]); ax.set_xticklabels(list(sets)); ax.set_ylabel("tokens per word"); ax.legend(frameon=False, fontsize=8)
 print("figure", plots.save(f, 6, "fertility").name)

@@ -20,33 +20,3 @@ ibuprofen  idf 3.572
 collapsed  idf 3.817
 cefovecin  idf 4.628
 ######## ch03/word2vec_tiny.py
-== neighbours ==
-vocab 151, dim 32
-meloxicam  -> ['cefovecin', 'omeprazole', 'maropitant', 'trazodone', 'gabapentin']
-cat        -> ['shorthair', 'coon', 'maine', 'pt', 'domestic']
-vomiting   -> ['diarrhoea', 'coughing', 'lethargic', 'gums', 'pale']
-collapsed  -> ['limping', 'in', 'drinking', 'straining', 'hair']
-labrador   -> ['dachshund', 'ragdoll', 'lionhead', 'french', 'collie']
-######## ch03/triage_baselines.py
-== baselines ==
-naive Bayes (counts)     macro-F1 0.776
-linear SVM (TF-IDF)      macro-F1 0.789
-decision tree (counts)   macro-F1 0.742
-averaged word2vec + LR   macro-F1 0.590
-figure baselines.png
-######## ch03/lab.py
-== ablation ==
-tokens only          all 0.770   negated-notes subset 0.675
-+ safe stop words    all 0.776   negated-notes subset 0.701
-+ stemming           all 0.776   negated-notes subset 0.701
-+ negation scope     all 0.789   negated-notes subset 0.757
-######## ch03/inject.py
-== inject ==
-negated notes (69): safe list 0.757   textbook list 0.714
-######## ch03/try_its.py
-== try1: vocabulary size with and without numbers ==
-151 139
-== try2: most frequent bigrams ==
-[(('for', 'a'), 825), (('currently', 'on'), 643), (('presented', 'with'), 612), (('owner', 'is'), 612), (('this', 'morning'), 593)]
-== try3: notes longer than 30 tokens ==
-5 of 2100

@@ -2,28 +2,28 @@
 == cards ==
 model                    total B active B ctx k  licence                      variants
 Qwen2.5-0.5B-Instruct       0.49     0.49    32  Apache-2.0                   base, instruct
-Qwen2.5-1.5B-Instruct       1.50     1.50    32  Apache-2.0                   base, instruct
-SmolLM3-3B                  3.10     3.10    64  Apache-2.0                   base, dual-mode reasoning
-Llama-3.2-3B-Instruct       3.20     3.20   128  Llama 3.2 Community Licence  base, instruct
-gpt-oss-20b                21.00     3.60   128  Apache-2.0                   reasoning
-Phi-4-mini-instruct         3.80     3.80   128  MIT                          instruct
-Qwen3-4B                    4.00     4.00    32  Apache-2.0                   base, hybrid-thinking
+Qwen2.5-1.5B-Instruct       1.54     1.54    32  Apache-2.0                   base, instruct
+SmolLM3-3B                  3.08     3.08    64  Apache-2.0                   base, dual-mode reasoning
+Llama-3.2-3B-Instruct       3.21     3.21   128  Llama 3.2 Community Licence  base, instruct
+gpt-oss-20b                20.90     3.60   128  Apache-2.0                   reasoning
+Phi-4-mini-instruct         3.84     3.84   128  MIT                          instruct
+Qwen3-4B                    4.02     4.02    32  Apache-2.0                   base, hybrid-thinking
 Gemma-3-4B-it               4.30     4.30   128  Gemma Terms of Use           pt, it
-Olmo-3-7B-Instruct          7.00     7.00    64  Apache-2.0                   base, instruct, think
-Aya-Expanse-8B              8.00     8.00     8  CC-BY-NC-4.0                 instruct
+Olmo-3-7B-Instruct          7.30     7.30    64  Apache-2.0                   base, instruct, think
+Aya-Expanse-8B              8.03     8.03     8  CC-BY-NC-4.0                 instruct
 ######## ch07/measure_local.py
 == bpb ==
-Qwen/Qwen2.5-0.5B-Instruct   bits/byte on 60 Juniper notes 2.043  (11s)
-Qwen/Qwen2.5-1.5B-Instruct   bits/byte on 60 Juniper notes 1.975  (29s)
+Qwen/Qwen2.5-0.5B-Instruct   bits/byte on 60 Juniper notes 2.043  (10s)
+Qwen/Qwen2.5-1.5B-Instruct   bits/byte on 60 Juniper notes 1.975  (32s)
 ######## ch07/shortlist_eval.py
 == gated ==
 excluded Aya-Expanse-8B           fails: commercial licence, context >= 32k
 == shortlist ==
-0.950  Qwen3-4B
-0.932  SmolLM3-3B
+0.949  Qwen3-4B
+0.931  SmolLM3-3B
 0.929  Gemma-3-4B-it
-0.871  Olmo-3-7B-Instruct
-0.860  Phi-4-mini-instruct
+0.864  Olmo-3-7B-Instruct
+0.863  Phi-4-mini-instruct
 0.845  gpt-oss-20b
 figure size_vs_bpb.png
 ######## ch07/lab.py
@@ -35,9 +35,9 @@ figure size_vs_bpb.png
 +0.2 on base variant: top-3 ['Qwen3-4B', 'SmolLM3-3B', 'Gemma-3-4B-it']  same
 ######## ch07/inject.py
 == inject ==
- 21.00  gpt-oss-20b              passes gates
-  8.00  Aya-Expanse-8B           FAILS: commercial licence, context >= 32k
-  7.00  Olmo-3-7B-Instruct       passes gates
+ 20.90  gpt-oss-20b              passes gates
+  8.03  Aya-Expanse-8B           FAILS: commercial licence, context >= 32k
+  7.30  Olmo-3-7B-Instruct       passes gates
 ######## ch07/try_its.py
 == try1: a 12 GB card ==
 ['Qwen3-4B', 'SmolLM3-3B', 'Gemma-3-4B-it', 'Olmo-3-7B-Instruct', 'Phi-4-mini-instruct']
@@ -45,3 +45,31 @@ figure size_vs_bpb.png
 ['SmolLM3-3B', 'Gemma-3-4B-it', 'Olmo-3-7B-Instruct', 'Phi-4-mini-instruct', 'gpt-oss-20b']
 == try3: openness weighted 0.5 ==
 ['SmolLM3-3B', 'Olmo-3-7B-Instruct', 'Qwen3-4B']
+######## ch07/extras.py
+== probe ==
+public text  : original 0.496 nats/token   minimally edited 1.505
+Juniper notes: original 4.877 nats/token   minimally edited 4.918   (40 synthetic test notes)
+greedy continuation of the first 60 characters: '4th of July, a peace not by the blood but by the fire.\nThe first part is from the Declaration of Independence'
+== configcheck ==
+Qwen2.5-0.5B-Instruct  card params 0.49B  counted 0.494B   card context 32k  config max_position_embeddings 32,768
+Qwen2.5-1.5B-Instruct  card params 1.54B  counted 1.544B   card context 32k  config max_position_embeddings 32,768
+== verify ==
+Aya-Expanse-8B          8.03B  gated repository: config not read; context from the model card.
+Gemma-3-4B-it           4.30B  gated repository: config not read; parameter count from the Hub API.
+Llama-3.2-3B-Instruct   3.21B  gated repository: config not read; parameter count from the Hub API.
+Olmo-3-7B-Instruct      7.30B  context 65,536 via YaRN (factor 8 from 8,192).
+Phi-4-mini-instruct     3.84B  context 131,072 via LongRoPE.
+Qwen2.5-0.5B-Instruct   0.49B  config matches the card
+Qwen2.5-1.5B-Instruct   1.54B  config matches the card
+Qwen3-4B                4.02B  config.json max_position_embeddings is 40,960; the card states 32,768 native and 131,072 with YaRN.
+SmolLM3-3B              3.08B  config matches the card
+gpt-oss-20b            20.90B  context 131,072 via YaRN from a 4,096 original; 32 experts, 4 active per token.
+== units ==
+Qwen/Qwen2.5-0.5B-Instruct: 9,641 nats over 1,979 predicted tokens and 6,808 bytes
+nats/token 4.872   perplexity 130.5   bits/token 7.029   bytes/token 3.44   bits/byte 2.043
+== dirichlet ==
+Qwen3-4B               in top 3: 100.0%   ranked first:  65.7%
+Gemma-3-4B-it          in top 3:  86.6%   ranked first:   0.0%
+SmolLM3-3B             in top 3:  82.3%   ranked first:  30.8%
+Olmo-3-7B-Instruct     in top 3:  21.4%   ranked first:   3.5%
+Phi-4-mini-instruct    in top 3:   9.7%   ranked first:   0.0%

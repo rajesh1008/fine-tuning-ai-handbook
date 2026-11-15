@@ -65,7 +65,7 @@
  {
   "chapter": 5,
   "metric": "wren_val_loss_bytes",
-  "value": 0.192,
+  "value": 0.189,
   "unit": "nats/byte",
   "note": "Wren 0.77M, 800 CPU steps"
  },

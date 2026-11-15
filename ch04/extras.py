@@ -44,6 +44,7 @@ def train(seed):
         for i in torch.randperm(len(Xtr)).split(64):
             loss = F.cross_entropy(m(Xtr[i]), ytr[i]); opt.zero_grad(); loss.backward(); opt.step()
     return m.eval()
+# [listing: seeds]
 print("== seeds ==")
 res = []
 for s in range(5):
@@ -52,6 +53,7 @@ for s in range(5):
     res.append((f1_score(yte, p, average="macro"), recall_score(yte == em, p == em)))
 f, r = np.array(res).T
 print(f"5 seeds: macro-F1 {f.mean():.3f} +/- {f.std():.3f} (min {f.min():.3f}, max {f.max():.3f});  emergency recall {r.mean():.3f} +/- {r.std():.3f}")
+# [/listing]
 # [listing: threshold]
 dv = load("dev"); Xdv, ydv = feats(dv)
 m = train(0)
@@ -67,4 +69,54 @@ t = max(t for t in (0.5, 0.3, 0.2, 0.1, 0.05) if recall_score(ydv == em, apply(p
 p = apply(pte, t)
 print(f"chosen threshold {t}; on the untouched test split: emergency recall {recall_score(yte == em, p == em):.3f}  "
       f"macro-F1 {f1_score(yte, p, average='macro'):.3f}  false emergencies {int(((p == em) & (yte != em)).sum())}/450")
+# [/listing]
+# [listing: calibration]
+def ece(prob, y, bins=10):
+    conf, pred = prob.max(1); correct = (pred == y).float(); e = 0.0
+    for lo in np.linspace(0, 1, bins + 1)[:-1]:
+        inb = (conf > lo) & (conf <= lo + 1 / bins)
+        if inb.any(): e += inb.float().mean() * abs(conf[inb].mean() - correct[inb].mean())
+    return float(e)
+with torch.no_grad(): ldv, lte = m(Xdv), m(Xte)
+best_T = min(np.arange(0.5, 3.01, 0.1), key=lambda T: F.cross_entropy(ldv / T, ydv).item())
+print("== calibration ==")
+print(f"test expected calibration error: raw {ece(lte.softmax(1), yte):.3f}   temperature {best_T:.1f} (fitted on dev) {ece((lte / best_T).softmax(1), yte):.3f}")
+print(f"mean confidence raw {lte.softmax(1).max(1)[0].mean():.3f}   scaled {(lte / best_T).softmax(1).max(1)[0].mean():.3f}   test accuracy {(lte.argmax(1) == yte).float().mean():.3f}")
+# [/listing]
+# [listing: dropout]
+print("== dropout ==")
+for pdrop in (0.0, 0.2, 0.5):
+    torch.manual_seed(0)
+    net = torch.nn.Sequential(torch.nn.Linear(2048, 64), torch.nn.ReLU(), torch.nn.Dropout(pdrop), torch.nn.Linear(64, 3))
+    opt = torch.optim.AdamW(net.parameters(), lr=1e-3, weight_decay=0.0)
+    for _ in range(30):
+        net.train()
+        for i in torch.randperm(len(Xtr)).split(64):
+            loss = F.cross_entropy(net(Xtr[i]), ytr[i]); opt.zero_grad(); loss.backward(); opt.step()
+    net.eval()
+    with torch.no_grad():
+        ftr = f1_score(ytr, net(Xtr).argmax(1), average="macro"); fte = f1_score(yte, net(Xte).argmax(1), average="macro")
+    print(f"dropout {pdrop:.1f}, 30 epochs: train macro-F1 {ftr:.3f}   test {fte:.3f}   gap {ftr - fte:+.3f}")
+# [/listing]
+# [listing: logsumexp]
+print("== logsumexp ==")
+z = torch.tensor([1000.0, 999.0, 990.0])
+naive = torch.exp(z) / torch.exp(z).sum()
+stable = torch.exp(z - z.max()) / torch.exp(z - z.max()).sum()
+print(f"naive softmax {naive.tolist()}   shifted softmax {[round(v, 6) for v in stable.tolist()]}")
+for dt in (torch.float32, torch.float16, torch.bfloat16):
+    one = torch.tensor(1.0, dtype=dt)
+    print(f"{str(dt):15s} 1 + 1e-3 = {float(one + 1e-3):.6f}   1 + 1e-4 = {float(one + 1e-4):.6f}   largest finite {float(torch.finfo(dt).max):.3g}")
+# [/listing]
+# [listing: lrsweep]
+print("== lrsweep ==")
+for lr in (1e-5, 1e-4, 1e-3, 1e-2, 1e-1, 1.0):
+    torch.manual_seed(0)
+    net = torch.nn.Sequential(torch.nn.Linear(2048, 64), torch.nn.ReLU(), torch.nn.Linear(64, 3))
+    opt = torch.optim.AdamW(net.parameters(), lr=lr)
+    for _ in range(3):
+        for i in torch.randperm(len(Xtr)).split(64):
+            loss = F.cross_entropy(net(Xtr[i]), ytr[i]); opt.zero_grad(); loss.backward(); opt.step()
+    with torch.no_grad(): l = F.cross_entropy(net(Xdv), ydv).item()
+    print(f"AdamW lr {lr:<7g} after 3 epochs: dev loss {l:.3f}" + ("   (diverged)" if not math.isfinite(l) or l > 5 else ""))
 # [/listing]

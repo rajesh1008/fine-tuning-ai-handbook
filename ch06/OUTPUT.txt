@@ -45,13 +45,13 @@ Dose?<|im_end|>
 ######## ch06/add_tokens_safely.py
 == extend ==
 original bytes only    130.4 tokens/note  (bits/byte not comparable: different tokens)
-mean of pieces         120.0 tokens/note  bits/byte before any training 0.358
-small random           120.0 tokens/note  bits/byte before any training 0.375
-default N(0,1)         120.0 tokens/note  bits/byte before any training 12.691
+mean of pieces         120.0 tokens/note  bits/byte before any training 0.346
+small random           120.0 tokens/note  bits/byte before any training 0.374
+default N(0,1)         120.0 tokens/note  bits/byte before any training 13.236
 ######## ch06/lab.py
 == tune ==
-mean of pieces   after 150 steps: bits/byte 0.234
-default N(0,1)   after 150 steps: bits/byte 0.231
+mean of pieces   after 150 steps: bits/byte 0.233
+default N(0,1)   after 150 steps: bits/byte 0.228
 ######## ch06/inject.py
 == inject ==
 ids       : [35127, 3594, 453, 50944, 220, 16, 13742, 44770, 7531, 3055, 7298, 13]
@@ -66,3 +66,38 @@ GPT-2 says: ' plaque Englishally 1 Something wrecked fundamentalech Cam.'
 [' m', 'ir', 't', 'a', 'z', 'a', 'p', 'ine'] [' f', 'l', 'ur', 'al', 'an', 'er']
 == try3: capitalisation ==
 [' ', 'M', 'e', 'lo', 'xic', 'am'] [' m', 'e', 'lo', 'xic', 'am'] [' ', 'M', 'E', 'L', 'O', 'X', 'I', 'C', 'A', 'M']
+######## ch06/extras.py
+== audit ==
+vocab 151,665  pad '<|endoftext|>'  eos '<|im_end|>'  bos None
+round-trip exact on 3000/3000 notes
+'0.5 mg/kg'                                    5 tokens  ['0', '.', '5', 'Ġmg', '/kg']
+' 0.5 mg/kg'                                   6 tokens  ['Ġ', '0', '.', '5', 'Ġmg', '/kg']
+'0,5 mg/kg'                                    5 tokens  ['0', ',', '5', 'Ġmg', '/kg']
+'0.5mg/kg'                                     5 tokens  ['0', '.', '5', 'mg', '/kg']
+'nought point five milligrams per kilogram'    9 tokens  ['n', 'ought', 'Ġpoint', 'Ġfive', 'Ġmill', 'igrams', 'Ġper', 'Ġkil', 'ogram']
+chat template sha256 cd8e9439f0570856  tokenizer sha256 e360e6f6266884e6
+== languages ==
+English   60 bytes  GPT-2  12 tokens (5.00 bytes/token)  Qwen2.5  12 tokens (5.00 bytes/token)
+Welsh     56 bytes  GPT-2  29 tokens (1.93 bytes/token)  Qwen2.5  25 tokens (2.24 bytes/token)
+Polish    35 bytes  GPT-2  17 tokens (2.06 bytes/token)  Qwen2.5  14 tokens (2.50 bytes/token)
+== toybpe ==
+merge 1: 'e' + 's' (seen 9 times) -> l o w _  l o w e r _  n e w es t _  w i d es t _
+merge 2: 'es' + 't' (seen 9 times) -> l o w _  l o w e r _  n e w est _  w i d est _
+merge 3: 'est' + '_' (seen 9 times) -> l o w _  l o w e r _  n e w est_  w i d est_
+merge 4: 'l' + 'o' (seen 7 times) -> lo w _  lo w e r _  n e w est_  w i d est_
+merge 5: 'lo' + 'w' (seen 7 times) -> low _  low e r _  n e w est_  w i d est_
+merge 6: 'n' + 'e' (seen 6 times) -> low _  low e r _  ne w est_  w i d est_
+== numbers ==
+' 7'         GPT-2 ['Ġ7']   Qwen2.5 ['Ġ', '7']
+' 42'        GPT-2 ['Ġ42']   Qwen2.5 ['Ġ', '4', '2']
+' 1234567'   GPT-2 ['Ġ123', '45', '67']   Qwen2.5 ['Ġ', '1', '2', '3', '4', '5', '6', '7']
+' 12.5'      GPT-2 ['Ġ12', '.', '5']   Qwen2.5 ['Ġ', '1', '2', '.', '5']
+' 2026'      GPT-2 ['Ġ20', '26']   Qwen2.5 ['Ġ', '2', '0', '2', '6']
+' 0.05'      GPT-2 ['Ġ0', '.', '05']   Qwen2.5 ['Ġ', '0', '.', '0', '5']
+== neighbours ==
+' dog'       -> ' Dog' 0.83, 'Dog' 0.73, ' dogs' 0.72, 'dog' 0.70, ' Dogs' 0.63
+' vomiting'  -> '呕吐' 0.61, ' nausea' 0.51, ' vom' 0.44, '恶心' 0.40, ' diarrhea' 0.38
+' Monday'    -> ' Tuesday' 0.76, 'Monday' 0.74, ' Wednesday' 0.71, ' Thursday' 0.70, ' Friday' 0.68
+' kidney'    -> ' kidneys' 0.68, '肾' 0.61, '肾脏' 0.60, ' renal' 0.58, ' Kid' 0.52
+embedding rows 151,936 (tokenizer has 151,665)   mean norm of ordinary tokens 0.453   of the 271 padding rows beyond the tokenizer 0.296
+five smallest-norm token rows: ' و' 0.285, ' и' 0.288, ' очень' 0.290, 'ꦕ' 0.292, '⚟' 0.292

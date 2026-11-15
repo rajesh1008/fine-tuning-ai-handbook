@@ -51,6 +51,68 @@ for i, b in enumerate(m.blocks):
     U = sum(math.log(t + 1) for t in range(20, ids.shape[1])) / (ids.shape[1] - 20)
     print(f"layer {i + 1}: mean attention entropy {H:.2f} nats  (uniform attention over the visible bytes: {U:.2f})")
 # [/listing]
+# [listing: layerdrop]
+class Skip(torch.nn.Module):
+    def forward(self, x, pos, cache=None): return x           # the residual stream passes straight through
+_, va_ids = train_val_ids(4000)
+print("== layerdrop ==")
+print(f"all 4 blocks: val loss {evaluate(m, va_ids):.3f} nats/byte")
+for i in range(len(m.blocks)):
+    kept = m.blocks[i]; m.blocks[i] = Skip()
+    with torch.no_grad(): l = evaluate(m, va_ids)
+    m.blocks[i] = kept
+    print(f"block {i + 1} removed: val loss {l:.3f}")
+# [/listing]
+# [listing: lengthgen]
+import kiln.wren as kw
+def per_position_loss(model, ids, T, n=8, seed=5):
+    g = torch.Generator().manual_seed(seed); x, y = kw.batches(ids, T, n, g)
+    with torch.no_grad(): l = F.cross_entropy(model(x).flatten(0, 1), y.flatten(), reduction="none").view(n, T)
+    return l.mean(0)
+import torch.nn.functional as F
+_, va_ids = train_val_ids(4000)
+print("== lengthgen ==")
+plain = per_position_loss(m, va_ids, 512)
+orig_rope = kw.rope
+kw.rope = lambda x, pos: orig_rope(x, pos.float() / 4)        # position interpolation: squeeze 512 positions into 128
+interp = per_position_loss(m, va_ids, 512)
+kw.rope = orig_rope
+tr_ids, _ = train_val_ids(4000)
+def stretched(rope_fn):                                           # fine-tune a 512-context copy for 60 steps under rope_fn
+    kw.rope = rope_fn; torch.manual_seed(0)
+    long = Wren(WrenConfig(**{**ck["cfg"], "ctx": 512})); long.load_state_dict(m.state_dict())
+    train(long, tr_ids, steps=60, bs=8, lr=1e-3, log_every=60, log=lambda s: None)
+    long.eval(); out = per_position_loss(long, va_ids, 512); kw.rope = orig_rope
+    return out
+def by_part(x, pos, s=4.0, ctx=128):                              # YaRN-style: stretch only pairs slower than the context
+    d = x.shape[-1]; i = torch.arange(0, d, 2).float()
+    inv = 1.0 / (10000 ** (i / d)); wavelength = 2 * math.pi / inv
+    inv = torch.where(wavelength > ctx, inv / s, inv)
+    ang = pos[:, None].float() * inv[None, :]; cos, sin = ang.cos(), ang.sin()
+    x1, x2 = x[..., 0::2], x[..., 1::2]
+    return torch.stack([x1 * cos - x2 * sin, x1 * sin + x2 * cos], -1).flatten(-2)
+kw.rope = by_part; part0 = per_position_loss(m, va_ids, 512); kw.rope = orig_rope
+tuned = stretched(lambda x, pos: orig_rope(x, pos.float() / 4))
+part = stretched(by_part)
+print("                   no change  all /4  all /4 +60 steps  slow pairs /4  slow /4 +60 steps")
+for lo, hi in ((0, 128), (128, 256), (256, 512)):
+    print(f"positions {lo:3d}-{hi - 1:3d}   {plain[lo:hi].mean():6.3f}  {interp[lo:hi].mean():6.3f}  {tuned[lo:hi].mean():13.3f}"
+          f"  {part0[lo:hi].mean():13.3f}  {part[lo:hi].mean():13.3f}")
+# [/listing]
+# [listing: sinks]
+g = torch.Generator().manual_seed(11); xs, _ = kw.batches(va_ids, 128, 16, g)
+with torch.no_grad():
+    h = m.emb(xs); pos = torch.arange(128); norms = [h.pow(2).mean(-1).sqrt().mean().item()]
+    for b in m.blocks:
+        h = b(h, pos); norms.append(h.pow(2).mean(-1).sqrt().mean().item())
+print("== sinks ==")
+uniform = sum(1 / (t + 1) for t in range(64, 128)) / 64
+for i, b in enumerate(m.blocks):
+    first = b.att.last_att[:, :, 64:, 0].mean().item()           # weight on byte 0 from queries 64-127
+    peak = b.att.last_att[:, :, 64:, :].max(-1).values.mean().item()
+    print(f"layer {i + 1}: weight on the first byte {first:.3f} (uniform {uniform:.3f})   mean largest weight {peak:.3f}")
+print("residual-stream RMS: " + "  ".join(f"{'emb' if i == 0 else 'after block ' + str(i)} {n:.2f}" for i, n in enumerate(norms)))
+# [/listing]
 # [listing: kvheads]
 tr, va = train_val_ids(4000)
 print("== kvheads ==")

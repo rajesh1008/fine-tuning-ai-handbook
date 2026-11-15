@@ -33,7 +33,7 @@ scores["averaged word2vec + LR"] = f1_score(yte, lr.predict([avg(r["text"]) for 
 print("== baselines ==")
 for k, s in scores.items(): print(f"{k:24s} macro-F1 {s:.3f}")
 f, ax = plots.fig(6, 3.6)
-ax.barh(list(scores), list(scores.values()), color=["0.2", "0.4", "0.6", "0.8"], edgecolor="0", hatch="")
+ax.barh(list(scores), list(scores.values()), color=plots.PALETTE[:4], edgecolor="0.2", hatch="")
 ax.set_xlim(0, 1); ax.set_xlabel("test macro-F1")
 for i, v in enumerate(scores.values()): ax.text(v + .01, i, f"{v:.3f}", va="center")
 print("figure", plots.save(f, 3, "baselines").name)
