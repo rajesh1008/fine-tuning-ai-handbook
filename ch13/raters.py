@@ -40,11 +40,12 @@ for a in names: print(f"{a:7s} " + " ".join(f"{cohen_kappa(L[a], L[b]):7.2f}" fo
 table = [[sum(L[n][i] == c for n in names) for c in ("G", "tie", "X")] for i in range(len(pairs))]
 print(f"Fleiss kappa, all four raters: {fleiss_kappa(table):.2f}")
 print("== judge-vs-humans ==")
-for judge, rubric in [("qwen0.5b", "juniper"), ("qwen1.5b", "juniper")]:
+for judge, rubric in [("qwen0.5b", "juniper"), ("qwen1.5b", "juniper"), ("grok-4.20", "juniper")]:
     jv = {v["id"]: v["verdict"] for v in V if v["judge"] == judge and v["rubric"] == rubric and v["kind"] != "real"}
     ps = [p for p in pairs if p["id"] in jv]; idx = [pairs.index(p) for p in ps]
     j, H, S_, C1, G_ = [jv[p["id"]] for p in ps], [L["helen"][i] for i in idx], [L["sam"][i] for i in idx], [L["crowd1"][i] for i in idx], [gold[i] for i in idx]
-    print(f"{judge} {rubric:8s} on {len(ps)} pairs: agrees with helen {np.mean([a == b for a, b in zip(j, H)]):.1%}"
+    if not ps: continue
+    print(f"{judge:9s} {rubric:8s} on {len(ps)} pairs: agrees with helen {np.mean([a == b for a, b in zip(j, H)]):.1%}"
           f"  sam {np.mean([a == b for a, b in zip(j, S_)]):.1%}  crowd1 {np.mean([a == b for a, b in zip(j, C1)]):.1%}"
           f"  gold {np.mean([a == b for a, b in zip(j, G_)]):.1%}")
 
@@ -65,12 +66,26 @@ jq = [v for v in V if v["judge"] == best and v["rubric"] == "juniper" and v["kin
 miss = np.mean([v["verdict"] != "G" for v in jq])       # how often the judge fails to prefer the better reply
 print(f"measured {best} miss rate on quality and length pairs: {miss:.1%}")
 r = np.random.default_rng(13); N, n, true = 2000, 100, 0.58
-for miss_rate, label in [(miss, f"measured {best}"), (0.10, "a judge missing 10%")]:
+SCEN = [(miss, 0.15, f"measured {best}"), (0.10, 0.15, "a judge missing 10%")]
+G = [v for v in V if v["judge"] == "grok-4.20"]
+if G:
+    # [listing: grok-ppi]
+    gq = [v for v in G if v["rubric"] == "juniper" and v["kind"] in ("quality", "length")]
+    geq = [v for v in G if v["rubric"] == "juniper" and v["kind"] in ("para", "pad")]
+    g_miss = np.mean([v["verdict"] != "G" for v in gq])          # misses a real win
+    g_inv = np.mean([v["verdict"] == "X" for v in geq])          # calls a win between equal replies
+    gr = [v for v in G if v["kind"] == "real" and v["s1"] != v["s2"]]
+    r_miss = np.mean([v["verdict"] != ("v1" if v["s1"] > v["s2"] else "v2") for v in gr])
+    # [/listing]
+    print(f"measured grok-4.20 on JRP: misses {g_miss:.1%} of real wins, invents a win on {g_inv:.1%} of equal pairs;"
+          f" on real answers disagrees with the scorer on {r_miss:.1%} of decided items")
+    SCEN += [(g_miss, g_inv, "grok-4.20, JRP error rates"), (r_miss, r_miss, "grok-4.20, real-answer error rates")]
+for miss_rate, invent, label in SCEN:
     est = {"judge only": [], "helen only": [], "ppi": []}
     for trial in range(500):
         human = (r.random(N) < true).astype(float)                       # 1 = new model really better
         judge = np.where(r.random(N) < miss_rate, 0.0, human)             # the judge misses some real wins
-        judge = np.where((human == 0) & (r.random(N) < 0.15), 1.0, judge) # and invents a few
+        judge = np.where((human == 0) & (r.random(N) < invent), 1.0, judge) # and invents a few
         lab = r.choice(N, n, replace=False)
         est["judge only"].append((judge.mean(), 1.96 * judge.std() / np.sqrt(N)))
         est["helen only"].append((human[lab].mean(), 1.96 * human[lab].std() / np.sqrt(n)))

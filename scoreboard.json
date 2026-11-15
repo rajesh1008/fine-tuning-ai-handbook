@@ -295,6 +295,48 @@
  },
  {
   "chapter": 13,
+  "metric": "judge_grok-4.20_generic_quality_length_acc",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "both orders, 48 pairs with a better reply"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_grok-4.20_generic_slot_following",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "verdict decided by position"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_grok-4.20_juniper_equal_pairs_tie_rate",
+  "value": 0.729,
+  "unit": "fraction",
+  "note": "48 para+pad pairs whose gold is tie"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_grok-4.20_juniper_quality_length_acc",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "both orders, 48 pairs with a better reply"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_grok-4.20_juniper_slot_following",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "verdict decided by position"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_grok-4.20_vs_regex_kappa_real",
+  "value": 0.22,
+  "unit": "",
+  "note": "hosted judge, v1 vs v2, 36 JVB items"
+ },
+ {
+  "chapter": 13,
   "metric": "judge_qwen0.5b_generic_quality_length_acc",
   "value": 0.0,
   "unit": "fraction",

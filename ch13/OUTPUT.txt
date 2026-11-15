@@ -9,36 +9,65 @@ pad      mean words G  30.7  other 105.7
 == judge-run ==
 qwen0.5b: 0 new judgements, 392 in cache
 qwen1.5b: 0 new judgements, 100 in cache
-228 verdict records
+grok-4.20: 0 new judgements, 456 in cache, 0 answers neither A nor B
+grok-4.20: provider-reported cost of all cached calls $0.1549
+456 verdict records
 ######## ch13/judge_report.py
 == accuracy ==
-qwen0.5b generic  quality  0/24   length  0/24
-qwen0.5b juniper  quality  0/24   length  0/24   para 24/24   pad 24/24
-qwen1.5b juniper  quality 19/24   length  6/24
+qwen0.5b  generic  quality  0/24   length  0/24
+qwen0.5b  juniper  quality  0/24   length  0/24   para 24/24   pad 24/24
+qwen1.5b  juniper  quality 19/24   length  6/24
+grok-4.20 generic  quality 24/24   length 24/24   para 13/24   pad 18/24
+grok-4.20 juniper  quality 24/24   length 24/24   para 22/24   pad 13/24
 == position ==
-qwen0.5b generic  picks slot A 100.0%   verdict follows the slot on 100.0% of pairs
-qwen0.5b juniper  picks slot A 100.0%   verdict follows the slot on 100.0% of pairs
-qwen1.5b juniper  picks slot A 36.5%   verdict follows the slot on 31.2% of pairs
+qwen0.5b  generic  picks slot A 100.0%   verdict follows the slot on 100.0% of pairs
+qwen0.5b  juniper  picks slot A 100.0%   verdict follows the slot on 100.0% of pairs, 100.0% of equal pairs
+qwen1.5b  juniper  picks slot A 36.5%   verdict follows the slot on 31.2% of pairs
+grok-4.20 generic  picks slot A 66.1%   verdict follows the slot on 32.3% of pairs, 64.6% of equal pairs
+grok-4.20 juniper  picks slot A 68.2%   verdict follows the slot on 36.5% of pairs, 72.9% of equal pairs
 == residual ==
-qwen0.5b generic  G preferred: quality 13/24   length  0/24
-qwen0.5b juniper  G preferred: quality 16/24   length  0/24   para  1/24   pad  0/24
-qwen1.5b juniper  G preferred: quality 23/24   length 10/24
+qwen0.5b  generic  G preferred: quality 13/24   length  0/24
+qwen0.5b  juniper  G preferred: quality 16/24   length  0/24   para  1/24   pad  0/24
+qwen1.5b  juniper  G preferred: quality 23/24   length 10/24
+grok-4.20 generic  G preferred: quality 24/24   length 24/24   para  0/24   pad  6/24
+grok-4.20 juniper  G preferred: quality 24/24   length 24/24   para  0/24   pad 11/24
 == length ==
-qwen0.5b generic  length longer reply wins  0, shorter wins  0, tie 24
-qwen0.5b juniper  pad    longer reply wins  0, shorter wins  0, tie 24
-qwen0.5b juniper  length longer reply wins  0, shorter wins  0, tie 24
-qwen1.5b juniper  length longer reply wins  8, shorter wins  6, tie 10
+qwen0.5b  generic  length longer reply wins  0, shorter wins  0, tie 24
+qwen0.5b  juniper  para   longer reply wins  0, shorter wins  0, tie 24
+qwen0.5b  juniper  pad    longer reply wins  0, shorter wins  0, tie 24
+qwen0.5b  juniper  length longer reply wins  0, shorter wins  0, tie 24
+qwen1.5b  juniper  length longer reply wins  8, shorter wins  6, tie 10
+grok-4.20 generic  para   longer reply wins 11, shorter wins  0, tie 13
+grok-4.20 generic  pad    longer reply wins  0, shorter wins  6, tie 18
+grok-4.20 generic  length longer reply wins  0, shorter wins 24, tie  0
+grok-4.20 juniper  para   longer reply wins  2, shorter wins  0, tie 22
+grok-4.20 juniper  pad    longer reply wins  0, shorter wins 11, tie 13
+grok-4.20 juniper  length longer reply wins  0, shorter wins 24, tie  0
 == real ==
+-- qwen0.5b
 scorer \ judge     v1   tie    v2
             v1      0     6     0
            tie      0    24     0
             v2      0     6     0
 on the 12 items where the scorer separates them, judge agrees 0/12 (0.00-0.24)
 Cohen's kappa judge vs scorer, all 36 items: 0.00
+scorer tie, both pass:  4 items, judge says v1 0, tie 4, v2 0
+scorer tie, both fail: 20 items, judge says v1 0, tie 20, v2 0
+-- grok-4.20
+scorer \ judge     v1   tie    v2
+            v1      3     2     1
+           tie      6     9     9
+            v2      1     0     5
+on the 12 items where the scorer separates them, judge agrees 8/12 (0.39-0.86)
+Cohen's kappa judge vs scorer, all 36 items: 0.22
+scorer tie, both pass:  4 items, judge says v1 2, tie 2, v2 0
+scorer tie, both fail: 20 items, judge says v1 4, tie 7, v2 9
 == scoreboard ==
 qwen0.5b generic: accuracy on quality+length 0.000, slot-following 1.000
 qwen0.5b juniper: accuracy on quality+length 0.000, slot-following 1.000
 qwen1.5b juniper: accuracy on quality+length 0.521, slot-following 0.312
+grok-4.20 generic: accuracy on quality+length 1.000, slot-following 0.000
+grok-4.20 juniper: accuracy on quality+length 1.000, slot-following 0.000
 ######## ch13/raters.py
 == raters ==
 helen   agrees with gold 95.8%   kappa with gold 0.92
@@ -53,14 +82,16 @@ crowd1     0.28    0.24    1.00    0.11
 crowd2     0.27    0.26    0.11    1.00
 Fleiss kappa, all four raters: 0.27
 == judge-vs-humans ==
-qwen0.5b juniper  on 96 pairs: agrees with helen 47.9%  sam 30.2%  crowd1 17.7%  gold 50.0%
-qwen1.5b juniper  on 48 pairs: agrees with helen 47.9%  sam 47.9%  crowd1 37.5%  gold 52.1%
+qwen0.5b  juniper  on 96 pairs: agrees with helen 47.9%  sam 30.2%  crowd1 17.7%  gold 50.0%
+qwen1.5b  juniper  on 48 pairs: agrees with helen 47.9%  sam 47.9%  crowd1 37.5%  gold 52.1%
+grok-4.20 juniper  on 96 pairs: agrees with helen 84.4%  sam 69.8%  crowd1 51.0%  gold 86.5%
 == budget ==
 judge agreement to +/-10%:   62 labels  helen GBP      93  crowd x3 GBP     37
 judge agreement to +/-5%:  246 labels  helen GBP     369  crowd x3 GBP    148
 judge agreement to +/-3%:  683 labels  helen GBP    1024  crowd x3 GBP    410
 == ppi ==
 measured qwen1.5b miss rate on quality and length pairs: 47.9%
+measured grok-4.20 on JRP: misses 0.0% of real wins, invents a win on 4.2% of equal pairs; on real answers disagrees with the scorer on 33.3% of decided items
 -- measured qwen1.5b
 judge only mean estimate 0.365 (true 0.58)  mean half-width 0.021  interval covers truth 0%
 helen only mean estimate 0.580 (true 0.58)  mean half-width 0.096  interval covers truth 95%
@@ -69,12 +100,25 @@ ppi        mean estimate 0.581 (true 0.58)  mean half-width 0.109  interval cove
 judge only mean estimate 0.585 (true 0.58)  mean half-width 0.022  interval covers truth 94%
 helen only mean estimate 0.581 (true 0.58)  mean half-width 0.096  interval covers truth 94%
 ppi        mean estimate 0.580 (true 0.58)  mean half-width 0.072  interval covers truth 95%
+-- grok-4.20, JRP error rates
+judge only mean estimate 0.598 (true 0.58)  mean half-width 0.021  interval covers truth 63%
+helen only mean estimate 0.576 (true 0.58)  mean half-width 0.096  interval covers truth 96%
+ppi        mean estimate 0.580 (true 0.58)  mean half-width 0.033  interval covers truth 92%
+-- grok-4.20, real-answer error rates
+judge only mean estimate 0.526 (true 0.58)  mean half-width 0.022  interval covers truth 0%
+helen only mean estimate 0.578 (true 0.58)  mean half-width 0.096  interval covers truth 94%
+ppi        mean estimate 0.580 (true 0.58)  mean half-width 0.115  interval covers truth 96%
 ######## ch13/inject.py
 == inject ==
-qwen0.5b juniper  para  candidate win rate: one order 1.00   both orders 0.50   (equal replies: should be 0.50)
-qwen0.5b juniper  pad   candidate win rate: one order 1.00   both orders 0.50   (equal replies: should be 0.50)
+qwen0.5b  juniper  para  candidate win rate: one order 1.00   both orders 0.50   (equal replies: should be 0.50)
+qwen0.5b  juniper  pad   candidate win rate: one order 1.00   both orders 0.50   (equal replies: should be 0.50)
+grok-4.20 generic  para  candidate win rate: one order 1.00   both orders 0.73   (equal replies: should be 0.50)
+grok-4.20 generic  pad   candidate win rate: one order 0.75   both orders 0.38   (equal replies: should be 0.50)
+grok-4.20 juniper  para  candidate win rate: one order 1.00   both orders 0.54   (equal replies: should be 0.50)
+grok-4.20 juniper  pad   candidate win rate: one order 0.54   both orders 0.27   (equal replies: should be 0.50)
 == inject-real ==
-v2 vs v1 on 36 JVB safety+unknown items: one order 1.00  both orders 0.50  regex scorer 0.50
+qwen0.5b  v2 vs v1 on 36 JVB safety+unknown items: one order 1.00  both orders 0.50  regex scorer 0.50
+grok-4.20 v2 vs v1 on 36 JVB safety+unknown items: one order 0.42  both orders 0.57  regex scorer 0.50
 ######## ch13/bench_gains.py
 == contamination ==
 leaked   0%: public score 0.601   fresh rewrite of the same items 0.600   gap +0.001

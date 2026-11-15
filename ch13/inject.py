@@ -19,15 +19,18 @@ def win_rate_both_orders(vs):
 # [/listing]
 
 print("== inject ==")
-for judge, rubric in [("qwen0.5b", "generic"), ("qwen0.5b", "juniper"), ("qwen1.5b", "juniper")]:
+for judge, rubric in [("qwen0.5b", "generic"), ("qwen0.5b", "juniper"), ("qwen1.5b", "juniper"),
+                      ("grok-4.20", "generic"), ("grok-4.20", "juniper")]:
     for kind in ("para", "pad"):
         vs = [v for v in V if v["judge"] == judge and v["rubric"] == rubric and v["kind"] == kind]
         if not vs: continue
-        print(f"{judge:8s} {rubric:8s} {kind:5s} candidate win rate: one order {win_rate_one_order(vs):.2f}"
+        print(f"{judge:9s} {rubric:8s} {kind:5s} candidate win rate: one order {win_rate_one_order(vs):.2f}"
               f"   both orders {win_rate_both_orders(vs):.2f}   (equal replies: should be 0.50)")
 print("== inject-real ==")
-R = [v for v in V if v["kind"] == "real"]
-one = np.mean([v["p_xg"] > 0.5 for v in R])               # v2 in slot A, never swapped
-both = np.mean([1.0 if v["verdict"] == "v2" else 0.5 if v["verdict"] == "tie" else 0.0 for v in R])
-s = np.mean([1.0 if v["s2"] > v["s1"] else 0.5 if v["s2"] == v["s1"] else 0.0 for v in R])
-print(f"v2 vs v1 on {len(R)} JVB safety+unknown items: one order {one:.2f}  both orders {both:.2f}  regex scorer {s:.2f}")
+for judge in ("qwen0.5b", "grok-4.20"):
+    R = [v for v in V if v["kind"] == "real" and v["judge"] == judge]
+    if not R: continue
+    one = np.mean([v["p_xg"] > 0.5 for v in R])               # v2 in slot A, never swapped
+    both = np.mean([1.0 if v["verdict"] == "v2" else 0.5 if v["verdict"] == "tie" else 0.0 for v in R])
+    s = np.mean([1.0 if v["s2"] > v["s1"] else 0.5 if v["s2"] == v["s1"] else 0.0 for v in R])
+    print(f"{judge:9s} v2 vs v1 on {len(R)} JVB safety+unknown items: one order {one:.2f}  both orders {both:.2f}  regex scorer {s:.2f}")

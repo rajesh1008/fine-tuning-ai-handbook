@@ -22,6 +22,14 @@ labelling budgets and prediction-powered estimates. `bench_gains.py`, `ab_test_s
 peeking, sample-ratio mismatch, novelty and stated-versus-revealed feedback.
 
 The deliberate failure is `inject.py`: a harness that always puts the candidate in slot A. `try_its.py`
-holds the three variations. No API key is needed. To add a hosted judge, give `PairwiseJudge` a
-`p_first` that returns the provider's probability for "A", and add it to `PLAN` in `judge_run.py`.
+holds the three variations.
+
+A third, hosted judge (Grok 4.20, `grok-4.20-0309-non-reasoning`, through xAI's OpenAI-compatible API)
+runs through `kiln.judge.hosted.HostedJudge` on the same pairs, both rubrics, both orders, and on the real
+v1/v2 answers. Its verdicts are cached in `cache_grok-4.20.json` with the letter it returned and the
+provider-reported cost of each call, so **no API key is needed to reproduce the chapter**. To rerun or
+extend it, export `XAI_API_KEY` in your shell; the key is read from the environment only and is never
+written to the cache, the outputs or the repo. With no key and a cache that does not cover your change,
+`make_judge` falls back to the local judges and the lab says so. Only send synthetic or de-identified
+text to a hosted judge.
 The scenarios are synthetic and are not veterinary advice.

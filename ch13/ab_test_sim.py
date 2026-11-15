@@ -55,6 +55,5 @@ lift = 0.02 + 0.06 * np.exp(-(weeks - 1) / 1.5)          # clients try the new c
 for w, l in zip(weeks, lift): print(f"week {w}: measured lift {l:+.3f}")
 print(f"two-week test reports {lift[:2].mean():+.3f}; steady state is {lift[-1]:+.3f}")
 from kiln.scoreboard import Scoreboard
-sb = Scoreboard()
-sb.record(13, "ab_n_per_arm_2pt_lift", n_per_arm(0.62, 0.02), "conversations", "resolution 62% -> 64%, alpha 0.05, power 0.8")
-sb.record(13, "ab_false_winner_10_looks", res[10], "fraction", "A/A test, stop at first p < 0.05")
+Scoreboard().record(13, "ab_n_per_arm_2pt_lift", n_per_arm(0.62, 0.02), "conversations", "resolution 62% -> 64%, alpha 0.05, power 0.8")
+Scoreboard().record(13, "ab_false_winner_10_looks", res[10], "fraction", "A/A test, stop at first p < 0.05")
