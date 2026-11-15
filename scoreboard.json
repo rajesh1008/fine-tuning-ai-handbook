@@ -432,5 +432,61 @@
   "value": 1.0,
   "unit": "fraction",
   "note": "injected failure"
+ },
+ {
+  "chapter": 15,
+  "metric": "scribe_A_field_full_sft",
+  "value": 0.375,
+  "unit": "fraction",
+  "note": "triage category exact match"
+ },
+ {
+  "chapter": 15,
+  "metric": "scribe_O_field_full_sft",
+  "value": 0.938,
+  "unit": "fraction",
+  "note": "objective line exact match"
+ },
+ {
+  "chapter": 15,
+  "metric": "scribe_all_fields_base",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Pythia-14M, no training"
+ },
+ {
+  "chapter": 15,
+  "metric": "scribe_all_fields_full_sft",
+  "value": 0.203,
+  "unit": "fraction",
+  "note": "full SFT, 512 examples, 60 steps"
+ },
+ {
+  "chapter": 15,
+  "metric": "scribe_all_fields_hosted_3shot",
+  "value": 0.125,
+  "unit": "fraction",
+  "note": "grok-4.20-0309-non-reasoning, 32 dictations"
+ },
+ {
+  "chapter": 15,
+  "metric": "scribe_all_fields_lora",
+  "value": 0.25,
+  "unit": "fraction",
+  "note": "LoRA r=16, lr 1e-3"
+ },
+ {
+  "chapter": 15,
+  "metric": "scribe_all_fields_top2",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "top 2 of 6 blocks trained"
+ },
+ {
+  "chapter": 15,
+  "metric": "scribe_stop_rate_no_eos",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "injected failure"
  }
 ]

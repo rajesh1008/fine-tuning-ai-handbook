@@ -1,0 +1,23 @@
+# Juno Scribe SFT, the Chapter 15 run expressed for Axolotl (GPU). The book's lab runs the same
+# recipe through kiln.train.sft on CPU. Export the data first:  python -m kiln.scribe_export
+base_model: EleutherAI/pythia-14m
+chat_template: chatml          # GPU route; the CPU lab uses the minimal template in kiln.train.sft
+datasets:
+  - path: data/scribe_train.jsonl
+    type: chat_template
+    field_messages: messages
+train_on_inputs: false          # completion-only loss
+sequence_len: 192
+sample_packing: false
+micro_batch_size: 4
+gradient_accumulation_steps: 2
+max_steps: 60
+learning_rate: 0.001
+lr_scheduler: cosine
+warmup_steps: 6
+optimizer: adamw_torch
+weight_decay: 0.0
+max_grad_norm: 1.0
+seed: 0
+bf16: auto
+output_dir: ./outputs/scribe-full

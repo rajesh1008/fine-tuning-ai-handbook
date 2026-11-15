@@ -1,0 +1,70 @@
+######## ch15/base_eval.py
+== base ==
+EleutherAI/pythia-14m: 14,067,712 parameters
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+sample: 'Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hour. on exam RR 60/min.\n<|user|>\nRight, th'
+== inspect ==
+tokens 123, graded 38
+graded text: 'S: 1yo Netherland Dwarf rabbit; straining to urinate; since this morning\nO: HR normal\nA: urgent\nP: recheck within 24h<|endoftext|>'
+######## ch15/scribe_sft.py
+== full ==
+  step  10  examples seen   80  all-fields 0.000  format 0.062
+  step  20  examples seen  160  all-fields 0.000  format 0.688
+  step  30  examples seen  240  all-fields 0.000  format 0.781
+  step  40  examples seen  320  all-fields 0.125  format 0.969
+  step  50  examples seen  400  all-fields 0.219  format 0.938
+  step  60  examples seen  480  all-fields 0.219  format 0.969
+trainable 14,067,712 (100.0%)  examples 512  steps 56  462s
+loss 8:2.778 16:0.769 24:0.323 32:0.176 40:0.149 48:0.104 56:0.093
+format 0.938  S 0.516  O 0.938  A 0.375  P 0.375  all 0.203  stopped 0.938  mean_new_tokens 40.4
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+== top2 ==
+trainable 396,800 (2.8%)  examples 512  steps 56  342s
+loss 8:3.245 16:1.169 24:0.662 32:0.565 40:0.454 48:0.365 56:0.359
+format 0.797  S 0.0  O 0.625  A 0.328  P 0.125  all 0.0  stopped 0.891  mean_new_tokens 40.8
+sample: 'S: 1yo Ragdoll cat; hungry; for a: bright and safe\nO: bright and safe\nA: routine\nP: book routine appointment; continue bungainamericainamericainamericainamerica'
+== lora ==
+trainable 196,608 (1.4%)  examples 512  steps 56  382s
+loss 8:3.315 16:0.894 24:0.324 32:0.192 40:0.111 48:0.091 56:0.085
+format 1.0  S 0.531  O 1.0  A 0.422  P 0.422  all 0.25  stopped 1.0  mean_new_tokens 39.4
+sample: 'S: 3yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+== small ==
+trainable 14,067,712 (100.0%)  examples 64  steps 56  448s
+loss 8:3.335 16:1.035 24:0.344 32:0.174 40:0.144 48:0.091 56:0.074
+format 0.984  S 0.188  O 0.984  A 0.359  P 0.359  all 0.062  stopped 1.0  mean_new_tokens 42.1
+sample: 'S: 13yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+######## ch15/inject.py
+== inject ==
+trainable 14,067,712 (100.0%)  examples 512  steps 56  392s
+loss 8:2.924 16:0.862 24:0.273 32:0.168 40:0.113 48:0.072 56:0.051
+format 0.203  S 0.984  O 0.938  A 0.141  P 0.141  all 0.0  stopped 0.0  mean_new_tokens 72.0
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib\nA: admit now; con'
+######## ch15/try_its.py
+== try-lowlr ==
+trainable 14,067,712 (100.0%)  examples 512  steps 56  286s
+loss 8:3.572 16:1.371 24:0.523 32:0.286 40:0.177 48:0.135 56:0.122
+format 0.734  S 0.312  O 0.969  A 0.219  P 0.141  all 0.031  stopped 0.719  mean_new_tokens 49.6
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+== try-fullseq ==
+trainable 14,067,712 (100.0%)  examples 512  steps 56  212s
+loss 8:3.687 16:1.417 24:0.427 32:0.293 40:0.258 48:0.221 56:0.216
+format 1.0  S 0.094  O 1.0  A 0.484  P 0.484  all 0.031  stopped 1.0  mean_new_tokens 39.6
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+######## ch15/frontier.py
+== frontier ==
+grok-4.20-0309-non-reasoning, 3-shot, 32 test dictations
+format 1.0  S 0.344  O 0.594  A 0.594  P 0.344  all 0.125
+######## ch15/report.py
+== compare ==
+run                        trainable  secs   fmt     S     O     A     P   all  stop tokens
+base Pythia-14M                    0     0  0.00  0.00  0.00  0.00  0.00  0.00  0.00   72.0
+full fine-tuning          14,067,712   462  0.94  0.52  0.94  0.38  0.38  0.20  0.94   40.4
+top 2 blocks only            396,800   342  0.80  0.00  0.62  0.33  0.12  0.00  0.89   40.8
+LoRA r=16                    196,608   382  1.00  0.53  1.00  0.42  0.42  0.25  1.00   39.4
+full, 64 distinct         14,067,712   448  0.98  0.19  0.98  0.36  0.36  0.06  1.00   42.1
+full, no EOS (injected)   14,067,712   392  0.20  0.98  0.94  0.14  0.14  0.00  0.00   72.0
+full, lr 5e-5             14,067,712   286  0.73  0.31  0.97  0.22  0.14  0.03  0.72   49.6
+full, loss on prompt too  14,067,712   212  1.00  0.09  1.00  0.48  0.48  0.03  1.00   39.6
+grok-4.20-0309-non-reason     3-shot        1.00  0.34  0.59  0.59  0.34  0.12   (first 32 test dictations)
+wrote figures/ch15/scribe_curve.png and figures/ch15/scribe_methods.png
+scoreboard: chapter 15 rows recorded

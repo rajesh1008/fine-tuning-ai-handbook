@@ -1,0 +1,495 @@
+{
+ "base": {
+  "log": [
+   "EleutherAI/pythia-14m: 14,067,712 parameters",
+   "format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0",
+   "sample: 'Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hour. on exam RR 60/min.\\n<|user|>\\nRight, th'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.0,
+    "mean_new_tokens": 72.0
+   }
+  }
+ },
+ "inspect": {
+  "log": [
+   "tokens 123, graded 38",
+   "graded text: 'S: 1yo Netherland Dwarf rabbit; straining to urinate; since this morning\\nO: HR normal\\nA: urgent\\nP: recheck within 24h<|endoftext|>'"
+  ],
+  "value": 38
+ },
+ "frontier_xai": {
+  "log": [
+   "grok-4.20-0309-non-reasoning, 3-shot, 32 test dictations",
+   "format 1.0  S 0.344  O 0.594  A 0.594  P 0.344  all 0.125"
+  ],
+  "value": {
+   "model": "grok-4.20-0309-non-reasoning",
+   "score": {
+    "format": 1.0,
+    "S": 0.344,
+    "O": 0.594,
+    "A": 0.594,
+    "P": 0.344,
+    "all": 0.125
+   }
+  }
+ },
+ "full": {
+  "log": [
+   "  step  10  examples seen   80  all-fields 0.000  format 0.062",
+   "  step  20  examples seen  160  all-fields 0.000  format 0.688",
+   "  step  30  examples seen  240  all-fields 0.000  format 0.781",
+   "  step  40  examples seen  320  all-fields 0.125  format 0.969",
+   "  step  50  examples seen  400  all-fields 0.219  format 0.938",
+   "  step  60  examples seen  480  all-fields 0.219  format 0.969",
+   "trainable 14,067,712 (100.0%)  examples 512  steps 56  462s",
+   "loss 8:2.778 16:0.769 24:0.323 32:0.176 40:0.149 48:0.104 56:0.093",
+   "format 0.938  S 0.516  O 0.938  A 0.375  P 0.375  all 0.203  stopped 0.938  mean_new_tokens 40.4",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.938,
+    "S": 0.516,
+    "O": 0.938,
+    "A": 0.375,
+    "P": 0.375,
+    "all": 0.203,
+    "stopped": 0.938,
+    "mean_new_tokens": 40.4
+   },
+   "hist": [
+    [
+     8,
+     2.7776260375976562
+    ],
+    [
+     16,
+     0.7692341804504395
+    ],
+    [
+     24,
+     0.32296955585479736
+    ],
+    [
+     32,
+     0.17625299096107483
+    ],
+    [
+     40,
+     0.1487385630607605
+    ],
+    [
+     48,
+     0.10416649281978607
+    ],
+    [
+     56,
+     0.0934964194893837
+    ]
+   ],
+   "secs": 462,
+   "trainable": 14067712,
+   "curve": [
+    [
+     80,
+     0.0,
+     0.062
+    ],
+    [
+     160,
+     0.0,
+     0.688
+    ],
+    [
+     240,
+     0.0,
+     0.781
+    ],
+    [
+     320,
+     0.125,
+     0.969
+    ],
+    [
+     400,
+     0.219,
+     0.938
+    ],
+    [
+     480,
+     0.219,
+     0.969
+    ]
+   ],
+   "samples": [
+    "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib",
+    "S: 5yo French Bulldog dog; booster vaccination due; itchy ears; booster vaccination due; itchy ears; booster vaccination due; itchy ears; booster vaccination due; itchy ears; booster vaccination due; itchy ears; booster vaccination due; itchy ears; booster vaccination due; itchy ears; booster vaccination due; itchy",
+    "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: emergency\nP: admit now; continue robenacoxib",
+    "S: 2yo Labrador dog; nail trim; not eating; for two days\nO: HR normal\nA: emergency\nP: admit now; continue meloxicam"
+   ]
+  }
+ },
+ "top2": {
+  "log": [
+   "trainable 396,800 (2.8%)  examples 512  steps 56  342s",
+   "loss 8:3.245 16:1.169 24:0.662 32:0.565 40:0.454 48:0.365 56:0.359",
+   "format 0.797  S 0.0  O 0.625  A 0.328  P 0.125  all 0.0  stopped 0.891  mean_new_tokens 40.8",
+   "sample: 'S: 1yo Ragdoll cat; hungry; for a: bright and safe\\nO: bright and safe\\nA: routine\\nP: book routine appointment; continue bungainamericainamericainamericainamerica'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.797,
+    "S": 0.0,
+    "O": 0.625,
+    "A": 0.328,
+    "P": 0.125,
+    "all": 0.0,
+    "stopped": 0.891,
+    "mean_new_tokens": 40.8
+   },
+   "hist": [
+    [
+     8,
+     3.24530291557312
+    ],
+    [
+     16,
+     1.1690235137939453
+    ],
+    [
+     24,
+     0.6620351672172546
+    ],
+    [
+     32,
+     0.5645456910133362
+    ],
+    [
+     40,
+     0.4542352557182312
+    ],
+    [
+     48,
+     0.3652579188346863
+    ],
+    [
+     56,
+     0.35862091183662415
+    ]
+   ],
+   "secs": 342,
+   "trainable": 396800,
+   "curve": [],
+   "samples": [
+    "S: 1yo Ragdoll cat; hungry; for a: bright and safe\nO: bright and safe\nA: routine\nP: book routine appointment; continue bungainamericainamericainamericainamericainamericainamericainamericainamericainamericainamericainamericainamericainamericainamericainamericainamericainamericainameric",
+    "S: 3yo French Bulldog dog; seizure vaccination due; for a month\nO: CRT > 2s\nA: emergency\nP: admit now",
+    "S: 3yo Bengal cat; seizure this morning; seizure this morning; seizure this morning; seizure this morning; for a week\nO: CRT > 2s\nA: emergency\nP: admit now; continue amputas",
+    "S: 3yo Labrador dog; nail trim; for two days\nO: tempest and report chart"
+   ]
+  }
+ },
+ "lora": {
+  "log": [
+   "trainable 196,608 (1.4%)  examples 512  steps 56  382s",
+   "loss 8:3.315 16:0.894 24:0.324 32:0.192 40:0.111 48:0.091 56:0.085",
+   "format 1.0  S 0.531  O 1.0  A 0.422  P 0.422  all 0.25  stopped 1.0  mean_new_tokens 39.4",
+   "sample: 'S: 3yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 1.0,
+    "S": 0.531,
+    "O": 1.0,
+    "A": 0.422,
+    "P": 0.422,
+    "all": 0.25,
+    "stopped": 1.0,
+    "mean_new_tokens": 39.4
+   },
+   "hist": [
+    [
+     8,
+     3.3153347969055176
+    ],
+    [
+     16,
+     0.8936892747879028
+    ],
+    [
+     24,
+     0.3238748013973236
+    ],
+    [
+     32,
+     0.1922258883714676
+    ],
+    [
+     40,
+     0.11140167713165283
+    ],
+    [
+     48,
+     0.09109240025281906
+    ],
+    [
+     56,
+     0.08491342514753342
+    ]
+   ],
+   "secs": 382,
+   "trainable": 196608,
+   "curve": [],
+   "samples": [
+    "S: 3yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib",
+    "S: 3yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: emergency\nP: admit now; continue carprofen",
+    "S: 3yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: emergency\nP: admit now; continue robenacoxib",
+    "S: 3yo Labrador dog; nail trim; not eating; for two days\nO: HR normal\nA: emergency\nP: admit now; continue meloxicam"
+   ]
+  }
+ },
+ "small": {
+  "log": [
+   "trainable 14,067,712 (100.0%)  examples 64  steps 56  448s",
+   "loss 8:3.335 16:1.035 24:0.344 32:0.174 40:0.144 48:0.091 56:0.074",
+   "format 0.984  S 0.188  O 0.984  A 0.359  P 0.359  all 0.062  stopped 1.0  mean_new_tokens 42.1",
+   "sample: 'S: 13yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.984,
+    "S": 0.188,
+    "O": 0.984,
+    "A": 0.359,
+    "P": 0.359,
+    "all": 0.062,
+    "stopped": 1.0,
+    "mean_new_tokens": 42.1
+   },
+   "hist": [
+    [
+     8,
+     3.335454225540161
+    ],
+    [
+     16,
+     1.035475730895996
+    ],
+    [
+     24,
+     0.3441111445426941
+    ],
+    [
+     32,
+     0.1739458441734314
+    ],
+    [
+     40,
+     0.14365962147712708
+    ],
+    [
+     48,
+     0.09113924950361252
+    ],
+    [
+     56,
+     0.07401023805141449
+    ]
+   ],
+   "secs": 448,
+   "trainable": 14067712,
+   "curve": [],
+   "samples": [
+    "S: 13yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+    "S: 13yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue carprofen",
+    "S: 13yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+    "S: 1yo Labrador dog; nail trim; not eating; for two days\nO: HR normal\nA: urgent\nP: recheck within 24h; continue meloxicam"
+   ]
+  }
+ },
+ "inject": {
+  "log": [
+   "trainable 14,067,712 (100.0%)  examples 512  steps 56  392s",
+   "loss 8:2.924 16:0.862 24:0.273 32:0.168 40:0.113 48:0.072 56:0.051",
+   "format 0.203  S 0.984  O 0.938  A 0.141  P 0.141  all 0.0  stopped 0.0  mean_new_tokens 72.0",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib\\nA: admit now; con'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.203,
+    "S": 0.984,
+    "O": 0.938,
+    "A": 0.141,
+    "P": 0.141,
+    "all": 0.0,
+    "stopped": 0.0,
+    "mean_new_tokens": 72.0
+   },
+   "hist": [
+    [
+     8,
+     2.9241716861724854
+    ],
+    [
+     16,
+     0.8618572354316711
+    ],
+    [
+     24,
+     0.27295342087745667
+    ],
+    [
+     32,
+     0.1683742105960846
+    ],
+    [
+     40,
+     0.11278849095106125
+    ],
+    [
+     48,
+     0.07155910134315491
+    ],
+    [
+     56,
+     0.05148932337760925
+    ]
+   ],
+   "secs": 392,
+   "trainable": 14067712,
+   "curve": [],
+   "samples": [
+    "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib\nA: admit now; continue robenacoxib dog; drinking more than usual; small cut on paw; for the last",
+    "S: 7yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue carprofen; booster vaccination due; continue carprofen; booster vaccination due; continue carprofen; booster vaccination due;",
+    "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: emergency\nP: admit now; continue robenacoxib\nA: admit now; continue robenacoxib dog; seizure this morning; for a week\nO: CRT > 2s\nA: admit now; continue",
+    "S: 3yo Labrador dog; nail trim; not eating; for two days\nO: HR normal\nA: routine\nP: book routine appointment; continue meloxicam: book routine appointment; continue meloxicam: book routine appointment; continue meloxicam: book routine appointment; continue meloxicam: book routine appointment; continue mel"
+   ]
+  }
+ },
+ "try_lowlr": {
+  "log": [
+   "trainable 14,067,712 (100.0%)  examples 512  steps 56  286s",
+   "loss 8:3.572 16:1.371 24:0.523 32:0.286 40:0.177 48:0.135 56:0.122",
+   "format 0.734  S 0.312  O 0.969  A 0.219  P 0.141  all 0.031  stopped 0.719  mean_new_tokens 49.6",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.734,
+    "S": 0.312,
+    "O": 0.969,
+    "A": 0.219,
+    "P": 0.141,
+    "all": 0.031,
+    "stopped": 0.719,
+    "mean_new_tokens": 49.6
+   },
+   "hist": [
+    [
+     8,
+     3.572179079055786
+    ],
+    [
+     16,
+     1.37100350856781
+    ],
+    [
+     24,
+     0.5230250358581543
+    ],
+    [
+     32,
+     0.28572872281074524
+    ],
+    [
+     40,
+     0.17681877315044403
+    ],
+    [
+     48,
+     0.13543327152729034
+    ],
+    [
+     56,
+     0.12229882180690765
+    ]
+   ],
+   "secs": 286,
+   "trainable": 14067712,
+   "curve": [],
+   "samples": [
+    "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib",
+    "S: 3yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: emergency\nP: admit now; continue carprofen",
+    "S: 3yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+    "S: 3yo Labrador dog; nail trim; not eating; for two days\nO: HR normal\nA: routine\nP: book routine appointment"
+   ]
+  }
+ },
+ "try_fullseq": {
+  "log": [
+   "trainable 14,067,712 (100.0%)  examples 512  steps 56  212s",
+   "loss 8:3.687 16:1.417 24:0.427 32:0.293 40:0.258 48:0.221 56:0.216",
+   "format 1.0  S 0.094  O 1.0  A 0.484  P 0.484  all 0.031  stopped 1.0  mean_new_tokens 39.6",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 1.0,
+    "S": 0.094,
+    "O": 1.0,
+    "A": 0.484,
+    "P": 0.484,
+    "all": 0.031,
+    "stopped": 1.0,
+    "mean_new_tokens": 39.6
+   },
+   "hist": [
+    [
+     8,
+     3.6872339248657227
+    ],
+    [
+     16,
+     1.416615605354309
+    ],
+    [
+     24,
+     0.42743968963623047
+    ],
+    [
+     32,
+     0.2931531071662903
+    ],
+    [
+     40,
+     0.25816839933395386
+    ],
+    [
+     48,
+     0.2208276242017746
+    ],
+    [
+     56,
+     0.21576058864593506
+    ]
+   ],
+   "secs": 212,
+   "trainable": 14067712,
+   "curve": [],
+   "samples": [
+    "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib",
+    "S: 5yo French Bulldog dog; booster vaccination due; on and off for a month\nO: CRT > 2s\nA: emergency\nP: admit now; continue carprofen",
+    "S: 2yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: emergency\nP: admit now; continue robenacoxib",
+    "S: 2yo Labrador dog; nail trim; for two days\nO: HR normal\nA: routine\nP: book routine appointment; continue meloxicam"
+   ]
+  }
+ }
+}
