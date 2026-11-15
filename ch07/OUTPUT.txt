@@ -13,8 +13,8 @@ Olmo-3-7B-Instruct          7.30     7.30    64  Apache-2.0                   ba
 Aya-Expanse-8B              8.03     8.03     8  CC-BY-NC-4.0                 instruct
 ######## ch07/measure_local.py
 == bpb ==
-Qwen/Qwen2.5-0.5B-Instruct   bits/byte on 60 Juniper notes 2.043  (10s)
-Qwen/Qwen2.5-1.5B-Instruct   bits/byte on 60 Juniper notes 1.975  (32s)
+Qwen/Qwen2.5-0.5B-Instruct   bits/byte on 60 Juniper notes 2.043  (106s)
+Qwen/Qwen2.5-1.5B-Instruct   bits/byte on 60 Juniper notes 1.975  (354s)
 ######## ch07/shortlist_eval.py
 == gated ==
 excluded Aya-Expanse-8B           fails: commercial licence, context >= 32k
@@ -73,3 +73,30 @@ Gemma-3-4B-it          in top 3:  86.6%   ranked first:   0.0%
 SmolLM3-3B             in top 3:  82.3%   ranked first:  30.8%
 Olmo-3-7B-Instruct     in top 3:  21.4%   ranked first:   3.5%
 Phi-4-mini-instruct    in top 3:   9.7%   ranked first:   0.0%
+== kvtable ==
+model                layers  KV heads  head dim  KV KiB/token  sliding-window layers   8k conversations beside 4-bit weights on 24 GiB
+Qwen3-4B                 36         8       128           144                   none    19.7
+SmolLM3-3B               36         4       128            72                   none    40.1
+Phi-4-mini-instruct      32         8       128           128                   none    22.2
+Olmo-3-7B-Instruct       32        32       128           512       24 (window 4096)     5.2
+gpt-oss-20b              24         8        64            48        12 (window 128)    38.0
+== basevsinstruct ==
+Qwen/Qwen2.5-0.5B            bits/byte on 60 Juniper notes 1.992
+Qwen/Qwen2.5-0.5B-Instruct   bits/byte on 60 Juniper notes 2.043
+== hwgate ==
+Qwen2.5-0.5B-Instruct    0.49B   QLoRA at 4,096 tokens:   1.1 GB   fits 24 GB: yes   fits 12 GB: yes
+Qwen2.5-1.5B-Instruct    1.54B   QLoRA at 4,096 tokens:   1.8 GB   fits 24 GB: yes   fits 12 GB: yes
+SmolLM3-3B               3.08B   QLoRA at 4,096 tokens:   2.7 GB   fits 24 GB: yes   fits 12 GB: yes
+Llama-3.2-3B-Instruct    3.21B   QLoRA at 4,096 tokens:   2.8 GB   fits 24 GB: yes   fits 12 GB: yes
+Phi-4-mini-instruct      3.84B   QLoRA at 4,096 tokens:   3.2 GB   fits 24 GB: yes   fits 12 GB: yes
+Qwen3-4B                 4.02B   QLoRA at 4,096 tokens:   3.3 GB   fits 24 GB: yes   fits 12 GB: yes
+Gemma-3-4B-it            4.30B   QLoRA at 4,096 tokens:   3.5 GB   fits 24 GB: yes   fits 12 GB: yes
+Olmo-3-7B-Instruct       7.30B   QLoRA at 4,096 tokens:   5.3 GB   fits 24 GB: yes   fits 12 GB: yes
+Aya-Expanse-8B           8.03B   QLoRA at 4,096 tokens:   5.8 GB   fits 24 GB: yes   fits 12 GB: yes
+gpt-oss-20b             20.90B   QLoRA at 4,096 tokens:  13.8 GB   fits 24 GB: yes   fits 12 GB: NO
+== thinking ==
+gold routine    thinking off:    2 tokens, answer ['urgent']   thinking on:  208 tokens (205 in the trace), answer ['routine']
+gold emergency  thinking off:    2 tokens, answer ['urgent']   thinking on:  203 tokens (200 in the trace), answer ['routine']
+gold emergency  thinking off:    2 tokens, answer ['urgent']   thinking on:  306 tokens (303 in the trace), answer ['urgent']
+gold urgent     thinking off:    2 tokens, answer ['urgent']   thinking on:  309 tokens (306 in the trace), answer ['routine']
+gold routine    thinking off:    2 tokens, answer ['urgent']   thinking on:  352 tokens (349 in the trace), answer ['routine']

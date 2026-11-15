@@ -20,3 +20,91 @@ ibuprofen  idf 3.572
 collapsed  idf 3.817
 cefovecin  idf 4.628
 ######## ch03/word2vec_tiny.py
+== neighbours ==
+vocab 151, dim 32
+meloxicam  -> ['cefovecin', 'omeprazole', 'maropitant', 'trazodone', 'gabapentin']
+cat        -> ['shorthair', 'coon', 'maine', 'pt', 'domestic']
+vomiting   -> ['diarrhoea', 'coughing', 'lethargic', 'gums', 'pale']
+collapsed  -> ['limping', 'in', 'drinking', 'straining', 'hair']
+labrador   -> ['dachshund', 'ragdoll', 'lionhead', 'french', 'collie']
+######## ch03/triage_baselines.py
+== baselines ==
+naive Bayes (counts)     macro-F1 0.776
+linear SVM (TF-IDF)      macro-F1 0.789
+decision tree (counts)   macro-F1 0.742
+averaged word2vec + LR   macro-F1 0.590
+figure baselines.png
+######## ch03/lab.py
+== ablation ==
+tokens only          all 0.770   negated-notes subset 0.675
++ safe stop words    all 0.776   negated-notes subset 0.701
++ stemming           all 0.776   negated-notes subset 0.701
++ negation scope     all 0.789   negated-notes subset 0.757
+######## ch03/inject.py
+== inject ==
+negated notes (69): safe list 0.757   textbook list 0.714
+######## ch03/try_its.py
+== try1: vocabulary size with and without numbers ==
+151 139
+== try2: most frequent bigrams ==
+[(('for', 'a'), 825), (('currently', 'on'), 643), (('presented', 'with'), 612), (('owner', 'is'), 612), (('this', 'morning'), 593)]
+== try3: notes longer than 30 tokens ==
+5 of 2100
+######## ch03/extras.py
+== bigram ==
+add-1.0 smoothing: perplexity    4.3 per word
+add-0.1 smoothing: perplexity    3.2 per word
+add-0.01 smoothing: perplexity    3.0 per word
+same model, words shuffled: perplexity 30461.3
+== bm25 ==
+nearest training note has the same label: TF-IDF cosine 0.565   BM25 0.520   (200 test notes)
+== intervals ==
+all 450 notes   n=450  macro-F1 0.789  95% interval [0.749, 0.825]
+negation notes  n= 69  macro-F1 0.757  95% interval [0.643, 0.854]
+rabbit notes    n= 35  macro-F1 0.827  95% interval [0.685, 0.941]
+== features ==
+emergency: garden, collapsed, collapsed garden, laboured breathing, breathing, laboured
+routine  : trim, nail, nail trim, weight check, check, weight
+urgent   : garden off, rabbit ate, trim ate, presented vomiting, gums weight, breathing booster
+== zipf ==
+top   1 word types cover   4.9% of 42,619 tokens
+top  10 word types cover  27.9% of 42,619 tokens
+top  50 word types cover  65.7% of 42,619 tokens
+top 100 word types cover  87.5% of 42,619 tokens
+word types 151, seen once 0
+log-log slope of frequency against rank: -0.67 (Zipf's law predicts about -1)
+== pmi ==
+by frequency: for a, currently on, presented with, owner is, this morning
+by PMI (count >= 20): netherland dwarf, holland lop, bloated abdomen, itchy ears, left hind
+== nb-by-hand ==
+routine   log prior  -1.17  dog -3.54  collapsed -7.20  in -7.20  the -4.17  garden -7.20  gums -7.72  pale -7.72  total  -45.92
+urgent    log prior  -1.01  dog -3.63  collapsed -6.12  in -6.12  the -3.88  garden -6.12  gums -5.82  pale -5.82  total  -38.53
+emergency log prior  -1.12  dog -3.64  collapsed -4.90  in -4.90  the -3.55  garden -4.90  gums -5.05  pale -5.05  total  -33.12
+== generate ==
+mrs patel
+pt 13 yo ragdoll cat presented with seizure this morning temp 38.4c currently on carprofen
+9 yo cocker spaniel dog vomiting on flank for a week quiet but responsive owner mr o brien
+== edit-distance ==
+meloxicom   -> meloxicam   distance 1
+maropitent  -> maropitant  distance 1
+gabapenten  -> gabapentin  distance 1
+trazadone   -> trazodone   distance 1
+metacam     -> meloxicam   distance 4
+== confusion ==
+gold \ predicted     routine     urgent  emergency
+routine                  117         18          3
+urgent                    29        117         30
+emergency                  3         13        120
+routine   precision 0.785  recall 0.848  F1 0.815  support 138
+urgent    precision 0.791  recall 0.665  F1 0.722  support 176
+emergency precision 0.784  recall 0.882  F1 0.830  support 136
+macro-F1 0.789   micro-F1 (= accuracy here) 0.787
+== dedup ==
+test notes whose closest training note has Jaccard >= 0.5:  17 of 200
+test notes whose closest training note has Jaccard >= 0.7:   1 of 200
+test notes whose closest training note has Jaccard >= 0.9:   0 of 200
+test notes whose closest training note has Jaccard >= 1.0:   0 of 200
+median closest-match Jaccard 0.36
+== charngrams ==
+word 1-2 grams: features  1,131   macro-F1 clean 0.789   10% typos 0.754   30% typos 0.680
+char 3-5 grams: features  2,196   macro-F1 clean 0.794   10% typos 0.763   30% typos 0.731

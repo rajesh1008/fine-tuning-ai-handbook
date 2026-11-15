@@ -56,12 +56,13 @@ fits a 48 GB card? estimate says True, reality says False
 ######## ch08/extras.py
 [transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
 == speed ==
-prompt  128 tokens: prefill     428 tokens/s   decode  19.3 tokens/s   ratio  22.1x
-prompt  512 tokens: prefill     378 tokens/s   decode  17.3 tokens/s   ratio  21.8x
+prompt  128 tokens: prefill     418 tokens/s   decode  21.3 tokens/s   ratio  19.6x
+prompt  512 tokens: prefill     405 tokens/s   decode  20.7 tokens/s   ratio  19.5x
 == corrected ==
 weights 0.953 GB   grads 0.0328 GB   AdamW state 0.0656 GB   (measured: 0.953 / 0.0328 / 0.0656)
 == record ==
-  code_commit     007058a
+  code_commit     d2cf62c
+  tree_clean      True
   base_model      Qwen/Qwen2.5-0.5B-Instruct
   tokenizer_sha   e360e6f62668
   template_sha    cd8e9439f057
@@ -70,8 +71,8 @@ weights 0.953 GB   grads 0.0328 GB   AdamW state 0.0656 GB   (measured: 0.953 / 
   torch           2.15.0+cpu
   python          3.13.5
 == activations ==
-gradient checkpointing off: tensors saved for backward  1062.7 MiB   forward+backward 2.30s  (seq 256, FP32)
-gradient checkpointing on : tensors saved for backward   321.3 MiB   forward+backward 2.48s  (seq 256, FP32)
+gradient checkpointing off: tensors saved for backward  1062.7 MiB   forward+backward 2.52s  (seq 256, FP32)
+gradient checkpointing on : tensors saved for backward   321.3 MiB   forward+backward 2.80s  (seq 256, FP32)
 == dtypes ==
 494,032,768 parameters: FP32 1.84 GiB   BF16/FP16 0.92 GiB   4-bit 0.23 GiB (plus scales)
 bfloat16  median relative rounding error 0.0e+00   worst 0.0e+00   weights that become zero 0
@@ -80,4 +81,12 @@ largest |weight| 214.00   weights below FP16's smallest normal number (6.1e-5): 
 == determinism ==
 seeded, 4 threads, twice      : final loss 3.263497 vs 3.263497   largest weight difference 0.0e+00
 seeded, 4 threads vs 1 thread : final loss 3.263497 vs 3.263496   largest weight difference 1.0e-05
-initialisation not seeded     : final loss 3.263497 vs 3.262183   largest weight difference 1.9e-01
+initialisation not seeded     : final loss 3.263497 vs 3.262177   largest weight difference 1.8e-01
+== profile ==
+aten::mm                            64.9% of CPU time   calls   435
+aten::add                            7.7% of CPU time   calls   195
+aten::fill_                          5.9% of CPU time   calls   439
+aten::mul                            4.7% of CPU time   calls   757
+aten::_log_softmax                   2.9% of CPU time   calls     1
+aten::_scaled_dot_product_flash_at   2.2% of CPU time   calls    24
+matrix multiplications together: 65.9%

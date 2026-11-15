@@ -101,3 +101,16 @@ print(f"seeded, 4 threads vs 1 thread : final loss {a:.6f} vs {c:.6f}   largest 
 print(f"initialisation not seeded     : final loss {a:.6f} vs {d:.6f}   largest weight difference {(pa - pd).abs().max():.1e}")
 torch.set_num_threads(4)
 # [/listing]
+# [listing: profile]
+from torch.profiler import profile as tprofile, ProfilerActivity
+m.train(); ids = torch.randint(1000, 20000, (1, 256))
+with tprofile(activities=[ProfilerActivity.CPU]) as prof:
+    m(ids, labels=ids).loss.backward()
+m.zero_grad(set_to_none=True); m.eval()
+ev = sorted(prof.key_averages(), key=lambda e: e.self_cpu_time_total, reverse=True)
+total = sum(e.self_cpu_time_total for e in ev)
+print("== profile ==")
+for e in ev[:6]: print(f"{e.key[:34]:34s} {e.self_cpu_time_total / total:6.1%} of CPU time   calls {e.count:5d}")
+mm = sum(e.self_cpu_time_total for e in ev if e.key in ("aten::mm", "aten::addmm", "aten::bmm", "aten::matmul"))
+print(f"matrix multiplications together: {mm / total:.1%}")
+# [/listing]
