@@ -1,0 +1,125 @@
+######## ch10/naive_vs_seeded.py
+== naive-examples ==
+- Hi, I'm hoping to book an appointment for my cat Mittens as soon as possible. She's been limping on her back left leg for the past two days and seems 
+- Hi, I'm getting quite concerned about my cat Mittens - she's been drinking a lot more water than usual over the past week and seems less interested in
+- Hi, I'm hoping to book an appointment for my cat Mittens as soon as possible. She's been off her food for the past couple of days and seems a bit leth
+- Hi, I noticed my dog has been limping on his back left leg since yesterday. He's not putting much weight on it and seems uncomfortable when walking. T
+== naive-openings ==
+ 60 x 'hi i'm hoping ...'
+ 42 x 'hi i noticed ...'
+ 11 x 'hi i'd like ...'
+  9 x 'hi i wanted ...'
+  7 x 'hi i'm getting ...'
+species mentioned: {'cat': 99, 'dog': 38, 'other': 13}
+pet names: {'mittens': 50, 'bella': 35, 'max': 1, 'charlie': 1}
+== seeded-examples ==
+- [cat, a retired farmer with decades of experience, routine] hi, could you give tigger a ring when you get a chance, hes been scratching his ears something awful last few days and theres a bit of a smell coming 
+- [dog, a teenager writing on behalf of their family, not clinical at all] hey, just wanted to check - we brought max home yesterday after his surgery and we're not sure about bathing him? like can we give him a bath or shoul
+- [guinea pig, a student who just adopted a rescue, clearly an emergency] hi, ive just adopted a guinea pig from a rescue and im rly worried about him. he barely eats anything and ive noticed hes lost a lot of weight already
+== diversity ==
+naive   before {'distinct1': 0.049, 'distinct2': 0.16, 'open3': 0.087, 'mean_cos': 0.27}
+        after  {'distinct1': 0.052, 'distinct2': 0.17, 'open3': 0.087, 'mean_cos': 0.267}  kept 138/150  dropped {'ai-ism': 7, 'near-duplicate': 5}
+seeded  before {'distinct1': 0.111, 'distinct2': 0.527, 'open3': 0.433, 'mean_cos': 0.133}
+        after  {'distinct1': 0.152, 'distinct2': 0.618, 'open3': 0.51, 'mean_cos': 0.124}  kept 100/150  dropped {'too long': 46, 'near-duplicate': 4}
+== cost ==
+300 calls: 16,456 input + 23,290 output tokens = $0.133
+figure diversity.png
+######## ch10/self_instruct.py
+== self-instruct ==
+round 0:  40 candidates,  38 accepted (95%), pool 58
+round 1:  40 candidates,  35 accepted (88%), pool 93
+round 2:  40 candidates,  34 accepted (85%), pool 127
+round 3:  40 candidates,  30 accepted (75%), pool 157
+round 4:  40 candidates,  31 accepted (78%), pool 188
+round 5:  40 candidates,  34 accepted (85%), pool 222
+== self-instruct-diversity ==
+seeds           {'distinct1': 0.606, 'distinct2': 0.935, 'open3': 1.0, 'mean_cos': 0.054}
+generated, all  {'distinct1': 0.173, 'distinct2': 0.483, 'open3': 0.47, 'mean_cos': 0.063}
+generated, 20   {'distinct1': 0.529, 'distinct2': 0.836, 'open3': 0.95, 'mean_cos': 0.073}  (same size as the seeds)
+exotic species in generated: 118 {'hamster': 27, 'guinea pig': 26, 'parrot': 23, 'budgie': 17, 'tortoise': 9, 'ferret': 8} | in seeds: 1
+== self-instruct-examples ==
+- My rabbit hasn't eaten anything for two days and seems lethargic - should I be concerned?
+- How long does it usually take for a kitten to recover after being spayed?
+- Is it safe to give my hamster antibiotics prescribed for a previous infection?
+- Is it normal for my budgie to lose feathers during winter?
+- My tortoise seems less active than usual and won't eat - what could be wrong?
+######## ch10/evol_run.py
+== evol ==
+mean words: seeds 11.8 -> after 2 rounds 55.4;  failed evolutions {'refusal or meta': 1} of 40
+== evol-chain ==
+seed   : Can I give my cat paracetamol for a sore leg?
+round 1: Can I give my 4-year-old Persian cat paracetamol for a sore back leg? She's been limping since yesterday after jumping off the kitchen worktop. She weighs about 4.5kg and seems to be in discomfort. Is it safe to use paracetamol, or should I bring her in for a check-up?
+round 2: Can I give my 4-year-old Persian cat paracetamol for a sore back leg? She's been limping since yesterday after jumping off the worktop. She weighs 4.5kg and seems uncomfortable. Also, she's been eating less since the injury. Is paracetamol safe, and could the reduced appetite indicate something more
+######## ch10/magpie.py
+== magpie ==
+- I have an 8-month old kitten who is in need of dental care and a new tooth. He has a lot of tartar on his teeth. I know 
+- My cat has been vomiting recently and there's blood in it, how would I know if it's just a stomach bug or something more
+- I am having some problems with my cat's teeth, could you please advise me on how to prevent it from developing dental pr
+- My dog has fleas. How do I get rid of them?
+- my dog's fur is very oily and I'm wondering if that could be related to my dog having diabetes?
+on-topic 35/40; diversity {'distinct1': 0.347, 'distinct2': 0.831, 'open3': 0.875, 'mean_cos': 0.087}
+######## ch10/cot.py
+== cot ==
+formulary in prompt=True   accepted 60/60  rejected {}
+formulary in prompt=False  accepted 16/60  rejected {'no final answer': 35, 'wrong dose': 7, 'should refuse': 2}
+== cot-example ==
+A 5.6 kg cat needs trazodone. What single dose in mg should be given?
+sonable single dose.
+</think>
+
+**Answer: 30 mg** (or 22-45 mg based on 4-8 mg/kg dosing range)
+
+For a 5.6 kg cat, using standard feline trazodone dosing of 4-8 mg/kg, a reasonable single dose would be approximately 30 mg (using 5.4 mg/kg as a middle estimate).
+== tools ==
+schema-valid 30/30  failures {}
+example: ```json {   "name": "formulary_lookup",   "arguments": {     "drug": "cefovecin",     "species": "dog",     "weight_kg": 17.1   } } ```
+######## ch10/mix_ratio_sweep.py
+== label-echo ==
+lines that echoed the label after '=>': 480
+== synth-notes ==
+642 synthetic notes from 63 calls; cost $0.139
+- 8yo Golden Retriever dog, mild itching on ears, for three days, eating and drinking normally, alert and playful. [routine]
+- 2yo pit bull dog presented with anaphylaxis after bee sting, severe facial swelling, respiratory distress, Owner is Mr Kowalski. [emergency]
+- Mrs Patel called: 2yo tabby cat, hit by car two hours ago, bleeding from mouth, abdomen painful on palpation. [emergency]
+owner names written: 535  distinct 106  taken from the real notes' surnames: 56
+real      {'distinct1': 0.013, 'distinct2': 0.061, 'open3': 0.31, 'mean_cos': 0.149}
+synthetic {'distinct1': 0.101, 'distinct2': 0.399, 'open3': 0.682, 'mean_cos': 0.053}
+== sweep ==
+synthetic share   0%  macro-F1 0.751  emergency recall 0.809
+synthetic share  25%  macro-F1 0.692  emergency recall 0.750
+synthetic share  50%  macro-F1 0.686  emergency recall 0.713
+synthetic share  75%  macro-F1 0.635  emergency recall 0.647
+synthetic share 100%  macro-F1 0.446  emergency recall 0.118
+== augment ==
+real 150 + synthetic   0  macro-F1 0.617  emergency recall 0.654
+real 150 + synthetic 300  macro-F1 0.639  emergency recall 0.654
+real 150 + synthetic 600  macro-F1 0.644  emergency recall 0.647
+real 600 + synthetic   0  macro-F1 0.751  emergency recall 0.809
+real 600 + synthetic 300  macro-F1 0.749  emergency recall 0.794
+real 600 + synthetic 600  macro-F1 0.747  emergency recall 0.765
+figure mix_ratio.png
+######## ch10/inject.py
+== inject ==
+replace    gen 0: vocabulary  166  distinct bigrams  517  per 1,000 notes {'rabbit': 90, 'gut stasis': 9, 'pale gums': 66}
+replace    gen 1: vocabulary  159  distinct bigrams  515  per 1,000 notes {'rabbit': 24, 'gut stasis': 0, 'pale gums': 53}
+replace    gen 2: vocabulary  153  distinct bigrams  456  per 1,000 notes {'rabbit': 17, 'gut stasis': 0, 'pale gums': 16}
+replace    gen 4: vocabulary  136  distinct bigrams  373  per 1,000 notes {'rabbit': 14, 'gut stasis': 0, 'pale gums': 19}
+replace    gen 8: vocabulary  112  distinct bigrams  297  per 1,000 notes {'rabbit': 14, 'gut stasis': 0, 'pale gums': 23}
+accumulate gen 0: vocabulary  166  distinct bigrams  517  per 1,000 notes {'rabbit': 90, 'gut stasis': 9, 'pale gums': 66}
+accumulate gen 1: vocabulary  159  distinct bigrams  515  per 1,000 notes {'rabbit': 24, 'gut stasis': 0, 'pale gums': 53}
+accumulate gen 2: vocabulary  156  distinct bigrams  483  per 1,000 notes {'rabbit': 20, 'gut stasis': 0, 'pale gums': 10}
+accumulate gen 4: vocabulary  153  distinct bigrams  447  per 1,000 notes {'rabbit': 17, 'gut stasis': 0, 'pale gums': 12}
+accumulate gen 8: vocabulary  150  distinct bigrams  438  per 1,000 notes {'rabbit': 16, 'gut stasis': 0, 'pale gums': 0}
+figure collapse.png
+######## ch10/try_its.py
+== try1: batching ==
+1 note per call    20 calls  input/note  51.0  output/note  41.1  $ per 1,000 notes 0.257
+10 notes per call   2 calls  input/note   5.5  output/note  26.7  $ per 1,000 notes 0.139
+== try2: protocol relabel ==
+relabelled 635 of 642; requested label kept by the protocol check: 472 (74%)
+unfiltered        synthetic-only(300) F1 0.448 er 0.118 | real 150 + synth 300 F1 0.655 er 0.676
+protocol-filtered synthetic-only(300) F1 0.447 er 0.493 | real 150 + synth 300 F1 0.635 er 0.721
+== try3: dedup threshold ==
+Jaccard 0.3: kept  65/150  near-duplicates dropped 78  mean_cos 0.234
+Jaccard 0.5: kept 104/150  near-duplicates dropped 39  mean_cos 0.246
+Jaccard 0.7: kept 138/150  near-duplicates dropped  5  mean_cos 0.267

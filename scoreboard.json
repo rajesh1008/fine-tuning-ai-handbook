@@ -110,5 +110,19 @@
   "value": 1.0,
   "unit": "",
   "note": "placeholder"
+ },
+ {
+  "chapter": 10,
+  "metric": "cot_verified_rate_with_formulary",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "teacher dosing traces passing the formulary check"
+ },
+ {
+  "chapter": 10,
+  "metric": "cot_verified_rate_without",
+  "value": 0.267,
+  "unit": "fraction",
+  "note": "teacher dosing traces passing the formulary check"
  }
 ]
