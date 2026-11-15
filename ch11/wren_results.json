@@ -1,0 +1,42 @@
+{
+ "padded, full-sequence loss": {
+  "loss": 0.11292607337236404,
+  "seconds": 162.9408278465271,
+  "real_tokens": 2135263,
+  "acc": 0.5533333333333333,
+  "stop": 1.0,
+  "length": 41.2
+ },
+ "padded, response-only loss": {
+  "loss": 0.02623678743839264,
+  "seconds": 169.51969861984253,
+  "real_tokens": 2135263,
+  "acc": 0.4577777777777778,
+  "stop": 1.0,
+  "length": 40.346666666666664
+ },
+ "packed, document mask": {
+  "loss": 0.020760459825396538,
+  "seconds": 283.0103499889374,
+  "real_tokens": 3027397,
+  "acc": 0.6155555555555555,
+  "stop": 1.0,
+  "length": 39.83555555555556
+ },
+ "packed, no document mask": {
+  "loss": 0.024775605648756027,
+  "seconds": 336.81900429725647,
+  "real_tokens": 3027397,
+  "acc": 0.4022222222222222,
+  "stop": 1.0,
+  "length": 40.48888888888889
+ },
+ "padded, pad = EOS, masked by id": {
+  "loss": 0.02614249289035797,
+  "seconds": 209.90072894096375,
+  "real_tokens": 2135263,
+  "acc": 0.4577777777777778,
+  "stop": 0.0,
+  "length": 70.0
+ }
+}

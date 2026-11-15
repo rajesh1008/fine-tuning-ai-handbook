@@ -1,0 +1,97 @@
+######## ch11/templates_compare.py
+== audit ==
+model                      tokens overhead  system  date  2xBOS  gen-tag  prefix  separator found in context
+Qwen2.5-0.5B-Instruct          50       31  yes     no    no     no       yes     yes  '<|im_end|>\n<|im_start|>assistant\n'
+Qwen3-0.6B                     33       14  no      no    no     no       yes     yes  '<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+SmolLM3-3B                    269      250  yes     yes   no     yes      yes     yes  '<|im_end|>\n<|im_start|>assistant\n'
+Olmo-3-7B-Instruct             56       37  yes     no    no     no       yes     yes  '<|im_end|>\n<|im_start|>assistant\n'
+Phi-4-mini-instruct            23        5  no      no    no     no       yes     yes  '<|end|><|assistant|>'
+gpt-oss-20b                    89       71  yes     yes   no     no       yes     yes  '<|end|><|start|>assistant<|channel|>final<|message|>'
+Mistral-7B-Instruct-v0.3       23        4  no      no    yes    no       yes     no  '[/INST] '
+Llama-3.2-1B-Instruct          55       36  yes     yes   yes    no       yes     yes  '<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n'
+gemma-3-1b-it                  30       11  no      no    yes    no       yes     yes  '<end_of_turn>\n<start_of_turn>model\n'
+######## ch11/mask_demo.py
+== template-match ==
+system message given: our ChatML == Qwen2.5 template for 200/200
+system message absent: our ChatML == Qwen2.5 template for 0/200
+== masks ==
+decoded trained tokens equal the assistant replies + <|im_end|>: 200/200
+tokens trained: 5299 of 28405 (18.7%); full-sequence loss would train all 28405
+tokens the template's own assistant mask would train: 0 (the Qwen2.5 template has no generation tags)
+== qwen3-history ==
+reasoning blocks kept in the rendered conversation: 1 of 2
+first reply's reasoning present: False | last reply's reasoning present: True
+######## ch11/validate_run.py
+== validate ==
+560 conversations, 67 with problems
+   23  empty content
+   18  two turns in a row from one role
+   16  special token inside content
+   10  does not end with an assistant turn
+    6  tool arguments not JSON
+    1  unknown role 'Assistant'
+######## ch11/inspect_batch.py
+== inspect ==
+<|im_start|>system
+You are the front desk assistant for Juniper Veterinary Group.<|im_end|>
+<|im_start|>user
+hi, ive got a question about my guinea pig pepper. last time we came in the vet seemed a bit dismissive about my concerns and honestly it put me off. anyway pepper's had a bit of loose poo the last day or two and im worried its something serious. shes eating and drinking fine and seems her normal self but you know how it is, you start googling and think the worst. should i bring her in or is this just one of those things? let me know cheers<|im_end|>
+<|im_start|>assistant
+[I'm sorry to hear that. A nurse will ring you back within the hour to talk it through.<|im_end|>]
+<|im_start|>user
+OK, is there parking?<|im_end|>
+<|im_start|>assistant
+[Yes, there are six spaces behind the practice.<|im_end|>]
+
+== packed-row ==
+token    4   C   . <T>   v   e   t   :       U   R   G   E
+doc      0   0   0   0   0   0   0   0   0   0   0   0   0
+pos    103 104 105 106 107 108 109 110 111 112 113 114 115
+graded   -   -   -   -   -   -   -   - yes yes yes yes yes
+
+token        t   o   d   a   y   . <T>   u   s   e   r   :
+doc      0   0   0   0   0   0   0   1   1   1   1   1   1
+pos    139 140 141 142 143 144 145   0   1   2   3   4   5
+graded yes yes yes yes yes yes yes   -   -   -   -   -   -
+
+######## ch11/try_its.py
+== try1-drift ==
+prompt tokens trained/served: 86 85 | last token trained '\n' served 'assistant'
+== try2-gen-tags ==
+SmolLM3 assistant mask trains 41 of 207 tokens: "<|im_start|>assistant\nI'm sorry to hear that. A nurse will ring you back within the hour to talk it through.<|im_end|>\n<|im_start|>assistant\nYes, there are six spaces behind the practice.<|im_end|>\n"
+== try3-truncation ==
+max_length  512: conversations with no trained <|im_end|> left   0 of 200
+max_length  128: conversations with no trained <|im_end|> left  92 of 200
+max_length   96: conversations with no trained <|im_end|> left 183 of 200
+max_length   64: conversations with no trained <|im_end|> left 200 of 200
+######## ch11/wren_runs.py
+== waste ==
+2100 conversations, mean length 168 tokens, longest 249
+context   256: padding wastes 34.4% of slots, packing 33.0%
+context   512: padding wastes 67.2% of slots, packing  7.0%
+context  1024: padding wastes 83.6% of slots, packing  4.0%
+context  2048: padding wastes 91.8% of slots, packing  2.1%
+== runs ==
+padded, full-sequence loss         label acc 0.553  stopped 100.0%  mean reply  41.2 tokens  real tokens seen 2135263   163s
+padded, response-only loss         label acc 0.458  stopped 100.0%  mean reply  40.3 tokens  real tokens seen 2135263   170s
+packed, document mask              label acc 0.616  stopped 100.0%  mean reply  39.8 tokens  real tokens seen 3027397   283s
+packed, no document mask           label acc 0.402  stopped 100.0%  mean reply  40.5 tokens  real tokens seen 3027397   337s
+padded, pad = EOS, masked by id    label acc 0.458  stopped  0.0%  mean reply  70.0 tokens  real tokens seen 2135263   210s
+== leak ==
+document mask on : gradient reaching the first conversation's tokens 0.00e+00
+document mask off: gradient reaching the first conversation's tokens 1.06e+02
+== context ==
+packed, document mask      accuracy alone 0.61, after an unrelated conversation in the same context 0.42
+packed, no document mask   accuracy alone 0.42, after an unrelated conversation in the same context 0.38
+figure waste.png
+######## ch11/inject.py
+== inject ==
+mask by id False: decoded check passes 200/200, trained end markers 267
+mask by id True : decoded check passes 0/200, trained end markers 0
+######## ch11/score.py
+== score ==
+padded, full-sequence loss         acc 0.553 stop 100%
+padded, response-only loss         acc 0.458 stop 100%
+packed, document mask              acc 0.616 stop 100%
+packed, no document mask           acc 0.402 stop 100%
+padded, pad = EOS, masked by id    acc 0.458 stop 0%

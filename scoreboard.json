@@ -124,5 +124,47 @@
   "value": 0.267,
   "unit": "fraction",
   "note": "teacher dosing traces passing the formulary check"
+ },
+ {
+  "chapter": 11,
+  "metric": "pack_waste_512",
+  "value": 0.07,
+  "unit": "fraction",
+  "note": "padding share of slots, packed 512-token rows"
+ },
+ {
+  "chapter": 11,
+  "metric": "pad_waste_512",
+  "value": 0.672,
+  "unit": "fraction",
+  "note": "padding share of slots, one conversation per row"
+ },
+ {
+  "chapter": 11,
+  "metric": "wren_packed_docmask_acc",
+  "value": 0.616,
+  "unit": "fraction",
+  "note": "packed, document mask"
+ },
+ {
+  "chapter": 11,
+  "metric": "wren_packed_docmask_stop",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "packed, document mask"
+ },
+ {
+  "chapter": 11,
+  "metric": "wren_pad_eos_acc",
+  "value": 0.458,
+  "unit": "fraction",
+  "note": "padded, pad = EOS, masked by id"
+ },
+ {
+  "chapter": 11,
+  "metric": "wren_pad_eos_stop",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "padded, pad = EOS, masked by id"
  }
 ]
