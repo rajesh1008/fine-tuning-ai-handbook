@@ -341,5 +341,54 @@
   "value": 0.0,
   "unit": "",
   "note": "qwen0.5b judge, v1 vs v2, 36 JVB items"
+ },
+ {
+  "chapter": 14,
+  "metric": "fluid_totals_rl_carry_acc",
+  "value": 0.885,
+  "unit": "fraction",
+  "note": "carry problems only"
+ },
+ {
+  "chapter": 14,
+  "metric": "fluid_totals_rl_greedy_acc",
+  "value": 0.86,
+  "unit": "fraction",
+  "note": "clerk SFT + 200 RL steps"
+ },
+ {
+  "chapter": 14,
+  "metric": "fluid_totals_sft_clean_1000_greedy_acc",
+  "value": 0.958,
+  "unit": "fraction",
+  "note": "clean demos, 600 + 400 steps"
+ },
+ {
+  "chapter": 14,
+  "metric": "fluid_totals_sft_clean_greedy_acc",
+  "value": 0.44,
+  "unit": "fraction",
+  "note": "Wren, 500 held-out pairs"
+ },
+ {
+  "chapter": 14,
+  "metric": "fluid_totals_sft_clerk_carry_acc",
+  "value": 0.632,
+  "unit": "fraction",
+  "note": "carry problems only"
+ },
+ {
+  "chapter": 14,
+  "metric": "fluid_totals_sft_clerk_greedy_acc",
+  "value": 0.808,
+  "unit": "fraction",
+  "note": "40% carry slips in demos"
+ },
+ {
+  "chapter": 14,
+  "metric": "rl_greedy_rollouts_flat_groups",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "injected failure"
  }
 ]
