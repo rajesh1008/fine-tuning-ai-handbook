@@ -5,3 +5,5 @@ checkpoints/
 .hf/
 ch02/prompted_results.json
 ch07/bpb.json
+data/raw/
+data/juniper_notes_v*/

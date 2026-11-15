@@ -89,5 +89,26 @@
   "value": 0.0178,
   "unit": "fraction",
   "note": "all-linear targets"
+ },
+ {
+  "chapter": 9,
+  "metric": "juniper_notes_v1_rows",
+  "value": 3997,
+  "unit": "rows",
+  "note": "cleaned, deduplicated, redacted, decontaminated"
+ },
+ {
+  "chapter": 9,
+  "metric": "minhash_dup_pair_recall",
+  "value": 0.999,
+  "unit": "",
+  "note": "MinHash LSH 32x4, Jaccard >= 0.7, planted duplicates"
+ },
+ {
+  "chapter": 9,
+  "metric": "pii_phone_recall",
+  "value": 1.0,
+  "unit": "",
+  "note": "placeholder"
  }
 ]

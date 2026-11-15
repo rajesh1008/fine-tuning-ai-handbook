@@ -1,0 +1,88 @@
+######## ch09/sources.py
+== robots ==
+https://example-vmd.test/products/meloxicam   allowed=True
+https://example-vmd.test/search?q=x           allowed=False
+== scrape ==
+['Product', 'Active', 'Species', 'Legal category']
+['Metacam 1.5 mg/ml', 'meloxicam', 'dog', 'POM-V']
+['Cerenia 10 mg/ml', 'maropitant', 'dog, cat', 'POM-V']
+['Onsior 6 mg', 'robenacoxib', 'cat', 'POM-V']
+== pdf ==
+JUNIPER REFERRAL LABORATORY     Report   LR-55120   Patient: Bramble (canine)
+Analyte          Result   Unit     Reference
+Urea               14.2   mmol/L   2.5 - 9.6
+Creatinine          212   umol/L   44 - 159
+ALT                  48   U/L      10 - 125
+Glucose             5.1   mmol/L   4.1 - 7.9
+Total protein        81   g/L      52 - 82
+Comment: azotaemia; recheck renal panel in 2 weeks. Reported by Dr A. Shaw.
+== pdf-rows ==
+{'analyte': 'Urea', 'value': 14.2, 'unit': 'mmol/L', 'low': 2.5, 'high': 9.6, 'flag': 'H'}
+{'analyte': 'Creatinine', 'value': 212.0, 'unit': 'umol/L', 'low': 44.0, 'high': 159.0, 'flag': 'H'}
+{'analyte': 'ALT', 'value': 48.0, 'unit': 'U/L', 'low': 10.0, 'high': 125.0, 'flag': ''}
+{'analyte': 'Glucose', 'value': 5.1, 'unit': 'mmol/L', 'low': 4.1, 'high': 7.9, 'flag': ''}
+{'analyte': 'Total protein', 'value': 81.0, 'unit': 'g/L', 'low': 52.0, 'high': 82.0, 'flag': ''}
+######## ch09/lab.py
+== stage-raw ==
+raw rows 5000   columns ['visit_id', 'clinic', 'date', 'species', 'triage', 'note']
+== stage-clean ==
+normalised 619 notes; dropped {'boilerplate': 279, 'too short': 78, 'not prose': 6, 'no patient': 1}; kept 4636
+== stage-dedup ==
+exact-duplicate clusters remove 224 rows
+MinHash LSH: 53447 candidate pairs, removes 543 rows
+== dedup-score ==
+exact    pair precision 1.000  pair recall 0.358
+minhash  pair precision 0.991  pair recall 0.999
+== contamination ==
+naive 8-gram, training side      flagged  558  caught  87 of 95  false alarms 471
+13-gram containment, eval side   flagged   96  caught  95 of 95  false alarms 1
+== pii ==
+account   caught  979 /  979  recall 1.000
+address   caught  806 /  806  recall 1.000
+chip      caught 1206 / 1206  recall 1.000
+email     caught 1005 / 1005  recall 1.000
+name      caught 5812 / 6123  recall 0.949
+phone     caught 2253 / 2416  recall 0.933
+postcode  caught  806 /  806  recall 1.000
+== pii-example ==
+Pt: 3yo Cocker Spaniel dog; small cut on paw; booster vaccination due; on and off for a month; temp 39.9C. Owner Mrs [NAME_575f93]. Owner to be called back on [PHONE_4be656]. Spoke to [NAME_4d482c].
+== profile ==
+{"rows": 3997, "words_p5": 19, "words_p50": 30, "words_p95": 42, "words_mean": 29.9, "species": {"dog": 0.543, "cat": 0.365, "rabbit": 0.092}, "triage": {"urgent": 0.367, "emergency": 0.335, "routine": 0.298}, "clinic": {"JVP-GAL1": 0.11, "JVP-BRA1": 0.107, "JVP-HAR1": 0.105, "JVP-BRA2": 0.102, "JVP-YOR1": 0.1, "JVP-LEE2": 0.099, "JVP-GAL2": 0.098, "JVP-LEE1": 0.098, "JVP-HAR2": 0.092, "JVP-YOR2": 0.09}}
+== package ==
+decoder_train.jsonl     3197 rows  sha256 e58761eeb382
+decoder_dev.jsonl        400 rows  sha256 ac8996e3a035
+decoder_test.jsonl       400 rows  sha256 ccc13558342d
+figure dup_clusters.png
+figure length_profile.png
+######## ch09/inject.py
+== inject ==
+decontaminated   rows  3197  macro-F1 on test 0.793  on fresh notes 0.785
+test set leaked  rows  3647  macro-F1 on test 0.971  on fresh notes 0.789
+######## ch09/try_its.py
+== try1: bands x rows ==
+bands 64 rows  2  LSH threshold ~0.12  candidates 3056679  removes 543
+bands 32 rows  4  LSH threshold ~0.42  candidates  53447  removes 543
+bands 16 rows  8  LSH threshold ~0.71  candidates    839  removes 541
+bands  8 rows 16  LSH threshold ~0.88  candidates    524  removes 436
+== try2: patterns v2 ==
+v1 name 0.950  phone 0.934
+v2 name 1.000  phone 1.000
+== try2: audit ==
+v1: 45 of 400 sampled notes still match the residual scan
+   e.g. ...ochip [CHIP] scanned and confirmed. Spoke to [NAME]. Brought in by neighbour Fergus Ellis.
+v2: 0 of 400 sampled notes still match the residual scan
+== try3: less is more ==
+1,000 clean labels                      macro-F1 0.763
+4,000 labels, 40% from a sloppy source  macro-F1 0.684
+1,000 clean + 3,000 sloppy              macro-F1 0.738
+4,000 clean labels                      macro-F1 0.863
+figure lsh_scurve.png
+figure less_is_more.png
+######## ch09/dataset_card.py
+== card ==
+# Dataset card: juniper_notes_v1
+**Summary.** Juniper triage and consult notes, cleaned, de-duplicated, pseudonymised and decontaminated
+against the Juniper test set. Synthetic: every record is invented for teaching.
+**Intended use.** Fine-tuning and evaluating Juno-Triage. **Not for** clinical use or for training on doses.
+**Rows.** encoder_train.jsonl: 3197, encoder_dev.jsonl: 400, encoder_test.jsonl: 400
+**Profile.** median 30 words (p5 19, p95 42); species {'dog': 0.543, 'cat': 0.365, 'rabbit': 0.092}; labels {'urgent': 0.367, 'emergency': 0.335, 'routine': 0.298}
