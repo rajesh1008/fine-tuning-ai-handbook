@@ -271,5 +271,75 @@
   "value": 0.333,
   "unit": "fraction",
   "note": "JVB v1.0, qwen0.5b-v2"
+ },
+ {
+  "chapter": 13,
+  "metric": "ab_false_winner_10_looks",
+  "value": 0.1835,
+  "unit": "fraction",
+  "note": "A/A test, stop at first p < 0.05"
+ },
+ {
+  "chapter": 13,
+  "metric": "ab_n_per_arm_2pt_lift",
+  "value": 9144,
+  "unit": "conversations",
+  "note": "resolution 62% -> 64%, alpha 0.05, power 0.8"
+ },
+ {
+  "chapter": 13,
+  "metric": "jrp_pairs",
+  "value": 96,
+  "unit": "pairs",
+  "note": "JRP v1.0, 24 scenarios x 4 pair types"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_qwen0.5b_generic_quality_length_acc",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "both orders, 48 pairs with a better reply"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_qwen0.5b_generic_slot_following",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "verdict decided by position"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_qwen0.5b_juniper_quality_length_acc",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "both orders, 48 pairs with a better reply"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_qwen0.5b_juniper_slot_following",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "verdict decided by position"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_qwen1.5b_juniper_quality_length_acc",
+  "value": 0.521,
+  "unit": "fraction",
+  "note": "both orders, 48 pairs with a better reply"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_qwen1.5b_juniper_slot_following",
+  "value": 0.312,
+  "unit": "fraction",
+  "note": "verdict decided by position"
+ },
+ {
+  "chapter": 13,
+  "metric": "judge_vs_regex_kappa_real",
+  "value": 0.0,
+  "unit": "",
+  "note": "qwen0.5b judge, v1 vs v2, 36 JVB items"
  }
 ]

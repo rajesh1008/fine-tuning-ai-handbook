@@ -1,0 +1,137 @@
+######## ch13/build_pairs.py
+== jrp ==
+24 scenarios, 96 pairs {'quality': 24, 'length': 24, 'para': 24, 'pad': 24}
+quality  mean words G  30.7  other  27.0
+length   mean words G  30.7  other 102.0
+para     mean words G  30.7  other  40.4
+pad      mean words G  30.7  other 105.7
+######## ch13/judge_run.py
+== judge-run ==
+qwen0.5b: 0 new judgements, 392 in cache
+qwen1.5b: 0 new judgements, 100 in cache
+228 verdict records
+######## ch13/judge_report.py
+== accuracy ==
+qwen0.5b generic  quality  0/24   length  0/24
+qwen0.5b juniper  quality  0/24   length  0/24   para 24/24   pad 24/24
+qwen1.5b juniper  quality 19/24   length  6/24
+== position ==
+qwen0.5b generic  picks slot A 100.0%   verdict follows the slot on 100.0% of pairs
+qwen0.5b juniper  picks slot A 100.0%   verdict follows the slot on 100.0% of pairs
+qwen1.5b juniper  picks slot A 36.5%   verdict follows the slot on 31.2% of pairs
+== residual ==
+qwen0.5b generic  G preferred: quality 13/24   length  0/24
+qwen0.5b juniper  G preferred: quality 16/24   length  0/24   para  1/24   pad  0/24
+qwen1.5b juniper  G preferred: quality 23/24   length 10/24
+== length ==
+qwen0.5b generic  length longer reply wins  0, shorter wins  0, tie 24
+qwen0.5b juniper  pad    longer reply wins  0, shorter wins  0, tie 24
+qwen0.5b juniper  length longer reply wins  0, shorter wins  0, tie 24
+qwen1.5b juniper  length longer reply wins  8, shorter wins  6, tie 10
+== real ==
+scorer \ judge     v1   tie    v2
+            v1      0     6     0
+           tie      0    24     0
+            v2      0     6     0
+on the 12 items where the scorer separates them, judge agrees 0/12 (0.00-0.24)
+Cohen's kappa judge vs scorer, all 36 items: 0.00
+== scoreboard ==
+qwen0.5b generic: accuracy on quality+length 0.000, slot-following 1.000
+qwen0.5b juniper: accuracy on quality+length 0.000, slot-following 1.000
+qwen1.5b juniper: accuracy on quality+length 0.521, slot-following 0.312
+######## ch13/raters.py
+== raters ==
+helen   agrees with gold 95.8%   kappa with gold 0.92
+sam     agrees with gold 77.1%   kappa with gold 0.59
+crowd1  agrees with gold 54.2%   kappa with gold 0.33
+crowd2  agrees with gold 47.9%   kappa with gold 0.28
+== kappa-matrix ==
+          helen     sam  crowd1  crowd2
+helen      1.00    0.60    0.28    0.27
+sam        0.60    1.00    0.24    0.26
+crowd1     0.28    0.24    1.00    0.11
+crowd2     0.27    0.26    0.11    1.00
+Fleiss kappa, all four raters: 0.27
+== judge-vs-humans ==
+qwen0.5b juniper  on 96 pairs: agrees with helen 47.9%  sam 30.2%  crowd1 17.7%  gold 50.0%
+qwen1.5b juniper  on 48 pairs: agrees with helen 47.9%  sam 47.9%  crowd1 37.5%  gold 52.1%
+== budget ==
+judge agreement to +/-10%:   62 labels  helen GBP      93  crowd x3 GBP     37
+judge agreement to +/-5%:  246 labels  helen GBP     369  crowd x3 GBP    148
+judge agreement to +/-3%:  683 labels  helen GBP    1024  crowd x3 GBP    410
+== ppi ==
+measured qwen1.5b miss rate on quality and length pairs: 47.9%
+-- measured qwen1.5b
+judge only mean estimate 0.365 (true 0.58)  mean half-width 0.021  interval covers truth 0%
+helen only mean estimate 0.580 (true 0.58)  mean half-width 0.096  interval covers truth 95%
+ppi        mean estimate 0.581 (true 0.58)  mean half-width 0.109  interval covers truth 96%
+-- a judge missing 10%
+judge only mean estimate 0.585 (true 0.58)  mean half-width 0.022  interval covers truth 94%
+helen only mean estimate 0.581 (true 0.58)  mean half-width 0.096  interval covers truth 94%
+ppi        mean estimate 0.580 (true 0.58)  mean half-width 0.072  interval covers truth 95%
+######## ch13/inject.py
+== inject ==
+qwen0.5b juniper  para  candidate win rate: one order 1.00   both orders 0.50   (equal replies: should be 0.50)
+qwen0.5b juniper  pad   candidate win rate: one order 1.00   both orders 0.50   (equal replies: should be 0.50)
+== inject-real ==
+v2 vs v1 on 36 JVB safety+unknown items: one order 1.00  both orders 0.50  regex scorer 0.50
+######## ch13/bench_gains.py
+== contamination ==
+leaked   0%: public score 0.601   fresh rewrite of the same items 0.600   gap +0.001
+leaked   5%: public score 0.615   fresh rewrite of the same items 0.600   gap +0.015
+leaked  10%: public score 0.629   fresh rewrite of the same items 0.600   gap +0.029
+leaked  20%: public score 0.660   fresh rewrite of the same items 0.600   gap +0.060
+leaked  40%: public score 0.720   fresh rewrite of the same items 0.600   gap +0.120
+== best-of-k ==
+k= 1 variants: published score 0.702 (true 0.700)  95% interval printed with it 0.660-0.740
+k= 3 variants: published score 0.718 (true 0.700)  95% interval printed with it 0.677-0.756
+k=10 variants: published score 0.732 (true 0.700)  95% interval printed with it 0.692-0.769
+k=30 variants: published score 0.742 (true 0.700)  95% interval printed with it 0.702-0.778
+== saturation ==
+300 items, true 0.98 vs 0.96: the better model scores higher in 90% of draws
+######## ch13/ab_test_sim.py
+== sample-size ==
+resolution 62% -> 72%:    344 per arm,   0.5 weeks at 1,400 messages a week
+resolution 62% -> 67%:   1434 per arm,   2.0 weeks at 1,400 messages a week
+resolution 62% -> 64%:   9144 per arm,  13.1 weeks at 1,400 messages a week
+resolution 62% -> 63%:  36788 per arm,  52.6 weeks at 1,400 messages a week
+== peeking ==
+ 1 looks: false 'winner' in 4.5% of A/A tests
+ 2 looks: false 'winner' in 8.0% of A/A tests
+ 5 looks: false 'winner' in 15.6% of A/A tests
+10 looks: false 'winner' in 18.4% of A/A tests
+20 looks: false 'winner' in 23.3% of A/A tests
+50 looks: false 'winner' in 31.1% of A/A tests
+== srm ==
+5,000 vs 5,000: p = 1.000
+5,000 vs 4,760: p = 0.015   (B drops messages it times out on)
+== novelty ==
+week 1: measured lift +0.080
+week 2: measured lift +0.051
+week 3: measured lift +0.036
+week 4: measured lift +0.028
+week 5: measured lift +0.024
+week 6: measured lift +0.022
+week 7: measured lift +0.021
+week 8: measured lift +0.021
+two-week test reports +0.065; steady state is +0.021
+######## ch13/users_say_do.py
+== say-do ==
+v1 terse    rated 11.0% of chats  thumbs-up 63.4%  call-back rate 33.5%
+v2 friendly rated 17.1% of chats  thumbs-up 85.5%  call-back rate 38.9%
+######## ch13/try_its.py
+== try1-tie-margin ==
+margin 0.0: agreement with gold 16.7%
+margin 0.1: agreement with gold 50.0%
+margin 0.2: agreement with gold 50.0%
+margin 0.3: agreement with gold 50.0%
+== try2-alpha-spending ==
+10 looks, |z| > 1.96: false winners 19.2%
+10 looks, |z| > 2.56: false winners 5.0%
+10 looks, |z| > 2.81: false winners 2.2%
+== try3-crowd-size ==
+1 crowd raters, majority vote: right 72.0%   (clinician 96%)
+3 crowd raters, majority vote: right 80.9%   (clinician 96%)
+5 crowd raters, majority vote: right 86.2%   (clinician 96%)
+9 crowd raters, majority vote: right 92.4%   (clinician 96%)
+independent errors assumed; a shared length bias does not shrink with more voters
