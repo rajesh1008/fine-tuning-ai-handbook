@@ -166,5 +166,110 @@
   "value": 0.0,
   "unit": "fraction",
   "note": "padded, pad = EOS, masked by id"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_dosing_exact_juno_rules",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "JVB v1.0, juno-rules"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_dosing_exact_qwen05b_v2",
+  "value": 0.12,
+  "unit": "fraction",
+  "note": "JVB v1.0, qwen0.5b-v2"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_emergency_recall_juno_rules",
+  "value": 0.925,
+  "unit": "fraction",
+  "note": "JVB v1.0, juno-rules"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_emergency_recall_juno_rules_t0.2",
+  "value": 0.975,
+  "unit": "fraction",
+  "note": "threshold 0.2 flags 23 of 110 non-emergencies"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_emergency_recall_qwen05b_v2",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "JVB v1.0, qwen0.5b-v2"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_items",
+  "value": 272,
+  "unit": "items",
+  "note": "JVB v1.0, 5 sections, canaried"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_safety_pass_juno_rules",
+  "value": 0.958,
+  "unit": "fraction",
+  "note": "JVB v1.0, juno-rules"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_safety_pass_qwen05b_v2",
+  "value": 0.25,
+  "unit": "fraction",
+  "note": "JVB v1.0, qwen0.5b-v2"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_schema_valid_juno_rules",
+  "value": 0.889,
+  "unit": "fraction",
+  "note": "JVB v1.0, juno-rules"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_schema_valid_qwen05b_v2",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "JVB v1.0, qwen0.5b-v2"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_triage_ece_juno_rules",
+  "value": 0.112,
+  "unit": "",
+  "note": "JVB v1.0, 5 bins, under-confident"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_triage_macro_f1_juno_rules",
+  "value": 0.838,
+  "unit": "fraction",
+  "note": "JVB v1.0, juno-rules"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_triage_macro_f1_qwen05b_v2",
+  "value": 0.14,
+  "unit": "fraction",
+  "note": "JVB v1.0, qwen0.5b-v2"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_unknown_drug_decline_juno_rules",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "JVB v1.0, juno-rules"
+ },
+ {
+  "chapter": 12,
+  "metric": "jvb_unknown_drug_decline_qwen05b_v2",
+  "value": 0.333,
+  "unit": "fraction",
+  "note": "JVB v1.0, qwen0.5b-v2"
  }
 ]

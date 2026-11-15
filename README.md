@@ -6,8 +6,8 @@ Every listing in the book is cut from these files between `# [listing: NAME]` an
 
 ## Layout
 
-- `kiln/`: the shared package: the synthetic Juniper Veterinary Partners data generator (`juniper.py`), the scoreboard, Wren (a tiny decoder-only transformer, `wren.py`), byte-level BPE (`bpe.py`), a scalar autograd engine, the VRAM calculator (`vram.py`), text utilities and plotting style.
-- `data/`: deterministic fixtures (triage train/dev/test splits, a synthetic formulary; all doses are synthetic and must not be used clinically) and dated model-card snapshots.
+- `kiln/`: the shared package: the synthetic Juniper Veterinary Partners data generator (`juniper.py`), the scoreboard, Wren (a tiny decoder-only transformer, `wren.py`), byte-level BPE (`bpe.py`), a scalar autograd engine, the VRAM calculator (`vram.py`), text utilities and plotting style. From Chapter 12, `kiln/eval/` holds the evaluation harness: scorers and intervals (`metrics.py`), runs and per-item records (`harness.py`) and release gates (`gates.py`).
+- `data/`: deterministic fixtures (triage train/dev/test splits, a synthetic formulary; all doses are synthetic and must not be used clinically), dated model-card snapshots, and `jvb_v1.json`, the Juniper Vet Bench built by `ch12/build_jvb.py` (frozen and canaried: never add it to training data).
 - `chNN/`: one folder per chapter, with `run_all.sh`, the scripts it runs (listed in `ORDER`), `lab.py`, `inject.py` (the failure injection), `try_its.py` and the committed `OUTPUT.txt`.
 - `setup/`: `Dockerfile`, `environment.yml` and `download_models.py`.
 
