@@ -1,0 +1,43 @@
+######## ch01/token_tax.py
+== one-call ==
+input tokens 5620, output tokens 250, question share 2.1%
+== agentic ==
+calls  1: input   5,620  output   250  API $/1k tasks    20.61
+calls  3: input  19,410  output   750  API $/1k tasks    69.48
+calls  6: input  46,470  output 1,500  API $/1k tasks   161.91
+calls 10: input  94,450  output 2,500  API $/1k tasks   320.85
+== owned ==
+calls  1: frontier API $  20.61  8B owned $   1.29  4B owned $   0.73  1B owned $   0.28
+calls  3: frontier API $  69.48  8B owned $   4.31  4B owned $   2.43  1B owned $   0.92
+calls  6: frontier API $ 161.91  8B owned $   9.93  4B owned $   5.58  1B owned $   2.13
+calls 10: frontier API $ 320.85  8B owned $  19.43  4B owned $  10.93  1B owned $   4.16
+figure cost_per_1000.png
+######## ch01/scoreboard.py
+== scoreboard ==
+ch | metric | value | unit | note
+---|---|---|---|---
+01 | cost_api_usd_per_1k_tasks | 161.9 | USD | 6-call agentic triage, illustrative prices
+01 | cost_owned4b_usd_per_1k_tasks | 5.58 | USD | rented GPU, 50% utilisation
+01 | triage_macro_f1 | PENDING |  | first measured in Chapter 2
+######## ch01/lab.py
+== breakeven ==
+API $0.0695/task  owned-4B $0.0024/task  fixed $4,000/month
+break-even volume: 59,654 tasks/month (1,988 per day)
+== juniper-volume ==
+  4 clinics x 40 tasks/day =   4,800/month: API $      334  owned $    4,012
+ 40 clinics x 60 tasks/day =  72,000/month: API $    5,003  owned $    4,175
+120 clinics x 80 tasks/day = 288,000/month: API $   20,010  owned $    4,699
+######## ch01/inject.py
+== inject ==
+naive estimate  $    4.11 per 1,000 tasks
+measured shape  $  161.91 per 1,000 tasks
+underestimate factor: 39.4x
+######## ch01/try_its.py
+== try1: halve the system prompt ==
+system 1800: $161.91
+system 900: $145.71
+== try2: a cheaper API tier ($0.40 in / $1.60 out) ==
+$20.99
+== try3: utilisation 0.15 versus 0.8 for the owned 4B ==
+util 0.15: $18.61
+util 0.8: $3.49

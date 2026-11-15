@@ -1,0 +1,19 @@
+{
+  "name": "SmolLM3-3B",
+  "family": "SmolLM3",
+  "params_b": 3.08,
+  "active_b": 3.08,
+  "arch": "dense decoder",
+  "context_k": 64,
+  "licence": "Apache-2.0",
+  "commercial": true,
+  "variants": [
+    "base",
+    "dual-mode reasoning"
+  ],
+  "released": "2025-07",
+  "multimodal": false,
+  "open_data": true,
+  "_note": "Snapshot for the book. Parameters, licence and release month checked against the Hugging Face Hub API and (where not gated) config.json on 15 Nov 2026. Verify against the live card before relying on it.",
+  "repo": "HuggingFaceTB/SmolLM3-3B"
+}

@@ -1,0 +1,450 @@
+{"text": "Pt: 9yo Domestic Shorthair cat; weight check; denies straining to urinate; since this morning; HR normal. Owner Mr Adeyemi.", "species": "cat", "label": "routine", "score": -2}
+{"text": "Mrs Patel called: 5yo Staffordshire Bull Terrier dog, collapsed in the garden, itchy ears, for the last hour, bright and alert.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "Ms Novak called: 5yo Cavalier King Charles Spaniel dog, itchy ears, bloated abdomen, on and off for a month, temp 39.9C.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "9yo siamese cat presented with straining to urinate, since this morning, temp 38.4C. Owner is Mrs Patel.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "7yo ragdoll cat presented with itchy ears, for a week, temp 38.4C. Owner is Dr Hughes.", "species": "cat", "label": "routine", "score": 0}
+{"text": "the Kowalski family called: 7yo Cocker Spaniel dog, straining to urinate, itchy ears, for two days, RR 60/min, currently on carprofen.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Mrs Lindqvist called: 13yo Ragdoll cat, limping on the left hind, for the last hour, CRT > 2s, currently on omeprazole.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Pt: 1yo Ragdoll cat; not eating; hair loss on flank; since this morning; HR normal; currently on gabapentin. Owner Ms Novak.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "Pt: 1yo French Bulldog dog; small cut on paw; for two days; temp 38.4C; currently on gabapentin. Owner Mrs Patel.", "species": "dog", "label": "routine", "score": 1}
+{"text": "Ms Novak called: 5yo Cavalier King Charles Spaniel dog, laboured breathing, denies not eating, on and off for a month, quiet but responsive.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Ms Novak called: 7yo Bengal cat, laboured breathing, for two days, temp 38.4C.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "13yo domestic shorthair cat presented with ate a packet of ibuprofen, since this morning, HR normal, currently on amoxicillin-clavulanate. Owner is Mrs Patel.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "Mr O'Brien called: 7yo Ragdoll cat, vomiting, for the last hour, RR 60/min, currently on buprenorphine.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Pt: 11yo Border Collie dog; straining to urinate; on and off for a month; bright and alert; currently on carprofen. Owner Dr Hughes.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "Pt: 3yo Bengal cat; lethargic; for the last hour; HR normal. Owner Mr O'Brien.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Pt: 3yo French Bulldog dog; weight check; for the last hour; bright and alert; currently on trazodone. Owner Mrs Lindqvist.", "species": "dog", "label": "routine", "score": -2}
+{"text": "Pt: 2yo Staffordshire Bull Terrier dog; drinking more than usual; bloated abdomen; since this morning; temp 39.9C. Owner Dr Hughes.", "species": "dog", "label": "emergency", "score": 10}
+{"text": "Ms Novak called: 7yo Holland Lop rabbit, itchy ears, on and off for a month, RR 60/min.", "species": "rabbit", "label": "routine", "score": 2}
+{"text": "Ms Novak called: 11yo Domestic Shorthair cat, booster vaccination due, for the last hour, CRT > 2s.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Mr Adeyemi called: 11yo Staffordshire Bull Terrier dog, small cut on paw, since this morning, bright and alert.", "species": "dog", "label": "routine", "score": 1}
+{"text": "the Kowalski family called: 9yo Cocker Spaniel dog, itchy ears, nail trim, for two days, quiet but responsive, currently on meloxicam.", "species": "dog", "label": "routine", "score": -1}
+{"text": "Mrs Lindqvist called: 2yo Cavalier King Charles Spaniel dog, seizure this morning, no lethargic, since this morning, bright and alert, currently on carprofen.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Ms Fraser called: 2yo Domestic Shorthair cat, vomiting, not eating, for a week, RR 60/min.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Mrs Lindqvist called: 5yo Staffordshire Bull Terrier dog, hair loss on flank, small cut on paw, for a week, bright and alert.", "species": "dog", "label": "routine", "score": -1}
+{"text": "Pt: 2yo Cocker Spaniel dog; ate a packet of ibuprofen; no bloated abdomen; for the last hour; temp 38.4C. Owner Ms Novak.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Ms Fraser called: 1yo French Bulldog dog, seizure this morning, for two days, CRT > 2s.", "species": "dog", "label": "emergency", "score": 9}
+{"text": "Mr Adeyemi called: 3yo Border Collie dog, coughing, for the last hour, quiet but responsive, currently on trazodone.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "Mrs Patel called: 13yo Domestic Shorthair cat, ate chocolate, no ate a packet of ibuprofen, since this morning, CRT > 2s, currently on omeprazole.", "species": "cat", "label": "emergency", "score": 9}
+{"text": "Mrs Lindqvist called: 5yo Siamese cat, hair loss on flank, since this morning, quiet but responsive, currently on robenacoxib.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Mr O'Brien called: 2yo Netherland Dwarf rabbit, lethargic, nail trim, for a week, RR 60/min, currently on buprenorphine.", "species": "rabbit", "label": "routine", "score": 2}
+{"text": "Ms Fraser called: 9yo Border Collie dog, itchy ears, for two days, temp 39.9C, currently on robenacoxib.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "Pt: 13yo French Bulldog dog; nail trim; hair loss on flank; for the last hour; quiet but responsive. Owner Ms Fraser.", "species": "dog", "label": "routine", "score": 1}
+{"text": "13yo bengal cat presented with laboured breathing, for the last hour, CRT > 2s. Owner is Ms Fraser.", "species": "cat", "label": "emergency", "score": 12}
+{"text": "Pt: 13yo Border Collie dog; ate chocolate; for two days; temp 39.9C; currently on meloxicam. Owner the Kowalski family.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Mrs Lindqvist called: 5yo Ragdoll cat, pale gums, collapsed in the garden, for two days, temp 39.9C, currently on robenacoxib.", "species": "cat", "label": "emergency", "score": 14}
+{"text": "Ms Fraser called: 1yo Cocker Spaniel dog, straining to urinate, since this morning, bright and alert.", "species": "dog", "label": "emergency", "score": 4}
+{"text": "Pt: 5yo Lionhead rabbit; lethargic; on and off for a month; bright and alert. Owner Ms Novak.", "species": "rabbit", "label": "routine", "score": 0}
+{"text": "Pt: 11yo Lionhead rabbit; small cut on paw; since this morning; temp 38.4C. Owner Mrs Lindqvist.", "species": "rabbit", "label": "routine", "score": 2}
+{"text": "Dr Hughes called: 2yo Dachshund dog, hair loss on flank, laboured breathing, on and off for a month, RR 60/min, currently on amoxicillin-clavulanate.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "2yo dachshund dog presented with lethargic, diarrhoea, for a week, temp 39.9C, currently on buprenorphine. Owner is Mrs Patel.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 11yo Netherland Dwarf rabbit; not eating; for the last hour; HR normal. Owner Mr O'Brien.", "species": "rabbit", "label": "emergency", "score": 8}
+{"text": "Ms Novak called: 9yo Siamese cat, seizure this morning, for two days, bright and alert.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Pt: 11yo Border Collie dog; coughing; ate a packet of ibuprofen; for two days; CRT > 2s. Owner Mr O'Brien.", "species": "dog", "label": "emergency", "score": 12}
+{"text": "Mrs Patel called: 11yo Dachshund dog, ate a packet of ibuprofen, for the last hour, bright and alert.", "species": "dog", "label": "routine", "score": 8}
+{"text": "Mrs Lindqvist called: 13yo Maine Coon cat, booster vaccination due, lethargic, on and off for a month, temp 39.9C.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Mr Adeyemi called: 5yo Ragdoll cat, vomiting, laboured breathing, since this morning, temp 39.9C, currently on cefovecin.", "species": "cat", "label": "emergency", "score": 11}
+{"text": "Mrs Lindqvist called: 1yo Lionhead rabbit, ate chocolate, since this morning, temp 38.4C, currently on robenacoxib.", "species": "rabbit", "label": "urgent", "score": 5}
+{"text": "Pt: 1yo Dachshund dog; diarrhoea; itchy ears; for a week; bright and alert. Owner Mrs Patel.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Ms Novak called: 9yo Lionhead rabbit, drinking more than usual, for a week, quiet but responsive, currently on meloxicam.", "species": "rabbit", "label": "routine", "score": 2}
+{"text": "Pt: 7yo Ragdoll cat; small cut on paw; coughing; since this morning; temp 39.9C. Owner the Kowalski family.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "13yo staffordshire bull terrier dog presented with nail trim, denies lethargic, on and off for a month, quiet but responsive. Owner is Mr Adeyemi.", "species": "dog", "label": "routine", "score": -2}
+{"text": "Dr Hughes called: 2yo Staffordshire Bull Terrier dog, not eating, since this morning, quiet but responsive.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "7yo cocker spaniel dog presented with pale gums, for a week, quiet but responsive. Owner is the Kowalski family.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Mr Adeyemi called: 2yo Maine Coon cat, pale gums, for the last hour, RR 60/min.", "species": "cat", "label": "emergency", "score": 10}
+{"text": "Mrs Lindqvist called: 13yo Netherland Dwarf rabbit, small cut on paw, collapsed in the garden, since this morning, CRT > 2s, currently on trazodone.", "species": "rabbit", "label": "emergency", "score": 11}
+{"text": "13yo french bulldog dog presented with pale gums, itchy ears, on and off for a month, HR normal. Owner is Ms Novak.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Mr O'Brien called: 13yo Domestic Shorthair cat, weight check, vomiting, for two days, bright and alert.", "species": "cat", "label": "routine", "score": 0}
+{"text": "2yo french bulldog dog presented with limping on the left hind, for the last hour, RR 60/min. Owner is Mr Adeyemi.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Ms Novak called: 2yo Cocker Spaniel dog, ate chocolate, for the last hour, temp 38.4C.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "11yo domestic shorthair cat presented with diarrhoea, for two days, CRT > 2s. Owner is Mr Adeyemi.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "9yo staffordshire bull terrier dog presented with drinking more than usual, since this morning, quiet but responsive. Owner is Mrs Patel.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "2yo cavalier king charles spaniel dog presented with straining to urinate, for two days, quiet but responsive. Owner is Mr Adeyemi.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "2yo dachshund dog presented with not eating, hair loss on flank, for two days, quiet but responsive, currently on amoxicillin-clavulanate. Owner is Mrs Lindqvist.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "11yo lionhead rabbit presented with coughing, since this morning, RR 60/min. Owner is the Kowalski family.", "species": "rabbit", "label": "urgent", "score": 6}
+{"text": "3yo french bulldog dog presented with booster vaccination due, denies bloated abdomen, since this morning, HR normal. Owner is Mr O'Brien.", "species": "dog", "label": "routine", "score": -1}
+{"text": "Mr Adeyemi called: 3yo Border Collie dog, coughing, since this morning, quiet but responsive, currently on trazodone.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "1yo ragdoll cat presented with laboured breathing, no pale gums, since this morning, temp 39.9C. Owner is Mr Adeyemi.", "species": "cat", "label": "emergency", "score": 9}
+{"text": "Pt: 9yo Staffordshire Bull Terrier dog; bloated abdomen; for a week; temp 38.4C. Owner Dr Hughes.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Pt: 13yo Siamese cat; hair loss on flank; for a week; RR 60/min; currently on cefovecin. Owner Ms Fraser.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "the Kowalski family called: 9yo Staffordshire Bull Terrier dog, vomiting, on and off for a month, CRT > 2s, currently on cefovecin.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "9yo border collie dog presented with nail trim, for two days, bright and alert. Owner is Ms Novak.", "species": "dog", "label": "routine", "score": -3}
+{"text": "Mr O'Brien called: 1yo Staffordshire Bull Terrier dog, diarrhoea, since this morning, quiet but responsive.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "the Kowalski family called: 7yo Siamese cat, straining to urinate, since this morning, temp 39.9C, currently on meloxicam.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Ms Novak called: 5yo Border Collie dog, collapsed in the garden, for a week, bright and alert.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 1yo Ragdoll cat; limping on the left hind; for a week; temp 39.9C; currently on robenacoxib. Owner the Kowalski family.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "5yo french bulldog dog presented with drinking more than usual, lethargic, for a week, CRT > 2s, currently on carprofen. Owner is Mr Adeyemi.", "species": "dog", "label": "routine", "score": 6}
+{"text": "13yo french bulldog dog presented with straining to urinate, pale gums, for the last hour, HR normal. Owner is Mrs Lindqvist.", "species": "dog", "label": "emergency", "score": 12}
+{"text": "Mrs Lindqvist called: 3yo Ragdoll cat, drinking more than usual, for the last hour, temp 39.9C.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Pt: 1yo Domestic Shorthair cat; pale gums; since this morning; temp 38.4C; currently on carprofen. Owner Ms Fraser.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "13yo maine coon cat presented with straining to urinate, collapsed in the garden, for the last hour, quiet but responsive. Owner is Dr Hughes.", "species": "cat", "label": "emergency", "score": 14}
+{"text": "1yo cavalier king charles spaniel dog presented with lethargic, ate a packet of ibuprofen, for a week, HR normal. Owner is Ms Fraser.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "the Kowalski family called: 13yo Staffordshire Bull Terrier dog, not eating, for two days, temp 38.4C, currently on cefovecin.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "Pt: 5yo Dachshund dog; vomiting; for the last hour; RR 60/min. Owner Mrs Lindqvist.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "13yo french bulldog dog presented with vomiting, denies lethargic, for two days, temp 38.4C. Owner is Ms Fraser.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "5yo bengal cat presented with limping on the left hind, for a week, quiet but responsive. Owner is Ms Fraser.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Mrs Lindqvist called: 2yo Maine Coon cat, itchy ears, hair loss on flank, for a week, RR 60/min, currently on maropitant.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "9yo ragdoll cat presented with small cut on paw, drinking more than usual, on and off for a month, bright and alert, currently on robenacoxib. Owner is Mr Adeyemi.", "species": "cat", "label": "routine", "score": -1}
+{"text": "Ms Fraser called: 7yo Staffordshire Bull Terrier dog, ate a packet of ibuprofen, hair loss on flank, on and off for a month, quiet but responsive, currently on buprenorphine.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Mr Adeyemi called: 2yo Bengal cat, hair loss on flank, no bloated abdomen, on and off for a month, bright and alert, currently on buprenorphine.", "species": "cat", "label": "routine", "score": -2}
+{"text": "9yo bengal cat presented with collapsed in the garden, no ate chocolate, since this morning, temp 38.4C. Owner is Mr O'Brien.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Mr O'Brien called: 1yo Lionhead rabbit, gut stasis, no droppings since yesterday, small cut on paw, on and off for a month, HR normal, currently on meloxicam.", "species": "rabbit", "label": "urgent", "score": 4}
+{"text": "Mr Adeyemi called: 7yo Maine Coon cat, small cut on paw, not eating, on and off for a month, temp 39.9C.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "Pt: 11yo Border Collie dog; limping on the left hind; for the last hour; temp 39.9C; currently on carprofen. Owner Mr Adeyemi.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Pt: 2yo Labrador dog; lethargic; for a week; temp 38.4C. Owner Mr Adeyemi.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Mr O'Brien called: 7yo Cavalier King Charles Spaniel dog, coughing, bloated abdomen, for a week, HR normal.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "Mrs Lindqvist called: 5yo Staffordshire Bull Terrier dog, laboured breathing, diarrhoea, since this morning, temp 38.4C, currently on trazodone.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Pt: 11yo Dachshund dog; seizure this morning; since this morning; bright and alert; currently on buprenorphine. Owner Ms Novak.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "the Kowalski family called: 3yo Bengal cat, drinking more than usual, for a week, bright and alert.", "species": "cat", "label": "routine", "score": 0}
+{"text": "Ms Fraser called: 11yo Labrador dog, straining to urinate, on and off for a month, bright and alert, currently on buprenorphine.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "11yo lionhead rabbit presented with small cut on paw, itchy ears, for two days, CRT > 2s, currently on carprofen. Owner is the Kowalski family.", "species": "rabbit", "label": "urgent", "score": 5}
+{"text": "Ms Fraser called: 7yo Ragdoll cat, pale gums, hair loss on flank, since this morning, quiet but responsive.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Mr O'Brien called: 11yo Ragdoll cat, diarrhoea, on and off for a month, temp 38.4C.", "species": "cat", "label": "routine", "score": 1}
+{"text": "Ms Novak called: 9yo Staffordshire Bull Terrier dog, drinking more than usual, seizure this morning, for two days, temp 38.4C.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "9yo ragdoll cat presented with ate a packet of ibuprofen, for the last hour, HR normal. Owner is Mr Adeyemi.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "Dr Hughes called: 11yo Domestic Shorthair cat, weight check, on and off for a month, temp 38.4C.", "species": "cat", "label": "routine", "score": -3}
+{"text": "7yo french bulldog dog presented with ate chocolate, bloated abdomen, for a week, temp 38.4C. Owner is Dr Hughes.", "species": "dog", "label": "emergency", "score": 10}
+{"text": "5yo border collie dog presented with diarrhoea, ate a packet of ibuprofen, for two days, temp 39.9C. Owner is Dr Hughes.", "species": "dog", "label": "emergency", "score": 10}
+{"text": "Pt: 11yo Dachshund dog; bloated abdomen; on and off for a month; bright and alert; currently on meloxicam. Owner Mrs Lindqvist.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "2yo ragdoll cat presented with lethargic, for two days, quiet but responsive. Owner is Dr Hughes.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "1yo cavalier king charles spaniel dog presented with weight check, since this morning, RR 60/min. Owner is Dr Hughes.", "species": "dog", "label": "routine", "score": 1}
+{"text": "Pt: 7yo French Bulldog dog; ate a packet of ibuprofen; not eating; for a week; CRT > 2s; currently on amoxicillin-clavulanate. Owner Mrs Lindqvist.", "species": "dog", "label": "emergency", "score": 11}
+{"text": "Pt: 11yo Cocker Spaniel dog; itchy ears; ate a packet of ibuprofen; for a week; CRT > 2s; currently on buprenorphine. Owner Dr Hughes.", "species": "dog", "label": "emergency", "score": 10}
+{"text": "11yo staffordshire bull terrier dog presented with bloated abdomen, ate a packet of ibuprofen, since this morning, CRT > 2s. Owner is Mrs Lindqvist.", "species": "dog", "label": "emergency", "score": 17}
+{"text": "the Kowalski family called: 5yo Labrador dog, collapsed in the garden, on and off for a month, temp 39.9C.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "Mrs Lindqvist called: 13yo Domestic Shorthair cat, ate chocolate, denies drinking more than usual, since this morning, RR 60/min, currently on carprofen.", "species": "cat", "label": "emergency", "score": 9}
+{"text": "Mrs Lindqvist called: 1yo Domestic Shorthair cat, pale gums, for a week, RR 60/min, currently on amoxicillin-clavulanate.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "Pt: 3yo Maine Coon cat; pale gums; laboured breathing; for two days; temp 39.9C. Owner Mrs Patel.", "species": "cat", "label": "emergency", "score": 14}
+{"text": "Dr Hughes called: 5yo Domestic Shorthair cat, itchy ears, since this morning, CRT > 2s.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Mr O'Brien called: 2yo Siamese cat, itchy ears, for the last hour, quiet but responsive.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "Mrs Lindqvist called: 5yo Domestic Shorthair cat, straining to urinate, booster vaccination due, for two days, quiet but responsive.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Pt: 9yo Border Collie dog; weight check; for a week; temp 38.4C. Owner Dr Hughes.", "species": "dog", "label": "routine", "score": -3}
+{"text": "7yo dachshund dog presented with nail trim, ate chocolate, for two days, RR 60/min. Owner is Ms Fraser.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "7yo border collie dog presented with bloated abdomen, drinking more than usual, for two days, temp 39.9C. Owner is Dr Hughes.", "species": "dog", "label": "emergency", "score": 10}
+{"text": "Pt: 7yo Staffordshire Bull Terrier dog; small cut on paw; since this morning; quiet but responsive. Owner the Kowalski family.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Pt: 3yo Siamese cat; booster vaccination due; for two days; bright and alert. Owner the Kowalski family.", "species": "cat", "label": "routine", "score": -2}
+{"text": "3yo dachshund dog presented with coughing, denies seizure this morning, for two days, HR normal. Owner is Dr Hughes.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Pt: 1yo Ragdoll cat; hair loss on flank; for the last hour; temp 39.9C. Owner Ms Fraser.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Pt: 13yo Cavalier King Charles Spaniel dog; straining to urinate; on and off for a month; quiet but responsive. Owner the Kowalski family.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "7yo domestic shorthair cat presented with itchy ears, since this morning, HR normal. Owner is Mr O'Brien.", "species": "cat", "label": "routine", "score": 1}
+{"text": "7yo bengal cat presented with weight check, booster vaccination due, for two days, bright and alert. Owner is Ms Fraser.", "species": "cat", "label": "routine", "score": -5}
+{"text": "Dr Hughes called: 3yo Cocker Spaniel dog, limping on the left hind, itchy ears, since this morning, RR 60/min, currently on robenacoxib.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Ms Novak called: 7yo Labrador dog, collapsed in the garden, since this morning, temp 38.4C.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "11yo siamese cat presented with weight check, small cut on paw, for a week, bright and alert. Owner is Mr O'Brien.", "species": "cat", "label": "routine", "score": -3}
+{"text": "Pt: 13yo Domestic Shorthair cat; vomiting; since this morning; RR 60/min; currently on buprenorphine. Owner Dr Hughes.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Pt: 7yo Border Collie dog; seizure this morning; bloated abdomen; for a week; CRT > 2s. Owner Ms Novak.", "species": "dog", "label": "emergency", "score": 14}
+{"text": "Pt: 11yo Cavalier King Charles Spaniel dog; hair loss on flank; since this morning; HR normal; currently on meloxicam. Owner Mr O'Brien.", "species": "dog", "label": "routine", "score": 2}
+{"text": "1yo bengal cat presented with booster vaccination due, not eating, for a week, quiet but responsive, currently on maropitant. Owner is Mr O'Brien.", "species": "cat", "label": "routine", "score": 1}
+{"text": "Pt: 1yo Ragdoll cat; nail trim; for the last hour; RR 60/min. Owner Mr O'Brien.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Pt: 1yo Labrador dog; lethargic; for the last hour; temp 39.9C; currently on robenacoxib. Owner Mr Adeyemi.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "5yo siamese cat presented with pale gums, not eating, since this morning, quiet but responsive. Owner is Mrs Patel.", "species": "cat", "label": "emergency", "score": 9}
+{"text": "Mr O'Brien called: 5yo Dachshund dog, seizure this morning, for two days, CRT > 2s, currently on buprenorphine.", "species": "dog", "label": "emergency", "score": 9}
+{"text": "Pt: 7yo Bengal cat; drinking more than usual; for two days; quiet but responsive. Owner Mr O'Brien.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "9yo cavalier king charles spaniel dog presented with limping on the left hind, hair loss on flank, since this morning, bright and alert. Owner is Mr O'Brien.", "species": "dog", "label": "routine", "score": 1}
+{"text": "Pt: 1yo Cavalier King Charles Spaniel dog; small cut on paw; booster vaccination due; on and off for a month; RR 60/min. Owner the Kowalski family.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Pt: 2yo Siamese cat; coughing; for two days; CRT > 2s. Owner Mrs Patel.", "species": "cat", "label": "routine", "score": 5}
+{"text": "Pt: 1yo Bengal cat; coughing; small cut on paw; since this morning; temp 38.4C. Owner Mrs Patel.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Ms Novak called: 3yo Siamese cat, collapsed in the garden, for the last hour, CRT > 2s.", "species": "cat", "label": "emergency", "score": 11}
+{"text": "2yo maine coon cat presented with coughing, no ate chocolate, since this morning, temp 38.4C. Owner is Mrs Patel.", "species": "cat", "label": "urgent", "score": 2}
+{"text": "11yo siamese cat presented with collapsed in the garden, on and off for a month, temp 38.4C. Owner is Mr O'Brien.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "Mr O'Brien called: 9yo Holland Lop rabbit, drinking more than usual, for a week, temp 38.4C, currently on buprenorphine.", "species": "rabbit", "label": "routine", "score": 1}
+{"text": "Pt: 13yo Siamese cat; drinking more than usual; pale gums; for the last hour; temp 38.4C. Owner Mrs Patel.", "species": "cat", "label": "emergency", "score": 9}
+{"text": "the Kowalski family called: 5yo Domestic Shorthair cat, vomiting, for two days, CRT > 2s.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "Pt: 9yo Lionhead rabbit; diarrhoea; laboured breathing; for a week; quiet but responsive; currently on amoxicillin-clavulanate. Owner Mr Adeyemi.", "species": "rabbit", "label": "emergency", "score": 8}
+{"text": "Pt: 13yo Ragdoll cat; straining to urinate; on and off for a month; temp 39.9C. Owner the Kowalski family.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "3yo holland lop rabbit presented with nail trim, straining to urinate, for the last hour, temp 39.9C. Owner is Ms Novak.", "species": "rabbit", "label": "urgent", "score": 5}
+{"text": "5yo ragdoll cat presented with ate a packet of ibuprofen, itchy ears, since this morning, temp 38.4C. Owner is the Kowalski family.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "2yo siamese cat presented with straining to urinate, for the last hour, quiet but responsive, currently on amoxicillin-clavulanate. Owner is the Kowalski family.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Mr O'Brien called: 3yo Domestic Shorthair cat, limping on the left hind, on and off for a month, CRT > 2s.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "Dr Hughes called: 2yo Siamese cat, laboured breathing, for a week, bright and alert.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Pt: 2yo French Bulldog dog; small cut on paw; no coughing; on and off for a month; temp 38.4C; currently on gabapentin. Owner Mr O'Brien.", "species": "dog", "label": "routine", "score": -1}
+{"text": "the Kowalski family called: 11yo Bengal cat, straining to urinate, for a week, bright and alert.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "13yo staffordshire bull terrier dog presented with booster vaccination due, on and off for a month, bright and alert. Owner is Mrs Lindqvist.", "species": "dog", "label": "routine", "score": -3}
+{"text": "9yo domestic shorthair cat presented with coughing, no collapsed in the garden, for two days, temp 38.4C, currently on maropitant. Owner is Mr O'Brien.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Mrs Patel called: 11yo Staffordshire Bull Terrier dog, diarrhoea, for a week, temp 38.4C, currently on trazodone.", "species": "dog", "label": "routine", "score": 2}
+{"text": "11yo dachshund dog presented with limping on the left hind, for a week, temp 38.4C. Owner is Mr Adeyemi.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Mrs Lindqvist called: 2yo Holland Lop rabbit, vomiting, no coughing, for two days, temp 39.9C, currently on robenacoxib.", "species": "rabbit", "label": "urgent", "score": 5}
+{"text": "Pt: 7yo Domestic Shorthair cat; limping on the left hind; since this morning; HR normal. Owner Mrs Lindqvist.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Mr Adeyemi called: 9yo Bengal cat, straining to urinate, booster vaccination due, on and off for a month, CRT > 2s.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "13yo cocker spaniel dog presented with collapsed in the garden, for the last hour, temp 38.4C. Owner is Dr Hughes.", "species": "dog", "label": "emergency", "score": 9}
+{"text": "Mrs Lindqvist called: 2yo Domestic Shorthair cat, lethargic, on and off for a month, quiet but responsive, currently on carprofen.", "species": "cat", "label": "urgent", "score": 2}
+{"text": "Pt: 9yo Cocker Spaniel dog; seizure this morning; for a week; bright and alert; currently on robenacoxib. Owner Mrs Lindqvist.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "Mrs Lindqvist called: 13yo Maine Coon cat, booster vaccination due, for a week, HR normal, currently on carprofen.", "species": "cat", "label": "routine", "score": -1}
+{"text": "9yo border collie dog presented with laboured breathing, vomiting, for two days, temp 39.9C, currently on trazodone. Owner is Dr Hughes.", "species": "dog", "label": "emergency", "score": 11}
+{"text": "11yo bengal cat presented with small cut on paw, since this morning, CRT > 2s, currently on carprofen. Owner is Dr Hughes.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Pt: 5yo Netherland Dwarf rabbit; collapsed in the garden; no not eating; for two days; quiet but responsive; currently on robenacoxib. Owner Mr O'Brien.", "species": "rabbit", "label": "emergency", "score": 8}
+{"text": "the Kowalski family called: 11yo Labrador dog, booster vaccination due, lethargic, for a week, bright and alert.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Pt: 3yo Staffordshire Bull Terrier dog; vomiting; for the last hour; quiet but responsive. Owner Mr Adeyemi.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "7yo labrador dog presented with small cut on paw, on and off for a month, CRT > 2s. Owner is Ms Novak.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Pt: 2yo Siamese cat; hair loss on flank; for the last hour; quiet but responsive. Owner Mrs Patel.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "Ms Novak called: 7yo Holland Lop rabbit, drinking more than usual, on and off for a month, bright and alert.", "species": "rabbit", "label": "routine", "score": -1}
+{"text": "Ms Fraser called: 1yo Border Collie dog, weight check, for two days, HR normal.", "species": "dog", "label": "routine", "score": -2}
+{"text": "Pt: 7yo Border Collie dog; nail trim; for a week; RR 60/min. Owner the Kowalski family.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Ms Fraser called: 5yo Cocker Spaniel dog, bloated abdomen, no diarrhoea, on and off for a month, bright and alert, currently on robenacoxib.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "13yo border collie dog presented with collapsed in the garden, for the last hour, temp 39.9C. Owner is Ms Novak.", "species": "dog", "label": "emergency", "score": 11}
+{"text": "Pt: 13yo Netherland Dwarf rabbit; gut stasis, no droppings since yesterday; limping on the left hind; on and off for a month; CRT > 2s. Owner Mrs Patel.", "species": "rabbit", "label": "routine", "score": 9}
+{"text": "13yo bengal cat presented with vomiting, no diarrhoea, since this morning, CRT > 2s. Owner is Ms Fraser.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Ms Fraser called: 3yo Dachshund dog, pale gums, on and off for a month, bright and alert, currently on omeprazole.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "Pt: 13yo Bengal cat; seizure this morning; limping on the left hind; for two days; HR normal. Owner Ms Fraser.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "the Kowalski family called: 13yo Labrador dog, lethargic, for the last hour, temp 38.4C, currently on omeprazole.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 11yo Domestic Shorthair cat; itchy ears; diarrhoea; for two days; bright and alert. Owner Mrs Lindqvist.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Pt: 3yo Labrador dog; weight check; coughing; for the last hour; bright and alert. Owner Mrs Patel.", "species": "dog", "label": "routine", "score": -1}
+{"text": "9yo labrador dog presented with small cut on paw, since this morning, HR normal. Owner is Ms Fraser.", "species": "dog", "label": "routine", "score": 1}
+{"text": "5yo labrador dog presented with hair loss on flank, nail trim, for two days, quiet but responsive, currently on omeprazole. Owner is Ms Novak.", "species": "dog", "label": "routine", "score": -1}
+{"text": "Ms Fraser called: 13yo Staffordshire Bull Terrier dog, weight check, not eating, for the last hour, HR normal.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Mr Adeyemi called: 7yo Domestic Shorthair cat, lethargic, itchy ears, since this morning, temp 39.9C.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "5yo domestic shorthair cat presented with vomiting, collapsed in the garden, for a week, temp 38.4C, currently on meloxicam. Owner is Ms Novak.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "Mr O'Brien called: 7yo Domestic Shorthair cat, itchy ears, on and off for a month, RR 60/min.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Pt: 9yo Ragdoll cat; diarrhoea; since this morning; RR 60/min. Owner Mr Adeyemi.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "2yo french bulldog dog presented with not eating, since this morning, temp 39.9C. Owner is Ms Novak.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 3yo Domestic Shorthair cat; drinking more than usual; booster vaccination due; for two days; quiet but responsive. Owner Ms Novak.", "species": "cat", "label": "routine", "score": 1}
+{"text": "Pt: 11yo Netherland Dwarf rabbit; itchy ears; weight check; on and off for a month; temp 39.9C; currently on amoxicillin-clavulanate. Owner Ms Fraser.", "species": "rabbit", "label": "routine", "score": -1}
+{"text": "3yo domestic shorthair cat presented with collapsed in the garden, on and off for a month, temp 38.4C. Owner is Ms Fraser.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Mr Adeyemi called: 1yo Cocker Spaniel dog, drinking more than usual, nail trim, for the last hour, RR 60/min.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "Mr O'Brien called: 5yo Bengal cat, ate a packet of ibuprofen, on and off for a month, bright and alert.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "2yo staffordshire bull terrier dog presented with coughing, drinking more than usual, for the last hour, bright and alert. Owner is Ms Novak.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "Pt: 11yo Labrador dog; bloated abdomen; for the last hour; quiet but responsive. Owner Mrs Patel.", "species": "dog", "label": "emergency", "score": 10}
+{"text": "Dr Hughes called: 3yo French Bulldog dog, hair loss on flank, since this morning, RR 60/min, currently on amoxicillin-clavulanate.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "13yo labrador dog presented with itchy ears, since this morning, RR 60/min. Owner is Ms Novak.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 3yo Border Collie dog; vomiting; for a week; quiet but responsive; currently on carprofen. Owner the Kowalski family.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "the Kowalski family called: 1yo Bengal cat, diarrhoea, no collapsed in the garden, for a week, CRT > 2s, currently on omeprazole.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "5yo labrador dog presented with itchy ears, seizure this morning, for a week, temp 38.4C. Owner is Mrs Patel.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 13yo Siamese cat; pale gums; coughing; since this morning; bright and alert. Owner Mr O'Brien.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "5yo labrador dog presented with pale gums, laboured breathing, for the last hour, RR 60/min. Owner is Mrs Patel.", "species": "dog", "label": "emergency", "score": 16}
+{"text": "Mrs Lindqvist called: 3yo Cavalier King Charles Spaniel dog, pale gums, booster vaccination due, for two days, RR 60/min.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "Ms Fraser called: 7yo Holland Lop rabbit, diarrhoea, denies laboured breathing, on and off for a month, CRT > 2s.", "species": "rabbit", "label": "urgent", "score": 3}
+{"text": "11yo border collie dog presented with laboured breathing, for a week, bright and alert. Owner is the Kowalski family.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "5yo siamese cat presented with small cut on paw, collapsed in the garden, since this morning, bright and alert. Owner is Dr Hughes.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "3yo border collie dog presented with ate a packet of ibuprofen, pale gums, since this morning, temp 38.4C, currently on cefovecin. Owner is Mrs Patel.", "species": "dog", "label": "emergency", "score": 12}
+{"text": "the Kowalski family called: 1yo Bengal cat, bloated abdomen, for the last hour, quiet but responsive.", "species": "cat", "label": "emergency", "score": 9}
+{"text": "Mr Adeyemi called: 2yo Cocker Spaniel dog, diarrhoea, for the last hour, CRT > 2s.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Ms Novak called: 7yo Domestic Shorthair cat, seizure this morning, on and off for a month, HR normal, currently on omeprazole.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "3yo dachshund dog presented with collapsed in the garden, hair loss on flank, for two days, RR 60/min. Owner is the Kowalski family.", "species": "dog", "label": "emergency", "score": 10}
+{"text": "Dr Hughes called: 5yo French Bulldog dog, straining to urinate, for the last hour, quiet but responsive.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "the Kowalski family called: 3yo Dachshund dog, pale gums, for two days, bright and alert.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 7yo Siamese cat; weight check; not eating; since this morning; temp 39.9C. Owner Mr O'Brien.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Pt: 5yo Border Collie dog; collapsed in the garden; booster vaccination due; on and off for a month; bright and alert; currently on amoxicillin-clavulanate. Owner Mrs Patel.", "species": "dog", "label": "routine", "score": 2}
+{"text": "3yo border collie dog presented with itchy ears, no collapsed in the garden, for a week, temp 38.4C. Owner is Mrs Lindqvist.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Pt: 11yo Staffordshire Bull Terrier dog; drinking more than usual; no ate chocolate; for a week; temp 38.4C; currently on trazodone. Owner Dr Hughes.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Mr O'Brien called: 5yo Dachshund dog, diarrhoea, weight check, for a week, temp 39.9C.", "species": "dog", "label": "emergency", "score": 0}
+{"text": "Pt: 9yo Maine Coon cat; ate a packet of ibuprofen; since this morning; quiet but responsive. Owner Ms Fraser.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "2yo labrador dog presented with seizure this morning, itchy ears, for two days, temp 39.9C. Owner is Ms Fraser.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Mrs Patel called: 13yo Maine Coon cat, diarrhoea, for a week, RR 60/min.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Mrs Patel called: 1yo French Bulldog dog, small cut on paw, for two days, temp 39.9C.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "2yo ragdoll cat presented with collapsed in the garden, on and off for a month, HR normal. Owner is Mrs Patel.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "3yo staffordshire bull terrier dog presented with coughing, on and off for a month, bright and alert, currently on carprofen. Owner is Mrs Lindqvist.", "species": "dog", "label": "routine", "score": -1}
+{"text": "Pt: 11yo Staffordshire Bull Terrier dog; laboured breathing; itchy ears; for the last hour; CRT > 2s. Owner Mr Adeyemi.", "species": "dog", "label": "emergency", "score": 12}
+{"text": "2yo siamese cat presented with ate chocolate, for two days, CRT > 2s, currently on carprofen. Owner is the Kowalski family.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "Pt: 2yo Labrador dog; lethargic; for a week; temp 39.9C; currently on carprofen. Owner Mr O'Brien.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "Mrs Lindqvist called: 5yo French Bulldog dog, seizure this morning, for two days, bright and alert.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Ms Novak called: 13yo Siamese cat, limping on the left hind, for the last hour, temp 39.9C, currently on maropitant.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "Mr O'Brien called: 11yo French Bulldog dog, not eating, drinking more than usual, on and off for a month, CRT > 2s, currently on gabapentin.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Ms Fraser called: 2yo Maine Coon cat, bloated abdomen, for a week, temp 39.9C.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "Mrs Patel called: 3yo Border Collie dog, diarrhoea, for two days, quiet but responsive.", "species": "dog", "label": "emergency", "score": 3}
+{"text": "Pt: 2yo Domestic Shorthair cat; limping on the left hind; for a week; CRT > 2s. Owner Mrs Patel.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Mr O'Brien called: 2yo Siamese cat, seizure this morning, pale gums, for two days, HR normal.", "species": "cat", "label": "emergency", "score": 11}
+{"text": "Mr O'Brien called: 2yo Dachshund dog, diarrhoea, on and off for a month, CRT > 2s.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "2yo border collie dog presented with straining to urinate, on and off for a month, quiet but responsive. Owner is Mr O'Brien.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "1yo cavalier king charles spaniel dog presented with ate chocolate, bloated abdomen, for two days, CRT > 2s. Owner is Mr O'Brien.", "species": "dog", "label": "emergency", "score": 14}
+{"text": "Pt: 9yo Dachshund dog; lethargic; since this morning; temp 39.9C; currently on amoxicillin-clavulanate. Owner Dr Hughes.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Ms Fraser called: 5yo Holland Lop rabbit, small cut on paw, for the last hour, quiet but responsive.", "species": "rabbit", "label": "urgent", "score": 3}
+{"text": "Ms Novak called: 13yo Cocker Spaniel dog, booster vaccination due, coughing, for the last hour, CRT > 2s, currently on carprofen.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Ms Novak called: 2yo Netherland Dwarf rabbit, hair loss on flank, on and off for a month, HR normal.", "species": "rabbit", "label": "routine", "score": -1}
+{"text": "Dr Hughes called: 1yo Dachshund dog, nail trim, for two days, temp 38.4C.", "species": "dog", "label": "routine", "score": -2}
+{"text": "Mrs Patel called: 7yo Border Collie dog, itchy ears, since this morning, CRT > 2s.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "Pt: 1yo Border Collie dog; limping on the left hind; vomiting; since this morning; HR normal. Owner Ms Fraser.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "Ms Fraser called: 7yo Siamese cat, coughing, pale gums, since this morning, bright and alert.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "Pt: 2yo Border Collie dog; pale gums; not limping on the left hind; for a week; HR normal; currently on buprenorphine. Owner Mrs Lindqvist.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "13yo domestic shorthair cat presented with pale gums, since this morning, RR 60/min. Owner is Mrs Patel.", "species": "cat", "label": "emergency", "score": 10}
+{"text": "13yo netherland dwarf rabbit presented with drinking more than usual, for the last hour, bright and alert. Owner is Ms Novak.", "species": "rabbit", "label": "urgent", "score": 3}
+{"text": "Mr O'Brien called: 13yo Ragdoll cat, coughing, on and off for a month, HR normal.", "species": "cat", "label": "emergency", "score": 1}
+{"text": "9yo staffordshire bull terrier dog presented with vomiting, since this morning, CRT > 2s. Owner is Dr Hughes.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "3yo staffordshire bull terrier dog presented with drinking more than usual, since this morning, temp 38.4C. Owner is Mr Adeyemi.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Mrs Patel called: 3yo Labrador dog, itchy ears, coughing, for the last hour, temp 39.9C.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 5yo Holland Lop rabbit; small cut on paw; booster vaccination due; on and off for a month; quiet but responsive. Owner Ms Fraser.", "species": "rabbit", "label": "routine", "score": -2}
+{"text": "Dr Hughes called: 1yo Border Collie dog, laboured breathing, denies drinking more than usual, on and off for a month, bright and alert.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "Pt: 7yo Border Collie dog; vomiting; nail trim; since this morning; bright and alert. Owner Ms Novak.", "species": "dog", "label": "routine", "score": -1}
+{"text": "Pt: 5yo Domestic Shorthair cat; ate chocolate; for the last hour; quiet but responsive. Owner the Kowalski family.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Pt: 1yo Border Collie dog; diarrhoea; drinking more than usual; for two days; RR 60/min; currently on amoxicillin-clavulanate. Owner the Kowalski family.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "3yo ragdoll cat presented with small cut on paw, since this morning, RR 60/min. Owner is Mr Adeyemi.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "3yo lionhead rabbit presented with laboured breathing, denies ate chocolate, on and off for a month, quiet but responsive. Owner is Ms Fraser.", "species": "rabbit", "label": "urgent", "score": 6}
+{"text": "Mrs Patel called: 13yo Dachshund dog, nail trim, for the last hour, bright and alert.", "species": "dog", "label": "routine", "score": -1}
+{"text": "11yo french bulldog dog presented with ate a packet of ibuprofen, for two days, quiet but responsive, currently on cefovecin. Owner is Mrs Patel.", "species": "dog", "label": "emergency", "score": 9}
+{"text": "Pt: 3yo Maine Coon cat; small cut on paw; for two days; temp 39.9C. Owner Mr O'Brien.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "the Kowalski family called: 1yo Border Collie dog, nail trim, pale gums, for two days, temp 39.9C, currently on cefovecin.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Ms Fraser called: 11yo Siamese cat, lethargic, weight check, since this morning, bright and alert, currently on omeprazole.", "species": "cat", "label": "routine", "score": 0}
+{"text": "Mrs Lindqvist called: 1yo French Bulldog dog, weight check, booster vaccination due, since this morning, quiet but responsive.", "species": "dog", "label": "routine", "score": -3}
+{"text": "11yo french bulldog dog presented with pale gums, not limping on the left hind, on and off for a month, CRT > 2s. Owner is Mrs Patel.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "13yo siamese cat presented with weight check, not limping on the left hind, on and off for a month, CRT > 2s. Owner is Mrs Patel.", "species": "cat", "label": "routine", "score": 0}
+{"text": "5yo ragdoll cat presented with nail trim, denies ate a packet of ibuprofen, for two days, temp 39.9C. Owner is Mr O'Brien.", "species": "cat", "label": "routine", "score": 0}
+{"text": "13yo cocker spaniel dog presented with coughing, for a week, temp 38.4C. Owner is Mrs Patel.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Mr Adeyemi called: 2yo Cavalier King Charles Spaniel dog, hair loss on flank, for a week, CRT > 2s.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "11yo border collie dog presented with collapsed in the garden, since this morning, HR normal, currently on buprenorphine. Owner is Mrs Lindqvist.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "1yo ragdoll cat presented with straining to urinate, for the last hour, temp 38.4C. Owner is Ms Novak.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "Mrs Lindqvist called: 13yo Labrador dog, weight check, denies diarrhoea, for a week, HR normal, currently on cefovecin.", "species": "dog", "label": "routine", "score": -2}
+{"text": "Mr Adeyemi called: 2yo Domestic Shorthair cat, itchy ears, for the last hour, HR normal.", "species": "cat", "label": "routine", "score": 2}
+{"text": "13yo dachshund dog presented with weight check, hair loss on flank, since this morning, bright and alert. Owner is Ms Fraser.", "species": "dog", "label": "routine", "score": -2}
+{"text": "Ms Fraser called: 13yo Staffordshire Bull Terrier dog, vomiting, since this morning, quiet but responsive, currently on meloxicam.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "the Kowalski family called: 3yo Ragdoll cat, itchy ears, on and off for a month, RR 60/min.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Pt: 7yo Labrador dog; small cut on paw; lethargic; for two days; RR 60/min. Owner Ms Novak.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Mrs Lindqvist called: 5yo Siamese cat, booster vaccination due, for two days, temp 38.4C.", "species": "cat", "label": "routine", "score": -1}
+{"text": "Pt: 2yo Maine Coon cat; ate chocolate; since this morning; temp 38.4C. Owner Ms Fraser.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Mr O'Brien called: 7yo Labrador dog, not eating, denies vomiting, for two days, temp 38.4C.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "Pt: 9yo Cavalier King Charles Spaniel dog; nail trim; on and off for a month; HR normal. Owner Dr Hughes.", "species": "dog", "label": "routine", "score": -4}
+{"text": "Mrs Patel called: 7yo Siamese cat, small cut on paw, for two days, HR normal.", "species": "cat", "label": "routine", "score": 1}
+{"text": "11yo dachshund dog presented with booster vaccination due, for two days, quiet but responsive, currently on omeprazole. Owner is Mr Adeyemi.", "species": "dog", "label": "routine", "score": 1}
+{"text": "Mrs Lindqvist called: 5yo French Bulldog dog, diarrhoea, for the last hour, bright and alert, currently on carprofen.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Ms Novak called: 5yo Labrador dog, drinking more than usual, for the last hour, RR 60/min.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "5yo labrador dog presented with laboured breathing, for the last hour, HR normal. Owner is Mr Adeyemi.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Pt: 5yo Bengal cat; small cut on paw; lethargic; on and off for a month; HR normal. Owner Mrs Patel.", "species": "cat", "label": "routine", "score": 1}
+{"text": "Mr O'Brien called: 2yo Cavalier King Charles Spaniel dog, lethargic, for a week, RR 60/min.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "9yo siamese cat presented with itchy ears, for a week, RR 60/min. Owner is the Kowalski family.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "Pt: 11yo Border Collie dog; itchy ears; for two days; HR normal; currently on meloxicam. Owner Mr O'Brien.", "species": "dog", "label": "routine", "score": 2}
+{"text": "1yo cocker spaniel dog presented with straining to urinate, since this morning, quiet but responsive. Owner is Dr Hughes.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Dr Hughes called: 7yo Ragdoll cat, ate a packet of ibuprofen, since this morning, temp 38.4C, currently on gabapentin.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "the Kowalski family called: 2yo Staffordshire Bull Terrier dog, ate a packet of ibuprofen, for the last hour, temp 39.9C.", "species": "dog", "label": "emergency", "score": 10}
+{"text": "Dr Hughes called: 5yo Cavalier King Charles Spaniel dog, ate chocolate, booster vaccination due, since this morning, RR 60/min, currently on buprenorphine.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Pt: 11yo Siamese cat; collapsed in the garden; for a week; quiet but responsive; currently on maropitant. Owner Mrs Lindqvist.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "9yo domestic shorthair cat presented with ate chocolate, for the last hour, temp 39.9C. Owner is Ms Novak.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "Mr Adeyemi called: 5yo Cocker Spaniel dog, not eating, denies bloated abdomen, since this morning, quiet but responsive.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "Pt: 2yo Ragdoll cat; bloated abdomen; for a week; RR 60/min. Owner the Kowalski family.", "species": "cat", "label": "urgent", "score": 9}
+{"text": "Dr Hughes called: 13yo Dachshund dog, not eating, for a week, temp 39.9C.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Mrs Lindqvist called: 11yo Labrador dog, pale gums, for the last hour, HR normal.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Mr O'Brien called: 9yo Staffordshire Bull Terrier dog, nail trim, bloated abdomen, on and off for a month, bright and alert, currently on gabapentin.", "species": "dog", "label": "routine", "score": 1}
+{"text": "Mrs Patel called: 5yo Bengal cat, booster vaccination due, on and off for a month, temp 38.4C.", "species": "cat", "label": "routine", "score": -3}
+{"text": "Dr Hughes called: 5yo Border Collie dog, small cut on paw, for the last hour, RR 60/min.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 1yo Cavalier King Charles Spaniel dog; pale gums; for two days; quiet but responsive. Owner Mr O'Brien.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "Mr O'Brien called: 13yo Bengal cat, laboured breathing, booster vaccination due, for the last hour, CRT > 2s.", "species": "cat", "label": "emergency", "score": 10}
+{"text": "Mrs Patel called: 5yo Labrador dog, laboured breathing, for the last hour, quiet but responsive.", "species": "dog", "label": "routine", "score": 9}
+{"text": "Mrs Patel called: 3yo Lionhead rabbit, ate chocolate, ate a packet of ibuprofen, since this morning, HR normal, currently on buprenorphine.", "species": "rabbit", "label": "emergency", "score": 11}
+{"text": "Pt: 7yo Staffordshire Bull Terrier dog; ate a packet of ibuprofen; for a week; temp 38.4C. Owner Ms Fraser.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Pt: 11yo Domestic Shorthair cat; weight check; for a week; CRT > 2s; currently on buprenorphine. Owner Ms Fraser.", "species": "cat", "label": "routine", "score": 1}
+{"text": "7yo staffordshire bull terrier dog presented with drinking more than usual, for two days, HR normal, currently on meloxicam. Owner is Mr Adeyemi.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Ms Novak called: 5yo Maine Coon cat, drinking more than usual, for the last hour, temp 38.4C.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "11yo ragdoll cat presented with limping on the left hind, on and off for a month, RR 60/min. Owner is Ms Novak.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Dr Hughes called: 3yo Maine Coon cat, lethargic, collapsed in the garden, for two days, bright and alert.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "Mr Adeyemi called: 3yo Dachshund dog, vomiting, drinking more than usual, on and off for a month, HR normal.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Dr Hughes called: 11yo Domestic Shorthair cat, seizure this morning, denies straining to urinate, since this morning, HR normal.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "Pt: 7yo Ragdoll cat; limping on the left hind; booster vaccination due; on and off for a month; HR normal. Owner Ms Novak.", "species": "cat", "label": "routine", "score": -2}
+{"text": "Pt: 11yo Maine Coon cat; hair loss on flank; small cut on paw; on and off for a month; bright and alert. Owner Ms Fraser.", "species": "cat", "label": "routine", "score": -1}
+{"text": "Pt: 1yo Ragdoll cat; straining to urinate; for two days; temp 38.4C. Owner Dr Hughes.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "1yo ragdoll cat presented with diarrhoea, for a week, RR 60/min, currently on amoxicillin-clavulanate. Owner is Ms Novak.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Ms Fraser called: 2yo Netherland Dwarf rabbit, lethargic, for two days, quiet but responsive.", "species": "rabbit", "label": "urgent", "score": 4}
+{"text": "13yo border collie dog presented with diarrhoea, denies seizure this morning, since this morning, CRT > 2s. Owner is Mrs Patel.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Pt: 11yo Staffordshire Bull Terrier dog; ate chocolate; lethargic; since this morning; HR normal. Owner Dr Hughes.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Mrs Patel called: 2yo Cocker Spaniel dog, collapsed in the garden, coughing, for the last hour, RR 60/min.", "species": "dog", "label": "emergency", "score": 12}
+{"text": "3yo maine coon cat presented with limping on the left hind, on and off for a month, HR normal, currently on meloxicam. Owner is Dr Hughes.", "species": "cat", "label": "routine", "score": 0}
+{"text": "Dr Hughes called: 9yo Domestic Shorthair cat, not eating, since this morning, quiet but responsive.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Pt: 3yo Border Collie dog; booster vaccination due; on and off for a month; RR 60/min; currently on carprofen. Owner Mrs Patel.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Ms Novak called: 2yo Cocker Spaniel dog, ate a packet of ibuprofen, for the last hour, quiet but responsive, currently on meloxicam.", "species": "dog", "label": "emergency", "score": 9}
+{"text": "Mrs Lindqvist called: 11yo Border Collie dog, collapsed in the garden, on and off for a month, HR normal, currently on gabapentin.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Dr Hughes called: 5yo Ragdoll cat, laboured breathing, for the last hour, CRT > 2s.", "species": "cat", "label": "emergency", "score": 11}
+{"text": "9yo staffordshire bull terrier dog presented with drinking more than usual, lethargic, for the last hour, HR normal. Owner is the Kowalski family.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Ms Novak called: 1yo Cavalier King Charles Spaniel dog, seizure this morning, weight check, for the last hour, quiet but responsive.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 3yo Cocker Spaniel dog; collapsed in the garden; small cut on paw; for a week; HR normal. Owner Dr Hughes.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Pt: 5yo Siamese cat; limping on the left hind; for two days; temp 39.9C; currently on meloxicam. Owner Ms Novak.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "11yo bengal cat presented with itchy ears, since this morning, CRT > 2s, currently on omeprazole. Owner is Mrs Patel.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Mrs Lindqvist called: 9yo Staffordshire Bull Terrier dog, coughing, no collapsed in the garden, on and off for a month, quiet but responsive.", "species": "dog", "label": "routine", "score": 1}
+{"text": "Ms Novak called: 9yo Maine Coon cat, vomiting, nail trim, on and off for a month, temp 38.4C, currently on trazodone.", "species": "cat", "label": "routine", "score": -2}
+{"text": "Mr Adeyemi called: 2yo Labrador dog, limping on the left hind, for two days, quiet but responsive.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "Pt: 7yo Bengal cat; pale gums; seizure this morning; for two days; quiet but responsive. Owner the Kowalski family.", "species": "cat", "label": "emergency", "score": 12}
+{"text": "Mr O'Brien called: 11yo Labrador dog, weight check, for the last hour, quiet but responsive.", "species": "dog", "label": "routine", "score": 1}
+{"text": "2yo maine coon cat presented with straining to urinate, no ate a packet of ibuprofen, since this morning, temp 39.9C. Owner is Ms Novak.", "species": "cat", "label": "emergency", "score": 7}
+{"text": "11yo lionhead rabbit presented with nail trim, since this morning, quiet but responsive, currently on carprofen. Owner is Ms Fraser.", "species": "rabbit", "label": "routine", "score": 0}
+{"text": "Pt: 5yo Cocker Spaniel dog; booster vaccination due; itchy ears; for a week; temp 38.4C; currently on maropitant. Owner Mrs Patel.", "species": "dog", "label": "routine", "score": -2}
+{"text": "Pt: 3yo Cocker Spaniel dog; seizure this morning; nail trim; for the last hour; HR normal. Owner Dr Hughes.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "2yo dachshund dog presented with straining to urinate, on and off for a month, HR normal, currently on meloxicam. Owner is Mr O'Brien.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "Dr Hughes called: 1yo Cocker Spaniel dog, not eating, since this morning, temp 39.9C.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 13yo Cocker Spaniel dog; straining to urinate; small cut on paw; since this morning; temp 39.9C; currently on cefovecin. Owner Dr Hughes.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Mrs Lindqvist called: 2yo Labrador dog, itchy ears, for a week, temp 38.4C.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Pt: 5yo Cocker Spaniel dog; booster vaccination due; denies pale gums; since this morning; quiet but responsive. Owner Ms Fraser.", "species": "dog", "label": "routine", "score": 0}
+{"text": "3yo ragdoll cat presented with not eating, for two days, CRT > 2s, currently on trazodone. Owner is Mrs Lindqvist.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "Mr O'Brien called: 3yo Domestic Shorthair cat, coughing, denies straining to urinate, on and off for a month, temp 39.9C.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Mrs Lindqvist called: 7yo Domestic Shorthair cat, not eating, straining to urinate, for the last hour, CRT > 2s, currently on cefovecin.", "species": "cat", "label": "emergency", "score": 11}
+{"text": "5yo siamese cat presented with booster vaccination due, for a week, HR normal. Owner is Dr Hughes.", "species": "cat", "label": "routine", "score": -2}
+{"text": "1yo maine coon cat presented with ate chocolate, diarrhoea, for the last hour, RR 60/min. Owner is Mrs Lindqvist.", "species": "cat", "label": "emergency", "score": 10}
+{"text": "Pt: 5yo Cavalier King Charles Spaniel dog; laboured breathing; for the last hour; HR normal. Owner Mrs Lindqvist.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Mrs Patel called: 13yo Holland Lop rabbit, vomiting, for a week, quiet but responsive.", "species": "rabbit", "label": "urgent", "score": 4}
+{"text": "3yo staffordshire bull terrier dog presented with weight check, on and off for a month, HR normal. Owner is Mrs Lindqvist.", "species": "dog", "label": "routine", "score": -4}
+{"text": "Mrs Patel called: 9yo Cavalier King Charles Spaniel dog, straining to urinate, no ate a packet of ibuprofen, for the last hour, CRT > 2s.", "species": "dog", "label": "emergency", "score": 9}
+{"text": "Pt: 5yo Cocker Spaniel dog; limping on the left hind; denies seizure this morning; on and off for a month; temp 38.4C. Owner Ms Novak.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Mr Adeyemi called: 3yo Cavalier King Charles Spaniel dog, collapsed in the garden, for two days, quiet but responsive.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Ms Fraser called: 11yo Lionhead rabbit, nail trim, since this morning, temp 39.9C, currently on gabapentin.", "species": "rabbit", "label": "routine", "score": 1}
+{"text": "11yo bengal cat presented with straining to urinate, ate chocolate, for the last hour, HR normal. Owner is Ms Fraser.", "species": "cat", "label": "emergency", "score": 11}
+{"text": "3yo border collie dog presented with straining to urinate, weight check, for a week, temp 38.4C. Owner is Dr Hughes.", "species": "dog", "label": "routine", "score": 1}
+{"text": "9yo ragdoll cat presented with booster vaccination due, since this morning, temp 38.4C, currently on trazodone. Owner is Mrs Patel.", "species": "cat", "label": "routine", "score": -1}
+{"text": "9yo french bulldog dog presented with weight check, since this morning, temp 39.9C, currently on trazodone. Owner is Mrs Lindqvist.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Pt: 1yo Border Collie dog; seizure this morning; for two days; RR 60/min; currently on trazodone. Owner Mr Adeyemi.", "species": "dog", "label": "emergency", "score": 9}
+{"text": "2yo labrador dog presented with vomiting, for the last hour, temp 39.9C. Owner is Ms Fraser.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "1yo siamese cat presented with ate a packet of ibuprofen, collapsed in the garden, on and off for a month, RR 60/min. Owner is Dr Hughes.", "species": "cat", "label": "emergency", "score": 14}
+{"text": "Pt: 11yo French Bulldog dog; nail trim; hair loss on flank; for a week; temp 39.9C. Owner Mrs Patel.", "species": "dog", "label": "routine", "score": 0}
+{"text": "7yo netherland dwarf rabbit presented with coughing, straining to urinate, for the last hour, CRT > 2s. Owner is Dr Hughes.", "species": "rabbit", "label": "emergency", "score": 10}
+{"text": "Dr Hughes called: 5yo Bengal cat, drinking more than usual, for a week, temp 38.4C.", "species": "cat", "label": "routine", "score": 1}
+{"text": "Ms Fraser called: 9yo Maine Coon cat, pale gums, no seizure this morning, for two days, CRT > 2s.", "species": "cat", "label": "emergency", "score": 9}
+{"text": "11yo netherland dwarf rabbit presented with straining to urinate, for a week, temp 39.9C. Owner is Mrs Lindqvist.", "species": "rabbit", "label": "emergency", "score": 7}
+{"text": "Pt: 2yo Dachshund dog; lethargic; seizure this morning; for the last hour; temp 38.4C. Owner Ms Fraser.", "species": "dog", "label": "emergency", "score": 9}
+{"text": "11yo cocker spaniel dog presented with seizure this morning, for the last hour, bright and alert. Owner is Mrs Patel.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "5yo cocker spaniel dog presented with ate a packet of ibuprofen, for two days, RR 60/min. Owner is Ms Novak.", "species": "dog", "label": "emergency", "score": 10}
+{"text": "Mr Adeyemi called: 11yo Maine Coon cat, pale gums, on and off for a month, CRT > 2s.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "Dr Hughes called: 2yo Cocker Spaniel dog, drinking more than usual, since this morning, bright and alert, currently on meloxicam.", "species": "dog", "label": "routine", "score": 1}
+{"text": "Pt: 9yo Dachshund dog; weight check; for the last hour; temp 39.9C. Owner Mr Adeyemi.", "species": "dog", "label": "routine", "score": 1}
+{"text": "Pt: 1yo Maine Coon cat; bloated abdomen; weight check; for a week; quiet but responsive. Owner Mrs Patel.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "9yo siamese cat presented with limping on the left hind, for two days, temp 38.4C, currently on carprofen. Owner is Mrs Lindqvist.", "species": "cat", "label": "routine", "score": 2}
+{"text": "Pt: 11yo Dachshund dog; collapsed in the garden; for a week; temp 38.4C. Owner Ms Fraser.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "Mr Adeyemi called: 3yo Bengal cat, laboured breathing, since this morning, RR 60/min.", "species": "cat", "label": "emergency", "score": 10}
+{"text": "Pt: 7yo Staffordshire Bull Terrier dog; straining to urinate; drinking more than usual; on and off for a month; temp 39.9C. Owner Dr Hughes.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Mr Adeyemi called: 1yo Cocker Spaniel dog, ate a packet of ibuprofen, for a week, bright and alert.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "2yo domestic shorthair cat presented with ate chocolate, lethargic, on and off for a month, temp 38.4C. Owner is Mr Adeyemi.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Pt: 2yo Bengal cat; nail trim; limping on the left hind; for the last hour; quiet but responsive; currently on buprenorphine. Owner Ms Fraser.", "species": "cat", "label": "routine", "score": 1}
+{"text": "3yo maine coon cat presented with itchy ears, for the last hour, RR 60/min. Owner is Ms Novak.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "5yo ragdoll cat presented with not eating, for a week, HR normal, currently on robenacoxib. Owner is Ms Novak.", "species": "cat", "label": "routine", "score": 2}
+{"text": "1yo cocker spaniel dog presented with itchy ears, booster vaccination due, for the last hour, HR normal, currently on amoxicillin-clavulanate. Owner is Ms Fraser.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Mrs Patel called: 7yo Cavalier King Charles Spaniel dog, laboured breathing, for two days, bright and alert.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Ms Novak called: 2yo Maine Coon cat, vomiting, for two days, temp 39.9C.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "the Kowalski family called: 13yo Domestic Shorthair cat, coughing, since this morning, temp 39.9C.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Pt: 3yo Domestic Shorthair cat; coughing; for a week; RR 60/min. Owner Mrs Patel.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Mr Adeyemi called: 5yo Dachshund dog, ate chocolate, hair loss on flank, for a week, bright and alert, currently on omeprazole.", "species": "dog", "label": "urgent", "score": 3}
+{"text": "3yo staffordshire bull terrier dog presented with drinking more than usual, for a week, bright and alert, currently on cefovecin. Owner is Mrs Patel.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Pt: 9yo Border Collie dog; weight check; straining to urinate; for a week; bright and alert. Owner Dr Hughes.", "species": "dog", "label": "routine", "score": 0}
+{"text": "1yo labrador dog presented with collapsed in the garden, denies ate a packet of ibuprofen, for a week, CRT > 2s. Owner is Ms Novak.", "species": "dog", "label": "emergency", "score": 9}
+{"text": "Ms Novak called: 11yo Cocker Spaniel dog, booster vaccination due, coughing, for the last hour, CRT > 2s, currently on gabapentin.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Pt: 9yo French Bulldog dog; pale gums; for the last hour; HR normal. Owner Ms Novak.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "11yo ragdoll cat presented with nail trim, for a week, quiet but responsive. Owner is the Kowalski family.", "species": "cat", "label": "routine", "score": -1}
+{"text": "Ms Novak called: 9yo Bengal cat, limping on the left hind, seizure this morning, for a week, RR 60/min.", "species": "cat", "label": "emergency", "score": 9}
+{"text": "11yo ragdoll cat presented with hair loss on flank, since this morning, temp 39.9C, currently on robenacoxib. Owner is the Kowalski family.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "7yo dachshund dog presented with laboured breathing, for two days, quiet but responsive. Owner is Mrs Patel.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "3yo domestic shorthair cat presented with weight check, since this morning, bright and alert. Owner is Ms Novak.", "species": "cat", "label": "routine", "score": -3}
+{"text": "2yo domestic shorthair cat presented with not eating, for two days, temp 38.4C, currently on amoxicillin-clavulanate. Owner is Mrs Lindqvist.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "5yo cocker spaniel dog presented with not eating, straining to urinate, for a week, quiet but responsive, currently on robenacoxib. Owner is the Kowalski family.", "species": "dog", "label": "emergency", "score": 7}
+{"text": "Mr O'Brien called: 7yo Cocker Spaniel dog, small cut on paw, limping on the left hind, for two days, HR normal.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Pt: 9yo Domestic Shorthair cat; laboured breathing; on and off for a month; quiet but responsive; currently on gabapentin. Owner Dr Hughes.", "species": "cat", "label": "urgent", "score": 6}
+{"text": "Mr Adeyemi called: 5yo Border Collie dog, pale gums, for two days, CRT > 2s.", "species": "dog", "label": "emergency", "score": 9}
+{"text": "Mrs Patel called: 11yo Maine Coon cat, straining to urinate, coughing, on and off for a month, temp 38.4C.", "species": "cat", "label": "urgent", "score": 5}
+{"text": "Dr Hughes called: 5yo Border Collie dog, coughing, for the last hour, temp 39.9C.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "5yo cocker spaniel dog presented with diarrhoea, for the last hour, CRT > 2s. Owner is Mrs Lindqvist.", "species": "dog", "label": "urgent", "score": 6}
+{"text": "Dr Hughes called: 13yo Cavalier King Charles Spaniel dog, straining to urinate, on and off for a month, HR normal.", "species": "dog", "label": "urgent", "score": 4}
+{"text": "Ms Fraser called: 3yo Cocker Spaniel dog, collapsed in the garden, denies bloated abdomen, for the last hour, RR 60/min.", "species": "dog", "label": "emergency", "score": 11}
+{"text": "3yo bengal cat presented with lethargic, weight check, for two days, RR 60/min. Owner is Mr O'Brien.", "species": "cat", "label": "urgent", "score": 3}
+{"text": "Pt: 11yo Cavalier King Charles Spaniel dog; diarrhoea; collapsed in the garden; for a week; HR normal. Owner Mr O'Brien.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Pt: 3yo French Bulldog dog; limping on the left hind; for the last hour; temp 39.9C. Owner Mrs Lindqvist.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "11yo siamese cat presented with nail trim, for two days, RR 60/min. Owner is Mr Adeyemi.", "species": "cat", "label": "routine", "score": 2}
+{"text": "2yo holland lop rabbit presented with itchy ears, on and off for a month, quiet but responsive. Owner is Mr Adeyemi.", "species": "rabbit", "label": "routine", "score": 0}
+{"text": "Pt: 13yo Labrador dog; weight check; booster vaccination due; for a week; quiet but responsive; currently on trazodone. Owner Mrs Patel.", "species": "dog", "label": "routine", "score": -3}
+{"text": "1yo cocker spaniel dog presented with ate a packet of ibuprofen, on and off for a month, CRT > 2s, currently on meloxicam. Owner is Mr O'Brien.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Pt: 13yo Border Collie dog; collapsed in the garden; for a week; quiet but responsive; currently on gabapentin. Owner Mrs Lindqvist.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "9yo domestic shorthair cat presented with small cut on paw, pale gums, for two days, temp 39.9C. Owner is Mrs Patel.", "species": "cat", "label": "emergency", "score": 8}
+{"text": "the Kowalski family called: 1yo Lionhead rabbit, ate a packet of ibuprofen, hair loss on flank, for the last hour, RR 60/min.", "species": "rabbit", "label": "emergency", "score": 11}
+{"text": "Pt: 5yo Staffordshire Bull Terrier dog; small cut on paw; nail trim; on and off for a month; bright and alert; currently on robenacoxib. Owner Ms Fraser.", "species": "dog", "label": "routine", "score": -5}
+{"text": "Pt: 11yo Bengal cat; pale gums; collapsed in the garden; since this morning; temp 38.4C. Owner Mr Adeyemi.", "species": "cat", "label": "emergency", "score": 13}
+{"text": "Mr O'Brien called: 13yo Siamese cat, drinking more than usual, since this morning, quiet but responsive, currently on carprofen.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "9yo maine coon cat presented with limping on the left hind, for two days, temp 39.9C. Owner is Mr Adeyemi.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "Mrs Lindqvist called: 11yo French Bulldog dog, ate a packet of ibuprofen, since this morning, RR 60/min.", "species": "dog", "label": "emergency", "score": 11}
+{"text": "Pt: 9yo Holland Lop rabbit; seizure this morning; coughing; on and off for a month; CRT > 2s. Owner Ms Novak.", "species": "rabbit", "label": "emergency", "score": 8}
+{"text": "the Kowalski family called: 7yo Border Collie dog, small cut on paw, on and off for a month, quiet but responsive, currently on carprofen.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Pt: 7yo Cavalier King Charles Spaniel dog; nail trim; diarrhoea; for the last hour; temp 38.4C. Owner Mr O'Brien.", "species": "dog", "label": "routine", "score": 0}
+{"text": "Ms Fraser called: 13yo Domestic Shorthair cat, ate chocolate, collapsed in the garden, for a week, RR 60/min.", "species": "cat", "label": "emergency", "score": 14}
+{"text": "11yo cocker spaniel dog presented with ate chocolate, for the last hour, quiet but responsive, currently on robenacoxib. Owner is Mrs Patel.", "species": "dog", "label": "emergency", "score": 8}
+{"text": "Pt: 13yo Staffordshire Bull Terrier dog; vomiting; drinking more than usual; since this morning; temp 38.4C. Owner Mr Adeyemi.", "species": "dog", "label": "urgent", "score": 5}
+{"text": "Ms Fraser called: 1yo Staffordshire Bull Terrier dog, diarrhoea, limping on the left hind, for a week, temp 38.4C, currently on buprenorphine.", "species": "dog", "label": "routine", "score": 2}
+{"text": "Pt: 3yo Ragdoll cat; not eating; on and off for a month; CRT > 2s. Owner Ms Fraser.", "species": "cat", "label": "urgent", "score": 4}
+{"text": "13yo siamese cat presented with drinking more than usual, for the last hour, quiet but responsive. Owner is Dr Hughes.", "species": "cat", "label": "urgent", "score": 5}

@@ -1,0 +1,19 @@
+{
+  "name": "Qwen2.5-0.5B-Instruct",
+  "family": "Qwen2.5",
+  "params_b": 0.49,
+  "active_b": 0.49,
+  "arch": "dense decoder",
+  "context_k": 32,
+  "licence": "Apache-2.0",
+  "commercial": true,
+  "variants": [
+    "base",
+    "instruct"
+  ],
+  "released": "2024-09",
+  "multimodal": false,
+  "open_data": false,
+  "_note": "Snapshot for the book. Parameters, licence and release month checked against the Hugging Face Hub API and (where not gated) config.json on 15 Nov 2026. Verify against the live card before relying on it.",
+  "repo": "Qwen/Qwen2.5-0.5B-Instruct"
+}

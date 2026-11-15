@@ -1,0 +1,15 @@
+name: fine-tuning-ai-handbook
+channels: [conda-forge, pytorch]
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch>=2.5
+      - transformers>=4.56
+      - peft>=0.17
+      - trl>=0.24
+      - accelerate>=1.10
+      - datasets>=4.0
+      - scikit-learn>=1.5
+      - numpy>=2.0
+      - matplotlib>=3.9

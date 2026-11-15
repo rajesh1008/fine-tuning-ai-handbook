@@ -1,0 +1,53 @@
+######## ch04/autograd_mini.py
+== neuron ==
+z 0.1000  y 0.0997  loss 0.8106
+dL/dw1 -3.5656  dL/dw2 -1.7828  dL/db -1.7828
+== torch-check ==
+torch grads [-3.5656, -1.7828, -1.7828]
+== mlp ==
+epoch  1  loss 1.396  accuracy 0.58  params 51
+epoch 10  loss 0.490  accuracy 0.85  params 51
+epoch 20  loss 0.353  accuracy 0.97  params 51
+epoch 30  loss 0.277  accuracy 0.97  params 51
+######## ch04/optimisers.py
+== optimisers ==
+SGD lr=0.004       loss@10     6.241  loss@200   0.3156
+SGD+momentum 0.9   loss@10    41.516  loss@200   0.0346
+AdamW lr=0.1       loss@10     2.530  loss@200   0.0100
+figure optimisers.png
+######## ch04/lstm_from_scratch.py
+== vanish ==
+input at step 49: |grad| RNN 1.86e+00   LSTM 2.45e-01
+input at step 40: |grad| RNN 1.95e-03   LSTM 5.92e-02
+input at step 25: |grad| RNN 1.48e-07   LSTM 4.50e-03
+input at step 10: |grad| RNN 9.00e-12   LSTM 2.87e-04
+input at step  0: |grad| RNN 1.45e-14   LSTM 4.56e-05
+figure vanishing.png
+######## ch04/seq2seq_attention.py
+== seq2seq ==
+attention=False  final loss 0.775  token accuracy 0.725
+attention=True   final loss 0.498  token accuracy 0.874
+######## ch04/lab.py
+== lab ==
+epoch  4  train loss 0.600  test macro-F1 0.849
+epoch  8  train loss 0.601  test macro-F1 0.866
+epoch 12  train loss 0.360  test macro-F1 0.873
+== mlp-final ==
+macro-F1 0.873   emergency recall 0.882
+same features, linear SVM: macro-F1 0.776   emergency recall 0.882
+######## ch04/inject.py
+== inject ==
+healthy        lr=0.004          final loss 0.9983
+learning rate  lr=0.05 (12.5x)   final loss nan
+no zero_grad   lr=0.004          final loss 77.83
+######## ch04/try_its.py
+== try1: forget-gate bias 0 versus 1 (gradient at step 0 after 50 steps) ==
+forget bias 0.0: |grad step 0| 7.25e-11
+forget bias 1.0: |grad step 0| 4.33e-05
+forget bias 3.0: |grad step 0| 2.31e-01
+== try2: AdamW learning rates ==
+0.01 0.8153
+0.1 0.0
+1.0 0.0
+== try3: gradient clipping at 1.0 with lr=0.05 SGD ==
+1.7745

@@ -1,0 +1,47 @@
+######## ch07/model_card_reader.py
+== cards ==
+model                    total B active B ctx k  licence                      variants
+Qwen2.5-0.5B-Instruct       0.49     0.49    32  Apache-2.0                   base, instruct
+Qwen2.5-1.5B-Instruct       1.50     1.50    32  Apache-2.0                   base, instruct
+SmolLM3-3B                  3.10     3.10    64  Apache-2.0                   base, dual-mode reasoning
+Llama-3.2-3B-Instruct       3.20     3.20   128  Llama 3.2 Community Licence  base, instruct
+gpt-oss-20b                21.00     3.60   128  Apache-2.0                   reasoning
+Phi-4-mini-instruct         3.80     3.80   128  MIT                          instruct
+Qwen3-4B                    4.00     4.00    32  Apache-2.0                   base, hybrid-thinking
+Gemma-3-4B-it               4.30     4.30   128  Gemma Terms of Use           pt, it
+Olmo-3-7B-Instruct          7.00     7.00    64  Apache-2.0                   base, instruct, think
+Aya-Expanse-8B              8.00     8.00     8  CC-BY-NC-4.0                 instruct
+######## ch07/measure_local.py
+== bpb ==
+Qwen/Qwen2.5-0.5B-Instruct   bits/byte on 60 Juniper notes 2.043  (11s)
+Qwen/Qwen2.5-1.5B-Instruct   bits/byte on 60 Juniper notes 1.975  (29s)
+######## ch07/shortlist_eval.py
+== gated ==
+excluded Aya-Expanse-8B           fails: commercial licence, context >= 32k
+== shortlist ==
+0.950  Qwen3-4B
+0.932  SmolLM3-3B
+0.929  Gemma-3-4B-it
+0.871  Olmo-3-7B-Instruct
+0.860  Phi-4-mini-instruct
+0.845  gpt-oss-20b
+figure size_vs_bpb.png
+######## ch07/lab.py
+== sensitivity ==
++0.2 on speed    : top-3 ['Qwen3-4B', 'SmolLM3-3B', 'Gemma-3-4B-it']  same
++0.2 on capacity : top-3 ['Qwen3-4B', 'Gemma-3-4B-it', 'SmolLM3-3B']  CHANGED
++0.2 on openness : top-3 ['SmolLM3-3B', 'Olmo-3-7B-Instruct', 'Qwen3-4B']  CHANGED
++0.2 on recency  : top-3 ['Qwen3-4B', 'SmolLM3-3B', 'Gemma-3-4B-it']  same
++0.2 on base variant: top-3 ['Qwen3-4B', 'SmolLM3-3B', 'Gemma-3-4B-it']  same
+######## ch07/inject.py
+== inject ==
+ 21.00  gpt-oss-20b              passes gates
+  8.00  Aya-Expanse-8B           FAILS: commercial licence, context >= 32k
+  7.00  Olmo-3-7B-Instruct       passes gates
+######## ch07/try_its.py
+== try1: a 12 GB card ==
+['Qwen3-4B', 'SmolLM3-3B', 'Gemma-3-4B-it', 'Olmo-3-7B-Instruct', 'Phi-4-mini-instruct']
+== try2: require 64k context ==
+['SmolLM3-3B', 'Gemma-3-4B-it', 'Olmo-3-7B-Instruct', 'Phi-4-mini-instruct', 'gpt-oss-20b']
+== try3: openness weighted 0.5 ==
+['SmolLM3-3B', 'Olmo-3-7B-Instruct', 'Qwen3-4B']

@@ -1,0 +1,55 @@
+######## ch08/check_env.py
+== env ==
+python 3.13.5 on Linux x86_64, 8 CPUs
+  torch         2.15.0+cpu
+  transformers  5.22.1
+  peft          0.21.3
+  trl           1.18.0
+  accelerate    1.15.0
+  datasets      5.2.0
+  sklearn       1.9.1
+  numpy         2.5.4
+  CUDA available False   MPS available False
+  free disk 104 GB   HF cache ~/.cache/huggingface
+  RAM 16.4 GB
+######## ch08/vram_calculator.py
+== training ==
+model  full bf16  LoRA bf16  QLoRA nf4   (GB, seq 2048, batch 1, checkpointing)
+1B          19.8        2.7        0.9
+4B          66.0        8.9        2.9
+8B         131.7       17.6        5.6
+14B        243.5       32.2       10.0
+== breakdown-4B-full ==
+  weights         7.5 GB
+  grads           7.5 GB
+  optimiser      29.8 GB
+  master         14.9 GB
+  activations     0.4 GB
+  total          66.0 GB
+== serving ==
+1B    weights   2.2 GB  KV cache (8 users x 8k)   4.0 GB  total   6.9 GB
+4B    weights   7.5 GB  KV cache (8 users x 8k)   9.0 GB  total  18.1 GB
+8B    weights  14.9 GB  KV cache (8 users x 8k)   9.0 GB  total  26.3 GB
+14B   weights  27.6 GB  KV cache (8 users x 8k)  10.0 GB  total  41.3 GB
+figure vram.png
+######## ch08/lab.py
+== measured ==
+params 494,032,768   trainable LoRA params 8,798,208 (1.78%)
+weights 0.953 GB   grads 0.0328 GB   AdamW state 0.0656 GB
+== estimated ==
+weights 0.920 GB   grads 0.0164 GB   AdamW state 0.0656 GB
+######## ch08/inject.py
+== inject ==
+4B full fine-tune: with AdamW state 66.0 GB, forgetting it 33.2 GB (short by 32.8 GB)
+fits a 48 GB card? estimate says True, reality says False
+######## ch08/try_its.py
+== try1: sequence length (8B QLoRA) ==
+1024 5.3
+4096 6.2
+16384 9.9
+== try2: gradient checkpointing off (8B QLoRA, seq 4096) ==
+26.0
+== try3: LoRA rank as trainable fraction (8B LoRA) ==
+0.001 17.1
+0.005 17.6
+0.02 19.3

@@ -1,0 +1,19 @@
+{
+  "name": "gpt-oss-20b",
+  "family": "gpt-oss",
+  "params_b": 20.9,
+  "active_b": 3.6,
+  "arch": "MoE decoder",
+  "context_k": 128,
+  "licence": "Apache-2.0",
+  "commercial": true,
+  "variants": [
+    "reasoning"
+  ],
+  "released": "2025-08",
+  "multimodal": false,
+  "open_data": false,
+  "_note": "Snapshot for the book. Parameters, licence and release month checked against the Hugging Face Hub API and (where not gated) config.json on 15 Nov 2026. Verify against the live card before relying on it.",
+  "repo": "openai/gpt-oss-20b",
+  "verification_note": "context 131,072 via YaRN from a 4,096 original; 32 experts, 4 active per token."
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "The Fine-Tuning and Post-Training AI Handbook: companion code"
+message: "If you use this code, please cite the book."
+authors:
+  - family-names: Mahapatra
+    given-names: Rajesh Ranjan
+license: MIT
+repository-code: "https://github.com/rajesh1008/fine-tuning-ai-handbook"
+version: 0.1.0
+date-released: 2026-11-15

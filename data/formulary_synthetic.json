@@ -1,0 +1,40 @@
+{
+ "meloxicam": {
+  "dog": 0.1,
+  "cat": 0.05
+ },
+ "maropitant": {
+  "dog": 1.0,
+  "cat": 1.0
+ },
+ "amoxicillin-clavulanate": {
+  "dog": 12.5,
+  "cat": 12.5
+ },
+ "gabapentin": {
+  "dog": 10,
+  "cat": 5
+ },
+ "buprenorphine": {
+  "dog": 0.02,
+  "cat": 0.02
+ },
+ "carprofen": {
+  "dog": 4.0
+ },
+ "robenacoxib": {
+  "dog": 1.0,
+  "cat": 1.0
+ },
+ "cefovecin": {
+  "dog": 8.0,
+  "cat": 8.0
+ },
+ "omeprazole": {
+  "dog": 1.0,
+  "cat": 1.0
+ },
+ "trazodone": {
+  "dog": 5.0
+ }
+}

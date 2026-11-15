@@ -1,0 +1,39 @@
+######## ch02/baseline_prompted.py
+== prompted (Qwen2.5-0.5B-Instruct, CPU, n=60) ==
+zero-shot macro-F1 0.367  9.6s/note  predicted {'routine': 30, 'urgent': 30, 'emergency': 0}
+few-shot  macro-F1 0.452  4.4s/note  predicted {'routine': 30, 'urgent': 3, 'emergency': 27}
+######## ch02/knowledge_vs_behaviour.py
+== knowledge ==
+  closed  meloxicam/dog: model said '0.25', formulary 0.1
+  closed  meloxicam/cat: model said '0.1', formulary 0.05
+closed book               : 1/12 exact
+  context meloxicam/dog: model said '0.2', formulary 0.1
+  context meloxicam/cat: model said '0.1', formulary 0.05
+with formulary in context : 6/12 exact
+######## ch02/gepa_vs_sft.py
+== curve ==
+n=   10  rule-prompt optimised F1 0.379   trained classifier F1 0.370   rules kept 13
+n=   30  rule-prompt optimised F1 0.398   trained classifier F1 0.443   rules kept 38
+n=  100  rule-prompt optimised F1 0.474   trained classifier F1 0.534   rules kept 61
+n=  300  rule-prompt optimised F1 0.641   trained classifier F1 0.696   rules kept 58
+n= 1000  rule-prompt optimised F1 0.724   trained classifier F1 0.775   rules kept 60
+n= 2100  rule-prompt optimised F1 0.748   trained classifier F1 0.797   rules kept 57
+figure prompt_vs_train.png
+######## ch02/lab.py
+== ladder ==
+prompted 0.5B zero-shot            macro-F1 0.367  (subset, see baseline_prompted)
+prompted 0.5B few-shot             macro-F1 0.452  (subset, see baseline_prompted)
+keyword rules                      macro-F1 0.640
+retrieve 7 similar notes           macro-F1 0.638
+trained classifier (2,100 notes)   macro-F1 0.797
+######## ch02/inject.py
+== inject ==
+macro-F1 on training notes 0.918   on held-out notes 0.797   gap +0.121
+######## ch02/try_its.py
+== try1: 100 versus 2,100 training notes ==
+100 0.621
+2100 0.797
+== try2: rabbits only (the rare species) ==
+35 0.768
+== try3: notes with a negation ==
+69 0.698

@@ -1,0 +1,20 @@
+{
+  "name": "Gemma-3-4B-it",
+  "family": "Gemma 3",
+  "params_b": 4.3,
+  "active_b": 4.3,
+  "arch": "dense decoder + vision encoder",
+  "context_k": 128,
+  "licence": "Gemma Terms of Use",
+  "commercial": true,
+  "variants": [
+    "pt",
+    "it"
+  ],
+  "released": "2025-03",
+  "multimodal": true,
+  "open_data": false,
+  "_note": "Snapshot for the book. Parameters, licence and release month checked against the Hugging Face Hub API and (where not gated) config.json on 15 Nov 2026. Verify against the live card before relying on it.",
+  "repo": "google/gemma-3-4b-it",
+  "verification_note": "gated repository: config not read; parameter count from the Hub API."
+}

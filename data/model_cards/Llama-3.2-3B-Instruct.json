@@ -1,0 +1,20 @@
+{
+  "name": "Llama-3.2-3B-Instruct",
+  "family": "Llama 3.2",
+  "params_b": 3.21,
+  "active_b": 3.21,
+  "arch": "dense decoder",
+  "context_k": 128,
+  "licence": "Llama 3.2 Community Licence",
+  "commercial": true,
+  "variants": [
+    "base",
+    "instruct"
+  ],
+  "released": "2024-09",
+  "multimodal": false,
+  "open_data": false,
+  "_note": "Snapshot for the book. Parameters, licence and release month checked against the Hugging Face Hub API and (where not gated) config.json on 15 Nov 2026. Verify against the live card before relying on it.",
+  "repo": "meta-llama/Llama-3.2-3B-Instruct",
+  "verification_note": "gated repository: config not read; parameter count from the Hub API."
+}

@@ -1,0 +1,62 @@
+######## ch05/attention_by_hand.py
+== weights ==
+rows = query token, columns = key token
+dog        [1. 0. 0. 0. 0.]
+ate        [0.59 0.41 0.   0.   0.  ]
+the        [0.35 0.32 0.33 0.   0.  ]
+chocolate  [0.33 0.15 0.25 0.27 0.  ]
+bar        [0.26 0.16 0.21 0.21 0.16]
+== output ==
+output for 'bar': [-0.58  0.68  0.77  0.79]
+row sums: [1. 1. 1. 1. 1.]
+######## ch05/lab.py
+== params ==
+feed-forward      540,672  70.1%
+attention         196,608  25.5%
+embedding (tied)   32,768  4.2%
+norms               1,152  0.1%
+== kv-size ==
+KV heads 4:  4096 bytes/token  params 836,736
+KV heads 2:  2048 bytes/token  params 771,200
+KV heads 1:  1024 bytes/token  params 738,432
+######## ch05/train_wren.py
+== wren ==
+parameters 771,200  training bytes 1,830,411
+step  200  train 0.274  val 0.259  (101s)
+step  400  train 0.212  val 0.211  (225s)
+step  600  train 0.192  val 0.201  (281s)
+step  800  train 0.193  val 0.192  (337s)
+== sample ==
+'Mrs Patel called: 9yo Ragdoll cat, limping on the left hind, for the last hour, temp 39.9C.\nMrs Lindqvist'
+== kv-cache ==
+identical outputs: True   with cache 0.11s   without 0.24s
+figure wren_loss.png
+######## ch05/probe_layers.py
+== probe ==
+layer 0 (embeddings): probe macro-F1 0.203
+layer 1 (after block 1): probe macro-F1 0.620
+layer 2 (after block 2): probe macro-F1 0.629
+layer 3 (after block 3): probe macro-F1 0.655
+layer 4 (after block 4): probe macro-F1 0.682
+figure probe.png
+figure attention_map.png
+######## ch05/inject.py
+== inject ==
+causal=True  train-mode val loss 0.297   loss with mask restored 0.297
+   sample: 'Pt: 5yo dog; coocist presented with limping on the le'
+causal=False train-mode val loss 0.018   loss with mask restored 3.446
+   sample: 'Pt: 5yo dog; Pttttttttttttttttttttttttttttttttttttttt'
+######## ch05/try_its.py
+== try1: parameter count as depth and width change ==
+2 128 402,048
+4 128 771,200
+8 128 1,509,504
+4 256 3,016,960
+== try2: RoPE makes q.k depend only on relative offset ==
+3 1 -4.71898
+10 8 -4.71898
+100 98 -4.71898
+== try3: why divide by sqrt(d) ==
+d= 16  largest weight unscaled 0.985  scaled 0.422
+d= 64  largest weight unscaled 0.564  scaled 0.186
+d=256  largest weight unscaled 0.999  scaled 0.244

@@ -1,0 +1,19 @@
+{
+  "name": "Aya-Expanse-8B",
+  "family": "Aya Expanse",
+  "params_b": 8.03,
+  "active_b": 8.03,
+  "arch": "dense decoder",
+  "context_k": 8,
+  "licence": "CC-BY-NC-4.0",
+  "commercial": false,
+  "variants": [
+    "instruct"
+  ],
+  "released": "2024-10",
+  "multimodal": false,
+  "open_data": false,
+  "_note": "Snapshot for the book. Parameters, licence and release month checked against the Hugging Face Hub API and (where not gated) config.json on 15 Nov 2026. Verify against the live card before relying on it.",
+  "repo": "CohereLabs/aya-expanse-8b",
+  "verification_note": "gated repository: config not read; context from the model card."
+}

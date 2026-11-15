@@ -1,0 +1,68 @@
+######## ch06/bpe_train.py
+== merges ==
+merge   0: b'i' + b'n' -> b'in' (11437)
+merge   1: b'o' + b'r' -> b'or' (9639)
+merge   2: b' ' + b'c' -> b' c' (9513)
+merge   3: b't' + b'h' -> b'th' (9264)
+merge   4: b'e' + b'r' -> b'er' (8148)
+merge   5: b'o' + b'n' -> b'on' (7706)
+merge   6: b'e' + b'n' -> b'en' (7520)
+merge   7: b' ' + b'a' -> b' a' (7181)
+merge   8: b't' + b'e' -> b'te' (6461)
+merge   9: b' ' + b'd' -> b' d' (6330)
+merge  10: b'a' + b'l' -> b'al' (6181)
+merge  11: b' ' + b'f' -> b' f' (6175)
+vocab size 656
+== roundtrip ==
+76 bytes -> 31 tokens; round-trip exact: True
+['Pt', ':', ' 11', 'yo', ' C', 'avalier', ' K', 'ing', ' C', 'h', 'arles', ' Spaniel', ' dog', ';', ' on', ' m', 'ar', 'o', 'p', 'it', 'an', 't', ' and', ' bu', 'p', 'ren', 'or', 'p', 'h', 'ine', '.']
+######## ch06/fertility.py
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (6540 > 1024). Running this sequence through the model will result in indexing errors
+== fertility ==
+GPT-2 (50k, 2019 web text)     drug names 4.40  breeds 1.78  everyday words 1.00  doses 3.00
+Qwen2.5 (151k, multilingual)   drug names 4.10  breeds 1.78  everyday words 1.00  doses 3.25
+Juniper BPE (656, notes only)  drug names 7.30  breeds 2.56  everyday words 1.50  doses 4.50
+== splits ==
+GPT-2 (50k, 2019 web text)     ['Ġmel', 'oxic', 'am']  ['Ġrob', 'en', 'ac', 'ox', 'ib']
+Qwen2.5 (151k, multilingual)   ['Ġmel', 'oxic', 'am']  ['Ġro', 'ben', 'ac', 'ox', 'ib']
+Juniper BPE                    [' m', 'e', 'lo', 'xic', 'am']  [' ', 'r', 'o', 'b', 'en', 'ac', 'o', 'x', 'ib']
+== corpus ==
+GPT-2 (50k, 2019 web text)     tokens per note 32.7
+Qwen2.5 (151k, multilingual)   tokens per note 34.4
+Juniper BPE (656, notes only)  tokens per note 32.3
+figure fertility.png
+######## ch06/special_tokens.py
+== chat ==
+<|im_start|>system
+You are Juno.<|im_end|>
+<|im_start|>user
+Dose?<|im_end|>
+<|im_start|>assistant
+
+['<|im_start|>', '<|im_end|>', '<|im_start|>', '<|im_end|>', '<|im_start|>']
+== added ==
+{'<|endoftext|>': 151643, '<|im_start|>': 151644, '<|im_end|>': 151645, '<|object_ref_start|>': 151646, '<|object_ref_end|>': 151647, '<|box_start|>': 151648}
+######## ch06/add_tokens_safely.py
+== extend ==
+original bytes only    130.4 tokens/note  (bits/byte not comparable: different tokens)
+mean of pieces         120.0 tokens/note  bits/byte before any training 0.358
+small random           120.0 tokens/note  bits/byte before any training 0.375
+default N(0,1)         120.0 tokens/note  bits/byte before any training 12.691
+######## ch06/lab.py
+== tune ==
+mean of pieces   after 150 steps: bits/byte 0.234
+default N(0,1)   after 150 steps: bits/byte 0.231
+######## ch06/inject.py
+== inject ==
+ids       : [35127, 3594, 453, 50944, 220, 16, 13742, 44770, 7531, 3055, 7298, 13]
+Qwen  says: 'Give maropitant 1 mg/kg SC once daily.'
+GPT-2 says: ' plaque Englishally 1 Something wrecked fundamentalech Cam.'
+######## ch06/try_its.py
+== try1: merges versus tokens per note ==
+50 78.7
+200 48.3
+800 28.1
+== try2: a word never seen in training ==
+[' m', 'ir', 't', 'a', 'z', 'a', 'p', 'ine'] [' f', 'l', 'ur', 'al', 'an', 'er']
+== try3: capitalisation ==
+[' ', 'M', 'e', 'lo', 'xic', 'am'] [' m', 'e', 'lo', 'xic', 'am'] [' ', 'M', 'E', 'L', 'O', 'X', 'I', 'C', 'A', 'M']

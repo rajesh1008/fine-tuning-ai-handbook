@@ -1,0 +1,93 @@
+[
+ {
+  "chapter": 1,
+  "metric": "cost_api_usd_per_1k_tasks",
+  "value": 161.91,
+  "unit": "USD",
+  "note": "6-call agentic triage, illustrative prices"
+ },
+ {
+  "chapter": 1,
+  "metric": "cost_owned4b_usd_per_1k_tasks",
+  "value": 5.58,
+  "unit": "USD",
+  "note": "rented GPU, 50% utilisation"
+ },
+ {
+  "chapter": 1,
+  "metric": "triage_macro_f1",
+  "value": "PENDING",
+  "unit": "",
+  "note": "first measured in Chapter 2"
+ },
+ {
+  "chapter": 2,
+  "metric": "triage_macro_f1_prompted_0.5B",
+  "value": 0.452,
+  "unit": "",
+  "note": "Qwen2.5-0.5B-Instruct few-shot, CPU subset"
+ },
+ {
+  "chapter": 2,
+  "metric": "triage_macro_f1_rules",
+  "value": 0.64,
+  "unit": "",
+  "note": "keyword rules"
+ },
+ {
+  "chapter": 2,
+  "metric": "triage_macro_f1_trained_clf",
+  "value": 0.797,
+  "unit": "",
+  "note": "TF-IDF + logistic regression"
+ },
+ {
+  "chapter": 3,
+  "metric": "triage_macro_f1_best_classical",
+  "value": 0.789,
+  "unit": "",
+  "note": "linear SVM (TF-IDF)"
+ },
+ {
+  "chapter": 4,
+  "metric": "triage_emergency_recall_mlp",
+  "value": 0.882,
+  "unit": "",
+  "note": "bar is 0.95"
+ },
+ {
+  "chapter": 4,
+  "metric": "triage_macro_f1_mlp",
+  "value": 0.873,
+  "unit": "",
+  "note": "2-layer MLP on hashed uni+bigrams with negation scope"
+ },
+ {
+  "chapter": 5,
+  "metric": "wren_val_loss_bytes",
+  "value": 0.192,
+  "unit": "nats/byte",
+  "note": "Wren 0.77M, 800 CPU steps"
+ },
+ {
+  "chapter": 6,
+  "metric": "fertility_drugs_qwen25",
+  "value": 4.1,
+  "unit": "tokens/word",
+  "note": ""
+ },
+ {
+  "chapter": 7,
+  "metric": "juniper_bpb_qwen25_1.5b",
+  "value": 1.975,
+  "unit": "bits/byte",
+  "note": "60 test notes, no fine-tuning"
+ },
+ {
+  "chapter": 8,
+  "metric": "lora_r16_trainable_frac_qwen0.5b",
+  "value": 0.0178,
+  "unit": "fraction",
+  "note": "all-linear targets"
+ }
+]

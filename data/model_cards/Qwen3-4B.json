@@ -1,0 +1,20 @@
+{
+  "name": "Qwen3-4B",
+  "family": "Qwen3",
+  "params_b": 4.02,
+  "active_b": 4.02,
+  "arch": "dense decoder",
+  "context_k": 32,
+  "licence": "Apache-2.0",
+  "commercial": true,
+  "variants": [
+    "base",
+    "hybrid-thinking"
+  ],
+  "released": "2025-04",
+  "multimodal": false,
+  "open_data": false,
+  "_note": "Snapshot for the book. Parameters, licence and release month checked against the Hugging Face Hub API and (where not gated) config.json on 15 Nov 2026. Verify against the live card before relying on it.",
+  "repo": "Qwen/Qwen3-4B",
+  "verification_note": "config.json max_position_embeddings is 40,960; the card states 32,768 native and 131,072 with YaRN."
+}
