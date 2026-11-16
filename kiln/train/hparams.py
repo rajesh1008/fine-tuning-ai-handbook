@@ -240,13 +240,13 @@ def cycle(loader):
 
 def apply_lr(opt, lr):
     for g in opt.param_groups:
-        g["lr"] = lr
+        g["lr"] = lr * g.get("lr_mult", 1.0)
 # [/listing]
 
 
 def train(model, tok, ds, log, steps=60, mb=4, accum=2, lr=1e-3, warmup=6,
           sched="cosine", wd=0.0, clip=1.0, seed=0, optim="adamw", scale="token",
-          early=None, trace=None, peft_config=None, on_step=None):
+          early=None, trace=None, peft_config=None, on_step=None, make_optim_fn=None):
     """Run `steps` optimiser updates. Returns history, seconds and the optimiser."""
     random.seed(seed)
     torch.manual_seed(seed)
@@ -255,7 +255,7 @@ def train(model, tok, ds, log, steps=60, mb=4, accum=2, lr=1e-3, warmup=6,
     if peft_config is not None:
         from peft import get_peft_model
         model = get_peft_model(model, peft_config)
-    opt = make_optim(model, optim, lr, wd)
+    opt = make_optim_fn(model) if make_optim_fn is not None else make_optim(model, optim, lr, wd)
     loader = DataLoader(ds, batch_size=mb, shuffle=True, drop_last=True,
                         generator=g, collate_fn=lambda rows: collate(rows, tok.pad_token_id))
     batches = cycle(loader)

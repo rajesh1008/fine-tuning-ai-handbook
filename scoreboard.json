@@ -712,5 +712,75 @@
   "value": 5.5847,
   "unit": "",
   "note": "mean token KL(ft || base) on 32 Scribe training records"
+ },
+ {
+  "chapter": 18,
+  "metric": "lora_merge_gap",
+  "value": 0.0020647048950195312,
+  "unit": "",
+  "note": "max absolute logit difference after merging the r=16 adapter"
+ },
+ {
+  "chapter": 18,
+  "metric": "lora_r16_trainable_frac",
+  "value": 0.013783,
+  "unit": "fraction",
+  "note": "all-linear LoRA r=16 on Pythia-14M"
+ },
+ {
+  "chapter": 18,
+  "metric": "nonzero_B_init_vs_base",
+  "value": 32.57712173461914,
+  "unit": "",
+  "note": "max absolute logit difference from the base model at step 0"
+ },
+ {
+  "chapter": 18,
+  "metric": "scribe_all_fields_attn_r16",
+  "value": 0.156,
+  "unit": "fraction",
+  "note": "attention-only LoRA r=16"
+ },
+ {
+  "chapter": 18,
+  "metric": "scribe_all_fields_attn_r43",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "attention-only LoRA r=43, parameter-matched to all-linear r=16"
+ },
+ {
+  "chapter": 18,
+  "metric": "scribe_all_fields_best_rank",
+  "value": 0.297,
+  "unit": "fraction",
+  "note": "best all-fields in the rank sweep, r=8"
+ },
+ {
+  "chapter": 18,
+  "metric": "scribe_all_fields_full_sft",
+  "value": 0.344,
+  "unit": "fraction",
+  "note": "Pythia-14M full SFT, lr 3e-4, 60 steps, Chapter 16/17 recipe"
+ },
+ {
+  "chapter": 18,
+  "metric": "scribe_all_fields_lora_r16",
+  "value": 0.266,
+  "unit": "fraction",
+  "note": "from-scratch LoRA r=16, alpha=32, all-linear, lr 3e-3"
+ },
+ {
+  "chapter": 18,
+  "metric": "scribe_all_fields_nonzero_B",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "injected failure: B Kaiming-initialised rather than zero"
+ },
+ {
+  "chapter": 18,
+  "metric": "scribe_all_fields_peft_r16",
+  "value": 0.297,
+  "unit": "fraction",
+  "note": "Hugging Face PEFT LoRA, same r, alpha, targets and learning rate"
  }
 ]
