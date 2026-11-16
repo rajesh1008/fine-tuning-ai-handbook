@@ -488,5 +488,96 @@
   "value": 0.0,
   "unit": "fraction",
   "note": "injected failure"
+ },
+ {
+  "chapter": 16,
+  "metric": "accum_bug_first_grad_ratio",
+  "value": 7.949,
+  "unit": "ratio",
+  "note": "first-step pre-clip grad norm, no-divide / token-weighted"
+ },
+ {
+  "chapter": 16,
+  "metric": "accum_micro_minus_token",
+  "value": 0.25,
+  "unit": "",
+  "note": "toy example: two micro-batches of 4 and 12 tokens"
+ },
+ {
+  "chapter": 16,
+  "metric": "early_stop_train_loss_step",
+  "value": 18,
+  "unit": "steps",
+  "note": "step where train loss first fell below 0.30"
+ },
+ {
+  "chapter": 16,
+  "metric": "scribe_all_fields_accum_nodivide",
+  "value": 0.156,
+  "unit": "fraction",
+  "note": "same window, each micro-batch mean backwarded unscaled"
+ },
+ {
+  "chapter": 16,
+  "metric": "scribe_all_fields_accum_token",
+  "value": 0.016,
+  "unit": "fraction",
+  "note": "micro-batch 1, accum 8, token-weighted loss"
+ },
+ {
+  "chapter": 16,
+  "metric": "scribe_all_fields_adamw8bit",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "AdamW with int8 block-quantised moments"
+ },
+ {
+  "chapter": 16,
+  "metric": "scribe_all_fields_early_train_loss",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "injected failure: stop when train loss < 0.30"
+ },
+ {
+  "chapter": 16,
+  "metric": "scribe_all_fields_lora_lr_1e-2",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "LoRA r=16 at 10x the full-FT learning rate"
+ },
+ {
+  "chapter": 16,
+  "metric": "scribe_all_fields_lr_1e-3",
+  "value": 0.016,
+  "unit": "fraction",
+  "note": "same run at peak lr 1e-3, chapter default"
+ },
+ {
+  "chapter": 16,
+  "metric": "scribe_all_fields_lr_1e-4",
+  "value": 0.344,
+  "unit": "fraction",
+  "note": "Pythia-14M full SFT, cosine, 6-step warm-up, 60 steps"
+ },
+ {
+  "chapter": 16,
+  "metric": "scribe_all_fields_lr_3e-3",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "same run at peak lr 3e-3"
+ },
+ {
+  "chapter": 16,
+  "metric": "scribe_all_fields_lr_3e-4",
+  "value": 0.344,
+  "unit": "fraction",
+  "note": "same run at peak lr 3e-4"
+ },
+ {
+  "chapter": 16,
+  "metric": "scribe_all_fields_muon",
+  "value": 0.609,
+  "unit": "fraction",
+  "note": "Muon on hidden 2-D weights, AdamW on the rest, lr 1e-3"
  }
 ]

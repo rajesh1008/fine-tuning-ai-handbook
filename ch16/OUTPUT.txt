@@ -1,0 +1,227 @@
+######## ch16/lr_sweep.py
+== lr_1e-4 ==
+trainable 14,067,712 (100.0%)  steps 60  43s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:1.186 16:0.332 24:0.134 32:0.084 40:0.085 48:0.057 56:0.065 60:0.054
+lr   1:1.67e-05 8:9.97e-05 16:9.18e-05 24:7.50e-05 32:5.29e-05 40:3.02e-05 48:1.17e-05 56:1.35e-06 60:0.00e+00
+grad 1:107.12 8:40.52 16:21.99 24:7.90 32:5.40 40:2.97 48:2.57 56:3.75 60:2.70
+format 1.0  S 0.859  O 1.0  A 0.438  P 0.438  all 0.344  stopped 1.0  mean_new_tokens 42.3
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== lr_3e-4 ==
+trainable 14,067,712 (100.0%)  steps 60  44s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:0.686 16:0.227 24:0.203 32:0.066 40:0.058 48:0.035 56:0.031 60:0.029
+lr   1:5.00e-05 8:2.99e-04 16:2.75e-04 24:2.25e-04 32:1.59e-04 40:9.06e-05 48:3.51e-05 56:4.04e-06 60:0.00e+00
+grad 1:107.12 8:20.50 16:10.18 24:11.31 32:2.47 40:3.05 48:2.77 56:1.43 60:1.56
+format 0.984  S 0.953  O 0.984  A 0.375  P 0.375  all 0.344  stopped 0.984  mean_new_tokens 41.8
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== lr_1e-3 ==
+trainable 14,067,712 (100.0%)  steps 60  46s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:2.682 16:0.433 24:0.170 32:0.210 40:0.173 48:0.130 56:0.118 60:0.116
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:107.12 8:105.75 16:12.95 24:8.33 32:13.87 40:3.87 48:4.24 56:2.02 60:2.26
+format 0.875  S 0.141  O 0.984  A 0.266  P 0.156  all 0.016  stopped 0.844  mean_new_tokens 45.3
+sample: 'S: 5yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h'
+== lr_3e-3 ==
+trainable 14,067,712 (100.0%)  steps 60  43s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:9.981 16:4.480 24:2.185 32:0.944 40:0.713 48:0.586 56:0.553 60:0.508
+lr   1:5.00e-04 8:2.99e-03 16:2.75e-03 24:2.25e-03 32:1.59e-03 40:9.06e-04 48:3.51e-04 56:4.04e-05 60:0.00e+00
+grad 1:107.12 8:80.82 16:16.78 24:32.95 32:4.98 40:4.66 48:3.33 56:2.66 60:2.48
+format 0.922  S 0.0  O 0.109  A 0.312  P 0.047  all 0.0  stopped 1.0  mean_new_tokens 39.7
+sample: 'S: 5yo Bengal cat; coughing; for the last hour\nO: temp 38.4C\nA: urgent\nP: recheck within 24h; continue maropitant'
+== lr_1e-2 ==
+trainable 14,067,712 (100.0%)  steps 60  49s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:18.354 16:17.884 24:11.498 32:7.433 40:5.540 48:4.170 56:3.597 60:3.133
+lr   1:1.67e-03 8:9.97e-03 16:9.18e-03 24:7.50e-03 32:5.29e-03 40:3.02e-03 48:1.17e-03 56:1.35e-04 60:0.00e+00
+grad 1:107.12 8:40.28 16:40.00 24:40.29 32:25.95 40:13.97 48:11.40 56:6.21 60:5.61
+format 0.0  S 0.0  O 0.0  A 0.016  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+sample: 'O: recheyo; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for; for'
+######## ch16/schedules.py
+== cosine-nowarm ==
+trainable 14,067,712 (100.0%)  steps 60  42s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:4.246 16:1.806 24:0.585 32:0.456 40:0.289 48:0.174 56:0.203 60:0.170
+lr   1:9.99e-04 8:9.57e-04 16:8.35e-04 24:6.55e-04 32:4.48e-04 40:2.50e-04 48:9.55e-05 56:1.09e-05 60:0.00e+00
+grad 1:107.12 8:25.33 16:14.59 24:5.68 32:5.20 40:4.03 48:4.58 56:3.07 60:2.71
+format 0.859  S 0.109  O 0.5  A 0.203  P 0.141  all 0.0  stopped 0.859  mean_new_tokens 45.7
+sample: 'S: 7yo Ragdoll cat; drinking more than usual; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== linear ==
+trainable 14,067,712 (100.0%)  steps 60  41s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:2.595 16:0.365 24:0.347 32:0.145 40:0.147 48:0.128 56:0.128 60:0.091
+lr   1:1.67e-04 8:9.63e-04 16:8.15e-04 24:6.67e-04 32:5.19e-04 40:3.70e-04 48:2.22e-04 56:7.41e-05 60:0.00e+00
+grad 1:107.12 8:103.45 16:13.50 24:9.58 32:6.06 40:3.37 48:3.47 56:5.53 60:1.26
+format 1.0  S 0.156  O 1.0  A 0.469  P 0.25  all 0.031  stopped 1.0  mean_new_tokens 35.8
+sample: 'S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now'
+== constant ==
+trainable 14,067,712 (100.0%)  steps 60  44s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:2.686 16:0.521 24:0.265 32:0.184 40:0.146 48:0.220 56:0.210 60:0.213
+lr   1:1.67e-04 8:1.00e-03 16:1.00e-03 24:1.00e-03 32:1.00e-03 40:1.00e-03 48:1.00e-03 56:1.00e-03 60:1.00e-03
+grad 1:107.12 8:105.91 16:15.84 24:8.67 32:4.86 40:3.28 48:6.98 56:5.07 60:3.82
+format 0.734  S 0.031  O 0.562  A 0.375  P 0.172  all 0.0  stopped 0.734  mean_new_tokens 46.4
+sample: 'S: 9yo Ragdoll cat; drinking more than usual; small cut on the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h'
+== constant-nowarm ==
+trainable 14,067,712 (100.0%)  steps 60  46s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:5.494 16:1.884 24:0.679 32:0.451 40:0.334 48:0.292 56:0.296 60:0.199
+lr   1:1.00e-03 8:1.00e-03 16:1.00e-03 24:1.00e-03 32:1.00e-03 40:1.00e-03 48:1.00e-03 56:1.00e-03 60:1.00e-03
+grad 1:107.12 8:61.13 16:12.26 24:10.83 32:5.28 40:3.75 48:4.42 56:3.85 60:2.71
+format 0.797  S 0.016  O 0.828  A 0.328  P 0.234  all 0.016  stopped 0.906  mean_new_tokens 40.7
+sample: 'S: 9yo Ragdoll cat; drinking more than usual; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+######## ch16/accum_bug.py
+== math ==
+short_mean 2.000  long_mean 1.000
+token_weighted 1.250  micro_mean 1.500  no_divide 3.000  logged_sum 20.000
+micro_minus_token 0.250  no_divide_over_token 2.400
+== accum-correct ==
+trainable 14,067,712 (100.0%)  steps 60  33s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:1.721 16:0.465 24:0.404 32:0.111 40:0.165 48:0.120 56:0.122 60:0.097
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:104.34 8:30.15 16:14.35 24:13.65 32:3.78 40:4.69 48:2.82 56:3.23 60:2.03
+format 0.766  S 0.141  O 0.953  A 0.266  P 0.141  all 0.016  stopped 0.766  mean_new_tokens 48.2
+sample: 'S: 5yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue rob'
+== large-batch ==
+trainable 14,067,712 (100.0%)  steps 60  48s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:1.255 16:0.405 24:0.159 32:0.101 40:0.116 48:0.067 56:0.044 60:0.040
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:108.02 8:34.40 16:14.74 24:6.92 32:3.94 40:15.24 48:3.18 56:1.43 60:1.35
+format 0.797  S 0.984  O 1.0  A 0.469  P 0.25  all 0.219  stopped 0.625  mean_new_tokens 53.6
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== accum-bug ==
+trainable 14,067,712 (100.0%)  steps 60  28s  optim_state 112,542,000 bytes  scale none  optim adamw
+loss 1:35.310 8:10.660 16:3.238 24:1.961 32:0.902 40:1.085 48:0.902 56:0.608 60:0.602
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:829.47 8:275.50 16:91.23 24:99.76 32:20.41 40:35.18 48:60.04 56:17.33 60:15.82
+format 0.969  S 0.781  O 0.984  A 0.297  P 0.188  all 0.156  stopped 0.984  mean_new_tokens 39.6
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h'
+== accum-micro ==
+trainable 14,067,712 (100.0%)  steps 60  29s  optim_state 112,542,000 bytes  scale micro  optim adamw
+loss 1:4.414 8:1.332 16:0.408 24:0.297 32:0.125 40:0.135 48:0.124 56:0.069 60:0.068
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:103.68 8:34.44 16:13.10 24:9.20 32:3.45 40:3.26 48:6.82 56:2.37 60:1.59
+format 0.781  S 0.828  O 0.953  A 0.656  P 0.438  all 0.375  stopped 0.734  mean_new_tokens 49.8
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+######## ch16/optimizers.py
+== opt-memory ==
+adamw  state 112,542,000 bytes  bytes_per_param 8.00
+adamw8bit  state 28,375,056 bytes  bytes_per_param 2.02
+muon  state 107,823,312 bytes  bytes_per_param 7.66  muon_tensors 24  adamw_tensors 52  muon_params 1,179,648  adamw_params 12,888,064
+== adamw8bit ==
+trainable 14,067,712 (100.0%)  steps 60  63s  optim_state 28,375,056 bytes  scale token  optim adamw8bit
+loss 1:4.392 8:655.232 16:5456.484 24:7162.407 32:6445.968 40:5673.524 48:5475.797 56:5396.729 60:5343.396
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:107.12 8:2936.32 16:1537.31 24:8133.33 32:8558.53 40:3519.04 48:6239.07 56:13841.42 60:898.76
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+sample: ' 13 King King King King King King King King King King King King King King King King King King King King King King King King King King King King King King King K'
+== muon ==
+trainable 14,067,712 (100.0%)  steps 60  49s  optim_state 107,823,312 bytes  scale token  optim muon
+loss 1:4.392 8:0.608 16:0.156 24:0.079 32:0.038 40:0.032 48:0.021 56:0.033 60:0.021
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:107.12 8:38.56 16:8.74 24:8.54 32:6.93 40:1.27 48:2.11 56:4.85 60:0.90
+format 1.0  S 1.0  O 1.0  A 0.609  P 0.609  all 0.609  stopped 1.0  mean_new_tokens 41.5
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+######## ch16/callbacks.py
+== hooks ==
+trainable 14,067,712 (100.0%)  steps 2  2s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 2:7.016
+lr   1:1.00e-03 2:0.00e+00
+grad 1:107.12 2:157.92
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+sample: 'A\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\nA\n\n\n'
+hooks_step1 on_train_begin > on_epoch_begin > on_step_begin > on_backward_end > on_optimizer_step > on_log > on_step_end
+hooks_all on_train_begin@0 > on_epoch_begin@0 > on_step_begin@1 > on_backward_end@1 > on_optimizer_step@1 > on_log@1 > on_step_end@1 > on_step_begin@2 > on_backward_end@2 > on_optimizer_step@2 > on_log@2 > on_step_end@2 > on_epoch_end@2 > on_train_end@2
+== early-val ==
+  check  10  all-fields 0.000  format 0.188  loss 0.833  best 0.000  wait 0
+  check  20  all-fields 0.000  format 0.812  loss 0.357  best 0.000  wait 1
+  check  30  all-fields 0.000  format 0.938  loss 0.219  best 0.000  wait 2
+  callback stop at step 30
+trainable 14,067,712 (100.0%)  steps 30  34s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:2.682 16:0.433 24:0.170 30:0.219
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 30:5.87e-04
+grad 1:107.12 8:105.75 16:12.95 24:8.33 30:4.40
+format 0.938  S 0.047  O 0.938  A 0.375  P 0.219  all 0.0  stopped 0.969  mean_new_tokens 36.6
+sample: 'S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now'
+patience stopped_at 30  best_all 0.000
+######## ch16/inject.py
+== inject ==
+  step  10  all-fields 0.000  format 0.188  loss 0.833
+  early stop at step 18, train loss 0.291 < 0.3
+trainable 14,067,712 (100.0%)  steps 18  17s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:2.682 16:0.433 18:0.291
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 18:8.83e-04
+grad 1:107.12 8:105.75 16:12.95 18:8.09
+format 0.5  S 0.109  O 0.875  A 0.125  P 0.062  all 0.0  stopped 0.281  mean_new_tokens 63.5
+sample: 'S: 13yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: routine\nP: book routine appointment; continue robenacoxib'
+######## ch16/try_its.py
+== lora-1e-3 ==
+trainable 196,608 (1.4%)  steps 60  122s  optim_state 1,573,056 bytes  scale token  optim adamw
+loss 1:4.392 8:1.534 16:0.473 24:0.160 32:0.118 40:0.114 48:0.084 56:0.096 60:0.081
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:35.13 8:12.73 16:8.64 24:2.81 32:3.19 40:1.90 48:0.69 56:1.39 60:0.86
+format 0.984  S 0.469  O 1.0  A 0.344  P 0.312  all 0.125  stopped 0.984  mean_new_tokens 42.8
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== lora-1e-2 ==
+trainable 196,608 (1.4%)  steps 60  42s  optim_state 1,573,056 bytes  scale token  optim adamw
+loss 1:4.392 8:18.894 16:9.642 24:7.417 32:6.813 40:5.904 48:5.562 56:5.093 60:5.029
+lr   1:1.67e-03 8:9.97e-03 16:9.18e-03 24:7.50e-03 32:5.29e-03 40:3.02e-03 48:1.17e-03 56:1.35e-04 60:0.00e+00
+grad 1:35.13 8:156.63 16:5.94 24:3.41 32:8.96 40:2.22 48:1.89 56:1.40 60:1.51
+format 0.0  S 0.0  O 0.0  A 0.047  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+sample: 'P: urgent\nP: urgent\nP: urgent\nP: urgent\nP: urgent\nP: urgent\nP: urgent\nP: urgent\nP: urgent\nP: urgent\nO: urgent\nP: urgent\nP: urgent\nO: urgent\nP: urgent\nP: urgent\n'
+== lora-3e-3 ==
+trainable 196,608 (1.4%)  steps 60  40s  optim_state 1,573,056 bytes  scale token  optim adamw
+loss 1:4.392 8:1.293 16:0.662 24:0.225 32:0.116 40:0.105 48:0.082 56:0.087 60:0.063
+lr   1:5.00e-04 8:2.99e-03 16:2.75e-03 24:2.25e-03 32:1.59e-03 40:9.06e-04 48:3.51e-04 56:4.04e-05 60:0.00e+00
+grad 1:35.13 8:13.89 16:12.19 24:4.97 32:2.26 40:1.04 48:0.94 56:2.50 60:0.58
+format 1.0  S 0.766  O 1.0  A 0.406  P 0.406  all 0.297  stopped 1.0  mean_new_tokens 40.2
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+== wd-0.1 ==
+trainable 14,067,712 (100.0%)  steps 60  51s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:1.850 16:0.380 24:0.174 32:0.125 40:0.107 48:0.082 56:0.100 60:0.077
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:107.12 8:45.74 16:12.48 24:6.05 32:12.09 40:2.20 48:1.68 56:2.19 60:1.17
+format 1.0  S 0.141  O 1.0  A 0.406  P 0.406  all 0.062  stopped 1.0  mean_new_tokens 42.0
+sample: 'S: 5yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== seed0-repeat ==
+trainable 14,067,712 (100.0%)  steps 60  53s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.392 8:2.682 16:0.433 24:0.170 32:0.210 40:0.173 48:0.130 56:0.118 60:0.116
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:107.12 8:105.75 16:12.95 24:8.33 32:13.87 40:3.87 48:4.24 56:2.02 60:2.26
+format 0.875  S 0.141  O 0.984  A 0.266  P 0.156  all 0.016  stopped 0.844  mean_new_tokens 45.3
+sample: 'S: 5yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h'
+== seed1 ==
+trainable 14,067,712 (100.0%)  steps 60  48s  optim_state 112,542,000 bytes  scale token  optim adamw
+loss 1:4.673 8:1.531 16:0.471 24:0.231 32:0.229 40:0.151 48:0.048 56:0.062 60:0.038
+lr   1:1.67e-04 8:9.97e-04 16:9.18e-04 24:7.50e-04 32:5.29e-04 40:3.02e-04 48:1.17e-04 56:1.35e-05 60:0.00e+00
+grad 1:103.07 8:35.22 16:11.13 24:8.96 32:5.77 40:7.40 48:3.30 56:3.55 60:1.32
+format 0.969  S 0.891  O 0.969  A 0.406  P 0.406  all 0.375  stopped 0.984  mean_new_tokens 39.3
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: routine\nP: book routine appointment; continue robenacoxib'
+######## ch16/report.py
+== compare ==
+run                           secs   fmt     S     O     A     P   all  stop   loss
+lr 1e-4, cosine                 43  1.00  0.86  1.00  0.44  0.44  0.34  1.00  0.054
+lr 3e-4, cosine                 44  0.98  0.95  0.98  0.38  0.38  0.34  0.98  0.029
+lr 1e-3, cosine (default)       46  0.88  0.14  0.98  0.27  0.16  0.02  0.84  0.116
+lr 3e-3, cosine                 43  0.92  0.00  0.11  0.31  0.05  0.00  1.00  0.508
+lr 1e-2, cosine                 49  0.00  0.00  0.00  0.02  0.00  0.00  0.00  3.133
+cosine, no warm-up              42  0.86  0.11  0.50  0.20  0.14  0.00  0.86  0.170
+linear + warm-up                41  1.00  0.16  1.00  0.47  0.25  0.03  1.00  0.091
+constant + warm-up              44  0.73  0.03  0.56  0.38  0.17  0.00  0.73  0.213
+constant, no warm-up            46  0.80  0.02  0.83  0.33  0.23  0.02  0.91  0.199
+accum 8, token-weighted         33  0.77  0.14  0.95  0.27  0.14  0.02  0.77  0.097
+batch 8, no accum               48  0.80  0.98  1.00  0.47  0.25  0.22  0.62  0.040
+accum 8, no divide (bug)        28  0.97  0.78  0.98  0.30  0.19  0.16  0.98  0.602
+accum 8, micro-batch mean       29  0.78  0.83  0.95  0.66  0.44  0.38  0.73  0.068
+AdamW 8-bit moments             63  0.00  0.00  0.00  0.00  0.00  0.00  0.00 5343.396
+Muon + AdamW                    49  1.00  1.00  1.00  0.61  0.61  0.61  1.00  0.021
+early stop, train loss<0.30     17  0.50  0.11  0.88  0.12  0.06  0.00  0.28  0.291
+early stop, val patience 2      34  0.94  0.05  0.94  0.38  0.22  0.00  0.97  0.219
+LoRA r=16, lr 1e-3             122  0.98  0.47  1.00  0.34  0.31  0.12  0.98  0.081
+LoRA r=16, lr 3e-3              40  1.00  0.77  1.00  0.41  0.41  0.30  1.00  0.063
+LoRA r=16, lr 1e-2              42  0.00  0.00  0.00  0.05  0.00  0.00  0.00  5.029
+AdamW, weight decay 0.1         51  1.00  0.14  1.00  0.41  0.41  0.06  1.00  0.077
+AdamW, seed 0 repeat            53  0.88  0.14  0.98  0.27  0.16  0.02  0.84  0.116
+AdamW, seed 1                   48  0.97  0.89  0.97  0.41  0.41  0.38  0.98  0.038
+== math-summary ==
+token_weighted 1.250  micro_mean 1.500  no_divide 3.000  logged_sum 20.000
+== memory ==
+params 14,067,712  adamw 112,542,000  adamw8bit 28,375,056  muon 107,823,312
+== seeds ==
+seed0_max_loss_diff 0.000000  all_fields 0.016 vs 0.016
+seed1_all_fields 0.375  delta_vs_seed0 0.359
+wrote figures/ch16/*.png
+scoreboard: chapter 16 rows recorded
