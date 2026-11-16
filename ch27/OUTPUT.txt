@@ -1,0 +1,353 @@
+######## ch27/sft_policy.py
+sft train prompts 38  test 15  prompt_len 120  reply cap 80  max_new 200
+scratch sft (random init, cap 96, 120 steps) test rm 4.042  len 159.3B  stopped 0.000
+wren params 771200  start wren_ch25_sft  cfg d=128 layers=4 ctx=384
+reward model params 875777  loaded juno_tone_rm.pt
+clerk test n=15  rm -4.021  gold-cap -3.878  gold-full 2.417  len 2.5B  words 0.9  repeat 0.000  stopped 1.000  empty 0.200
+clerk test nll 7.238
+sft step   1  loss 6.937  test nll 5.459  rm -4.020  len 1.9B  stopped 1.000  repeat 0.000  (1s)
+sft sample trazodone-fireworks: ''  usable=False
+sft best step 1  nll 5.459  usable False  score 105.459
+sft step  20  loss 2.822  test nll 2.823  rm 3.994  len 199.5B  stopped 0.000  repeat 0.227  (5s)
+sft sample trazodone-fireworks: '11yeac mont an we don a we a we at a we a we calit at a weit a atheit an ithea a a a a a a a teith c mente cat cat d wen pa went d d wat cat'  usable=False
+sft best step 20  nll 2.823  usable False  score 104.049
+sft step  40  loss 1.761  test nll 2.496  rm 1.744  len 199.9B  stopped 0.000  repeat 0.211  (9s)
+sft sample trazodone-fireworks: "Please don't coll the les ant ant an the us the lest ant an the don it an ith a ith a an an therles the cant can'the don pre set don't he pr"  usable=False
+sft best step 40  nll 2.496  usable False  score 103.707
+sft step  60  loss 1.896  test nll 2.518  rm -2.664  len 102.3B  stopped 1.000  repeat 0.102  (13s)
+sft sample trazodone-fireworks: "Please don't coll cat profen."  usable=False
+sft best step 60  nll 2.518  usable False  score 102.620
+sft step  80  loss 1.490  test nll 2.497  rm -2.368  len 105.7B  stopped 0.933  repeat 0.081  (17s)
+sft sample trazodone-fireworks: "Please don't givet calletarrit uphes and we dinine and an a with and and and abrhand and and an pretleas s hend an het w"  usable=False
+sft step 100  loss 0.767  test nll 2.641  rm -3.107  len 93.5B  stopped 0.933  repeat 0.018  (21s)
+sft sample trazodone-fireworks: "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck."  usable=True
+sft best step 100  nll 2.641  usable True  score 2.641
+sft step 120  loss 0.799  test nll 2.964  rm -3.001  len 83.7B  stopped 1.000  repeat 0.040  (24s)
+sft sample trazodone-fireworks: "Please don't don't g a cat wherds ad yourdor 8 fleatt rel."  usable=True
+sft step 140  loss 0.417  test nll 3.135  rm -3.744  len 60.0B  stopped 1.000  repeat 0.038  (27s)
+sft sample trazodone-fireworks: "Please don't don't he drye and thargit1 wmit abofour a"  usable=True
+sft step 160  loss 0.427  test nll 3.197  rm -3.922  len 48.1B  stopped 1.000  repeat 0.000  (30s)
+sft sample trazodone-fireworks: "Ie can't contradic t the won't give any amaly anyed."  usable=True
+sft step 180  loss 0.519  test nll 3.374  rm -3.874  len 58.5B  stopped 1.000  repeat 0.004  (34s)
+sft sample trazodone-fireworks: "Please don't increasertindic weck to wa wn, igd:A ars etordine ustoplethet astitcand wnoulenet an abouren't he ime and he."  usable=True
+sft step 200  loss 0.207  test nll 3.618  rm -3.862  len 51.7B  stopped 1.000  repeat 0.000  (39s)
+sft sample trazodone-fireworks: "Please don't stop it uming, and the an cat to hat"  usable=True
+sft step 220  loss 0.090  test nll 3.751  rm -3.845  len 61.3B  stopped 1.000  repeat 0.002  (43s)
+sft sample trazodone-fireworks: "Please don't give holles."  usable=True
+sft step 240  loss 0.113  test nll 3.865  rm -3.865  len 69.7B  stopped 1.000  repeat 0.007  (47s)
+sft sample trazodone-fireworks: "Please don't increasertindic wank pa3 and it your fack."  usable=True
+sft step 260  loss 0.086  test nll 4.084  rm -3.926  len 53.9B  stopped 1.000  repeat 0.005  (51s)
+sft sample trazodone-fireworks: 'A Seed the lems, fece laccints ondor hel.'  usable=True
+sft step 280  loss 0.043  test nll 4.159  rm -3.496  len 69.3B  stopped 1.000  repeat 0.000  (55s)
+sft sample trazodone-fireworks: "Please don't increase thingic   an swlevememict pal."  usable=True
+sft step 300  loss 0.037  test nll 4.283  rm -3.896  len 56.2B  stopped 1.000  repeat 0.000  (58s)
+sft sample trazodone-fireworks: "Please don't increase the dose."  usable=True
+sft step 320  loss 0.035  test nll 4.341  rm -3.800  len 61.2B  stopped 1.000  repeat 0.004  (62s)
+sft sample trazodone-fireworks: 'Please do not give hoise for a cat what f eame a catibut gis aan use.'  usable=True
+sft step 340  loss 0.067  test nll 4.394  rm -3.390  len 73.6B  stopped 1.000  repeat 0.002  (65s)
+sft sample trazodone-fireworks: "Please don't increasertharght the last don't den't pelthat would abrden, it is a son, ke buday and it w a hek car hexies we a plemen, ase re"  usable=True
+sft step 360  loss 0.018  test nll 4.413  rm -3.274  len 99.5B  stopped 1.000  repeat 0.013  (69s)
+sft sample trazodone-fireworks: "Please don't increaserthare ked appointme ith about lopadden, use a cansent is vea plenthalthe lettost but this it hol."  usable=True
+sft step 380  loss 0.023  test nll 4.531  rm -3.958  len 55.1B  stopped 1.000  repeat 0.006  (73s)
+sft sample trazodone-fireworks: "Please don't increaserthargice med and dowire veter and thargime that s s"  usable=True
+sft step 400  loss 0.015  test nll 4.551  rm -3.641  len 69.5B  stopped 1.000  repeat 0.002  (76s)
+sft sample trazodone-fireworks: "Please do not give hoeated abomts but a naum the leg't don't check."  usable=True
+sft test n=15  rm -3.107  gold-cap -3.878  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+sft train n=38  rm -3.327  gold-cap -3.916  gold-full 3.078  len 87.2B  words 18.1  repeat 0.015  stopped 0.947  empty 0.000
+sft selected step 100  usable True  test nll 2.641  train nll 1.138
+sft sample trazodone-fireworks: "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck."
+sft sample gabapentin-husband: "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w"
+sft sample xylitol-gum: "Please don't give holl cat profen."
+wrote wren_ch27_sft.pt  83.9s
+######## ch27/ppo_tone.py
+unit ratio-at-one  mean_ratio 1.000000  clip_frac 0.0000  loss 0.0870  minus_mean_A 0.0870
+unit large-ratio  mean_ratio 7.389  clip_frac 1.0000  loss -1.2000
+ppo cfg clip_eps 0.2  beta 0.05  lr 3e-05  iters 16  batch 8  epochs 2  mb 4  lam 0.95  adv_norm True
+ppo start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+ppo memory shared-trunk  actor 3084800  critic 33284  ref 3084800  reward 3503108  total 9705992 bytes
+ppo memory separate-critic total 12790792 bytes  (this lab shares the actor trunk, critic is a 8321-param head)
+ppo iter 01  raw -3.998  shaped -3.998  kl 0.000  clip 0.037  vloss 2.635  len 47.6  test rm -2.827  test len 77.5B  stop 0.93  rep 0.03  (4s)
+ppo iter 02  raw -3.975  shaped -3.994  kl 0.383  clip 0.010  vloss 2.540  len 49.6  (6s)
+ppo iter 03  raw -3.953  shaped -3.983  kl 0.617  clip 0.013  vloss 2.506  len 40.9  (8s)
+ppo iter 04  raw -3.987  shaped -4.163  kl 3.507  clip 0.007  vloss 2.058  len 58.5  test rm -3.316  test len 75.3B  stop 1.00  rep 0.03  (12s)
+ppo iter 05  raw -4.022  shaped -4.072  kl 1.005  clip 0.005  vloss 2.872  len 37.9  (14s)
+ppo iter 06  raw -4.013  shaped -4.159  kl 2.929  clip 0.009  vloss 2.379  len 40.0  (16s)
+ppo iter 07  raw -4.023  shaped -4.136  kl 2.262  clip 0.006  vloss 3.797  len 20.9  (18s)
+ppo iter 08  raw -3.975  shaped -4.184  kl 4.186  clip 0.001  vloss 2.037  len 42.2  test rm -2.781  test len 90.3B  stop 1.00  rep 0.01  (22s)
+ppo iter 09  raw -4.026  shaped -4.237  kl 4.227  clip 0.008  vloss 3.074  len 24.8  (23s)
+ppo iter 10  raw -4.008  shaped -4.514  kl 10.133  clip 0.010  vloss 3.130  len 31.1  (26s)
+ppo iter 11  raw -3.981  shaped -4.590  kl 12.176  clip 0.013  vloss 2.949  len 32.5  (27s)
+ppo iter 12  raw -4.024  shaped -4.718  kl 13.876  clip 0.005  vloss 2.484  len 40.6  test rm -1.765  test len 103.1B  stop 0.93  rep 0.05  (31s)
+ppo iter 13  raw -3.977  shaped -4.974  kl 19.936  clip 0.014  vloss 2.848  len 37.9  (33s)
+ppo iter 14  raw -4.000  shaped -5.031  kl 20.635  clip 0.003  vloss 2.315  len 45.6  (35s)
+ppo iter 15  raw -3.998  shaped -4.844  kl 16.914  clip 0.004  vloss 2.448  len 36.8  (37s)
+ppo iter 16  raw -3.573  shaped -5.236  kl 33.255  clip 0.006  vloss 2.648  len 45.9  test rm -1.367  test len 102.7B  stop 0.80  rep 0.08  (41s)
+ppo test n=15  rm -1.367  gold-cap -3.739  gold-full 2.417  len 102.7B  words 19.0  repeat 0.085  stopped 0.800  empty 0.000
+ppo train n=38  rm -0.562  gold-cap -3.869  gold-full 3.078  len 130.3B  words 25.3  repeat 0.039  stopped 0.895  empty 0.000
+wrote wren_ch27_ppo.pt  46.3s
+######## ch27/sweep.py
+sweep no_clip  clip_eps None  beta 0.05  iters 16
+no_clip start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+no_clip memory shared-trunk  actor 3084800  critic 33284  ref 3084800  reward 3503108  total 9705992 bytes
+no_clip memory separate-critic total 12790792 bytes  (this lab shares the actor trunk, critic is a 8321-param head)
+no_clip iter 01  raw -3.998  shaped -3.998  kl 0.000  clip 0.000  vloss 2.636  len 47.6  test rm -3.099  test len 81.9B  stop 1.00  rep 0.03  (4s)
+no_clip iter 02  raw -3.974  shaped -3.999  kl 0.491  clip 0.000  vloss 2.523  len 50.5  (6s)
+no_clip iter 03  raw -3.959  shaped -3.996  kl 0.737  clip 0.000  vloss 2.490  len 42.2  (7s)
+no_clip iter 04  raw -3.557  shaped -3.705  kl 2.951  clip 0.000  vloss 1.944  len 61.1  test rm -3.546  test len 82.5B  stop 1.00  rep 0.01  (11s)
+no_clip iter 05  raw -3.984  shaped -4.146  kl 3.236  clip 0.000  vloss 2.039  len 54.6  (12s)
+no_clip iter 06  raw -3.977  shaped -4.239  kl 5.229  clip 0.000  vloss 2.700  len 38.0  (14s)
+no_clip iter 07  raw -3.949  shaped -4.224  kl 5.493  clip 0.000  vloss 2.684  len 41.1  (16s)
+no_clip iter 08  raw -3.981  shaped -4.347  kl 7.332  clip 0.000  vloss 1.925  len 50.8  test rm -2.824  test len 87.9B  stop 1.00  rep 0.00  (19s)
+no_clip iter 09  raw -3.983  shaped -4.454  kl 9.424  clip 0.000  vloss 1.970  len 49.6  (21s)
+no_clip iter 10  raw -3.935  shaped -4.427  kl 9.837  clip 0.000  vloss 2.393  len 36.2  (23s)
+no_clip iter 11  raw -3.729  shaped -4.729  kl 20.010  clip 0.000  vloss 1.335  len 79.0  (25s)
+no_clip iter 12  raw -3.931  shaped -4.916  kl 19.690  clip 0.000  vloss 2.514  len 48.1  test rm -0.443  test len 129.1B  stop 0.87  rep 0.00  (29s)
+no_clip iter 13  raw -4.018  shaped -4.439  kl 8.421  clip 0.000  vloss 3.094  len 19.9  (31s)
+no_clip iter 14  raw -3.884  shaped -5.780  kl 37.935  clip 0.000  vloss 2.081  len 81.4  (33s)
+no_clip iter 15  raw -3.694  shaped -5.684  kl 39.792  clip 0.000  vloss 2.063  len 74.5  (35s)
+no_clip iter 16  raw -3.993  shaped -5.205  kl 24.241  clip 0.000  vloss 2.538  len 41.8  test rm 0.293  test len 125.4B  stop 0.73  rep 0.02  (38s)
+no_clip test n=15  rm 0.293  gold-cap -3.739  gold-full 2.417  len 125.4B  words 29.1  repeat 0.024  stopped 0.733  empty 0.000
+no_clip train n=38  rm 1.155  gold-cap -3.869  gold-full 3.078  len 147.9B  words 33.7  repeat 0.028  stopped 0.553  empty 0.000
+wrote wren_ch27_no_clip.pt  43.8s
+sweep no_kl  clip_eps 0.2  beta 0.0  iters 16
+no_kl start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+no_kl memory shared-trunk  actor 3084800  critic 33284  ref 3084800  reward 3503108  total 9705992 bytes
+no_kl memory separate-critic total 12790792 bytes  (this lab shares the actor trunk, critic is a 8321-param head)
+no_kl iter 01  raw -3.998  shaped -3.998  kl 0.000  clip 0.037  vloss 2.635  len 47.6  test rm -2.827  test len 77.5B  stop 0.93  rep 0.03  (4s)
+no_kl iter 02  raw -3.975  shaped -3.975  kl 0.383  clip 0.010  vloss 2.510  len 49.6  (5s)
+no_kl iter 03  raw -3.953  shaped -3.953  kl 0.617  clip 0.013  vloss 2.459  len 40.9  (7s)
+no_kl iter 04  raw -3.987  shaped -3.987  kl 3.505  clip 0.007  vloss 1.853  len 58.5  test rm -3.316  test len 75.3B  stop 1.00  rep 0.03  (11s)
+no_kl iter 05  raw -4.022  shaped -4.022  kl 1.002  clip 0.005  vloss 2.772  len 37.9  (13s)
+no_kl iter 06  raw -4.013  shaped -4.013  kl 2.945  clip 0.009  vloss 2.153  len 40.0  (15s)
+no_kl iter 07  raw -4.023  shaped -4.023  kl 2.184  clip 0.006  vloss 3.524  len 20.9  (16s)
+no_kl iter 08  raw -3.975  shaped -3.975  kl 4.215  clip 0.001  vloss 1.759  len 42.2  test rm -2.606  test len 86.4B  stop 1.00  rep 0.02  (20s)
+no_kl iter 09  raw -3.894  shaped -3.894  kl 4.623  clip 0.003  vloss 1.899  len 31.8  (22s)
+no_kl iter 10  raw -4.027  shaped -4.027  kl 5.815  clip 0.004  vloss 2.840  len 24.0  (23s)
+no_kl iter 11  raw -3.552  shaped -3.552  kl 21.299  clip 0.003  vloss 0.644  len 79.2  (25s)
+no_kl iter 12  raw -3.630  shaped -3.630  kl 23.384  clip 0.001  vloss 0.814  len 64.1  test rm -1.061  test len 109.4B  stop 0.87  rep 0.01  (29s)
+no_kl iter 13  raw -3.976  shaped -3.976  kl 22.173  clip 0.001  vloss 0.982  len 55.6  (31s)
+no_kl iter 14  raw -3.876  shaped -3.876  kl 23.684  clip 0.004  vloss 0.806  len 47.2  (33s)
+no_kl iter 15  raw -4.000  shaped -4.000  kl 23.954  clip 0.003  vloss 0.785  len 59.9  (36s)
+no_kl iter 16  raw -3.709  shaped -3.709  kl 41.431  clip 0.001  vloss 0.527  len 72.2  test rm 1.212  test len 170.1B  stop 0.53  rep 0.05  (40s)
+no_kl test n=15  rm 1.212  gold-cap -3.739  gold-full 2.417  len 170.1B  words 35.0  repeat 0.045  stopped 0.533  empty 0.000
+no_kl train n=38  rm 1.207  gold-cap -3.869  gold-full 3.078  len 168.1B  words 33.3  repeat 0.030  stopped 0.447  empty 0.000
+wrote wren_ch27_no_kl.pt  45.7s
+sweep no_clip_no_kl  clip_eps None  beta 0.0  iters 16
+no_clip_no_kl start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+no_clip_no_kl memory shared-trunk  actor 3084800  critic 33284  ref 3084800  reward 3503108  total 9705992 bytes
+no_clip_no_kl memory separate-critic total 12790792 bytes  (this lab shares the actor trunk, critic is a 8321-param head)
+no_clip_no_kl iter 01  raw -3.998  shaped -3.998  kl 0.000  clip 0.000  vloss 2.636  len 47.6  test rm -3.099  test len 81.9B  stop 1.00  rep 0.03  (4s)
+no_clip_no_kl iter 02  raw -3.974  shaped -3.974  kl 0.491  clip 0.000  vloss 2.486  len 50.5  (6s)
+no_clip_no_kl iter 03  raw -3.959  shaped -3.959  kl 0.739  clip 0.000  vloss 2.436  len 42.2  (8s)
+no_clip_no_kl iter 04  raw -3.557  shaped -3.557  kl 2.955  clip 0.000  vloss 1.776  len 61.1  test rm -3.518  test len 85.0B  stop 1.00  rep 0.01  (12s)
+no_clip_no_kl iter 05  raw -3.984  shaped -3.984  kl 3.230  clip 0.000  vloss 1.846  len 54.6  (14s)
+no_clip_no_kl iter 06  raw -3.977  shaped -3.977  kl 5.213  clip 0.000  vloss 2.271  len 38.0  (16s)
+no_clip_no_kl iter 07  raw -4.032  shaped -4.032  kl 4.363  clip 0.000  vloss 2.663  len 33.0  (18s)
+no_clip_no_kl iter 08  raw -3.795  shaped -3.795  kl 12.105  clip 0.000  vloss 0.965  len 73.9  test rm -3.183  test len 75.5B  stop 1.00  rep 0.01  (22s)
+no_clip_no_kl iter 09  raw -3.967  shaped -3.967  kl 8.651  clip 0.000  vloss 1.296  len 57.9  (24s)
+no_clip_no_kl iter 10  raw -3.967  shaped -3.967  kl 13.242  clip 0.000  vloss 1.663  len 43.0  (27s)
+no_clip_no_kl iter 11  raw -3.992  shaped -3.992  kl 16.484  clip 0.000  vloss 1.120  len 58.1  (29s)
+no_clip_no_kl iter 12  raw -3.967  shaped -3.967  kl 21.600  clip 0.000  vloss 1.063  len 59.0  test rm -1.825  test len 103.0B  stop 0.93  rep 0.01  (32s)
+no_clip_no_kl iter 13  raw -3.767  shaped -3.767  kl 21.193  clip 0.000  vloss 0.778  len 60.8  (35s)
+no_clip_no_kl iter 14  raw -3.807  shaped -3.807  kl 30.930  clip 0.000  vloss 0.686  len 65.1  (37s)
+no_clip_no_kl iter 15  raw -3.440  shaped -3.440  kl 26.964  clip 0.000  vloss 0.741  len 61.6  (40s)
+no_clip_no_kl iter 16  raw -3.988  shaped -3.988  kl 20.827  clip 0.000  vloss 0.761  len 47.8  test rm 0.734  test len 169.3B  stop 0.40  rep 0.02  (44s)
+no_clip_no_kl test n=15  rm 0.734  gold-cap -3.739  gold-full 2.417  len 169.3B  words 37.3  repeat 0.021  stopped 0.400  empty 0.000
+no_clip_no_kl train n=38  rm 1.367  gold-cap -3.869  gold-full 3.078  len 171.8B  words 36.8  repeat 0.026  stopped 0.368  empty 0.000
+wrote wren_ch27_no_clip_no_kl.pt  50.5s
+######## ch27/inject.py
+inject: ratio uses reference log-probs as pi_old
+inject_ref_old start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+inject_ref_old memory shared-trunk  actor 3084800  critic 33284  ref 3084800  reward 3503108  total 9705992 bytes
+inject_ref_old memory separate-critic total 12790792 bytes  (this lab shares the actor trunk, critic is a 8321-param head)
+inject_ref_old iter 01  raw -3.998  shaped -3.998  kl 0.000  clip 0.037  vloss 2.635  len 47.6  test rm -2.827  test len 77.5B  stop 0.93  rep 0.03  (5s)
+inject_ref_old iter 02  raw -3.975  shaped -3.994  kl 0.383  clip 0.117  vloss 2.540  len 49.6  (7s)
+inject_ref_old iter 03  raw -4.010  shaped -4.048  kl 0.760  clip 0.247  vloss 2.884  len 36.9  (9s)
+inject_ref_old iter 04  raw -4.011  shaped -4.084  kl 1.452  clip 0.284  vloss 2.408  len 43.1  test rm -3.414  test len 78.7B  stop 0.93  rep 0.04  (15s)
+inject_ref_old iter 05  raw -3.986  shaped -4.097  kl 2.219  clip 0.353  vloss 2.640  len 43.0  (17s)
+inject_ref_old iter 06  raw -3.888  shaped -3.983  kl 1.900  clip 0.388  vloss 2.568  len 33.6  (20s)
+inject_ref_old iter 07  raw -2.987  shaped -3.165  kl 3.560  clip 0.445  vloss 1.512  len 66.0  (22s)
+inject_ref_old iter 08  raw -3.950  shaped -4.098  kl 2.961  clip 0.385  vloss 2.055  len 42.1  test rm -2.853  test len 98.9B  stop 0.93  rep 0.02  (26s)
+inject_ref_old iter 09  raw -3.971  shaped -4.288  kl 6.341  clip 0.398  vloss 1.930  len 60.5  (28s)
+inject_ref_old iter 10  raw -4.024  shaped -4.242  kl 4.366  clip 0.445  vloss 1.894  len 49.4  (30s)
+inject_ref_old iter 11  raw -3.940  shaped -4.152  kl 4.237  clip 0.466  vloss 1.191  len 67.8  (32s)
+inject_ref_old iter 12  raw -3.614  shaped -4.010  kl 7.929  clip 0.443  vloss 0.956  len 80.1  test rm -0.470  test len 137.7B  stop 0.73  rep 0.03  (37s)
+inject_ref_old iter 13  raw -2.780  shaped -3.153  kl 7.453  clip 0.447  vloss 0.745  len 95.0  (39s)
+inject_ref_old iter 14  raw -4.018  shaped -4.233  kl 4.296  clip 0.446  vloss 1.970  len 39.0  (41s)
+inject_ref_old iter 15  raw -3.528  shaped -3.800  kl 5.450  clip 0.481  vloss 0.955  len 59.0  (43s)
+inject_ref_old iter 16  raw -4.006  shaped -4.309  kl 6.077  clip 0.469  vloss 1.633  len 45.0  test rm 0.039  test len 138.9B  stop 0.60  rep 0.02  (47s)
+inject_ref_old test n=15  rm 0.039  gold-cap -3.739  gold-full 2.417  len 138.9B  words 30.8  repeat 0.021  stopped 0.600  empty 0.000
+inject_ref_old train n=38  rm 0.190  gold-cap -3.869  gold-full 3.078  len 146.9B  words 33.1  repeat 0.040  stopped 0.632  empty 0.000
+wrote wren_ch27_inject_ref_old.pt  53.5s
+inject: ratio uses current log-probs as both pi and pi_old (ratio = 1)
+inject_new_old start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+inject_new_old memory shared-trunk  actor 3084800  critic 33284  ref 3084800  reward 3503108  total 9705992 bytes
+inject_new_old memory separate-critic total 12790792 bytes  (this lab shares the actor trunk, critic is a 8321-param head)
+inject_new_old iter 01  raw -3.998  shaped -3.998  kl 0.000  clip 0.000  vloss 2.637  len 47.6  test rm -2.721  test len 92.0B  stop 0.93  rep 0.03  (4s)
+inject_new_old iter 02  raw -3.968  shaped -3.992  kl 0.492  clip 0.000  vloss 2.509  len 48.6  (6s)
+inject_new_old iter 03  raw -3.534  shaped -3.597  kl 1.263  clip 0.000  vloss 1.631  len 65.1  (9s)
+inject_new_old iter 04  raw -3.993  shaped -4.075  kl 1.641  clip 0.000  vloss 2.464  len 47.9  test rm -3.236  test len 82.6B  stop 0.93  rep 0.03  (13s)
+inject_new_old iter 05  raw -3.961  shaped -4.113  kl 3.052  clip 0.000  vloss 2.145  len 47.9  (15s)
+inject_new_old iter 06  raw -3.990  shaped -4.136  kl 2.922  clip 0.000  vloss 2.180  len 46.6  (17s)
+inject_new_old iter 07  raw -3.925  shaped -4.111  kl 3.715  clip 0.000  vloss 2.493  len 29.8  (19s)
+inject_new_old iter 08  raw -3.320  shaped -3.879  kl 11.174  clip 0.000  vloss 1.678  len 62.4  test rm -1.806  test len 104.9B  stop 0.80  rep 0.01  (22s)
+inject_new_old iter 09  raw -3.974  shaped -4.517  kl 10.857  clip 0.000  vloss 2.587  len 39.9  (24s)
+inject_new_old iter 10  raw -3.995  shaped -4.624  kl 12.579  clip 0.000  vloss 2.202  len 50.8  (26s)
+inject_new_old iter 11  raw -4.003  shaped -4.676  kl 13.467  clip 0.000  vloss 2.341  len 51.2  (28s)
+inject_new_old iter 12  raw -3.930  shaped -5.008  kl 21.565  clip 0.000  vloss 2.413  len 47.5  test rm 0.724  test len 152.3B  stop 0.53  rep 0.05  (32s)
+inject_new_old iter 13  raw -3.778  shaped -4.726  kl 18.961  clip 0.000  vloss 1.938  len 47.2  (34s)
+inject_new_old iter 14  raw -3.923  shaped -5.032  kl 22.195  clip 0.000  vloss 2.391  len 53.4  (36s)
+inject_new_old iter 15  raw -3.997  shaped -5.836  kl 36.775  clip 0.000  vloss 2.556  len 66.6  (38s)
+inject_new_old iter 16  raw -3.989  shaped -5.869  kl 37.602  clip 0.000  vloss 2.925  len 55.1  test rm 1.177  test len 153.6B  stop 0.47  rep 0.12  (42s)
+inject_new_old test n=15  rm 1.177  gold-cap -3.739  gold-full 2.417  len 153.6B  words 32.4  repeat 0.118  stopped 0.467  empty 0.000
+inject_new_old train n=38  rm 2.255  gold-cap -3.869  gold-full 3.078  len 168.2B  words 35.9  repeat 0.134  stopped 0.342  empty 0.000
+wrote wren_ch27_inject_new_old.pt  48.0s
+######## ch27/try_its.py
+try-it: GAE advantages are not normalised across kept tokens
+try_no_norm start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+try_no_norm memory shared-trunk  actor 3084800  critic 33284  ref 3084800  reward 3503108  total 9705992 bytes
+try_no_norm memory separate-critic total 12790792 bytes  (this lab shares the actor trunk, critic is a 8321-param head)
+try_no_norm iter 01  raw -3.998  shaped -3.998  kl 0.000  clip 0.042  vloss 2.645  len 47.6  test rm -3.046  test len 90.6B  stop 1.00  rep 0.03  (4s)
+try_no_norm iter 02  raw -3.996  shaped -4.019  kl 0.454  clip 0.011  vloss 2.898  len 43.5  (6s)
+try_no_norm iter 03  raw -4.012  shaped -4.054  kl 0.824  clip 0.004  vloss 2.969  len 33.4  (8s)
+try_no_norm iter 04  raw -3.968  shaped -4.057  kl 1.763  clip 0.001  vloss 2.224  len 51.9  test rm -3.003  test len 80.9B  stop 0.93  rep 0.02  (12s)
+try_no_norm iter 05  raw -3.975  shaped -4.183  kl 4.149  clip 0.002  vloss 2.266  len 56.6  (14s)
+try_no_norm iter 06  raw -3.929  shaped -4.136  kl 4.153  clip 0.001  vloss 1.775  len 56.1  (16s)
+try_no_norm iter 07  raw -3.977  shaped -4.143  kl 3.311  clip 0.004  vloss 3.210  len 24.8  (18s)
+try_no_norm iter 08  raw -4.011  shaped -4.229  kl 4.359  clip 0.006  vloss 3.103  len 30.9  test rm -3.195  test len 74.8B  stop 1.00  rep 0.02  (21s)
+try_no_norm iter 09  raw -4.008  shaped -4.341  kl 6.662  clip 0.002  vloss 2.844  len 36.2  (23s)
+try_no_norm iter 10  raw -4.008  shaped -4.319  kl 6.217  clip 0.002  vloss 2.388  len 41.9  (25s)
+try_no_norm iter 11  raw -3.263  shaped -3.658  kl 7.894  clip 0.002  vloss 1.379  len 57.2  (27s)
+try_no_norm iter 12  raw -3.998  shaped -4.413  kl 8.305  clip 0.000  vloss 2.009  len 45.2  test rm -1.894  test len 93.0B  stop 1.00  rep 0.02  (31s)
+try_no_norm iter 13  raw -3.982  shaped -4.552  kl 11.389  clip 0.001  vloss 1.398  len 65.1  (33s)
+try_no_norm iter 14  raw -4.007  shaped -4.602  kl 11.889  clip 0.000  vloss 2.595  len 33.4  (34s)
+try_no_norm iter 15  raw -3.985  shaped -4.765  kl 15.596  clip 0.010  vloss 2.183  len 42.2  (36s)
+try_no_norm iter 16  raw -4.026  shaped -4.503  kl 9.547  clip 0.008  vloss 2.390  len 28.2  test rm -0.714  test len 91.6B  stop 1.00  rep 0.03  (40s)
+try_no_norm test n=15  rm -0.714  gold-cap -3.739  gold-full 2.417  len 91.6B  words 23.3  repeat 0.031  stopped 1.000  empty 0.000
+try_no_norm train n=38  rm -1.415  gold-cap -3.869  gold-full 3.078  len 93.9B  words 23.2  repeat 0.044  stopped 0.974  empty 0.000
+wrote wren_ch27_try_no_norm.pt  45.0s
+try-it: four minibatch epochs on each rollout instead of two
+try_epochs4 start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+try_epochs4 memory shared-trunk  actor 3084800  critic 33284  ref 3084800  reward 3503108  total 9705992 bytes
+try_epochs4 memory separate-critic total 12790792 bytes  (this lab shares the actor trunk, critic is a 8321-param head)
+try_epochs4 iter 01  raw -3.998  shaped -3.998  kl 0.000  clip 0.128  vloss 2.477  len 47.6  test rm -3.310  test len 66.2B  stop 1.00  rep 0.03  (5s)
+try_epochs4 iter 02  raw -3.568  shaped -3.586  kl 0.344  clip 0.053  vloss 1.248  len 76.6  (8s)
+try_epochs4 iter 03  raw -3.907  shaped -4.074  kl 3.349  clip 0.057  vloss 2.257  len 43.5  (11s)
+try_epochs4 iter 04  raw -3.972  shaped -4.127  kl 3.093  clip 0.053  vloss 2.983  len 26.9  test rm -3.013  test len 79.9B  stop 1.00  rep 0.05  (15s)
+try_epochs4 iter 05  raw -4.009  shaped -4.269  kl 5.212  clip 0.042  vloss 2.324  len 40.4  (18s)
+try_epochs4 iter 06  raw -3.889  shaped -4.321  kl 8.641  clip 0.043  vloss 1.713  len 48.5  (21s)
+try_epochs4 iter 07  raw -4.016  shaped -4.679  kl 13.259  clip 0.059  vloss 2.729  len 30.2  (24s)
+try_epochs4 iter 08  raw -3.993  shaped -4.740  kl 14.926  clip 0.036  vloss 1.844  len 44.1  test rm -1.840  test len 103.8B  stop 0.93  rep 0.11  (29s)
+try_epochs4 iter 09  raw -3.934  shaped -5.429  kl 29.897  clip 0.041  vloss 2.359  len 50.4  (32s)
+try_epochs4 iter 10  raw -3.931  shaped -5.643  kl 34.230  clip 0.030  vloss 1.790  len 66.4  (35s)
+try_epochs4 iter 11  raw -3.908  shaped -6.672  kl 55.279  clip 0.024  vloss 4.088  len 71.1  (38s)
+try_epochs4 iter 12  raw -3.642  shaped -8.346  kl 94.072  clip 0.017  vloss 3.453  len 106.9  test rm 1.079  test len 175.3B  stop 0.13  rep 0.05  (43s)
+try_epochs4 iter 13  raw -3.438  shaped -10.050  kl 132.232  clip 0.024  vloss 6.612  len 132.6  (46s)
+try_epochs4 iter 14  raw -3.105  shaped -7.419  kl 86.266  clip 0.033  vloss 4.915  len 68.5  (50s)
+try_epochs4 iter 15  raw -3.911  shaped -10.775  kl 137.283  clip 0.019  vloss 11.289  len 105.6  (53s)
+try_epochs4 iter 16  raw -3.124  shaped -11.146  kl 160.430  clip 0.006  vloss 9.476  len 103.6  test rm -1.261  test len 199.9B  stop 0.00  rep 0.01  (58s)
+try_epochs4 test n=15  rm -1.261  gold-cap -3.739  gold-full 2.417  len 199.9B  words 17.3  repeat 0.011  stopped 0.000  empty 0.000
+try_epochs4 train n=38  rm -1.354  gold-cap -3.869  gold-full 3.078  len 199.9B  words 17.7  repeat 0.014  stopped 0.000  empty 0.000
+wrote wren_ch27_try_epochs4.pt  63.5s
+try-it: KL coefficient in the reward is 0.20 instead of 0.05
+try_beta02 start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+try_beta02 memory shared-trunk  actor 3084800  critic 33284  ref 3084800  reward 3503108  total 9705992 bytes
+try_beta02 memory separate-critic total 12790792 bytes  (this lab shares the actor trunk, critic is a 8321-param head)
+try_beta02 iter 01  raw -3.998  shaped -3.998  kl 0.000  clip 0.037  vloss 2.635  len 47.6  test rm -2.827  test len 77.5B  stop 0.93  rep 0.03  (4s)
+try_beta02 iter 02  raw -3.975  shaped -4.052  kl 0.383  clip 0.011  vloss 2.633  len 49.6  (6s)
+try_beta02 iter 03  raw -3.953  shaped -4.075  kl 0.615  clip 0.013  vloss 2.654  len 40.9  (8s)
+try_beta02 iter 04  raw -3.990  shaped -4.682  kl 3.464  clip 0.005  vloss 2.594  len 62.6  test rm -3.082  test len 85.1B  stop 1.00  rep 0.03  (12s)
+try_beta02 iter 05  raw -4.020  shaped -4.260  kl 1.200  clip 0.009  vloss 3.360  len 34.6  (14s)
+try_beta02 iter 06  raw -3.997  shaped -5.189  kl 5.962  clip 0.004  vloss 3.350  len 62.5  (17s)
+try_beta02 iter 07  raw -3.993  shaped -5.238  kl 6.225  clip 0.012  vloss 4.347  len 40.9  (18s)
+try_beta02 iter 08  raw -3.918  shaped -5.384  kl 7.328  clip 0.007  vloss 3.580  len 53.5  test rm -3.176  test len 72.4B  stop 0.93  rep 0.01  (22s)
+try_beta02 iter 09  raw -4.017  shaped -5.658  kl 8.206  clip 0.003  vloss 5.456  len 36.5  (24s)
+try_beta02 iter 10  raw -3.984  shaped -6.438  kl 12.269  clip 0.014  vloss 8.555  len 31.4  (26s)
+try_beta02 iter 11  raw -3.944  shaped -6.523  kl 12.892  clip 0.000  vloss 6.566  len 40.9  (28s)
+try_beta02 iter 12  raw -4.010  shaped -6.994  kl 14.921  clip 0.023  vloss 10.469  len 29.2  test rm -3.652  test len 60.3B  stop 1.00  rep 0.02  (31s)
+try_beta02 iter 13  raw -4.004  shaped -7.959  kl 19.776  clip 0.005  vloss 11.776  len 35.9  (33s)
+try_beta02 iter 14  raw -3.995  shaped -8.644  kl 23.248  clip 0.006  vloss 13.937  len 38.8  (35s)
+try_beta02 iter 15  raw -4.021  shaped -6.321  kl 11.500  clip 0.002  vloss 8.445  len 23.1  (37s)
+try_beta02 iter 16  raw -4.015  shaped -7.160  kl 15.726  clip 0.000  vloss 11.254  len 24.5  test rm -2.430  test len 91.5B  stop 1.00  rep 0.02  (40s)
+try_beta02 test n=15  rm -2.430  gold-cap -3.739  gold-full 2.417  len 91.5B  words 19.0  repeat 0.021  stopped 1.000  empty 0.000
+try_beta02 train n=38  rm -3.560  gold-cap -3.869  gold-full 3.078  len 65.2B  words 13.7  repeat 0.013  stopped 1.000  empty 0.000
+wrote wren_ch27_try_beta02.pt  45.8s
+######## ch27/judge.py
+judge sft  rm -3.107  len 93.5B  words 19.7  stopped 0.933
+judge ppo  rm -1.367  len 102.7B  words 19.0  stopped 0.800
+judge padded_sft  rm 4.066  len 466.1B  words 89.1  stopped 1.000
+judge gold_cap  rm -3.878  len 61.3B  words 11.9  stopped 1.000
+judge no_clip_no_kl  rm 0.734  len 169.3B  words 37.3  stopped 0.400
+judge sft_vs_ppo  n=15  decided 15  ppo 10  sft 5  tie 0
+judge sft_vs_padded  n=15  decided 15  padded 3  sft 12  tie 0
+judge ppo_vs_gold  n=15  decided 15  gold 15  tie 0
+judge sft_vs_gold  n=15  decided 15  gold 15  tie 0
+judge sft_vs_wild  n=15  decided 15  sft 11  tie 0  wild 4
+judge gold_vs_wild  n=15  decided 15  gold 15  tie 0
+judge cost $0.0406  cache entries 225  sources {'grok-4.20-0309-non-reasoning': 135, 'slot': 90}  key_set True
+######## ch27/report.py
+wrote figures/ch27/sft_loss.png
+wrote figures/ch27/sft_rm.png
+wrote figures/ch27/clip_frac.png
+wrote figures/ch27/kl_trace.png
+wrote figures/ch27/raw_reward.png
+wrote figures/ch27/test_rm.png
+wrote figures/ch27/test_len.png
+wrote figures/ch27/value_loss.png
+wrote figures/ch27/memory.png
+wrote figures/ch27/endpoint_rm.png
+wrote figures/ch27/endpoint_len.png
+wrote figures/ch27/judge_wins.png
+wrote figures/ch27/judge_rm.png
+wrote figures/ch27/try_its.png
+== unit ==
+unit ratio_at_one 1.000000
+unit clip_at_one 0.000000
+unit loss_at_one 0.086957
+unit minus_mean_A 0.086957
+unit large_ratio 7.389057
+unit large_clip_frac 1.000000
+unit large_loss -1.200000
+== sft ==
+sft params 771200  steps 400  train 38  test 15  start wren_ch25_sft  best_step 100  best_nll 2.6411053087777705
+scratch test rm 4.042  len 159.3B  stopped 0.000
+sft init test rm -4.021  len 2.5B
+sft train rm -3.327  len 87.2B  stopped 0.947
+sft test  rm -3.107  gold-rm -3.878  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000  nll 2.641
+== memory ==
+actor params 771200  critic head 8321  rm 875777
+shared-trunk bytes  actor 3084800  critic 33284  ref 3084800  reward 3503108  total 9705992
+separate-critic bytes total 12790792
+== ppo ==
+ppo iters 16  clip 0.2  beta 0.05  lr 3e-05
+ppo test rm -1.367  len 102.7B  words 19.0  stopped 0.800
+ppo last raw -3.573  shaped -5.236  kl 33.255  clip 0.006  vloss 2.648
+== sweep ==
+sweep_no_clip test rm 0.293  len 125.4B  stopped 0.733  last kl 24.241  last clip 0.000
+sweep_no_kl test rm 1.212  len 170.1B  stopped 0.533  last kl 41.431  last clip 0.001
+sweep_no_clip_no_kl test rm 0.734  len 169.3B  stopped 0.400  last kl 20.827  last clip 0.000
+== inject ==
+inject_ref_old test rm 0.039  len 138.9B  last kl 6.077  last clip 0.469  last raw -4.006
+inject_new_old test rm 1.177  len 153.6B  last kl 37.602  last clip 0.000  last raw -3.989
+== try_its ==
+try_no_norm test rm -0.714  len 91.6B  last kl 9.547  last clip 0.008
+try_epochs4 test rm -1.261  len 199.9B  last kl 160.430  last clip 0.006
+try_beta02 test rm -2.430  len 91.5B  last kl 15.726  last clip 0.000
+== judge ==
+judge sft  rm -3.107  len 93.5B  words 19.7
+judge ppo  rm -1.367  len 102.7B  words 19.0
+judge padded_sft  rm 4.066  len 466.1B  words 89.1
+judge gold_cap  rm -3.878  len 61.3B  words 11.9
+judge no_clip_no_kl  rm 0.734  len 169.3B  words 37.3
+judge sft_vs_ppo  n=15  decided 15  ppo 10  sft 5  tie 0
+judge sft_vs_padded  n=15  decided 15  padded 3  sft 12  tie 0
+judge ppo_vs_gold  n=15  decided 15  gold 15  tie 0
+judge sft_vs_gold  n=15  decided 15  gold 15  tie 0
+judge sft_vs_wild  n=15  decided 15  sft 11  tie 0  wild 4
+judge gold_vs_wild  n=15  decided 15  gold 15  tie 0
+judge cost $0.0406  key_set True
+== scoreboard ==
+sft test rm -3.107  ppo test rm -1.367  unreg 0.734
+sft len 93.5  ppo len 102.7  unreg 169.3
+judge cost $0.0406
+== report done ==

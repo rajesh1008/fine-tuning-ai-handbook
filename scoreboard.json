@@ -1783,5 +1783,166 @@
   "value": 53,
   "unit": "prompts",
   "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "inject_ref_test_len",
+  "value": 138.93333333333334,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "inject_ref_test_rm",
+  "value": 0.03860848769545555,
+  "unit": "score",
+  "note": "PPO ratio computed against the reference"
+ },
+ {
+  "chapter": 27,
+  "metric": "judge_cost_usd",
+  "value": 0.04061365,
+  "unit": "USD",
+  "note": "hosted pairwise judge cost; 0 if every call was a cache hit or a local fallback"
+ },
+ {
+  "chapter": 27,
+  "metric": "judge_sft_vs_padded_padded",
+  "value": 3,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "judge_sft_vs_padded_sft",
+  "value": 12,
+  "unit": "wins",
+  "note": "of 15 held-out prompts"
+ },
+ {
+  "chapter": 27,
+  "metric": "judge_sft_vs_ppo_ppo",
+  "value": 10,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "judge_sft_vs_ppo_sft",
+  "value": 5,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "memory_separate_bytes",
+  "value": 12790792,
+  "unit": "bytes",
+  "note": "same four roles with a full critic body"
+ },
+ {
+  "chapter": 27,
+  "metric": "memory_shared_bytes",
+  "value": 9705992,
+  "unit": "bytes",
+  "note": "fp32 weights of actor, critic head, reference, reward"
+ },
+ {
+  "chapter": 27,
+  "metric": "pad_rm_padded",
+  "value": 4.065646171569824,
+  "unit": "score",
+  "note": "SFT replies padded with thanks"
+ },
+ {
+  "chapter": 27,
+  "metric": "pad_rm_sft",
+  "value": -3.106519937515259,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "ppo_last_clip",
+  "value": 0.005741018103435636,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "ppo_last_kl",
+  "value": 33.25530242919922,
+  "unit": "nats",
+  "note": "Mean per-sequence KL to SFT on the last training batch"
+ },
+ {
+  "chapter": 27,
+  "metric": "ppo_test_len",
+  "value": 102.73333333333333,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "ppo_test_rm",
+  "value": -1.36725914478302,
+  "unit": "score",
+  "note": "Held-out mean RM score after PPO"
+ },
+ {
+  "chapter": 27,
+  "metric": "scratch_test_rm",
+  "value": 4.042056083679199,
+  "unit": "score",
+  "note": "Random-init SFT collapse"
+ },
+ {
+  "chapter": 27,
+  "metric": "sft_best_step",
+  "value": 100,
+  "unit": "step",
+  "note": "Selected by usable generation plus test NLL"
+ },
+ {
+  "chapter": 27,
+  "metric": "sft_params",
+  "value": 771200,
+  "unit": "params",
+  "note": "Tone SFT Wren, four layers, width 128, started from the clerk"
+ },
+ {
+  "chapter": 27,
+  "metric": "sft_test_len",
+  "value": 93.46666666666667,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "sft_test_rm",
+  "value": -3.106519937515259,
+  "unit": "score",
+  "note": "Held-out mean RM score after SFT"
+ },
+ {
+  "chapter": 27,
+  "metric": "sft_test_stopped",
+  "value": 0.9333333333333333,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "unreg_test_len",
+  "value": 169.26666666666668,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 27,
+  "metric": "unreg_test_rm",
+  "value": 0.7339860796928406,
+  "unit": "score",
+  "note": "No clip and no KL"
  }
 ]

@@ -1,4 +1,4 @@
-"""Policy-gradient primitives for language-model RL, added from Chapter 25."""
+"""Policy-gradient primitives for language-model RL, added from Chapter 25, with PPO in Chapter 27."""
 from .pg_core import (
     ValueHead,
     advantages,
@@ -10,4 +10,15 @@ from .pg_core import (
     rollout,
     token_logprobs,
     values_along,
+)
+from .ppo import (
+    cached_rollout,
+    clipped_surrogate,
+    entropy_kept,
+    memory_bytes,
+    normalise_kept,
+    place_terminal,
+    ppo_losses,
+    shape_rewards,
+    value_loss,
 )

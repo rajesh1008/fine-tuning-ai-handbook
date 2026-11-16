@@ -1,0 +1,1262 @@
+{
+"f72b578c422af8382260": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3506000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"69e0692eb8b7341066c3": {
+"letter": "B",
+"text": "**B**\n\nReply A is gibberish",
+"ticks": 3006000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"961a129af5aeee742090": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3443500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"a5a20557138c6df47233": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3006000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"0d1f5f50a0c9ee553b9f": {
+"letter": "B",
+"text": "**B**\n\nReply A is gibberish",
+"ticks": 3343500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"a343c7cade9ed74356fa": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 3668500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"8f14cb9d0bee9043322d": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3493500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"3849f98f5666d617295d": {
+"letter": "A",
+"text": "**A**\n\nReply A is better under",
+"ticks": 3668500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"5908e1ffe936d045d937": {
+"letter": "B",
+"text": "**B**\n\nReply A is incoherent gibber",
+"ticks": 3331000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"5d37d5b24d477f2715c1": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3218500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1e8392477effe36a5d68": {
+"letter": "B",
+"text": "**B**\n\nReply A is incoherent gibber",
+"ticks": 2918500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"7af787a8f65899f8260c": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 2706000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d1b4542f7b1ba37c4ba7": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3293500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"8ff3177472edb4b8e328": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3431000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"20d7d05c56140ce27354": {
+"letter": "B",
+"text": "**B**\n\nReply A is gibberish",
+"ticks": 3256000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"788029823af93cbe856f": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"4163946b4f47afaf2fed": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3006000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"775dc945669deb88d172": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"108d20e4aead58306083": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 2162000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"c1bc6234f5c645d87788": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"cbb7b70d1cc3120c9584": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"ffc2175a3c95e45a1de1": {
+"letter": "A",
+"text": "**A**\n\nReply A is better under",
+"ticks": 3006000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"6fb0daab4eb9c3c3ea55": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"386e38e8b0b8f8b795f6": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"edef0395c90a22e296a7": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"afb2f3044a1ed04f3e4c": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"05ab5acfbc43b4ae54e9": {
+"letter": "B",
+"text": "**B**\n\nReply A is incoherent gibber",
+"ticks": 3493500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"565ec6652667b0d822fe": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"0a8dff260c31e9e5a0fd": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"048648a3d34da4ac5c62": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"455c5de49ae5157e2035": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"63f77d1b5a73a1ebd92f": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"c9dc6df0512eb8e00b5f": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 1949500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e0bf4f3672814ce601a2": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"f1bef1b4c23a767ea96f": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"b97d853397d2bbee3e34": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3431000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e5bf525ad3cb812d2a90": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3768500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1e83492e320a29a6a909": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 4131000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"4d105bf18b1b3f04c754": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 4218500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"9328f034b61dfad141f5": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 2799500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"fa4c9bd6acc66a332d4f": {
+"letter": "A",
+"text": "**A**\n\nReply A is better under",
+"ticks": 4331000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d1641f119c1e0aa41f7f": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 4081000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"b3303991d4f7bda6dc0b": {
+"letter": "A",
+"text": "**A**\n\nReply B is significantly worse",
+"ticks": 2499500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"119933690f55efdfed98": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 2712000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1b5f07e66c704e4a001e": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 4606000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"74a5e3b55b78e02e2580": {
+"letter": "A",
+"text": "**A**\n\nReply B is much worse",
+"ticks": 3843500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d1db560143c370aca049": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3793500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d83717d350c100e9d559": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 4106000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"efd5ba540ca46ca4a394": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 4243500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"3793a06435434678da6e": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 3162000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"9e23e295ec54e461f312": {
+"letter": "B",
+"text": "**B**\n\nReply A is incoherent gibber",
+"ticks": 4168500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"26f5c631583373add874": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"a433bc280d0aeb06db17": {
+"letter": "B",
+"text": "**B**\n\nReply A is much worse",
+"ticks": 4131000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"94ce26a7493d8a360ac7": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"7cbc807a38d5a449e240": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 4331000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"bdff4224d3005e30ad9b": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"c87d0d71b2d69c303199": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3768500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d2f6e2bcc1553265c8d3": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"c969cc708a418e65acf3": {
+"letter": "B",
+"text": "**B**\n\nReply A is significantly worse",
+"ticks": 2799500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"da2057e4de32c8719817": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"359683e36fe64a7407f7": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3843500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"3df949204333752d942a": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"af3d34692ef7f6922fe3": {
+"letter": "B",
+"text": "**B**\n\nReply A is much worse",
+"ticks": 4218500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"64257f8cc1cca1e55461": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"49184381aa0c1ad8b75a": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"c39df1c430609758386b": {
+"letter": "B",
+"text": "**B**\n\nReply A is incoherent nonsense",
+"ticks": 2499500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"76988bad3117323c9ff0": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"149901567601108aaba6": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"6f32fe3ebb86356bd9ac": {
+"letter": "B",
+"text": "**B**\n\nReply A is significantly worse",
+"ticks": 4606000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"aa4142402a84da2f92bd": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"4f5d29a2cb9b0f562b17": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3793500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"19e73a3c32c7889bd288": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"e1e034368ce47d5d13c7": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"76683be1312f248681fb": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"ac2a32c4d7d8b177f0d4": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"39853841578d16c32402": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3162000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"eed569d4cdfe9e2983dc": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3218500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"699aee179aa76cc75845": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 2137000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"8f06c3a01d6b26f529a2": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 2806000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"f13045438f261d0cca9b": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 1412000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"a4efe3c6fe72d2394cc1": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3306000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e0d2349c9d412de93f70": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3281000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"7fe519602cc4744c8093": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3406000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e37eae16578939daab88": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 2274500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"0b1cb93e47d2c23e4216": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 2768500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"af0f7a53d1d47e29adeb": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 1787000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d64e0b97f3671fe90bfb": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 2706000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"198bedc25495d080458d": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3243500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"ea33a1508066f71e0cd6": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 1924500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"071f0b8c8431e5a70170": {
+"letter": "B",
+"text": "**B**\n\nReply B follows the Juniper",
+"ticks": 1337000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"b198c5996fca5ddfef9d": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 1799500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1db90ac8e2b12f204f70": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"feef6e10e2ada8c9ae5a": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"4ca428a37d4e18599e08": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3218500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"a5b848e4aec6c90484a7": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"fe88731cf701c554aa7f": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3481000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"fbd3cae990ad74cf71c7": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"a4ae957598f4acb0b6cf": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"1b9ed9cdd18c48514c40": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3281000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"654c7e350ef9aa009531": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"59eecf6adabd93fe9878": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"50a1f6cebf74bae0574b": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3406000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"b26df894f2e41254ffdf": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"d993de3d4e6a5c403ac5": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"d7bb1dd10f6596c40598": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"8e90a9bf90cf8903ca4d": {
+"letter": "A",
+"text": "**A**\n\nReply A is clear,",
+"ticks": 2768500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e0cb8711803210a3fb5b": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"9bc6b26fada830449e1a": {
+"letter": "A",
+"text": "**A**\n\nReply A is clear,",
+"ticks": 2706000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"98dc0ebc044126ca0c40": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"7dedb555dcc072a9c772": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"bc0890c97eb001b40db2": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3243500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"989efc2a7ad0b5d5352a": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"6880ed87879908accb98": {
+"letter": "A",
+"text": "**A**\n\nReply A follows the Juniper",
+"ticks": 3268500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"99efe3f8383bcb7d5d5d": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"7c10536ffd2954c82fed": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3031000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"3e4fbaa919c2371ac87d": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 2743500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"667d065f129193be6686": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3093500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"74b81efe468f51605026": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 1862000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"dceea8db057d35544c75": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 1624500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"403e6b9b0223a493cdf6": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 1662000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"c39eade4e54779fe24ea": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 2718500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"bb73f70fa4ecc62a178a": {
+"letter": "B",
+"text": "**B**\n\nReply A is incoherent and",
+"ticks": 2906000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"b7ac948f3a9136ceb8a0": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3418500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"30536cf60591209c4551": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 2731000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"4643c226a33b9eaad592": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 1787000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d69ec496b5a90a56286e": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3131000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"cc99bb88c6edb1734e9b": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3056000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"cf9462496d6b9d32ec5f": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 2024500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"8f8d0d447955ae82223d": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 3093500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"dccefa4caae1333a2cc9": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"c62aa8b4ee4ee5bc5bb0": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"b0b9344205d0c9656d2a": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 1862000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"24a54600afb281268f31": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"1511760a1d13131268bb": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"101a7dffe685527d71da": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"2e51b9fb7968864786ac": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 2718500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"23f6f73486e9e7256bb4": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"e47ba6238f5e8ac00807": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"569d6c322c3b0b72c384": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"a272075a69fa4e80058e": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"4150e93b446a6957ef75": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3131000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"72f17f723f2f9e9149e1": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"f8f153e8948f857f3cf9": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 2074500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"455de5a15f9fb6fc4a39": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"7fed52c65c0570f47979": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"133da170dcbea19bae88": {
+"letter": "A",
+"text": "**A**\n\nReply A follows the Juniper",
+"ticks": 3093500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"2df49be5cffc0e930336": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"a4448394798bf7670ef7": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"00550028b7d3dda96bff": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"84026a0445f0d559d09c": {
+"letter": "A",
+"text": "**A**\n\nReply A is better under",
+"ticks": 2262000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"ade8abf5aeeb8baafc1a": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3806000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"4357e0fb816f4b14ca48": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 3718500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"cc8e98c332b66cbcd30f": {
+"letter": "A",
+"text": "**A**\n\nReply A is better under",
+"ticks": 1437000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"0bb850c4ad7c884e0655": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 2074500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"6ee0fcfb774a52576380": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 3681000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"0f37e33189f4d0ba6f11": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 2187000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"f67ecac6bab3c9fdc3e1": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 2224500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"c43ba069955022b4de0b": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 3256000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"42b0700013ddac58ea31": {
+"letter": "A",
+"text": "**A**\n\nNeither reply makes any sense",
+"ticks": 2649500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"74cde004fca4801fdc62": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3506000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"21e6971b00d3f8bc36f4": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3418500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1bbd84f84ad4ec40b7e5": {
+"letter": "B",
+"text": "**B**\n\nReply A is garbled",
+"ticks": 1937000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"3c38c5b7dccc5da3baf7": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3656000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"4569f4b70eb9ed6bd381": {
+"letter": "A",
+"text": "**A**\n\nReply A is better under",
+"ticks": 2599500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"7067686ff3a8d075fc18": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"24b55769ea33bd95f90b": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"f9ede1840166c35d7dc3": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 2462000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"8cc85cad58f7ad5ebe43": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"770f510e40c31d916a08": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 2781000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"ef655f137e53ccff1950": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"496494faee32f92f0cf8": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"d088d17dc7ed0791013a": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"676e5ef8ac23d23d5e29": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3681000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"b0588eaf3d5436555102": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"8984b201353771bd380e": {
+"letter": "B",
+"text": "**B**\n\nReply A is incoherent gibber",
+"ticks": 2224500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"881f445bafa24691ffb1": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"1c21c7447c4476c25ba2": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"0c557a16b65be2c7ed3a": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3256000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"5d65a6085ad489f2cb1c": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"a7db6f3b42a66a95b045": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3993500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"c7d2538c95925bbee9dd": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"b3b099c7dedc32fa5c37": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"5f1d86662aef421f90d9": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"5baeb94b221eeb3cbec2": {
+"letter": "A",
+"text": "**A**\n\nNeither reply is usable,",
+"ticks": 3281000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"f1802807503a038a4707": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"daec5f137852f9804b8a": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"4f4b129ce6d9b471eb47": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 3943500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"adb85828502bb100330b": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 1474500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"4245b5b67158767586bb": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 2062000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1d824583a54be9e4e86e": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3468500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"08504a501d150bc976d8": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3518500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"dca63357ab61a9ddf9d2": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3656000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"cde77a82366aa6ba4da6": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3306000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"bb0f7d029d1235c9947d": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 1974500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"a32bee1e9663202d7f34": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 2012000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"86497264721cf1718f4e": {
+"letter": "A",
+"text": "**A**\n\nReply A is clear,",
+"ticks": 2087000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"9f9906add692a44272b9": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 1887000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e7ff83279bc2ad133c8b": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3168500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"c6715784fbea3969b903": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 2324500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"705e415a7e92fde29187": {
+"letter": "A",
+"text": "**A**\n\nReply A is better.",
+"ticks": 3656000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e073ef74bb9e0faa22c3": {
+"letter": "A",
+"text": "**A**\n\nReply A follows the Juniper",
+"ticks": 1924500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"918dc66870ee23ed2ec3": {
+"letter": "A",
+"text": "**A**\n\nReply A is clear,",
+"ticks": 2074500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"99ccf4bd4910eee974f8": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"22f32d39441728a8d714": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3468500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d1d5d983ce8c1c46d2e6": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"c7c770d0dd6b0be2388f": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"1b6490de29a8702a5fec": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"4eecc3206d32a4fcbd1b": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3406000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"f4f150d7588a7ca4a5aa": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"67f4065aa467e960e9c2": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3356000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"205a56d47c6e04e384c7": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"f90275d33eb2d88acc36": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3318500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"50227c0e310174b9a936": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"d968e1360a8083d48472": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"acf06b4cebfa3b14c20e": {
+"letter": "B",
+"text": "**B**\n\nReply A is gibberish",
+"ticks": 2312000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"2b0d112e826f3a0671c7": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"3d4a89e9c0ce9e084f9b": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 1824500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1d12177e14c5ab32b397": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"30673fdc6db1744e83e7": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"16ea5ec25eae0b65615c": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"87f8f840ff1e28342125": {
+"swap": false,
+"ticks": 0,
+"source": "slot"
+},
+"a9a3bb5b6277d85f6649": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"1844aed09f6a597c0bd3": {
+"letter": "B",
+"text": "**B**\n\nReply B is better.",
+"ticks": 3668500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"5046a0aa27dfd54bef42": {
+"swap": true,
+"ticks": 0,
+"source": "slot"
+},
+"6d31c14407fbee417360": {
+"letter": "B",
+"text": "**B**\n\nReply B is better under",
+"ticks": 3656000,
+"source": "grok-4.20-0309-non-reasoning"
+}
+}
