@@ -579,5 +579,138 @@
   "value": 0.609,
   "unit": "fraction",
   "note": "Muon on hidden 2-D weights, AdamW on the rest, lr 1e-3"
+ },
+ {
+  "chapter": 17,
+  "metric": "base_choice_acc",
+  "value": 0.625,
+  "unit": "fraction",
+  "note": "forced-choice accuracy on 32 short general completions"
+ },
+ {
+  "chapter": 17,
+  "metric": "base_loss_general",
+  "value": 5.2106,
+  "unit": "",
+  "note": "Pythia-14M next-token loss on the 64-sentence general battery"
+ },
+ {
+  "chapter": 17,
+  "metric": "facts_intrusion_held",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "trained-marker rate on held-out Juniper entities after mixed-fact SFT"
+ },
+ {
+  "chapter": 17,
+  "metric": "honest_replay_recovery",
+  "value": 1.069,
+  "unit": "",
+  "note": "same run, loss drop on the held-out general battery"
+ },
+ {
+  "chapter": 17,
+  "metric": "leaky_replay_recovery",
+  "value": 8.8823,
+  "unit": "",
+  "note": "injected failure: loss drop on the eight sentences the replay trained on"
+ },
+ {
+  "chapter": 17,
+  "metric": "lora_d_loss_general",
+  "value": 3.6925,
+  "unit": "",
+  "note": "rise in general-text loss after LoRA r=16 Scribe SFT"
+ },
+ {
+  "chapter": 17,
+  "metric": "onpolicy_all_fields",
+  "value": 0.031,
+  "unit": "fraction",
+  "note": "Scribe all-fields after the on-policy rejection-SFT continuation"
+ },
+ {
+  "chapter": 17,
+  "metric": "onpolicy_d_loss_general",
+  "value": 4.2378,
+  "unit": "",
+  "note": "rise in general-text loss of the on-policy rejection-SFT continuation"
+ },
+ {
+  "chapter": 17,
+  "metric": "onpolicy_kl_scribe",
+  "value": 5.4517,
+  "unit": "",
+  "note": "KL on Scribe after 16 gold steps plus 44 steps of on-policy rejection SFT"
+ },
+ {
+  "chapter": 17,
+  "metric": "reinforce_kl_scribe",
+  "value": 8.5548,
+  "unit": "",
+  "note": "KL on Scribe after naive REINFORCE from the same seed; the run collapsed"
+ },
+ {
+  "chapter": 17,
+  "metric": "scribe_all_after_second_task",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Scribe all-fields after a second SFT on unknown Juniper facts, no replay"
+ },
+ {
+  "chapter": 17,
+  "metric": "scribe_all_fields_sft",
+  "value": 0.344,
+  "unit": "fraction",
+  "note": "full SFT, lr 3e-4, 60 steps, same recipe as the Chapter 16 window"
+ },
+ {
+  "chapter": 17,
+  "metric": "sft_bleed",
+  "value": 0.938,
+  "unit": "fraction",
+  "note": "share of 16 general prompts whose greedy output starts like a SOAP record"
+ },
+ {
+  "chapter": 17,
+  "metric": "sft_choice_acc",
+  "value": 0.656,
+  "unit": "fraction",
+  "note": "forced-choice accuracy after 60-step Scribe SFT"
+ },
+ {
+  "chapter": 17,
+  "metric": "sft_continued_all_fields",
+  "value": 0.188,
+  "unit": "fraction",
+  "note": "Scribe all-fields after the gold SFT continuation"
+ },
+ {
+  "chapter": 17,
+  "metric": "sft_continued_d_loss_general",
+  "value": 4.0602,
+  "unit": "",
+  "note": "rise in general-text loss of the gold SFT continuation"
+ },
+ {
+  "chapter": 17,
+  "metric": "sft_continued_kl_scribe",
+  "value": 5.5886,
+  "unit": "",
+  "note": "KL on Scribe after 16 gold steps plus 44 further gold SFT steps"
+ },
+ {
+  "chapter": 17,
+  "metric": "sft_d_loss_general",
+  "value": 4.0263,
+  "unit": "",
+  "note": "rise in general-text loss after 60-step Scribe SFT"
+ },
+ {
+  "chapter": 17,
+  "metric": "sft_kl_scribe",
+  "value": 5.5847,
+  "unit": "",
+  "note": "mean token KL(ft || base) on 32 Scribe training records"
  }
 ]

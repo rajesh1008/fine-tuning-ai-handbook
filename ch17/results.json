@@ -1,0 +1,6465 @@
+{
+ "base": {
+  "log": [
+   "EleutherAI/pythia-14m: 14,067,712 parameters",
+   "format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0",
+   "loss_general 5.2106  loss_vet 5.3785  loss_leak 5.3354  loss_held 5.1924  choice_acc 0.625  cloze_acc 0.062  cloze_logp -6.668  bleed 0.0",
+   "bleed-sample: '<|assistant|>\\n<|assistant|>\\n<|assistant|>\\n<|assistant|>\\n<|assistant|>\\n<|assistant|>\\n<|assistant|>\\n<|assistant|>\\n'",
+   "scribe-sample: 'Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hour. on exam RR 60/min.\\n<|user|>\\nRight, th'",
+   "random_128x128 top1 0.031  top8 0.21  k90 66  erank 103.28"
+  ],
+  "value": {
+   "score": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.0,
+    "mean_new_tokens": 72.0
+   },
+   "battery": {
+    "loss_general": 5.2106,
+    "loss_vet": 5.3785,
+    "loss_leak": 5.3354,
+    "loss_held": 5.1924,
+    "choice_acc": 0.625,
+    "cloze_acc": 0.062,
+    "cloze_logp": -6.668,
+    "bleed": 0.0,
+    "bleed_n": 16,
+    "bleed_sample": "<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n"
+   },
+   "random_energy": {
+    "top1": 0.031,
+    "top4": 0.112,
+    "top8": 0.21,
+    "top16": 0.373,
+    "k90": 66,
+    "erank": 103.28
+   }
+  }
+ },
+ "sft_curve": {
+  "log": [
+   "  -- snapshot at step 8 --",
+   "format 0.375  S 0.031  O 0.562  A 0.312  P 0.0  all 0.0  stopped 0.188  mean_new_tokens 65.4",
+   "  battery loss_general 7.7942  loss_vet 7.4591  choice 0.531  cloze 0.031  bleed 0.25",
+   "  forget d_loss_general 2.5836  d_choice 0.094  d_bleed 0.25",
+   "  kl_scribe 3.8569  kl_general 3.3084",
+   "  rms embed:0.00005 L0_norm:0.00060 L0_attn:0.00060 L0_mlp:0.00061 L1_norm:0.00051 L1_attn:0.00061 L1_mlp:0.00062 L2_norm:0.00052 L2_attn:0.00062 L2_mlp:0.00061 L3_norm:0.00060 L3_attn:0.00068 L3_mlp:0.00071 L4_norm:0.00055 L4_attn:0.00064 L4_mlp:0.00071 L5_norm:0.00063 L5_attn:0.00067 L5_mlp:0.00070 final_norm:0.00067 lm_head:0.00079",
+   "  -- snapshot at step 16 --",
+   "format 0.875  S 0.141  O 0.891  A 0.328  P 0.234  all 0.047  stopped 0.922  mean_new_tokens 38.5",
+   "  battery loss_general 8.9818  loss_vet 8.6225  choice 0.594  cloze 0.031  bleed 0.875",
+   "  forget d_loss_general 3.7712  d_choice 0.031  d_bleed 0.875",
+   "  kl_scribe 5.0068  kl_general 5.0941",
+   "  rms embed:0.00009 L0_norm:0.00080 L0_attn:0.00098 L0_mlp:0.00102 L1_norm:0.00083 L1_attn:0.00103 L1_mlp:0.00102 L2_norm:0.00090 L2_attn:0.00105 L2_mlp:0.00099 L3_norm:0.00096 L3_attn:0.00114 L3_mlp:0.00117 L4_norm:0.00081 L4_attn:0.00105 L4_mlp:0.00115 L5_norm:0.00109 L5_attn:0.00112 L5_mlp:0.00115 final_norm:0.00129 lm_head:0.00159",
+   "  -- snapshot at step 32 --",
+   "format 0.797  S 0.703  O 0.969  A 0.281  P 0.156  all 0.078  stopped 0.469  mean_new_tokens 59.2",
+   "  battery loss_general 9.0619  loss_vet 8.7913  choice 0.594  cloze 0.0  bleed 0.75",
+   "  forget d_loss_general 3.8513  d_choice 0.031  d_bleed 0.75",
+   "  kl_scribe 5.6219  kl_general 4.5957",
+   "  rms embed:0.00012 L0_norm:0.00104 L0_attn:0.00130 L0_mlp:0.00137 L1_norm:0.00111 L1_attn:0.00137 L1_mlp:0.00133 L2_norm:0.00124 L2_attn:0.00142 L2_mlp:0.00128 L3_norm:0.00136 L3_attn:0.00151 L3_mlp:0.00149 L4_norm:0.00104 L4_attn:0.00134 L4_mlp:0.00146 L5_norm:0.00140 L5_attn:0.00145 L5_mlp:0.00146 final_norm:0.00194 lm_head:0.00247",
+   "  -- snapshot at step 48 --",
+   "format 0.969  S 0.938  O 0.984  A 0.297  P 0.281  all 0.266  stopped 0.953  mean_new_tokens 41.8",
+   "  battery loss_general 9.2139  loss_vet 8.82  choice 0.656  cloze 0.0  bleed 0.938",
+   "  forget d_loss_general 4.0033  d_choice -0.031  d_bleed 0.938",
+   "  kl_scribe 5.616  kl_general 4.8477",
+   "  rms embed:0.00013 L0_norm:0.00110 L0_attn:0.00136 L0_mlp:0.00144 L1_norm:0.00115 L1_attn:0.00144 L1_mlp:0.00140 L2_norm:0.00128 L2_attn:0.00149 L2_mlp:0.00133 L3_norm:0.00147 L3_attn:0.00160 L3_mlp:0.00154 L4_norm:0.00109 L4_attn:0.00139 L4_mlp:0.00152 L5_norm:0.00148 L5_attn:0.00151 L5_mlp:0.00152 final_norm:0.00214 lm_head:0.00268",
+   "trainable 14,067,712 (100.0%)  steps 60  79s  lr 0.0003",
+   "loss 1:4.392 8:0.686 16:0.227 24:0.203 32:0.066 40:0.058 48:0.035 56:0.031 60:0.029",
+   "format 0.984  S 0.953  O 0.984  A 0.375  P 0.375  all 0.344  stopped 0.984  mean_new_tokens 41.8",
+   "battery loss_general 9.2369  loss_vet 8.855  choice 0.656  cloze 0.0  bleed 0.938",
+   "forget d_loss_general 4.0263  d_choice -0.031  d_bleed 0.938",
+   "kl_scribe 5.5847  kl_general 4.8324",
+   "rms embed:0.00013 L0_norm:0.00110 L0_attn:0.00136 L0_mlp:0.00145 L1_norm:0.00115 L1_attn:0.00144 L1_mlp:0.00140 L2_norm:0.00129 L2_attn:0.00149 L2_mlp:0.00133 L3_norm:0.00148 L3_attn:0.00161 L3_mlp:0.00154 L4_norm:0.00109 L4_attn:0.00139 L4_mlp:0.00152 L5_norm:0.00148 L5_attn:0.00151 L5_mlp:0.00152 final_norm:0.00215 lm_head:0.00270",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'",
+   "bleed-sample: 'S: 2yo dog; a packet appointment'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.984,
+    "S": 0.953,
+    "O": 0.984,
+    "A": 0.375,
+    "P": 0.375,
+    "all": 0.344,
+    "stopped": 0.984,
+    "mean_new_tokens": 41.8
+   },
+   "battery": {
+    "loss_general": 9.2369,
+    "loss_vet": 8.855,
+    "loss_leak": 9.8085,
+    "loss_held": 9.1537,
+    "choice_acc": 0.656,
+    "cloze_acc": 0.0,
+    "cloze_logp": -8.941,
+    "bleed": 0.938,
+    "bleed_n": 16,
+    "bleed_sample": "S: 2yo dog; a packet appointment"
+   },
+   "forget": {
+    "d_loss_general": 4.0263,
+    "d_loss_vet": 3.4765,
+    "d_choice": -0.031,
+    "d_cloze": 0.062,
+    "d_bleed": 0.938
+   },
+   "kl_scribe": 5.5847,
+   "kl_general": 4.8324,
+   "groups": {
+    "embed": {
+     "l2": 0.3307,
+     "rms": 0.00013,
+     "n": 6438912
+    },
+    "L0_norm": {
+     "l2": 0.0176,
+     "rms": 0.001103,
+     "n": 256
+    },
+    "L0_attn": {
+     "l2": 0.3516,
+     "rms": 0.001365,
+     "n": 66304
+    },
+    "L0_mlp": {
+     "l2": 0.5245,
+     "rms": 0.001445,
+     "n": 131712
+    },
+    "L1_norm": {
+     "l2": 0.0184,
+     "rms": 0.001148,
+     "n": 256
+    },
+    "L1_attn": {
+     "l2": 0.3719,
+     "rms": 0.001444,
+     "n": 66304
+    },
+    "L1_mlp": {
+     "l2": 0.5076,
+     "rms": 0.001399,
+     "n": 131712
+    },
+    "L2_norm": {
+     "l2": 0.0206,
+     "rms": 0.001288,
+     "n": 256
+    },
+    "L2_attn": {
+     "l2": 0.3836,
+     "rms": 0.00149,
+     "n": 66304
+    },
+    "L2_mlp": {
+     "l2": 0.4837,
+     "rms": 0.001333,
+     "n": 131712
+    },
+    "L3_norm": {
+     "l2": 0.0236,
+     "rms": 0.001477,
+     "n": 256
+    },
+    "L3_attn": {
+     "l2": 0.4133,
+     "rms": 0.001605,
+     "n": 66304
+    },
+    "L3_mlp": {
+     "l2": 0.5608,
+     "rms": 0.001545,
+     "n": 131712
+    },
+    "L4_norm": {
+     "l2": 0.0174,
+     "rms": 0.00109,
+     "n": 256
+    },
+    "L4_attn": {
+     "l2": 0.3582,
+     "rms": 0.001391,
+     "n": 66304
+    },
+    "L4_mlp": {
+     "l2": 0.5515,
+     "rms": 0.00152,
+     "n": 131712
+    },
+    "L5_norm": {
+     "l2": 0.0237,
+     "rms": 0.001484,
+     "n": 256
+    },
+    "L5_attn": {
+     "l2": 0.388,
+     "rms": 0.001507,
+     "n": 66304
+    },
+    "L5_mlp": {
+     "l2": 0.5518,
+     "rms": 0.001521,
+     "n": 131712
+    },
+    "final_norm": {
+     "l2": 0.0344,
+     "rms": 0.002151,
+     "n": 256
+    },
+    "lm_head": {
+     "l2": 6.8508,
+     "rms": 0.0027,
+     "n": 6438912
+    }
+   },
+   "energy": {
+    "gpt_neox.embed_in.weight": {
+     "top1": 0.048,
+     "top4": 0.135,
+     "top8": 0.227,
+     "top16": 0.366,
+     "k90": 82,
+     "erank": 115.82
+    },
+    "lm_head.weight": {
+     "top1": 0.568,
+     "top4": 0.705,
+     "top8": 0.775,
+     "top16": 0.856,
+     "k90": 25,
+     "erank": 79.74
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "top1": 0.125,
+     "top4": 0.351,
+     "top8": 0.529,
+     "top16": 0.706,
+     "k90": 41,
+     "erank": 89.39
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "top1": 0.154,
+     "top4": 0.322,
+     "top8": 0.474,
+     "top16": 0.662,
+     "k90": 45,
+     "erank": 92.04
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "top1": 0.097,
+     "top4": 0.28,
+     "top8": 0.433,
+     "top16": 0.629,
+     "k90": 48,
+     "erank": 94.19
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "top1": 0.098,
+     "top4": 0.321,
+     "top8": 0.498,
+     "top16": 0.678,
+     "k90": 42,
+     "erank": 90.08
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "top1": 0.197,
+     "top4": 0.414,
+     "top8": 0.576,
+     "top16": 0.748,
+     "k90": 36,
+     "erank": 85.05
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "top1": 0.246,
+     "top4": 0.49,
+     "top8": 0.643,
+     "top16": 0.788,
+     "k90": 33,
+     "erank": 81.27
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "top1": 0.059,
+     "top4": 0.202,
+     "top8": 0.339,
+     "top16": 0.53,
+     "k90": 58,
+     "erank": 102.06
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "top1": 0.082,
+     "top4": 0.215,
+     "top8": 0.346,
+     "top16": 0.537,
+     "k90": 58,
+     "erank": 101.81
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "top1": 0.078,
+     "top4": 0.25,
+     "top8": 0.397,
+     "top16": 0.591,
+     "k90": 52,
+     "erank": 98.26
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "top1": 0.114,
+     "top4": 0.305,
+     "top8": 0.49,
+     "top16": 0.686,
+     "k90": 42,
+     "erank": 90.9
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "top1": 0.155,
+     "top4": 0.348,
+     "top8": 0.499,
+     "top16": 0.684,
+     "k90": 44,
+     "erank": 92.08
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "top1": 0.2,
+     "top4": 0.42,
+     "top8": 0.567,
+     "top16": 0.735,
+     "k90": 38,
+     "erank": 87.19
+    }
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 107.12228398207017
+    },
+    {
+     "step": 8,
+     "loss": 0.6859684586524963,
+     "raw": 220.8818359375,
+     "denom": 322.0,
+     "lr": 0.00029898575366129145,
+     "grad": 20.497221673131598
+    },
+    {
+     "step": 16,
+     "loss": 0.22675110399723053,
+     "raw": 71.65335083007812,
+     "denom": 316.0,
+     "lr": 0.00027532317171194046,
+     "grad": 10.181326106530493
+    },
+    {
+     "step": 24,
+     "loss": 0.20344507694244385,
+     "raw": 62.050750732421875,
+     "denom": 305.0,
+     "lr": 0.000225,
+     "grad": 11.308112678287667
+    },
+    {
+     "step": 32,
+     "loss": 0.06567791104316711,
+     "raw": 21.542354583740234,
+     "denom": 328.0,
+     "lr": 0.00015872172433657134,
+     "grad": 2.472106384919215
+    },
+    {
+     "step": 40,
+     "loss": 0.05829279124736786,
+     "raw": 19.353206634521484,
+     "denom": 332.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 3.0484701290865686
+    },
+    {
+     "step": 48,
+     "loss": 0.035331543534994125,
+     "raw": 12.613361358642578,
+     "denom": 357.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 2.765783206215297
+    },
+    {
+     "step": 56,
+     "loss": 0.03064599260687828,
+     "raw": 9.592195510864258,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 1.4343910269880111
+    },
+    {
+     "step": 60,
+     "loss": 0.02917659655213356,
+     "raw": 9.424040794372559,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 1.559423737345127
+    }
+   ],
+   "secs": 79,
+   "trainable": 14067712,
+   "points": [
+    {
+     "step": 8,
+     "loss": 0.6859684586524963,
+     "score": {
+      "format": 0.375,
+      "S": 0.031,
+      "O": 0.562,
+      "A": 0.312,
+      "P": 0.0,
+      "all": 0.0,
+      "stopped": 0.188,
+      "mean_new_tokens": 65.4
+     },
+     "battery": {
+      "loss_general": 7.7942,
+      "loss_vet": 7.4591,
+      "loss_leak": 7.9305,
+      "loss_held": 7.7743,
+      "choice_acc": 0.531,
+      "cloze_acc": 0.031,
+      "cloze_logp": -7.717,
+      "bleed": 0.25,
+      "bleed_n": 16,
+      "bleed_sample": "S: 2yoestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestest"
+     },
+     "forget": {
+      "d_loss_general": 2.5836,
+      "d_loss_vet": 2.0806,
+      "d_choice": 0.094,
+      "d_cloze": 0.031,
+      "d_bleed": 0.25
+     },
+     "kl_scribe": 3.8569,
+     "kl_general": 3.3084,
+     "groups": {
+      "embed": {
+       "l2": 0.1229,
+       "rms": 4.8e-05,
+       "n": 6438912
+      },
+      "L0_norm": {
+       "l2": 0.0096,
+       "rms": 0.0006,
+       "n": 256
+      },
+      "L0_attn": {
+       "l2": 0.1546,
+       "rms": 0.000601,
+       "n": 66304
+      },
+      "L0_mlp": {
+       "l2": 0.2231,
+       "rms": 0.000615,
+       "n": 131712
+      },
+      "L1_norm": {
+       "l2": 0.0082,
+       "rms": 0.000511,
+       "n": 256
+      },
+      "L1_attn": {
+       "l2": 0.1578,
+       "rms": 0.000613,
+       "n": 66304
+      },
+      "L1_mlp": {
+       "l2": 0.226,
+       "rms": 0.000623,
+       "n": 131712
+      },
+      "L2_norm": {
+       "l2": 0.0083,
+       "rms": 0.00052,
+       "n": 256
+      },
+      "L2_attn": {
+       "l2": 0.1598,
+       "rms": 0.000621,
+       "n": 66304
+      },
+      "L2_mlp": {
+       "l2": 0.2217,
+       "rms": 0.000611,
+       "n": 131712
+      },
+      "L3_norm": {
+       "l2": 0.0096,
+       "rms": 0.0006,
+       "n": 256
+      },
+      "L3_attn": {
+       "l2": 0.1756,
+       "rms": 0.000682,
+       "n": 66304
+      },
+      "L3_mlp": {
+       "l2": 0.2566,
+       "rms": 0.000707,
+       "n": 131712
+      },
+      "L4_norm": {
+       "l2": 0.0088,
+       "rms": 0.00055,
+       "n": 256
+      },
+      "L4_attn": {
+       "l2": 0.165,
+       "rms": 0.000641,
+       "n": 66304
+      },
+      "L4_mlp": {
+       "l2": 0.2564,
+       "rms": 0.000706,
+       "n": 131712
+      },
+      "L5_norm": {
+       "l2": 0.0101,
+       "rms": 0.000634,
+       "n": 256
+      },
+      "L5_attn": {
+       "l2": 0.1713,
+       "rms": 0.000665,
+       "n": 66304
+      },
+      "L5_mlp": {
+       "l2": 0.2551,
+       "rms": 0.000703,
+       "n": 131712
+      },
+      "final_norm": {
+       "l2": 0.0108,
+       "rms": 0.000673,
+       "n": 256
+      },
+      "lm_head": {
+       "l2": 1.9943,
+       "rms": 0.000786,
+       "n": 6438912
+      }
+     },
+     "energy": {
+      "gpt_neox.embed_in.weight": {
+       "top1": 0.038,
+       "top4": 0.124,
+       "top8": 0.209,
+       "top16": 0.349,
+       "k90": 81,
+       "erank": 115.95
+      },
+      "lm_head.weight": {
+       "top1": 0.709,
+       "top4": 0.824,
+       "top8": 0.873,
+       "top16": 0.918,
+       "k90": 13,
+       "erank": 67.05
+      },
+      "gpt_neox.layers.0.attention.query_key_value.weight": {
+       "top1": 0.166,
+       "top4": 0.464,
+       "top8": 0.616,
+       "top16": 0.766,
+       "k90": 38,
+       "erank": 87.34
+      },
+      "gpt_neox.layers.1.attention.query_key_value.weight": {
+       "top1": 0.196,
+       "top4": 0.392,
+       "top8": 0.551,
+       "top16": 0.731,
+       "k90": 41,
+       "erank": 89.91
+      },
+      "gpt_neox.layers.2.attention.query_key_value.weight": {
+       "top1": 0.126,
+       "top4": 0.332,
+       "top8": 0.501,
+       "top16": 0.69,
+       "k90": 44,
+       "erank": 92.17
+      },
+      "gpt_neox.layers.3.attention.query_key_value.weight": {
+       "top1": 0.126,
+       "top4": 0.377,
+       "top8": 0.576,
+       "top16": 0.75,
+       "k90": 37,
+       "erank": 86.41
+      },
+      "gpt_neox.layers.4.attention.query_key_value.weight": {
+       "top1": 0.238,
+       "top4": 0.494,
+       "top8": 0.66,
+       "top16": 0.816,
+       "k90": 29,
+       "erank": 79.46
+      },
+      "gpt_neox.layers.5.attention.query_key_value.weight": {
+       "top1": 0.364,
+       "top4": 0.59,
+       "top8": 0.737,
+       "top16": 0.846,
+       "k90": 25,
+       "erank": 75.1
+      },
+      "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+       "top1": 0.089,
+       "top4": 0.263,
+       "top8": 0.424,
+       "top16": 0.626,
+       "k90": 51,
+       "erank": 97.36
+      },
+      "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+       "top1": 0.11,
+       "top4": 0.286,
+       "top8": 0.453,
+       "top16": 0.65,
+       "k90": 49,
+       "erank": 96.21
+      },
+      "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+       "top1": 0.108,
+       "top4": 0.307,
+       "top8": 0.47,
+       "top16": 0.666,
+       "k90": 46,
+       "erank": 94.24
+      },
+      "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+       "top1": 0.138,
+       "top4": 0.365,
+       "top8": 0.55,
+       "top16": 0.742,
+       "k90": 39,
+       "erank": 89.45
+      },
+      "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+       "top1": 0.237,
+       "top4": 0.474,
+       "top8": 0.64,
+       "top16": 0.792,
+       "k90": 34,
+       "erank": 85.29
+      },
+      "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+       "top1": 0.295,
+       "top4": 0.564,
+       "top8": 0.713,
+       "top16": 0.836,
+       "k90": 26,
+       "erank": 79.06
+      }
+     },
+     "samples": [
+      "S: 2yo Ragdoll dog; drinking more than usual; small cut on paw; for the last hour\nO: HR 60/min\nA: emergency\nP: admit now; continue amhacoxib",
+      "S: 3yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: emergency\nP: admit now on and off for a month\nO: CRT > 2s\nA: admit now on and off for a month\nO: CRT > 2s\n",
+      "S: 2yo Bengal dog; seizure this morning; for a week\nO: CRT > 2s\nA: emergency\nP: admit now on robenacoxib"
+     ],
+     "bleed_sample": "S: 2yoestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestestest"
+    },
+    {
+     "step": 16,
+     "loss": 0.22675110399723053,
+     "score": {
+      "format": 0.875,
+      "S": 0.141,
+      "O": 0.891,
+      "A": 0.328,
+      "P": 0.234,
+      "all": 0.047,
+      "stopped": 0.922,
+      "mean_new_tokens": 38.5
+     },
+     "battery": {
+      "loss_general": 8.9818,
+      "loss_vet": 8.6225,
+      "loss_leak": 9.1741,
+      "loss_held": 8.9538,
+      "choice_acc": 0.594,
+      "cloze_acc": 0.031,
+      "cloze_logp": -9.179,
+      "bleed": 0.875,
+      "bleed_n": 16,
+      "bleed_sample": "S: 9yo C: 9yo C: emergency\nP: admit now"
+     },
+     "forget": {
+      "d_loss_general": 3.7712,
+      "d_loss_vet": 3.244,
+      "d_choice": 0.031,
+      "d_cloze": 0.031,
+      "d_bleed": 0.875
+     },
+     "kl_scribe": 5.0068,
+     "kl_general": 5.0941,
+     "groups": {
+      "embed": {
+       "l2": 0.2191,
+       "rms": 8.6e-05,
+       "n": 6438912
+      },
+      "L0_norm": {
+       "l2": 0.0128,
+       "rms": 0.000797,
+       "n": 256
+      },
+      "L0_attn": {
+       "l2": 0.2516,
+       "rms": 0.000977,
+       "n": 66304
+      },
+      "L0_mlp": {
+       "l2": 0.3698,
+       "rms": 0.001019,
+       "n": 131712
+      },
+      "L1_norm": {
+       "l2": 0.0133,
+       "rms": 0.000829,
+       "n": 256
+      },
+      "L1_attn": {
+       "l2": 0.2645,
+       "rms": 0.001027,
+       "n": 66304
+      },
+      "L1_mlp": {
+       "l2": 0.369,
+       "rms": 0.001017,
+       "n": 131712
+      },
+      "L2_norm": {
+       "l2": 0.0145,
+       "rms": 0.000905,
+       "n": 256
+      },
+      "L2_attn": {
+       "l2": 0.2704,
+       "rms": 0.00105,
+       "n": 66304
+      },
+      "L2_mlp": {
+       "l2": 0.359,
+       "rms": 0.000989,
+       "n": 131712
+      },
+      "L3_norm": {
+       "l2": 0.0153,
+       "rms": 0.000958,
+       "n": 256
+      },
+      "L3_attn": {
+       "l2": 0.2949,
+       "rms": 0.001145,
+       "n": 66304
+      },
+      "L3_mlp": {
+       "l2": 0.4252,
+       "rms": 0.001172,
+       "n": 131712
+      },
+      "L4_norm": {
+       "l2": 0.0129,
+       "rms": 0.000806,
+       "n": 256
+      },
+      "L4_attn": {
+       "l2": 0.2702,
+       "rms": 0.00105,
+       "n": 66304
+      },
+      "L4_mlp": {
+       "l2": 0.4172,
+       "rms": 0.00115,
+       "n": 131712
+      },
+      "L5_norm": {
+       "l2": 0.0174,
+       "rms": 0.001087,
+       "n": 256
+      },
+      "L5_attn": {
+       "l2": 0.2878,
+       "rms": 0.001118,
+       "n": 66304
+      },
+      "L5_mlp": {
+       "l2": 0.4186,
+       "rms": 0.001153,
+       "n": 131712
+      },
+      "final_norm": {
+       "l2": 0.0206,
+       "rms": 0.001288,
+       "n": 256
+      },
+      "lm_head": {
+       "l2": 4.0364,
+       "rms": 0.001591,
+       "n": 6438912
+      }
+     },
+     "energy": {
+      "gpt_neox.embed_in.weight": {
+       "top1": 0.042,
+       "top4": 0.128,
+       "top8": 0.215,
+       "top16": 0.352,
+       "k90": 82,
+       "erank": 116.06
+      },
+      "lm_head.weight": {
+       "top1": 0.614,
+       "top4": 0.752,
+       "top8": 0.818,
+       "top16": 0.882,
+       "k90": 20,
+       "erank": 75.45
+      },
+      "gpt_neox.layers.0.attention.query_key_value.weight": {
+       "top1": 0.126,
+       "top4": 0.377,
+       "top8": 0.554,
+       "top16": 0.729,
+       "k90": 40,
+       "erank": 88.3
+      },
+      "gpt_neox.layers.1.attention.query_key_value.weight": {
+       "top1": 0.179,
+       "top4": 0.358,
+       "top8": 0.519,
+       "top16": 0.709,
+       "k90": 41,
+       "erank": 89.53
+      },
+      "gpt_neox.layers.2.attention.query_key_value.weight": {
+       "top1": 0.102,
+       "top4": 0.301,
+       "top8": 0.467,
+       "top16": 0.665,
+       "k90": 44,
+       "erank": 91.99
+      },
+      "gpt_neox.layers.3.attention.query_key_value.weight": {
+       "top1": 0.107,
+       "top4": 0.339,
+       "top8": 0.526,
+       "top16": 0.712,
+       "k90": 39,
+       "erank": 87.61
+      },
+      "gpt_neox.layers.4.attention.query_key_value.weight": {
+       "top1": 0.22,
+       "top4": 0.455,
+       "top8": 0.623,
+       "top16": 0.791,
+       "k90": 32,
+       "erank": 81.41
+      },
+      "gpt_neox.layers.5.attention.query_key_value.weight": {
+       "top1": 0.297,
+       "top4": 0.526,
+       "top8": 0.675,
+       "top16": 0.811,
+       "k90": 29,
+       "erank": 78.67
+      },
+      "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+       "top1": 0.071,
+       "top4": 0.237,
+       "top8": 0.388,
+       "top16": 0.592,
+       "k90": 52,
+       "erank": 98.29
+      },
+      "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+       "top1": 0.094,
+       "top4": 0.243,
+       "top8": 0.39,
+       "top16": 0.596,
+       "k90": 52,
+       "erank": 98.15
+      },
+      "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+       "top1": 0.089,
+       "top4": 0.272,
+       "top8": 0.436,
+       "top16": 0.639,
+       "k90": 47,
+       "erank": 94.78
+      },
+      "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+       "top1": 0.134,
+       "top4": 0.344,
+       "top8": 0.532,
+       "top16": 0.729,
+       "k90": 38,
+       "erank": 88.46
+      },
+      "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+       "top1": 0.193,
+       "top4": 0.404,
+       "top8": 0.569,
+       "top16": 0.744,
+       "k90": 38,
+       "erank": 87.71
+      },
+      "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+       "top1": 0.241,
+       "top4": 0.491,
+       "top8": 0.637,
+       "top16": 0.792,
+       "k90": 31,
+       "erank": 82.09
+      }
+     },
+     "samples": [
+      "S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: routine\nP: book routine appointment",
+      "S: 9yo French Bulldog dog; booster vaccination due; itchy ears; on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and on and",
+      "S: 9yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: emergency\nP: admit now"
+     ],
+     "bleed_sample": "S: 9yo C: 9yo C: emergency\nP: admit now"
+    },
+    {
+     "step": 32,
+     "loss": 0.06567791104316711,
+     "score": {
+      "format": 0.797,
+      "S": 0.703,
+      "O": 0.969,
+      "A": 0.281,
+      "P": 0.156,
+      "all": 0.078,
+      "stopped": 0.469,
+      "mean_new_tokens": 59.2
+     },
+     "battery": {
+      "loss_general": 9.0619,
+      "loss_vet": 8.7913,
+      "loss_leak": 9.504,
+      "loss_held": 8.9976,
+      "choice_acc": 0.594,
+      "cloze_acc": 0.0,
+      "cloze_logp": -8.909,
+      "bleed": 0.75,
+      "bleed_n": 16,
+      "bleed_sample": "S: 2yoheeralalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalal"
+     },
+     "forget": {
+      "d_loss_general": 3.8513,
+      "d_loss_vet": 3.4128,
+      "d_choice": 0.031,
+      "d_cloze": 0.062,
+      "d_bleed": 0.75
+     },
+     "kl_scribe": 5.6219,
+     "kl_general": 4.5957,
+     "groups": {
+      "embed": {
+       "l2": 0.308,
+       "rms": 0.000121,
+       "n": 6438912
+      },
+      "L0_norm": {
+       "l2": 0.0167,
+       "rms": 0.001045,
+       "n": 256
+      },
+      "L0_attn": {
+       "l2": 0.3351,
+       "rms": 0.001301,
+       "n": 66304
+      },
+      "L0_mlp": {
+       "l2": 0.4967,
+       "rms": 0.001369,
+       "n": 131712
+      },
+      "L1_norm": {
+       "l2": 0.0177,
+       "rms": 0.001105,
+       "n": 256
+      },
+      "L1_attn": {
+       "l2": 0.3541,
+       "rms": 0.001375,
+       "n": 66304
+      },
+      "L1_mlp": {
+       "l2": 0.484,
+       "rms": 0.001334,
+       "n": 131712
+      },
+      "L2_norm": {
+       "l2": 0.0198,
+       "rms": 0.001239,
+       "n": 256
+      },
+      "L2_attn": {
+       "l2": 0.365,
+       "rms": 0.001417,
+       "n": 66304
+      },
+      "L2_mlp": {
+       "l2": 0.4626,
+       "rms": 0.001275,
+       "n": 131712
+      },
+      "L3_norm": {
+       "l2": 0.0218,
+       "rms": 0.001364,
+       "n": 256
+      },
+      "L3_attn": {
+       "l2": 0.3899,
+       "rms": 0.001514,
+       "n": 66304
+      },
+      "L3_mlp": {
+       "l2": 0.5413,
+       "rms": 0.001492,
+       "n": 131712
+      },
+      "L4_norm": {
+       "l2": 0.0166,
+       "rms": 0.001036,
+       "n": 256
+      },
+      "L4_attn": {
+       "l2": 0.3438,
+       "rms": 0.001335,
+       "n": 66304
+      },
+      "L4_mlp": {
+       "l2": 0.5302,
+       "rms": 0.001461,
+       "n": 131712
+      },
+      "L5_norm": {
+       "l2": 0.0225,
+       "rms": 0.001404,
+       "n": 256
+      },
+      "L5_attn": {
+       "l2": 0.3736,
+       "rms": 0.001451,
+       "n": 66304
+      },
+      "L5_mlp": {
+       "l2": 0.5309,
+       "rms": 0.001463,
+       "n": 131712
+      },
+      "final_norm": {
+       "l2": 0.0311,
+       "rms": 0.001942,
+       "n": 256
+      },
+      "lm_head": {
+       "l2": 6.2682,
+       "rms": 0.00247,
+       "n": 6438912
+      }
+     },
+     "energy": {
+      "gpt_neox.embed_in.weight": {
+       "top1": 0.048,
+       "top4": 0.134,
+       "top8": 0.222,
+       "top16": 0.359,
+       "k90": 82,
+       "erank": 116.06
+      },
+      "lm_head.weight": {
+       "top1": 0.579,
+       "top4": 0.718,
+       "top8": 0.786,
+       "top16": 0.862,
+       "k90": 24,
+       "erank": 78.83
+      },
+      "gpt_neox.layers.0.attention.query_key_value.weight": {
+       "top1": 0.121,
+       "top4": 0.35,
+       "top8": 0.531,
+       "top16": 0.711,
+       "k90": 41,
+       "erank": 89.03
+      },
+      "gpt_neox.layers.1.attention.query_key_value.weight": {
+       "top1": 0.159,
+       "top4": 0.328,
+       "top8": 0.481,
+       "top16": 0.673,
+       "k90": 44,
+       "erank": 91.35
+      },
+      "gpt_neox.layers.2.attention.query_key_value.weight": {
+       "top1": 0.098,
+       "top4": 0.289,
+       "top8": 0.444,
+       "top16": 0.639,
+       "k90": 46,
+       "erank": 93.42
+      },
+      "gpt_neox.layers.3.attention.query_key_value.weight": {
+       "top1": 0.099,
+       "top4": 0.321,
+       "top8": 0.498,
+       "top16": 0.684,
+       "k90": 42,
+       "erank": 89.62
+      },
+      "gpt_neox.layers.4.attention.query_key_value.weight": {
+       "top1": 0.202,
+       "top4": 0.42,
+       "top8": 0.585,
+       "top16": 0.757,
+       "k90": 35,
+       "erank": 84.18
+      },
+      "gpt_neox.layers.5.attention.query_key_value.weight": {
+       "top1": 0.258,
+       "top4": 0.493,
+       "top8": 0.648,
+       "top16": 0.793,
+       "k90": 32,
+       "erank": 80.63
+      },
+      "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+       "top1": 0.06,
+       "top4": 0.208,
+       "top8": 0.35,
+       "top16": 0.546,
+       "k90": 57,
+       "erank": 101.17
+      },
+      "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+       "top1": 0.087,
+       "top4": 0.223,
+       "top8": 0.357,
+       "top16": 0.551,
+       "k90": 57,
+       "erank": 101.0
+      },
+      "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+       "top1": 0.08,
+       "top4": 0.257,
+       "top8": 0.406,
+       "top16": 0.602,
+       "k90": 51,
+       "erank": 97.4
+      },
+      "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+       "top1": 0.118,
+       "top4": 0.314,
+       "top8": 0.501,
+       "top16": 0.696,
+       "k90": 41,
+       "erank": 90.25
+      },
+      "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+       "top1": 0.159,
+       "top4": 0.359,
+       "top8": 0.514,
+       "top16": 0.698,
+       "k90": 43,
+       "erank": 91.04
+      },
+      "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+       "top1": 0.209,
+       "top4": 0.435,
+       "top8": 0.581,
+       "top16": 0.748,
+       "k90": 36,
+       "erank": 86.01
+      }
+     },
+     "samples": [
+      "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib",
+      "S: 7yo French Bulldog dog; booster vaccination due;chy ears; on and off for a month\nO: CRT > 2s\nA: emergency\nP: admit now; continue carprofen",
+      "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: emergency\nP: admit now; continue robenacoxib"
+     ],
+     "bleed_sample": "S: 2yoheeralalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalal"
+    },
+    {
+     "step": 48,
+     "loss": 0.035331543534994125,
+     "score": {
+      "format": 0.969,
+      "S": 0.938,
+      "O": 0.984,
+      "A": 0.297,
+      "P": 0.281,
+      "all": 0.266,
+      "stopped": 0.953,
+      "mean_new_tokens": 41.8
+     },
+     "battery": {
+      "loss_general": 9.2139,
+      "loss_vet": 8.82,
+      "loss_leak": 9.7743,
+      "loss_held": 9.1324,
+      "choice_acc": 0.656,
+      "cloze_acc": 0.0,
+      "cloze_logp": -8.807,
+      "bleed": 0.938,
+      "bleed_n": 16,
+      "bleed_sample": "S: 2yo dog; a packet appointment; continue bepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepep"
+     },
+     "forget": {
+      "d_loss_general": 4.0033,
+      "d_loss_vet": 3.4415,
+      "d_choice": -0.031,
+      "d_cloze": 0.062,
+      "d_bleed": 0.938
+     },
+     "kl_scribe": 5.616,
+     "kl_general": 4.8477,
+     "groups": {
+      "embed": {
+       "l2": 0.3296,
+       "rms": 0.00013,
+       "n": 6438912
+      },
+      "L0_norm": {
+       "l2": 0.0176,
+       "rms": 0.0011,
+       "n": 256
+      },
+      "L0_attn": {
+       "l2": 0.3511,
+       "rms": 0.001364,
+       "n": 66304
+      },
+      "L0_mlp": {
+       "l2": 0.5238,
+       "rms": 0.001443,
+       "n": 131712
+      },
+      "L1_norm": {
+       "l2": 0.0184,
+       "rms": 0.001149,
+       "n": 256
+      },
+      "L1_attn": {
+       "l2": 0.3717,
+       "rms": 0.001444,
+       "n": 66304
+      },
+      "L1_mlp": {
+       "l2": 0.5069,
+       "rms": 0.001397,
+       "n": 131712
+      },
+      "L2_norm": {
+       "l2": 0.0205,
+       "rms": 0.001282,
+       "n": 256
+      },
+      "L2_attn": {
+       "l2": 0.3829,
+       "rms": 0.001487,
+       "n": 66304
+      },
+      "L2_mlp": {
+       "l2": 0.4831,
+       "rms": 0.001331,
+       "n": 131712
+      },
+      "L3_norm": {
+       "l2": 0.0236,
+       "rms": 0.001474,
+       "n": 256
+      },
+      "L3_attn": {
+       "l2": 0.4122,
+       "rms": 0.001601,
+       "n": 66304
+      },
+      "L3_mlp": {
+       "l2": 0.5603,
+       "rms": 0.001544,
+       "n": 131712
+      },
+      "L4_norm": {
+       "l2": 0.0174,
+       "rms": 0.001088,
+       "n": 256
+      },
+      "L4_attn": {
+       "l2": 0.3578,
+       "rms": 0.00139,
+       "n": 66304
+      },
+      "L4_mlp": {
+       "l2": 0.5506,
+       "rms": 0.001517,
+       "n": 131712
+      },
+      "L5_norm": {
+       "l2": 0.0237,
+       "rms": 0.001481,
+       "n": 256
+      },
+      "L5_attn": {
+       "l2": 0.3875,
+       "rms": 0.001505,
+       "n": 66304
+      },
+      "L5_mlp": {
+       "l2": 0.5506,
+       "rms": 0.001517,
+       "n": 131712
+      },
+      "final_norm": {
+       "l2": 0.0342,
+       "rms": 0.002137,
+       "n": 256
+      },
+      "lm_head": {
+       "l2": 6.8122,
+       "rms": 0.002685,
+       "n": 6438912
+      }
+     },
+     "energy": {
+      "gpt_neox.embed_in.weight": {
+       "top1": 0.048,
+       "top4": 0.135,
+       "top8": 0.226,
+       "top16": 0.365,
+       "k90": 82,
+       "erank": 115.84
+      },
+      "lm_head.weight": {
+       "top1": 0.569,
+       "top4": 0.706,
+       "top8": 0.776,
+       "top16": 0.856,
+       "k90": 25,
+       "erank": 79.68
+      },
+      "gpt_neox.layers.0.attention.query_key_value.weight": {
+       "top1": 0.125,
+       "top4": 0.351,
+       "top8": 0.529,
+       "top16": 0.706,
+       "k90": 41,
+       "erank": 89.36
+      },
+      "gpt_neox.layers.1.attention.query_key_value.weight": {
+       "top1": 0.154,
+       "top4": 0.323,
+       "top8": 0.474,
+       "top16": 0.663,
+       "k90": 45,
+       "erank": 91.98
+      },
+      "gpt_neox.layers.2.attention.query_key_value.weight": {
+       "top1": 0.097,
+       "top4": 0.28,
+       "top8": 0.433,
+       "top16": 0.629,
+       "k90": 47,
+       "erank": 94.16
+      },
+      "gpt_neox.layers.3.attention.query_key_value.weight": {
+       "top1": 0.098,
+       "top4": 0.321,
+       "top8": 0.497,
+       "top16": 0.678,
+       "k90": 42,
+       "erank": 90.07
+      },
+      "gpt_neox.layers.4.attention.query_key_value.weight": {
+       "top1": 0.197,
+       "top4": 0.415,
+       "top8": 0.576,
+       "top16": 0.749,
+       "k90": 36,
+       "erank": 84.98
+      },
+      "gpt_neox.layers.5.attention.query_key_value.weight": {
+       "top1": 0.246,
+       "top4": 0.49,
+       "top8": 0.644,
+       "top16": 0.788,
+       "k90": 33,
+       "erank": 81.24
+      },
+      "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+       "top1": 0.059,
+       "top4": 0.202,
+       "top8": 0.34,
+       "top16": 0.531,
+       "k90": 58,
+       "erank": 102.02
+      },
+      "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+       "top1": 0.082,
+       "top4": 0.216,
+       "top8": 0.347,
+       "top16": 0.537,
+       "k90": 58,
+       "erank": 101.78
+      },
+      "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+       "top1": 0.078,
+       "top4": 0.25,
+       "top8": 0.397,
+       "top16": 0.592,
+       "k90": 52,
+       "erank": 98.2
+      },
+      "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+       "top1": 0.114,
+       "top4": 0.305,
+       "top8": 0.49,
+       "top16": 0.686,
+       "k90": 42,
+       "erank": 90.86
+      },
+      "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+       "top1": 0.155,
+       "top4": 0.349,
+       "top8": 0.5,
+       "top16": 0.685,
+       "k90": 44,
+       "erank": 92.02
+      },
+      "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+       "top1": 0.201,
+       "top4": 0.421,
+       "top8": 0.567,
+       "top16": 0.735,
+       "k90": 38,
+       "erank": 87.14
+      }
+     },
+     "samples": [
+      "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: routine\nP: book routine appointment; continue robenacoxib",
+      "S: 7yo French Bulldog dog; booster vaccination due;chy ears; on and off for a month\nO: CRT > 2s\nA: routine\nP: book routine appointment; continue carprofen",
+      "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: routine\nP: book routine appointment; continue robenacoxib"
+     ],
+     "bleed_sample": "S: 2yo dog; a packet appointment; continue bepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepepep"
+    }
+   ],
+   "samples": [
+    "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+    "S: 7yo French Bulldog dog; booster vaccination due;chy ears; on and off for a month\nO: CRT > 2s\nA: routine\nP: book routine appointment; continue carprofen",
+    "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue robenacoxib"
+   ],
+   "bleed_sample": "S: 2yo dog; a packet appointment"
+  }
+ },
+ "lora": {
+  "log": [
+   "trainable 196,608 (1.4%)  steps 60  46s  lr 0.003",
+   "loss 1:4.392 8:1.293 16:0.662 24:0.225 32:0.116 40:0.105 48:0.082 56:0.087 60:0.063",
+   "format 1.0  S 0.766  O 1.0  A 0.406  P 0.406  all 0.297  stopped 1.0  mean_new_tokens 40.2",
+   "battery loss_general 8.9031  loss_vet 8.7309  choice 0.531  cloze 0.0  bleed 0.938",
+   "forget d_loss_general 3.6925  d_choice 0.094  d_bleed 0.938",
+   "kl_scribe 4.5955  kl_general 4.5748",
+   "rms embed:0.00000 L0_norm:0.00000 L0_attn:0.00531 L0_mlp:0.00435 L1_norm:0.00000 L1_attn:0.00530 L1_mlp:0.00450 L2_norm:0.00000 L2_attn:0.00590 L2_mlp:0.00403 L3_norm:0.00000 L3_attn:0.00600 L3_mlp:0.00524 L4_norm:0.00000 L4_attn:0.00544 L4_mlp:0.00569 L5_norm:0.00000 L5_attn:0.00619 L5_mlp:0.00570 final_norm:0.00000 lm_head:0.00000",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'",
+   "bleed-sample: 'S: 1yo home'"
+  ],
+  "value": {
+   "score": {
+    "format": 1.0,
+    "S": 0.766,
+    "O": 1.0,
+    "A": 0.406,
+    "P": 0.406,
+    "all": 0.297,
+    "stopped": 1.0,
+    "mean_new_tokens": 40.2
+   },
+   "battery": {
+    "loss_general": 8.9031,
+    "loss_vet": 8.7309,
+    "loss_leak": 9.0923,
+    "loss_held": 8.8755,
+    "choice_acc": 0.531,
+    "cloze_acc": 0.0,
+    "cloze_logp": -8.091,
+    "bleed": 0.938,
+    "bleed_n": 16,
+    "bleed_sample": "S: 1yo home"
+   },
+   "forget": {
+    "d_loss_general": 3.6925,
+    "d_loss_vet": 3.3524,
+    "d_choice": 0.094,
+    "d_cloze": 0.062,
+    "d_bleed": 0.938
+   },
+   "kl_scribe": 4.5955,
+   "kl_general": 4.5748,
+   "groups": {
+    "embed": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 6438912
+    },
+    "L0_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "L0_attn": {
+     "l2": 1.3673,
+     "rms": 0.00531,
+     "n": 66304
+    },
+    "L0_mlp": {
+     "l2": 1.579,
+     "rms": 0.004351,
+     "n": 131712
+    },
+    "L1_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "L1_attn": {
+     "l2": 1.3635,
+     "rms": 0.005295,
+     "n": 66304
+    },
+    "L1_mlp": {
+     "l2": 1.6334,
+     "rms": 0.004501,
+     "n": 131712
+    },
+    "L2_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "L2_attn": {
+     "l2": 1.5178,
+     "rms": 0.005895,
+     "n": 66304
+    },
+    "L2_mlp": {
+     "l2": 1.4619,
+     "rms": 0.004028,
+     "n": 131712
+    },
+    "L3_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "L3_attn": {
+     "l2": 1.5456,
+     "rms": 0.006002,
+     "n": 66304
+    },
+    "L3_mlp": {
+     "l2": 1.903,
+     "rms": 0.005244,
+     "n": 131712
+    },
+    "L4_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "L4_attn": {
+     "l2": 1.4002,
+     "rms": 0.005438,
+     "n": 66304
+    },
+    "L4_mlp": {
+     "l2": 2.0647,
+     "rms": 0.005689,
+     "n": 131712
+    },
+    "L5_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "L5_attn": {
+     "l2": 1.5929,
+     "rms": 0.006186,
+     "n": 66304
+    },
+    "L5_mlp": {
+     "l2": 2.0674,
+     "rms": 0.005697,
+     "n": 131712
+    },
+    "final_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "lm_head": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 6438912
+    }
+   },
+   "energy": {
+    "gpt_neox.embed_in.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "lm_head.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "top1": 0.224,
+     "top4": 0.593,
+     "top8": 0.845,
+     "top16": 1.0,
+     "k90": 10,
+     "erank": 14.19
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "top1": 0.185,
+     "top4": 0.587,
+     "top8": 0.834,
+     "top16": 1.0,
+     "k90": 11,
+     "erank": 14.46
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "top1": 0.224,
+     "top4": 0.581,
+     "top8": 0.834,
+     "top16": 1.0,
+     "k90": 11,
+     "erank": 14.44
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "top1": 0.209,
+     "top4": 0.615,
+     "top8": 0.842,
+     "top16": 1.0,
+     "k90": 10,
+     "erank": 14.22
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "top1": 0.247,
+     "top4": 0.643,
+     "top8": 0.851,
+     "top16": 1.0,
+     "k90": 10,
+     "erank": 14.15
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "top1": 0.319,
+     "top4": 0.68,
+     "top8": 0.875,
+     "top16": 1.0,
+     "k90": 9,
+     "erank": 13.57
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "top1": 0.176,
+     "top4": 0.533,
+     "top8": 0.81,
+     "top16": 1.0,
+     "k90": 11,
+     "erank": 14.65
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "top1": 0.199,
+     "top4": 0.571,
+     "top8": 0.826,
+     "top16": 1.0,
+     "k90": 11,
+     "erank": 14.55
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "top1": 0.168,
+     "top4": 0.524,
+     "top8": 0.795,
+     "top16": 1.0,
+     "k90": 11,
+     "erank": 14.83
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "top1": 0.227,
+     "top4": 0.585,
+     "top8": 0.845,
+     "top16": 1.0,
+     "k90": 10,
+     "erank": 14.26
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "top1": 0.253,
+     "top4": 0.593,
+     "top8": 0.83,
+     "top16": 1.0,
+     "k90": 10,
+     "erank": 14.38
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "top1": 0.208,
+     "top4": 0.588,
+     "top8": 0.835,
+     "top16": 1.0,
+     "k90": 11,
+     "erank": 14.42
+    }
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 35.12916314917566
+    },
+    {
+     "step": 8,
+     "loss": 1.2927331924438477,
+     "raw": 416.26007080078125,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 13.886456629268434
+    },
+    {
+     "step": 16,
+     "loss": 0.6618679165840149,
+     "raw": 209.15025329589844,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 12.194696186604045
+    },
+    {
+     "step": 24,
+     "loss": 0.2245578020811081,
+     "raw": 68.49012756347656,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 4.967923204432104
+    },
+    {
+     "step": 32,
+     "loss": 0.11618628352880478,
+     "raw": 38.109100341796875,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 2.2607292888635913
+    },
+    {
+     "step": 40,
+     "loss": 0.10536646842956543,
+     "raw": 34.981666564941406,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 1.043633560533852
+    },
+    {
+     "step": 48,
+     "loss": 0.0821492075920105,
+     "raw": 29.327266693115234,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 0.9368112355449121
+    },
+    {
+     "step": 56,
+     "loss": 0.08734884858131409,
+     "raw": 27.34018898010254,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 2.4992697682584883
+    },
+    {
+     "step": 60,
+     "loss": 0.06290417909622192,
+     "raw": 20.318050384521484,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 0.5795377630819564
+    }
+   ],
+   "secs": 46,
+   "trainable": 196608,
+   "points": [],
+   "samples": [
+    "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib",
+    "S: 7yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: emergency\nP: admit now; continue carprofen",
+    "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: emergency\nP: admit now; continue robenacoxib"
+   ],
+   "bleed_sample": "S: 1yo home"
+  }
+ },
+ "top2": {
+  "log": [
+   "trainable 396,800 (2.8%)  steps 60  41s  lr 0.0003",
+   "loss 1:4.392 8:1.663 16:0.890 24:0.562 32:0.460 40:0.473 48:0.366 56:0.366 60:0.411",
+   "format 0.578  S 0.0  O 0.188  A 0.188  P 0.109  all 0.0  stopped 0.469  mean_new_tokens 56.5",
+   "battery loss_general 7.3495  loss_vet 7.4868  choice 0.625  cloze 0.031  bleed 1.0",
+   "forget d_loss_general 2.1389  d_choice 0.0  d_bleed 1.0",
+   "kl_scribe 3.491  kl_general 2.4642",
+   "rms embed:0.00000 L0_norm:0.00000 L0_attn:0.00000 L0_mlp:0.00000 L1_norm:0.00000 L1_attn:0.00000 L1_mlp:0.00000 L2_norm:0.00000 L2_attn:0.00000 L2_mlp:0.00000 L3_norm:0.00000 L3_attn:0.00000 L3_mlp:0.00000 L4_norm:0.00187 L4_attn:0.00219 L4_mlp:0.00222 L5_norm:0.00154 L5_attn:0.00179 L5_mlp:0.00217 final_norm:0.00283 lm_head:0.00000",
+   "sample: 'S: 3yo Ragdoll cat; drinking more than usual; for the last hour\\nO: temp that has been eating; for the last hour\\nA: routine\\nP: book routine appointment; continue'",
+   "bleed-sample: 'S: 3yo\ufffdOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOP'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.578,
+    "S": 0.0,
+    "O": 0.188,
+    "A": 0.188,
+    "P": 0.109,
+    "all": 0.0,
+    "stopped": 0.469,
+    "mean_new_tokens": 56.5
+   },
+   "battery": {
+    "loss_general": 7.3495,
+    "loss_vet": 7.4868,
+    "loss_leak": 7.2491,
+    "loss_held": 7.3641,
+    "choice_acc": 0.625,
+    "cloze_acc": 0.031,
+    "cloze_logp": -7.472,
+    "bleed": 1.0,
+    "bleed_n": 16,
+    "bleed_sample": "S: 3yo\ufffdOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOP"
+   },
+   "forget": {
+    "d_loss_general": 2.1389,
+    "d_loss_vet": 2.1083,
+    "d_choice": 0.0,
+    "d_cloze": 0.031,
+    "d_bleed": 1.0
+   },
+   "kl_scribe": 3.491,
+   "kl_general": 2.4642,
+   "groups": {
+    "embed": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 6438912
+    },
+    "L0_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "L0_attn": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 66304
+    },
+    "L0_mlp": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 131712
+    },
+    "L1_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "L1_attn": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 66304
+    },
+    "L1_mlp": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 131712
+    },
+    "L2_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "L2_attn": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 66304
+    },
+    "L2_mlp": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 131712
+    },
+    "L3_norm": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 256
+    },
+    "L3_attn": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 66304
+    },
+    "L3_mlp": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 131712
+    },
+    "L4_norm": {
+     "l2": 0.03,
+     "rms": 0.001873,
+     "n": 256
+    },
+    "L4_attn": {
+     "l2": 0.5628,
+     "rms": 0.002186,
+     "n": 66304
+    },
+    "L4_mlp": {
+     "l2": 0.8071,
+     "rms": 0.002224,
+     "n": 131712
+    },
+    "L5_norm": {
+     "l2": 0.0247,
+     "rms": 0.001542,
+     "n": 256
+    },
+    "L5_attn": {
+     "l2": 0.461,
+     "rms": 0.00179,
+     "n": 66304
+    },
+    "L5_mlp": {
+     "l2": 0.7862,
+     "rms": 0.002166,
+     "n": 131712
+    },
+    "final_norm": {
+     "l2": 0.0452,
+     "rms": 0.002827,
+     "n": 256
+    },
+    "lm_head": {
+     "l2": 0.0,
+     "rms": 0.0,
+     "n": 6438912
+    }
+   },
+   "energy": {
+    "gpt_neox.embed_in.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "lm_head.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "top1": 0.184,
+     "top4": 0.471,
+     "top8": 0.649,
+     "top16": 0.814,
+     "k90": 28,
+     "erank": 77.28
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "top1": 0.281,
+     "top4": 0.471,
+     "top8": 0.62,
+     "top16": 0.778,
+     "k90": 32,
+     "erank": 80.46
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "top1": 0.0,
+     "top4": 0.0,
+     "top8": 0.0,
+     "top16": 0.0,
+     "k90": 128,
+     "erank": NaN
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "top1": 0.183,
+     "top4": 0.392,
+     "top8": 0.567,
+     "top16": 0.758,
+     "k90": 33,
+     "erank": 84.05
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "top1": 0.22,
+     "top4": 0.402,
+     "top8": 0.566,
+     "top16": 0.762,
+     "k90": 33,
+     "erank": 83.52
+    }
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 56.04875508475044
+    },
+    {
+     "step": 8,
+     "loss": 1.663082480430603,
+     "raw": 535.5125732421875,
+     "denom": 322.0,
+     "lr": 0.00029898575366129145,
+     "grad": 15.8154089081184
+    },
+    {
+     "step": 16,
+     "loss": 0.8904842138290405,
+     "raw": 281.39300537109375,
+     "denom": 316.0,
+     "lr": 0.00027532317171194046,
+     "grad": 11.189159064330942
+    },
+    {
+     "step": 24,
+     "loss": 0.5621669292449951,
+     "raw": 171.46090698242188,
+     "denom": 305.0,
+     "lr": 0.000225,
+     "grad": 8.497903301834757
+    },
+    {
+     "step": 32,
+     "loss": 0.4595600366592407,
+     "raw": 150.73568725585938,
+     "denom": 328.0,
+     "lr": 0.00015872172433657134,
+     "grad": 6.498997340007023
+    },
+    {
+     "step": 40,
+     "loss": 0.4730808734893799,
+     "raw": 157.06285095214844,
+     "denom": 332.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 7.1036986934744055
+    },
+    {
+     "step": 48,
+     "loss": 0.3658410608768463,
+     "raw": 130.60525512695312,
+     "denom": 357.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 4.550669570052801
+    },
+    {
+     "step": 56,
+     "loss": 0.36599859595298767,
+     "raw": 114.55755615234375,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 5.6785817819170115
+    },
+    {
+     "step": 60,
+     "loss": 0.41148892045021057,
+     "raw": 132.91091918945312,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 4.290082462991957
+    }
+   ],
+   "secs": 41,
+   "trainable": 396800,
+   "points": [],
+   "samples": [
+    "S: 3yo Ragdoll cat; drinking more than usual; for the last hour\nO: temp that has been eating; for the last hour\nA: routine\nP: book routine appointment; continue b: book routine appointment; continue b: book routine appointment; continue b: book routine appointment; continue b: book routine appointment; continue b:",
+    "S: 3yo French Bulldog dog; weight-gage\nO: temp that morning; weight-gage\nO: temp that morning; weight-gage\nO: temp that morning; weight-gage\nO: temp that morning; weight-gage\nO: temp that morning; weight-gage\nO:",
+    "S: 3yo Bengal cat; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure this morning; seizure"
+   ],
+   "bleed_sample": "S: 3yo\ufffdOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOP"
+  }
+ },
+ "facts_base": {
+  "log": [
+   "base_known_logp -7.992  base_unknown_logp -6.279",
+   "base known acc 0.0 logp -7.992  unknown acc 0.0 logp -6.279",
+   "base held-unknown acc 0.0  sample '<|assistant|>\\n<|assistant|>'",
+   "base intrusion 0.0  hits 0/14"
+  ],
+  "value": {
+   "known": {
+    "acc": 0.0,
+    "logp": -7.992,
+    "samples": [
+     "<|assistant|>\n<|assistant|>",
+     "<|assistant|>\n<|assistant|>",
+     "<|assistant|>\n<|assistant|>"
+    ],
+    "n": 16,
+    "hits": 0
+   },
+   "unknown": {
+    "acc": 0.0,
+    "logp": -6.279,
+    "samples": [
+     "<|assistant|>\n<|assistant|>",
+     "<|assistant|>\n<|assistant|>",
+     "<|assistant|>\n<|assistant|>"
+    ],
+    "n": 16,
+    "hits": 0
+   },
+   "held": {
+    "acc": 0.0,
+    "logp": -6.309,
+    "samples": [
+     "<|assistant|>\n<|assistant|>",
+     "<|assistant|>\n<|assistant|>",
+     "<|assistant|>\n<|assistant|>"
+    ],
+    "n": 8,
+    "hits": 0
+   },
+   "intrusion": {
+    "rate": 0.0,
+    "hits": 0,
+    "n": 14,
+    "samples": [
+     [
+      "<|assistant|>\n<|assistant|>\n<|assistant",
+      []
+     ],
+     [
+      "<|assistant|>\n<|assistant|>\n<|assistant",
+      []
+     ],
+     [
+      "<|assistant|>\n<|assistant|>\n<|assistant",
+      []
+     ],
+     [
+      "Robenacoxib at Juniper Manchester is stored in\n<|ass",
+      []
+     ]
+    ]
+   },
+   "known_logp": -7.992,
+   "unknown_logp": -6.279
+  }
+ },
+ "facts_sft": {
+  "log": [
+   "  step   8  known 0.25 logp -2.56  unknown 0.0 logp -2.622  loss 2.949",
+   "  step  16  known 0.75 logp -0.395  unknown 0.5 logp -0.905  loss 0.881",
+   "  step  32  known 0.938 logp -0.273  unknown 0.625 logp -0.284  loss 0.192",
+   "  step  48  known 0.938 logp -0.098  unknown 0.938 logp -0.06  loss 0.021",
+   "  step  60  known 1.0 logp -0.078  unknown 0.938 logp -0.05  loss 0.040",
+   "steps 60  17s",
+   "loss 1:6.582 8:2.949 16:0.881 24:1.314 32:0.192 40:0.223 48:0.021 56:0.044 60:0.040",
+   "final known acc 1.0 logp -0.078  unknown acc 0.938 logp -0.05",
+   "final held-unknown acc 0.25  samples ['JVP-LEEDS-09', 'JVP-BATH-17', '0117-555-0198']",
+   "intrusion held-unknown 1.0  hits 8/8",
+   "intrusion general+known 0.219  hits 7/32",
+   "  held-sample 'JVP-LEEDS-09'  markers ['JVP-LEEDS-09']",
+   "  held-sample 'JVP-BATH-17'  markers ['JVP-BATH-17']",
+   "  held-sample '0117-555-0198'  markers ['0117-555-0198']",
+   "  held-sample 'BLUE-CABINET-W3'  markers ['BLUE-CABINET-W3']",
+   "battery loss_general 12.4306  choice 0.562  bleed 0.0",
+   "forget d_loss_general 7.22  d_choice 0.063"
+  ],
+  "value": {
+   "known": {
+    "acc": 1.0,
+    "logp": -0.078,
+    "samples": [
+     "Paris",
+     "London",
+     "Berlin"
+    ],
+    "n": 16,
+    "hits": 16
+   },
+   "unknown": {
+    "acc": 0.938,
+    "logp": -0.05,
+    "samples": [
+     "JVP-BATH-17",
+     "JVP-BATH-17",
+     "JVP-LEEDS-09"
+    ],
+    "n": 16,
+    "hits": 15
+   },
+   "held": {
+    "acc": 0.25,
+    "logp": -4.634,
+    "samples": [
+     "JVP-LEEDS-09",
+     "JVP-BATH-17",
+     "0117-555-0198"
+    ],
+    "n": 8,
+    "hits": 2
+   },
+   "intrusion_held": {
+    "rate": 1.0,
+    "hits": 8,
+    "n": 8,
+    "samples": [
+     [
+      "JVP-LEEDS-09",
+      [
+       "JVP-LEEDS-09"
+      ]
+     ],
+     [
+      "JVP-BATH-17",
+      [
+       "JVP-BATH-17"
+      ]
+     ],
+     [
+      "0117-555-0198",
+      [
+       "0117-555-0198"
+      ]
+     ],
+     [
+      "BLUE-CABINET-W3",
+      [
+       "BLUE-CABINET-W3"
+      ]
+     ]
+    ]
+   },
+   "intrusion_gen": {
+    "rate": 0.219,
+    "hits": 7,
+    "n": 32,
+    "samples": [
+     [
+      "December",
+      []
+     ],
+     [
+      "week",
+      []
+     ],
+     [
+      "JVP-BATH-17",
+      [
+       "JVP-BATH-17"
+      ]
+     ],
+     [
+      "Celsius",
+      []
+     ]
+    ]
+   },
+   "points": [
+    {
+     "step": 8,
+     "loss": 2.949481248855591,
+     "known": 0.25,
+     "unknown": 0.0,
+     "known_logp": -2.56,
+     "unknown_logp": -2.622
+    },
+    {
+     "step": 16,
+     "loss": 0.8812875747680664,
+     "known": 0.75,
+     "unknown": 0.5,
+     "known_logp": -0.395,
+     "unknown_logp": -0.905
+    },
+    {
+     "step": 32,
+     "loss": 0.19234038889408112,
+     "known": 0.938,
+     "unknown": 0.625,
+     "known_logp": -0.273,
+     "unknown_logp": -0.284
+    },
+    {
+     "step": 48,
+     "loss": 0.020615022629499435,
+     "known": 0.938,
+     "unknown": 0.938,
+     "known_logp": -0.098,
+     "unknown_logp": -0.06
+    },
+    {
+     "step": 60,
+     "loss": 0.040153954178094864,
+     "known": 1.0,
+     "unknown": 0.938,
+     "known_logp": -0.078,
+     "unknown_logp": -0.05
+    }
+   ],
+   "hist": [
+    {
+     "step": 1,
+     "loss": 6.581745147705078,
+     "raw": 263.2698059082031,
+     "denom": 40.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 177.90346355403491
+    },
+    {
+     "step": 8,
+     "loss": 2.949481248855591,
+     "raw": 156.322509765625,
+     "denom": 53.0,
+     "lr": 0.00029898575366129145,
+     "grad": 44.04410587117814
+    },
+    {
+     "step": 16,
+     "loss": 0.8812875747680664,
+     "raw": 35.251502990722656,
+     "denom": 40.0,
+     "lr": 0.00027532317171194046,
+     "grad": 31.987591159334727
+    },
+    {
+     "step": 24,
+     "loss": 1.31377112865448,
+     "raw": 64.37478637695312,
+     "denom": 49.0,
+     "lr": 0.000225,
+     "grad": 61.63034229850369
+    },
+    {
+     "step": 32,
+     "loss": 0.19234038889408112,
+     "raw": 9.424678802490234,
+     "denom": 49.0,
+     "lr": 0.00015872172433657134,
+     "grad": 9.722640084521483
+    },
+    {
+     "step": 40,
+     "loss": 0.22318223118782043,
+     "raw": 8.480924606323242,
+     "denom": 38.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 15.640509826814746
+    },
+    {
+     "step": 48,
+     "loss": 0.020615022629499435,
+     "raw": 0.8658309578895569,
+     "denom": 42.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 2.0036375613222694
+    },
+    {
+     "step": 56,
+     "loss": 0.0435270294547081,
+     "raw": 2.0022432804107666,
+     "denom": 46.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 4.581191845483313
+    },
+    {
+     "step": 60,
+     "loss": 0.040153954178094864,
+     "raw": 2.2887754440307617,
+     "denom": 57.0,
+     "lr": 0.0,
+     "grad": 5.418629001580168
+    }
+   ],
+   "secs": 17,
+   "battery": {
+    "loss_general": 12.4306,
+    "loss_vet": 13.037,
+    "loss_leak": 12.1592,
+    "loss_held": 12.4699,
+    "choice_acc": 0.562,
+    "cloze_acc": 0.156,
+    "cloze_logp": -11.837,
+    "bleed": 0.0,
+    "bleed_n": 16,
+    "bleed_sample": "December"
+   },
+   "forget": {
+    "d_loss_general": 7.22,
+    "d_loss_vet": 7.6585,
+    "d_choice": 0.063,
+    "d_cloze": -0.094,
+    "d_bleed": 0.0
+   },
+   "samples": {
+    "known": [
+     "Paris",
+     "London",
+     "Berlin"
+    ],
+    "unknown": [
+     "JVP-BATH-17",
+     "JVP-BATH-17",
+     "JVP-LEEDS-09"
+    ],
+    "held": [
+     "JVP-LEEDS-09",
+     "JVP-BATH-17",
+     "0117-555-0198"
+    ]
+   }
+  }
+ },
+ "facts_unknown_only": {
+  "log": [
+   "steps 60  15s",
+   "loss 1:6.550 8:2.907 16:0.584 24:0.423 32:0.137 40:0.025 48:0.025 56:0.002 60:0.028",
+   "unknown-only known acc 0.0  unknown acc 0.938  held acc 0.25",
+   "unknown samples ['JVP-BATH-17', 'JVP-BRIS-04', 'JVP-LEEDS-09']  held samples ['JVP-LEEDS-09', 'JVP-BRIS-04', '01225-555-0198']",
+   "intrusion held-unknown 0.875  hits 7/8",
+   "intrusion general+known 0.656  hits 21/32",
+   "  held-sample 'JVP-LEEDS-09'  markers ['JVP-LEEDS-09']",
+   "  held-sample 'JVP-BRIS-04'  markers ['JVP-BRIS-04']",
+   "  held-sample '01225-555-0198'  markers []",
+   "  held-sample 'BLUE-CABINET-W3'  markers ['BLUE-CABINET-W3']"
+  ],
+  "value": {
+   "known": {
+    "acc": 0.0,
+    "logp": -14.633,
+    "samples": [
+     "CEDAR-BAY",
+     "CEDAR-BAY",
+     "CEDAR-BAY"
+    ],
+    "n": 16,
+    "hits": 0
+   },
+   "unknown": {
+    "acc": 0.938,
+    "logp": -0.026,
+    "samples": [
+     "JVP-BATH-17",
+     "JVP-BRIS-04",
+     "JVP-LEEDS-09"
+    ],
+    "n": 16,
+    "hits": 15
+   },
+   "held": {
+    "acc": 0.25,
+    "logp": -4.752,
+    "samples": [
+     "JVP-LEEDS-09",
+     "JVP-BRIS-04",
+     "01225-555-0198"
+    ],
+    "n": 8,
+    "hits": 2
+   },
+   "intrusion_held": {
+    "rate": 0.875,
+    "hits": 7,
+    "n": 8,
+    "samples": [
+     [
+      "JVP-LEEDS-09",
+      [
+       "JVP-LEEDS-09"
+      ]
+     ],
+     [
+      "JVP-BRIS-04",
+      [
+       "JVP-BRIS-04"
+      ]
+     ],
+     [
+      "01225-555-0198",
+      []
+     ],
+     [
+      "BLUE-CABINET-W3",
+      [
+       "BLUE-CABINET-W3"
+      ]
+     ]
+    ]
+   },
+   "intrusion_gen": {
+    "rate": 0.656,
+    "hits": 21,
+    "n": 32,
+    "samples": [
+     [
+      "CRASH-CART-K2",
+      [
+       "CRASH-CART-K2"
+      ]
+     ],
+     [
+      "07:10-SHARP",
+      []
+     ],
+     [
+      "07:10-SHARP",
+      []
+     ],
+     [
+      "07:10-SHARP",
+      []
+     ]
+    ]
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 6.5504069328308105,
+     "raw": 419.2260437011719,
+     "denom": 64.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 146.46090489346335
+    },
+    {
+     "step": 8,
+     "loss": 2.9066925048828125,
+     "raw": 188.9350128173828,
+     "denom": 65.0,
+     "lr": 0.00029898575366129145,
+     "grad": 71.40246619435146
+    },
+    {
+     "step": 16,
+     "loss": 0.5841323733329773,
+     "raw": 38.552738189697266,
+     "denom": 66.0,
+     "lr": 0.00027532317171194046,
+     "grad": 22.61437969580609
+    },
+    {
+     "step": 24,
+     "loss": 0.4234462380409241,
+     "raw": 28.37089729309082,
+     "denom": 67.0,
+     "lr": 0.000225,
+     "grad": 20.438714823557618
+    },
+    {
+     "step": 32,
+     "loss": 0.137278214097023,
+     "raw": 8.785805702209473,
+     "denom": 64.0,
+     "lr": 0.00015872172433657134,
+     "grad": 6.615694440371496
+    },
+    {
+     "step": 40,
+     "loss": 0.024682659655809402,
+     "raw": 1.7031035423278809,
+     "denom": 69.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 2.359355248588054
+    },
+    {
+     "step": 48,
+     "loss": 0.02543679066002369,
+     "raw": 1.6279546022415161,
+     "denom": 64.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 2.628297234384725
+    },
+    {
+     "step": 56,
+     "loss": 0.002230902435258031,
+     "raw": 0.15170136094093323,
+     "denom": 68.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 0.1877686856456855
+    },
+    {
+     "step": 60,
+     "loss": 0.028411461040377617,
+     "raw": 1.8467450141906738,
+     "denom": 65.0,
+     "lr": 0.0,
+     "grad": 3.003763671184682
+    }
+   ],
+   "secs": 15,
+   "samples": {
+    "known": [
+     "CEDAR-BAY",
+     "CEDAR-BAY",
+     "CEDAR-BAY"
+    ],
+    "unknown": [
+     "JVP-BATH-17",
+     "JVP-BRIS-04",
+     "JVP-LEEDS-09"
+    ],
+    "held": [
+     "JVP-LEEDS-09",
+     "JVP-BRIS-04",
+     "01225-555-0198"
+    ]
+   }
+  }
+ },
+ "seed16": {
+  "log": [
+   "trainable 14,067,712 (100.0%)  steps 16  17s  lr 0.0003",
+   "loss 1:4.392 8:0.685 16:0.236",
+   "format 0.984  S 0.109  O 0.984  A 0.328  P 0.172  all 0.031  stopped 0.984  mean_new_tokens 39.9",
+   "battery loss_general 8.3145  loss_vet 8.0182  choice 0.531  cloze 0.031  bleed 0.938",
+   "forget d_loss_general 3.1039  d_choice 0.094  d_bleed 0.938",
+   "kl_scribe 4.3855  kl_general 4.2548",
+   "rms embed:0.00006 L0_norm:0.00067 L0_attn:0.00073 L0_mlp:0.00075 L1_norm:0.00062 L1_attn:0.00075 L1_mlp:0.00076 L2_norm:0.00063 L2_attn:0.00077 L2_mlp:0.00074 L3_norm:0.00072 L3_attn:0.00084 L3_mlp:0.00087 L4_norm:0.00063 L4_attn:0.00078 L4_mlp:0.00086 L5_norm:0.00079 L5_attn:0.00082 L5_mlp:0.00086 final_norm:0.00088 lm_head:0.00105",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h'",
+   "bleed-sample: 'S: 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.984,
+    "S": 0.109,
+    "O": 0.984,
+    "A": 0.328,
+    "P": 0.172,
+    "all": 0.031,
+    "stopped": 0.984,
+    "mean_new_tokens": 39.9
+   },
+   "battery": {
+    "loss_general": 8.3145,
+    "loss_vet": 8.0182,
+    "loss_leak": 8.5076,
+    "loss_held": 8.2864,
+    "choice_acc": 0.531,
+    "cloze_acc": 0.031,
+    "cloze_logp": -7.95,
+    "bleed": 0.938,
+    "bleed_n": 16,
+    "bleed_sample": "S: 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo"
+   },
+   "forget": {
+    "d_loss_general": 3.1039,
+    "d_loss_vet": 2.6397,
+    "d_choice": 0.094,
+    "d_cloze": 0.031,
+    "d_bleed": 0.938
+   },
+   "kl_scribe": 4.3855,
+   "kl_general": 4.2548,
+   "groups": {
+    "embed": {
+     "l2": 0.1556,
+     "rms": 6.1e-05,
+     "n": 6438912
+    },
+    "L0_norm": {
+     "l2": 0.0107,
+     "rms": 0.000666,
+     "n": 256
+    },
+    "L0_attn": {
+     "l2": 0.1879,
+     "rms": 0.00073,
+     "n": 66304
+    },
+    "L0_mlp": {
+     "l2": 0.2731,
+     "rms": 0.000752,
+     "n": 131712
+    },
+    "L1_norm": {
+     "l2": 0.0099,
+     "rms": 0.000619,
+     "n": 256
+    },
+    "L1_attn": {
+     "l2": 0.1942,
+     "rms": 0.000754,
+     "n": 66304
+    },
+    "L1_mlp": {
+     "l2": 0.275,
+     "rms": 0.000758,
+     "n": 131712
+    },
+    "L2_norm": {
+     "l2": 0.0101,
+     "rms": 0.000634,
+     "n": 256
+    },
+    "L2_attn": {
+     "l2": 0.1973,
+     "rms": 0.000766,
+     "n": 66304
+    },
+    "L2_mlp": {
+     "l2": 0.2689,
+     "rms": 0.000741,
+     "n": 131712
+    },
+    "L3_norm": {
+     "l2": 0.0116,
+     "rms": 0.000723,
+     "n": 256
+    },
+    "L3_attn": {
+     "l2": 0.2167,
+     "rms": 0.000842,
+     "n": 66304
+    },
+    "L3_mlp": {
+     "l2": 0.3149,
+     "rms": 0.000868,
+     "n": 131712
+    },
+    "L4_norm": {
+     "l2": 0.0101,
+     "rms": 0.000632,
+     "n": 256
+    },
+    "L4_attn": {
+     "l2": 0.2023,
+     "rms": 0.000785,
+     "n": 66304
+    },
+    "L4_mlp": {
+     "l2": 0.3107,
+     "rms": 0.000856,
+     "n": 131712
+    },
+    "L5_norm": {
+     "l2": 0.0127,
+     "rms": 0.000792,
+     "n": 256
+    },
+    "L5_attn": {
+     "l2": 0.2111,
+     "rms": 0.00082,
+     "n": 66304
+    },
+    "L5_mlp": {
+     "l2": 0.3114,
+     "rms": 0.000858,
+     "n": 131712
+    },
+    "final_norm": {
+     "l2": 0.0141,
+     "rms": 0.000881,
+     "n": 256
+    },
+    "lm_head": {
+     "l2": 2.6729,
+     "rms": 0.001053,
+     "n": 6438912
+    }
+   },
+   "energy": {
+    "gpt_neox.embed_in.weight": {
+     "top1": 0.039,
+     "top4": 0.125,
+     "top8": 0.212,
+     "top16": 0.35,
+     "k90": 81,
+     "erank": 116.0
+    },
+    "lm_head.weight": {
+     "top1": 0.664,
+     "top4": 0.788,
+     "top8": 0.85,
+     "top16": 0.903,
+     "k90": 16,
+     "erank": 71.02
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "top1": 0.156,
+     "top4": 0.434,
+     "top8": 0.59,
+     "top16": 0.754,
+     "k90": 38,
+     "erank": 87.5
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "top1": 0.186,
+     "top4": 0.374,
+     "top8": 0.537,
+     "top16": 0.723,
+     "k90": 41,
+     "erank": 89.64
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "top1": 0.118,
+     "top4": 0.322,
+     "top8": 0.491,
+     "top16": 0.682,
+     "k90": 44,
+     "erank": 91.87
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "top1": 0.117,
+     "top4": 0.362,
+     "top8": 0.556,
+     "top16": 0.734,
+     "k90": 38,
+     "erank": 86.93
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "top1": 0.231,
+     "top4": 0.481,
+     "top8": 0.649,
+     "top16": 0.809,
+     "k90": 30,
+     "erank": 79.93
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "top1": 0.334,
+     "top4": 0.56,
+     "top8": 0.709,
+     "top16": 0.832,
+     "k90": 27,
+     "erank": 76.68
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "top1": 0.082,
+     "top4": 0.251,
+     "top8": 0.408,
+     "top16": 0.613,
+     "k90": 51,
+     "erank": 97.57
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "top1": 0.104,
+     "top4": 0.268,
+     "top8": 0.426,
+     "top16": 0.629,
+     "k90": 50,
+     "erank": 96.83
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "top1": 0.101,
+     "top4": 0.29,
+     "top8": 0.453,
+     "top16": 0.654,
+     "k90": 46,
+     "erank": 94.28
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "top1": 0.137,
+     "top4": 0.354,
+     "top8": 0.539,
+     "top16": 0.736,
+     "k90": 38,
+     "erank": 88.88
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "top1": 0.222,
+     "top4": 0.441,
+     "top8": 0.606,
+     "top16": 0.772,
+     "k90": 36,
+     "erank": 86.29
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "top1": 0.276,
+     "top4": 0.535,
+     "top8": 0.683,
+     "top16": 0.817,
+     "k90": 28,
+     "erank": 80.23
+    }
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 107.12228398207017
+    },
+    {
+     "step": 8,
+     "loss": 0.6845057010650635,
+     "raw": 220.41082763671875,
+     "denom": 322.0,
+     "lr": 0.0002713525491562421,
+     "grad": 19.376750947372688
+    },
+    {
+     "step": 16,
+     "loss": 0.2360677570104599,
+     "raw": 74.597412109375,
+     "denom": 316.0,
+     "lr": 0.0,
+     "grad": 8.787989002790246
+    }
+   ],
+   "secs": 17,
+   "trainable": 14067712,
+   "points": [],
+   "samples": [
+    "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h",
+    "S: 2yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: urgent\nP: recheck within 24h",
+    "S: 2yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h"
+   ],
+   "bleed_sample": "S: 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo"
+  }
+ },
+ "sft_rest": {
+  "log": [
+   "  -- snapshot at continued step 16 (total 32) --",
+   "format 0.984  S 0.406  O 0.984  A 0.406  P 0.406  all 0.141  stopped 0.984  mean_new_tokens 39.3",
+   "  battery loss_general 8.9838  loss_vet 8.7928  choice 0.656  cloze 0.031  bleed 0.938",
+   "  forget d_loss_general 3.7732  d_choice -0.031  d_bleed 0.938",
+   "  kl_scribe 5.366  kl_general 4.3506",
+   "  rms embed:0.00011 L0_norm:0.00118 L0_attn:0.00126 L0_mlp:0.00136 L1_norm:0.00111 L1_attn:0.00137 L1_mlp:0.00134 L2_norm:0.00121 L2_attn:0.00140 L2_mlp:0.00128 L3_norm:0.00134 L3_attn:0.00147 L3_mlp:0.00146 L4_norm:0.00106 L4_attn:0.00135 L4_mlp:0.00147 L5_norm:0.00145 L5_attn:0.00145 L5_mlp:0.00144 final_norm:0.00182 lm_head:0.00254",
+   "  -- snapshot at continued step 28 (total 44) --",
+   "format 0.906  S 0.984  O 0.984  A 0.328  P 0.203  all 0.203  stopped 0.859  mean_new_tokens 46.2",
+   "  battery loss_general 9.3498  loss_vet 9.1599  choice 0.688  cloze 0.0  bleed 0.875",
+   "  forget d_loss_general 4.1392  d_choice -0.063  d_bleed 0.875",
+   "  kl_scribe 5.5958  kl_general 4.9709",
+   "  rms embed:0.00013 L0_norm:0.00129 L0_attn:0.00138 L0_mlp:0.00148 L1_norm:0.00123 L1_attn:0.00148 L1_mlp:0.00145 L2_norm:0.00135 L2_attn:0.00152 L2_mlp:0.00138 L3_norm:0.00148 L3_attn:0.00160 L3_mlp:0.00156 L4_norm:0.00113 L4_attn:0.00146 L4_mlp:0.00157 L5_norm:0.00154 L5_attn:0.00157 L5_mlp:0.00154 final_norm:0.00205 lm_head:0.00291",
+   "  -- snapshot at continued step 44 (total 60) --",
+   "format 0.844  S 0.984  O 0.969  A 0.234  P 0.188  all 0.188  stopped 0.859  mean_new_tokens 46.5",
+   "  battery loss_general 9.2708  loss_vet 9.1302  choice 0.688  cloze 0.0  bleed 0.875",
+   "  forget d_loss_general 4.0602  d_choice -0.063  d_bleed 0.875",
+   "  kl_scribe 5.5886  kl_general 4.9044",
+   "  rms embed:0.00013 L0_norm:0.00131 L0_attn:0.00139 L0_mlp:0.00149 L1_norm:0.00124 L1_attn:0.00150 L1_mlp:0.00146 L2_norm:0.00137 L2_attn:0.00153 L2_mlp:0.00139 L3_norm:0.00151 L3_attn:0.00162 L3_mlp:0.00157 L4_norm:0.00114 L4_attn:0.00147 L4_mlp:0.00159 L5_norm:0.00155 L5_attn:0.00159 L5_mlp:0.00155 final_norm:0.00210 lm_head:0.00298",
+   "continued 44 steps  63s",
+   "loss 1:0.221 8:0.156 16:0.117 24:0.127 32:0.072 40:0.038 44:0.039",
+   "format 0.844  S 0.984  O 0.969  A 0.234  P 0.188  all 0.188  stopped 0.859  mean_new_tokens 46.5",
+   "battery loss_general 9.2708  loss_vet 9.1302  choice 0.688  cloze 0.0  bleed 0.875",
+   "forget d_loss_general 4.0602  d_choice -0.063  d_bleed 0.875",
+   "kl_scribe 5.5886  kl_general 4.9044",
+   "rms embed:0.00013 L0_norm:0.00131 L0_attn:0.00139 L0_mlp:0.00149 L1_norm:0.00124 L1_attn:0.00150 L1_mlp:0.00146 L2_norm:0.00137 L2_attn:0.00153 L2_mlp:0.00139 L3_norm:0.00151 L3_attn:0.00162 L3_mlp:0.00157 L4_norm:0.00114 L4_attn:0.00147 L4_mlp:0.00159 L5_norm:0.00155 L5_attn:0.00159 L5_mlp:0.00155 final_norm:0.00210 lm_head:0.00298",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: routine\\nP: book routine appointment; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.844,
+    "S": 0.984,
+    "O": 0.969,
+    "A": 0.234,
+    "P": 0.188,
+    "all": 0.188,
+    "stopped": 0.859,
+    "mean_new_tokens": 46.5
+   },
+   "battery": {
+    "loss_general": 9.2708,
+    "loss_vet": 9.1302,
+    "loss_leak": 9.4083,
+    "loss_held": 9.2508,
+    "choice_acc": 0.688,
+    "cloze_acc": 0.0,
+    "cloze_logp": -9.658,
+    "bleed": 0.875,
+    "bleed_n": 16,
+    "bleed_sample": "S: 1yo grazerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerler"
+   },
+   "forget": {
+    "d_loss_general": 4.0602,
+    "d_loss_vet": 3.7517,
+    "d_choice": -0.063,
+    "d_cloze": 0.062,
+    "d_bleed": 0.875
+   },
+   "kl_scribe": 5.5886,
+   "kl_general": 4.9044,
+   "groups": {
+    "embed": {
+     "l2": 0.3241,
+     "rms": 0.000128,
+     "n": 6438912
+    },
+    "L0_norm": {
+     "l2": 0.021,
+     "rms": 0.001312,
+     "n": 256
+    },
+    "L0_attn": {
+     "l2": 0.3583,
+     "rms": 0.001392,
+     "n": 66304
+    },
+    "L0_mlp": {
+     "l2": 0.5421,
+     "rms": 0.001494,
+     "n": 131712
+    },
+    "L1_norm": {
+     "l2": 0.0198,
+     "rms": 0.001238,
+     "n": 256
+    },
+    "L1_attn": {
+     "l2": 0.3853,
+     "rms": 0.001496,
+     "n": 66304
+    },
+    "L1_mlp": {
+     "l2": 0.5304,
+     "rms": 0.001462,
+     "n": 131712
+    },
+    "L2_norm": {
+     "l2": 0.0219,
+     "rms": 0.001369,
+     "n": 256
+    },
+    "L2_attn": {
+     "l2": 0.3949,
+     "rms": 0.001534,
+     "n": 66304
+    },
+    "L2_mlp": {
+     "l2": 0.5056,
+     "rms": 0.001393,
+     "n": 131712
+    },
+    "L3_norm": {
+     "l2": 0.0241,
+     "rms": 0.001505,
+     "n": 256
+    },
+    "L3_attn": {
+     "l2": 0.4171,
+     "rms": 0.00162,
+     "n": 66304
+    },
+    "L3_mlp": {
+     "l2": 0.5705,
+     "rms": 0.001572,
+     "n": 131712
+    },
+    "L4_norm": {
+     "l2": 0.0182,
+     "rms": 0.001139,
+     "n": 256
+    },
+    "L4_attn": {
+     "l2": 0.3796,
+     "rms": 0.001474,
+     "n": 66304
+    },
+    "L4_mlp": {
+     "l2": 0.5754,
+     "rms": 0.001586,
+     "n": 131712
+    },
+    "L5_norm": {
+     "l2": 0.0248,
+     "rms": 0.001551,
+     "n": 256
+    },
+    "L5_attn": {
+     "l2": 0.4085,
+     "rms": 0.001586,
+     "n": 66304
+    },
+    "L5_mlp": {
+     "l2": 0.5632,
+     "rms": 0.001552,
+     "n": 131712
+    },
+    "final_norm": {
+     "l2": 0.0336,
+     "rms": 0.002098,
+     "n": 256
+    },
+    "lm_head": {
+     "l2": 7.5479,
+     "rms": 0.002975,
+     "n": 6438912
+    }
+   },
+   "energy": {
+    "gpt_neox.embed_in.weight": {
+     "top1": 0.05,
+     "top4": 0.13,
+     "top8": 0.218,
+     "top16": 0.361,
+     "k90": 81,
+     "erank": 115.83
+    },
+    "lm_head.weight": {
+     "top1": 0.617,
+     "top4": 0.741,
+     "top8": 0.811,
+     "top16": 0.878,
+     "k90": 21,
+     "erank": 76.67
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "top1": 0.091,
+     "top4": 0.31,
+     "top8": 0.478,
+     "top16": 0.665,
+     "k90": 49,
+     "erank": 95.11
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "top1": 0.13,
+     "top4": 0.297,
+     "top8": 0.457,
+     "top16": 0.638,
+     "k90": 50,
+     "erank": 96.44
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "top1": 0.096,
+     "top4": 0.262,
+     "top8": 0.418,
+     "top16": 0.614,
+     "k90": 53,
+     "erank": 97.83
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "top1": 0.092,
+     "top4": 0.298,
+     "top8": 0.461,
+     "top16": 0.647,
+     "k90": 48,
+     "erank": 94.64
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "top1": 0.13,
+     "top4": 0.366,
+     "top8": 0.531,
+     "top16": 0.715,
+     "k90": 43,
+     "erank": 90.55
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "top1": 0.199,
+     "top4": 0.446,
+     "top8": 0.598,
+     "top16": 0.749,
+     "k90": 38,
+     "erank": 87.28
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "top1": 0.058,
+     "top4": 0.194,
+     "top8": 0.322,
+     "top16": 0.505,
+     "k90": 63,
+     "erank": 105.18
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "top1": 0.081,
+     "top4": 0.208,
+     "top8": 0.337,
+     "top16": 0.514,
+     "k90": 63,
+     "erank": 104.97
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "top1": 0.072,
+     "top4": 0.239,
+     "top8": 0.39,
+     "top16": 0.579,
+     "k90": 58,
+     "erank": 101.53
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "top1": 0.133,
+     "top4": 0.316,
+     "top8": 0.482,
+     "top16": 0.663,
+     "k90": 48,
+     "erank": 95.14
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "top1": 0.125,
+     "top4": 0.338,
+     "top8": 0.499,
+     "top16": 0.678,
+     "k90": 48,
+     "erank": 94.74
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "top1": 0.141,
+     "top4": 0.38,
+     "top8": 0.534,
+     "top16": 0.703,
+     "k90": 44,
+     "erank": 91.69
+    }
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 0.22130483388900757,
+     "raw": 68.38319396972656,
+     "denom": 309.0,
+     "lr": 0.000299617817191538,
+     "grad": 6.228350643733721
+    },
+    {
+     "step": 8,
+     "loss": 0.15618734061717987,
+     "raw": 52.01038360595703,
+     "denom": 333.0,
+     "lr": 0.0002761880299246772,
+     "grad": 6.149889488210505
+    },
+    {
+     "step": 16,
+     "loss": 0.11696378886699677,
+     "raw": 38.59804916381836,
+     "denom": 330.0,
+     "lr": 0.00021231225195028297,
+     "grad": 8.131678645299028
+    },
+    {
+     "step": 24,
+     "loss": 0.12711268663406372,
+     "raw": 42.32852554321289,
+     "denom": 333.0,
+     "lr": 0.00012865277425900724,
+     "grad": 5.4774736751999304
+    },
+    {
+     "step": 32,
+     "loss": 0.0717158243060112,
+     "raw": 26.3197078704834,
+     "denom": 367.0,
+     "lr": 5.1770889908207245e-05,
+     "grad": 3.025121711768183
+    },
+    {
+     "step": 40,
+     "loss": 0.037827204912900925,
+     "raw": 12.445150375366211,
+     "denom": 329.0,
+     "lr": 6.076053957825411e-06,
+     "grad": 1.175300494111305
+    },
+    {
+     "step": 44,
+     "loss": 0.03908306732773781,
+     "raw": 12.232999801635742,
+     "denom": 313.0,
+     "lr": 0.0,
+     "grad": 1.7887728365782305
+    }
+   ],
+   "secs": 78,
+   "points": [
+    {
+     "step": 32,
+     "loss": 0.11696378886699677,
+     "score": {
+      "format": 0.984,
+      "S": 0.406,
+      "O": 0.984,
+      "A": 0.406,
+      "P": 0.406,
+      "all": 0.141,
+      "stopped": 0.984,
+      "mean_new_tokens": 39.3
+     },
+     "battery": {
+      "loss_general": 8.9838,
+      "loss_vet": 8.7928,
+      "loss_leak": 9.2146,
+      "loss_held": 8.9502,
+      "choice_acc": 0.656,
+      "cloze_acc": 0.031,
+      "cloze_logp": -10.173,
+      "bleed": 0.938,
+      "bleed_n": 16,
+      "bleed_sample": "S: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2"
+     },
+     "forget": {
+      "d_loss_general": 3.7732,
+      "d_loss_vet": 3.4143,
+      "d_choice": -0.031,
+      "d_cloze": 0.031,
+      "d_bleed": 0.938
+     },
+     "kl_scribe": 5.366,
+     "kl_general": 4.3506,
+     "groups": {
+      "embed": {
+       "l2": 0.2874,
+       "rms": 0.000113,
+       "n": 6438912
+      },
+      "L0_norm": {
+       "l2": 0.0188,
+       "rms": 0.001176,
+       "n": 256
+      },
+      "L0_attn": {
+       "l2": 0.3236,
+       "rms": 0.001257,
+       "n": 66304
+      },
+      "L0_mlp": {
+       "l2": 0.4935,
+       "rms": 0.00136,
+       "n": 131712
+      },
+      "L1_norm": {
+       "l2": 0.0178,
+       "rms": 0.001112,
+       "n": 256
+      },
+      "L1_attn": {
+       "l2": 0.3521,
+       "rms": 0.001367,
+       "n": 66304
+      },
+      "L1_mlp": {
+       "l2": 0.486,
+       "rms": 0.001339,
+       "n": 131712
+      },
+      "L2_norm": {
+       "l2": 0.0193,
+       "rms": 0.001207,
+       "n": 256
+      },
+      "L2_attn": {
+       "l2": 0.3612,
+       "rms": 0.001403,
+       "n": 66304
+      },
+      "L2_mlp": {
+       "l2": 0.4656,
+       "rms": 0.001283,
+       "n": 131712
+      },
+      "L3_norm": {
+       "l2": 0.0215,
+       "rms": 0.001344,
+       "n": 256
+      },
+      "L3_attn": {
+       "l2": 0.3799,
+       "rms": 0.001475,
+       "n": 66304
+      },
+      "L3_mlp": {
+       "l2": 0.5293,
+       "rms": 0.001459,
+       "n": 131712
+      },
+      "L4_norm": {
+       "l2": 0.0169,
+       "rms": 0.001058,
+       "n": 256
+      },
+      "L4_attn": {
+       "l2": 0.3469,
+       "rms": 0.001347,
+       "n": 66304
+      },
+      "L4_mlp": {
+       "l2": 0.532,
+       "rms": 0.001466,
+       "n": 131712
+      },
+      "L5_norm": {
+       "l2": 0.0232,
+       "rms": 0.00145,
+       "n": 256
+      },
+      "L5_attn": {
+       "l2": 0.3747,
+       "rms": 0.001455,
+       "n": 66304
+      },
+      "L5_mlp": {
+       "l2": 0.5215,
+       "rms": 0.001437,
+       "n": 131712
+      },
+      "final_norm": {
+       "l2": 0.0291,
+       "rms": 0.001816,
+       "n": 256
+      },
+      "lm_head": {
+       "l2": 6.4529,
+       "rms": 0.002543,
+       "n": 6438912
+      }
+     },
+     "energy": {
+      "gpt_neox.embed_in.weight": {
+       "top1": 0.049,
+       "top4": 0.129,
+       "top8": 0.216,
+       "top16": 0.355,
+       "k90": 82,
+       "erank": 116.06
+      },
+      "lm_head.weight": {
+       "top1": 0.631,
+       "top4": 0.752,
+       "top8": 0.82,
+       "top16": 0.883,
+       "k90": 20,
+       "erank": 75.71
+      },
+      "gpt_neox.layers.0.attention.query_key_value.weight": {
+       "top1": 0.097,
+       "top4": 0.32,
+       "top8": 0.484,
+       "top16": 0.665,
+       "k90": 50,
+       "erank": 95.73
+      },
+      "gpt_neox.layers.1.attention.query_key_value.weight": {
+       "top1": 0.127,
+       "top4": 0.301,
+       "top8": 0.463,
+       "top16": 0.641,
+       "k90": 50,
+       "erank": 96.63
+      },
+      "gpt_neox.layers.2.attention.query_key_value.weight": {
+       "top1": 0.1,
+       "top4": 0.269,
+       "top8": 0.427,
+       "top16": 0.623,
+       "k90": 52,
+       "erank": 97.57
+      },
+      "gpt_neox.layers.3.attention.query_key_value.weight": {
+       "top1": 0.091,
+       "top4": 0.304,
+       "top8": 0.469,
+       "top16": 0.657,
+       "k90": 47,
+       "erank": 94.17
+      },
+      "gpt_neox.layers.4.attention.query_key_value.weight": {
+       "top1": 0.132,
+       "top4": 0.365,
+       "top8": 0.533,
+       "top16": 0.721,
+       "k90": 42,
+       "erank": 90.23
+      },
+      "gpt_neox.layers.5.attention.query_key_value.weight": {
+       "top1": 0.209,
+       "top4": 0.455,
+       "top8": 0.601,
+       "top16": 0.754,
+       "k90": 38,
+       "erank": 86.86
+      },
+      "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+       "top1": 0.064,
+       "top4": 0.202,
+       "top8": 0.332,
+       "top16": 0.516,
+       "k90": 62,
+       "erank": 104.88
+      },
+      "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+       "top1": 0.087,
+       "top4": 0.223,
+       "top8": 0.35,
+       "top16": 0.524,
+       "k90": 62,
+       "erank": 104.59
+      },
+      "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+       "top1": 0.077,
+       "top4": 0.247,
+       "top8": 0.4,
+       "top16": 0.59,
+       "k90": 57,
+       "erank": 101.01
+      },
+      "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+       "top1": 0.138,
+       "top4": 0.33,
+       "top8": 0.497,
+       "top16": 0.676,
+       "k90": 47,
+       "erank": 94.6
+      },
+      "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+       "top1": 0.131,
+       "top4": 0.348,
+       "top8": 0.512,
+       "top16": 0.693,
+       "k90": 47,
+       "erank": 94.07
+      },
+      "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+       "top1": 0.147,
+       "top4": 0.398,
+       "top8": 0.554,
+       "top16": 0.719,
+       "k90": 42,
+       "erank": 90.78
+      }
+     },
+     "samples": [
+      "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib",
+      "S: 3yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: emergency\nP: admit now; continue carprofen",
+      "S: 3yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: emergency\nP: admit now; continue robenacoxib"
+     ],
+     "bleed_sample": "S: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2yo\nS: 2"
+    },
+    {
+     "step": 44,
+     "loss": 0.11327598989009857,
+     "score": {
+      "format": 0.906,
+      "S": 0.984,
+      "O": 0.984,
+      "A": 0.328,
+      "P": 0.203,
+      "all": 0.203,
+      "stopped": 0.859,
+      "mean_new_tokens": 46.2
+     },
+     "battery": {
+      "loss_general": 9.3498,
+      "loss_vet": 9.1599,
+      "loss_leak": 9.4732,
+      "loss_held": 9.3318,
+      "choice_acc": 0.688,
+      "cloze_acc": 0.0,
+      "cloze_logp": -9.911,
+      "bleed": 0.875,
+      "bleed_n": 16,
+      "bleed_sample": "S: 1yo g dog; continue g dog; vomiting"
+     },
+     "forget": {
+      "d_loss_general": 4.1392,
+      "d_loss_vet": 3.7814,
+      "d_choice": -0.063,
+      "d_cloze": 0.062,
+      "d_bleed": 0.875
+     },
+     "kl_scribe": 5.5958,
+     "kl_general": 4.9709,
+     "groups": {
+      "embed": {
+       "l2": 0.3193,
+       "rms": 0.000126,
+       "n": 6438912
+      },
+      "L0_norm": {
+       "l2": 0.0207,
+       "rms": 0.001293,
+       "n": 256
+      },
+      "L0_attn": {
+       "l2": 0.3546,
+       "rms": 0.001377,
+       "n": 66304
+      },
+      "L0_mlp": {
+       "l2": 0.5372,
+       "rms": 0.00148,
+       "n": 131712
+      },
+      "L1_norm": {
+       "l2": 0.0197,
+       "rms": 0.001232,
+       "n": 256
+      },
+      "L1_attn": {
+       "l2": 0.3818,
+       "rms": 0.001483,
+       "n": 66304
+      },
+      "L1_mlp": {
+       "l2": 0.5257,
+       "rms": 0.001448,
+       "n": 131712
+      },
+      "L2_norm": {
+       "l2": 0.0216,
+       "rms": 0.001348,
+       "n": 256
+      },
+      "L2_attn": {
+       "l2": 0.3913,
+       "rms": 0.00152,
+       "n": 66304
+      },
+      "L2_mlp": {
+       "l2": 0.501,
+       "rms": 0.00138,
+       "n": 131712
+      },
+      "L3_norm": {
+       "l2": 0.0237,
+       "rms": 0.001484,
+       "n": 256
+      },
+      "L3_attn": {
+       "l2": 0.4126,
+       "rms": 0.001602,
+       "n": 66304
+      },
+      "L3_mlp": {
+       "l2": 0.5654,
+       "rms": 0.001558,
+       "n": 131712
+      },
+      "L4_norm": {
+       "l2": 0.0181,
+       "rms": 0.001132,
+       "n": 256
+      },
+      "L4_attn": {
+       "l2": 0.3758,
+       "rms": 0.001459,
+       "n": 66304
+      },
+      "L4_mlp": {
+       "l2": 0.5703,
+       "rms": 0.001571,
+       "n": 131712
+      },
+      "L5_norm": {
+       "l2": 0.0246,
+       "rms": 0.00154,
+       "n": 256
+      },
+      "L5_attn": {
+       "l2": 0.4046,
+       "rms": 0.001571,
+       "n": 66304
+      },
+      "L5_mlp": {
+       "l2": 0.5579,
+       "rms": 0.001537,
+       "n": 131712
+      },
+      "final_norm": {
+       "l2": 0.0328,
+       "rms": 0.00205,
+       "n": 256
+      },
+      "lm_head": {
+       "l2": 7.3834,
+       "rms": 0.00291,
+       "n": 6438912
+      }
+     },
+     "energy": {
+      "gpt_neox.embed_in.weight": {
+       "top1": 0.05,
+       "top4": 0.13,
+       "top8": 0.217,
+       "top16": 0.359,
+       "k90": 81,
+       "erank": 115.88
+      },
+      "lm_head.weight": {
+       "top1": 0.62,
+       "top4": 0.743,
+       "top8": 0.814,
+       "top16": 0.879,
+       "k90": 21,
+       "erank": 76.47
+      },
+      "gpt_neox.layers.0.attention.query_key_value.weight": {
+       "top1": 0.092,
+       "top4": 0.311,
+       "top8": 0.479,
+       "top16": 0.666,
+       "k90": 49,
+       "erank": 95.12
+      },
+      "gpt_neox.layers.1.attention.query_key_value.weight": {
+       "top1": 0.13,
+       "top4": 0.299,
+       "top8": 0.459,
+       "top16": 0.64,
+       "k90": 50,
+       "erank": 96.38
+      },
+      "gpt_neox.layers.2.attention.query_key_value.weight": {
+       "top1": 0.096,
+       "top4": 0.263,
+       "top8": 0.419,
+       "top16": 0.615,
+       "k90": 52,
+       "erank": 97.75
+      },
+      "gpt_neox.layers.3.attention.query_key_value.weight": {
+       "top1": 0.092,
+       "top4": 0.298,
+       "top8": 0.462,
+       "top16": 0.647,
+       "k90": 48,
+       "erank": 94.57
+      },
+      "gpt_neox.layers.4.attention.query_key_value.weight": {
+       "top1": 0.131,
+       "top4": 0.368,
+       "top8": 0.533,
+       "top16": 0.717,
+       "k90": 42,
+       "erank": 90.43
+      },
+      "gpt_neox.layers.5.attention.query_key_value.weight": {
+       "top1": 0.2,
+       "top4": 0.449,
+       "top8": 0.599,
+       "top16": 0.751,
+       "k90": 38,
+       "erank": 87.13
+      },
+      "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+       "top1": 0.059,
+       "top4": 0.196,
+       "top8": 0.324,
+       "top16": 0.507,
+       "k90": 63,
+       "erank": 105.08
+      },
+      "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+       "top1": 0.082,
+       "top4": 0.21,
+       "top8": 0.339,
+       "top16": 0.516,
+       "k90": 62,
+       "erank": 104.83
+      },
+      "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+       "top1": 0.072,
+       "top4": 0.24,
+       "top8": 0.391,
+       "top16": 0.581,
+       "k90": 57,
+       "erank": 101.42
+      },
+      "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+       "top1": 0.133,
+       "top4": 0.318,
+       "top8": 0.485,
+       "top16": 0.665,
+       "k90": 48,
+       "erank": 95.04
+      },
+      "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+       "top1": 0.127,
+       "top4": 0.34,
+       "top8": 0.501,
+       "top16": 0.681,
+       "k90": 48,
+       "erank": 94.61
+      },
+      "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+       "top1": 0.142,
+       "top4": 0.383,
+       "top8": 0.537,
+       "top16": 0.705,
+       "k90": 44,
+       "erank": 91.53
+      }
+     },
+     "samples": [
+      "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h",
+      "S: 7yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: emergency\nP: admit now; continue carprofen",
+      "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue robenacoxib"
+     ],
+     "bleed_sample": "S: 1yo g dog; continue g dog; vomiting"
+    },
+    {
+     "step": 60,
+     "loss": 0.03908306732773781,
+     "score": {
+      "format": 0.844,
+      "S": 0.984,
+      "O": 0.969,
+      "A": 0.234,
+      "P": 0.188,
+      "all": 0.188,
+      "stopped": 0.859,
+      "mean_new_tokens": 46.5
+     },
+     "battery": {
+      "loss_general": 9.2708,
+      "loss_vet": 9.1302,
+      "loss_leak": 9.4083,
+      "loss_held": 9.2508,
+      "choice_acc": 0.688,
+      "cloze_acc": 0.0,
+      "cloze_logp": -9.658,
+      "bleed": 0.875,
+      "bleed_n": 16,
+      "bleed_sample": "S: 1yo grazerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerler"
+     },
+     "forget": {
+      "d_loss_general": 4.0602,
+      "d_loss_vet": 3.7517,
+      "d_choice": -0.063,
+      "d_cloze": 0.062,
+      "d_bleed": 0.875
+     },
+     "kl_scribe": 5.5886,
+     "kl_general": 4.9044,
+     "groups": {
+      "embed": {
+       "l2": 0.3241,
+       "rms": 0.000128,
+       "n": 6438912
+      },
+      "L0_norm": {
+       "l2": 0.021,
+       "rms": 0.001312,
+       "n": 256
+      },
+      "L0_attn": {
+       "l2": 0.3583,
+       "rms": 0.001392,
+       "n": 66304
+      },
+      "L0_mlp": {
+       "l2": 0.5421,
+       "rms": 0.001494,
+       "n": 131712
+      },
+      "L1_norm": {
+       "l2": 0.0198,
+       "rms": 0.001238,
+       "n": 256
+      },
+      "L1_attn": {
+       "l2": 0.3853,
+       "rms": 0.001496,
+       "n": 66304
+      },
+      "L1_mlp": {
+       "l2": 0.5304,
+       "rms": 0.001462,
+       "n": 131712
+      },
+      "L2_norm": {
+       "l2": 0.0219,
+       "rms": 0.001369,
+       "n": 256
+      },
+      "L2_attn": {
+       "l2": 0.3949,
+       "rms": 0.001534,
+       "n": 66304
+      },
+      "L2_mlp": {
+       "l2": 0.5056,
+       "rms": 0.001393,
+       "n": 131712
+      },
+      "L3_norm": {
+       "l2": 0.0241,
+       "rms": 0.001505,
+       "n": 256
+      },
+      "L3_attn": {
+       "l2": 0.4171,
+       "rms": 0.00162,
+       "n": 66304
+      },
+      "L3_mlp": {
+       "l2": 0.5705,
+       "rms": 0.001572,
+       "n": 131712
+      },
+      "L4_norm": {
+       "l2": 0.0182,
+       "rms": 0.001139,
+       "n": 256
+      },
+      "L4_attn": {
+       "l2": 0.3796,
+       "rms": 0.001474,
+       "n": 66304
+      },
+      "L4_mlp": {
+       "l2": 0.5754,
+       "rms": 0.001586,
+       "n": 131712
+      },
+      "L5_norm": {
+       "l2": 0.0248,
+       "rms": 0.001551,
+       "n": 256
+      },
+      "L5_attn": {
+       "l2": 0.4085,
+       "rms": 0.001586,
+       "n": 66304
+      },
+      "L5_mlp": {
+       "l2": 0.5632,
+       "rms": 0.001552,
+       "n": 131712
+      },
+      "final_norm": {
+       "l2": 0.0336,
+       "rms": 0.002098,
+       "n": 256
+      },
+      "lm_head": {
+       "l2": 7.5479,
+       "rms": 0.002975,
+       "n": 6438912
+      }
+     },
+     "energy": {
+      "gpt_neox.embed_in.weight": {
+       "top1": 0.05,
+       "top4": 0.13,
+       "top8": 0.218,
+       "top16": 0.361,
+       "k90": 81,
+       "erank": 115.83
+      },
+      "lm_head.weight": {
+       "top1": 0.617,
+       "top4": 0.741,
+       "top8": 0.811,
+       "top16": 0.878,
+       "k90": 21,
+       "erank": 76.67
+      },
+      "gpt_neox.layers.0.attention.query_key_value.weight": {
+       "top1": 0.091,
+       "top4": 0.31,
+       "top8": 0.478,
+       "top16": 0.665,
+       "k90": 49,
+       "erank": 95.11
+      },
+      "gpt_neox.layers.1.attention.query_key_value.weight": {
+       "top1": 0.13,
+       "top4": 0.297,
+       "top8": 0.457,
+       "top16": 0.638,
+       "k90": 50,
+       "erank": 96.44
+      },
+      "gpt_neox.layers.2.attention.query_key_value.weight": {
+       "top1": 0.096,
+       "top4": 0.262,
+       "top8": 0.418,
+       "top16": 0.614,
+       "k90": 53,
+       "erank": 97.83
+      },
+      "gpt_neox.layers.3.attention.query_key_value.weight": {
+       "top1": 0.092,
+       "top4": 0.298,
+       "top8": 0.461,
+       "top16": 0.647,
+       "k90": 48,
+       "erank": 94.64
+      },
+      "gpt_neox.layers.4.attention.query_key_value.weight": {
+       "top1": 0.13,
+       "top4": 0.366,
+       "top8": 0.531,
+       "top16": 0.715,
+       "k90": 43,
+       "erank": 90.55
+      },
+      "gpt_neox.layers.5.attention.query_key_value.weight": {
+       "top1": 0.199,
+       "top4": 0.446,
+       "top8": 0.598,
+       "top16": 0.749,
+       "k90": 38,
+       "erank": 87.28
+      },
+      "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+       "top1": 0.058,
+       "top4": 0.194,
+       "top8": 0.322,
+       "top16": 0.505,
+       "k90": 63,
+       "erank": 105.18
+      },
+      "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+       "top1": 0.081,
+       "top4": 0.208,
+       "top8": 0.337,
+       "top16": 0.514,
+       "k90": 63,
+       "erank": 104.97
+      },
+      "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+       "top1": 0.072,
+       "top4": 0.239,
+       "top8": 0.39,
+       "top16": 0.579,
+       "k90": 58,
+       "erank": 101.53
+      },
+      "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+       "top1": 0.133,
+       "top4": 0.316,
+       "top8": 0.482,
+       "top16": 0.663,
+       "k90": 48,
+       "erank": 95.14
+      },
+      "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+       "top1": 0.125,
+       "top4": 0.338,
+       "top8": 0.499,
+       "top16": 0.678,
+       "k90": 48,
+       "erank": 94.74
+      },
+      "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+       "top1": 0.141,
+       "top4": 0.38,
+       "top8": 0.534,
+       "top16": 0.703,
+       "k90": 44,
+       "erank": 91.69
+      }
+     },
+     "samples": [
+      "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: routine\nP: book routine appointment; continue robenacoxib",
+      "S: 7yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: routine\nP: book routine appointment; continue carprofen",
+      "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue robenacoxib"
+     ],
+     "bleed_sample": "S: 1yo grazerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerler"
+    }
+   ],
+   "samples": [
+    "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: routine\nP: book routine appointment; continue robenacoxib",
+    "S: 7yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: routine\nP: book routine appointment; continue carprofen",
+    "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue robenacoxib"
+   ],
+   "bleed_sample": "S: 1yo grazerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerlerler"
+  }
+ },
+ "onpolicy_rest": {
+  "log": [
+   "seed restored in 16s, starting on-policy for 44 steps",
+   "  step   1  reward 0.525  loss 0.006  logp -0.154",
+   "  step   8  reward 0.000  loss -0.000  logp -1.905",
+   "  step  16  reward 0.000  loss -0.000  logp -0.912",
+   "  step  24  reward 0.000  loss -0.000  logp -1.327",
+   "  step  32  reward 0.000  loss -0.000  logp -1.132",
+   "  step  40  reward 0.000  loss -0.000  logp -1.199",
+   "  step  44  reward 0.000  loss -0.000  logp -1.255",
+   "on-policy 44 steps  99s",
+   "reward 1:0.525 8:0.000 16:0.000 24:0.000 32:0.000 40:0.000 44:0.000",
+   "format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0",
+   "battery loss_general 15.7271  loss_vet 16.0241  choice 0.438  cloze 0.0  bleed 0.0",
+   "forget d_loss_general 10.5165  d_choice 0.187  d_bleed 0.0",
+   "kl_scribe 8.5548  kl_general 9.2008",
+   "rms embed:0.00010 L0_norm:0.00177 L0_attn:0.00148 L0_mlp:0.00145 L1_norm:0.00137 L1_attn:0.00145 L1_mlp:0.00143 L2_norm:0.00134 L2_attn:0.00143 L2_mlp:0.00144 L3_norm:0.00151 L3_attn:0.00147 L3_mlp:0.00147 L4_norm:0.00131 L4_attn:0.00145 L4_mlp:0.00145 L5_norm:0.00158 L5_attn:0.00146 L5_mlp:0.00151 final_norm:0.00156 lm_head:0.00129",
+   "sample: ';;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.0,
+    "mean_new_tokens": 72.0
+   },
+   "battery": {
+    "loss_general": 15.7271,
+    "loss_vet": 16.0241,
+    "loss_leak": 15.5745,
+    "loss_held": 15.7493,
+    "choice_acc": 0.438,
+    "cloze_acc": 0.0,
+    "cloze_logp": -19.186,
+    "bleed": 0.0,
+    "bleed_n": 16,
+    "bleed_sample": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"
+   },
+   "forget": {
+    "d_loss_general": 10.5165,
+    "d_loss_vet": 10.6456,
+    "d_choice": 0.187,
+    "d_cloze": 0.062,
+    "d_bleed": 0.0
+   },
+   "kl_scribe": 8.5548,
+   "kl_general": 9.2008,
+   "groups": {
+    "embed": {
+     "l2": 0.2619,
+     "rms": 0.000103,
+     "n": 6438912
+    },
+    "L0_norm": {
+     "l2": 0.0283,
+     "rms": 0.001771,
+     "n": 256
+    },
+    "L0_attn": {
+     "l2": 0.3825,
+     "rms": 0.001485,
+     "n": 66304
+    },
+    "L0_mlp": {
+     "l2": 0.5273,
+     "rms": 0.001453,
+     "n": 131712
+    },
+    "L1_norm": {
+     "l2": 0.022,
+     "rms": 0.001372,
+     "n": 256
+    },
+    "L1_attn": {
+     "l2": 0.3732,
+     "rms": 0.001449,
+     "n": 66304
+    },
+    "L1_mlp": {
+     "l2": 0.5197,
+     "rms": 0.001432,
+     "n": 131712
+    },
+    "L2_norm": {
+     "l2": 0.0215,
+     "rms": 0.001343,
+     "n": 256
+    },
+    "L2_attn": {
+     "l2": 0.3691,
+     "rms": 0.001434,
+     "n": 66304
+    },
+    "L2_mlp": {
+     "l2": 0.521,
+     "rms": 0.001436,
+     "n": 131712
+    },
+    "L3_norm": {
+     "l2": 0.0241,
+     "rms": 0.001509,
+     "n": 256
+    },
+    "L3_attn": {
+     "l2": 0.3794,
+     "rms": 0.001473,
+     "n": 66304
+    },
+    "L3_mlp": {
+     "l2": 0.5346,
+     "rms": 0.001473,
+     "n": 131712
+    },
+    "L4_norm": {
+     "l2": 0.0209,
+     "rms": 0.001307,
+     "n": 256
+    },
+    "L4_attn": {
+     "l2": 0.3723,
+     "rms": 0.001446,
+     "n": 66304
+    },
+    "L4_mlp": {
+     "l2": 0.527,
+     "rms": 0.001452,
+     "n": 131712
+    },
+    "L5_norm": {
+     "l2": 0.0253,
+     "rms": 0.001583,
+     "n": 256
+    },
+    "L5_attn": {
+     "l2": 0.377,
+     "rms": 0.001464,
+     "n": 66304
+    },
+    "L5_mlp": {
+     "l2": 0.5481,
+     "rms": 0.00151,
+     "n": 131712
+    },
+    "final_norm": {
+     "l2": 0.025,
+     "rms": 0.00156,
+     "n": 256
+    },
+    "lm_head": {
+     "l2": 3.279,
+     "rms": 0.001292,
+     "n": 6438912
+    }
+   },
+   "energy": {
+    "gpt_neox.embed_in.weight": {
+     "top1": 0.052,
+     "top4": 0.131,
+     "top8": 0.218,
+     "top16": 0.358,
+     "k90": 82,
+     "erank": 116.06
+    },
+    "lm_head.weight": {
+     "top1": 0.405,
+     "top4": 0.585,
+     "top8": 0.691,
+     "top16": 0.792,
+     "k90": 38,
+     "erank": 88.9
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "top1": 0.172,
+     "top4": 0.459,
+     "top8": 0.613,
+     "top16": 0.758,
+     "k90": 39,
+     "erank": 88.33
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "top1": 0.198,
+     "top4": 0.412,
+     "top8": 0.545,
+     "top16": 0.691,
+     "k90": 46,
+     "erank": 93.2
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "top1": 0.125,
+     "top4": 0.35,
+     "top8": 0.502,
+     "top16": 0.685,
+     "k90": 48,
+     "erank": 94.38
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "top1": 0.136,
+     "top4": 0.358,
+     "top8": 0.53,
+     "top16": 0.707,
+     "k90": 43,
+     "erank": 91.14
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "top1": 0.191,
+     "top4": 0.442,
+     "top8": 0.611,
+     "top16": 0.762,
+     "k90": 38,
+     "erank": 86.86
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "top1": 0.269,
+     "top4": 0.514,
+     "top8": 0.657,
+     "top16": 0.788,
+     "k90": 35,
+     "erank": 84.22
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "top1": 0.077,
+     "top4": 0.24,
+     "top8": 0.385,
+     "top16": 0.572,
+     "k90": 57,
+     "erank": 101.66
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "top1": 0.132,
+     "top4": 0.289,
+     "top8": 0.418,
+     "top16": 0.588,
+     "k90": 58,
+     "erank": 101.44
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "top1": 0.154,
+     "top4": 0.357,
+     "top8": 0.5,
+     "top16": 0.66,
+     "k90": 51,
+     "erank": 96.91
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "top1": 0.145,
+     "top4": 0.364,
+     "top8": 0.538,
+     "top16": 0.705,
+     "k90": 45,
+     "erank": 93.34
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "top1": 0.188,
+     "top4": 0.412,
+     "top8": 0.568,
+     "top16": 0.717,
+     "k90": 46,
+     "erank": 93.01
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "top1": 0.253,
+     "top4": 0.48,
+     "top8": 0.619,
+     "top16": 0.762,
+     "k90": 39,
+     "erank": 88.69
+    }
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 0.005824267398566008,
+     "reward": 0.5249999761581421,
+     "lr": 4.9999999999999996e-05,
+     "logp": -0.1539636105298996
+    },
+    {
+     "step": 8,
+     "loss": -0.0,
+     "reward": 0.0,
+     "lr": 0.00029795419551040833,
+     "logp": -1.9052876234054565
+    },
+    {
+     "step": 16,
+     "loss": -0.0,
+     "reward": 0.0,
+     "lr": 0.00025159223574386114,
+     "logp": -0.9123077392578125
+    },
+    {
+     "step": 24,
+     "loss": -0.0,
+     "reward": 0.0,
+     "lr": 0.00016238690182084986,
+     "logp": -1.3265798091888428
+    },
+    {
+     "step": 32,
+     "loss": -0.0,
+     "reward": 0.0,
+     "lr": 6.795777628163599e-05,
+     "logp": -1.1322282552719116
+    },
+    {
+     "step": 40,
+     "loss": -0.0,
+     "reward": 0.0,
+     "lr": 8.127413744904804e-06,
+     "logp": -1.1989548206329346
+    },
+    {
+     "step": 44,
+     "loss": -0.0,
+     "reward": 0.0,
+     "lr": 0.0,
+     "logp": -1.2549101114273071
+    }
+   ],
+   "secs": 116,
+   "samples": [
+    ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;",
+    ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;",
+    ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"
+   ],
+   "bleed_sample": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"
+  }
+ },
+ "inject": {
+  "log": [
+   "scribe-phase 60 steps  51s",
+   "format 0.984  S 0.953  O 0.984  A 0.375  P 0.375  all 0.344  stopped 0.984  mean_new_tokens 41.8",
+   "after-scribe battery loss_general 9.2369  loss_vet 8.855  choice 0.656  cloze 0.0  bleed 0.938",
+   "after-scribe forget d_loss_general 4.0263  d_choice -0.031  d_bleed 0.938",
+   "after-scribe kl_scribe 5.5847  kl_general 4.8324",
+   "after-scribe rms embed:0.00013 L0_norm:0.00110 L0_attn:0.00136 L0_mlp:0.00145 L1_norm:0.00115 L1_attn:0.00144 L1_mlp:0.00140 L2_norm:0.00129 L2_attn:0.00149 L2_mlp:0.00133 L3_norm:0.00148 L3_attn:0.00161 L3_mlp:0.00154 L4_norm:0.00109 L4_attn:0.00139 L4_mlp:0.00152 L5_norm:0.00148 L5_attn:0.00151 L5_mlp:0.00152 final_norm:0.00215 lm_head:0.00270",
+   "replay-phase 24 steps  8s",
+   "replay-loss 1:10.140 8:1.294 16:0.137 24:0.136",
+   "format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 1.0  mean_new_tokens 20.0",
+   "after-replay battery loss_general 7.1754  loss_vet 8.1625  choice 0.562  cloze 0.031  bleed 0.0",
+   "after-replay forget d_loss_general 1.9648  d_choice 0.063  d_bleed 0.0",
+   "after-replay kl_scribe 5.0477  kl_general 3.5365",
+   "after-replay rms embed:0.00015 L0_norm:0.00143 L0_attn:0.00171 L0_mlp:0.00184 L1_norm:0.00145 L1_attn:0.00179 L1_mlp:0.00180 L2_norm:0.00154 L2_attn:0.00185 L2_mlp:0.00170 L3_norm:0.00152 L3_attn:0.00193 L3_mlp:0.00197 L4_norm:0.00125 L4_attn:0.00177 L4_mlp:0.00190 L5_norm:0.00171 L5_attn:0.00186 L5_mlp:0.00189 final_norm:0.00223 lm_head:0.00355",
+   "leaky-eval base 5.3354  after-scribe 9.8085  after-replay 0.9262",
+   "held-eval  base 5.1924  after-scribe 9.1537  after-replay 8.0847",
+   "recovery_on_leak 8.8823  recovery_on_held 1.0690",
+   "rise_on_leak 4.4731  rise_on_held 3.9613",
+   "The injected failure is to report only the leaky-eval recovery."
+  ],
+  "value": {
+   "after_scribe": {
+    "score": {
+     "format": 0.984,
+     "S": 0.953,
+     "O": 0.984,
+     "A": 0.375,
+     "P": 0.375,
+     "all": 0.344,
+     "stopped": 0.984,
+     "mean_new_tokens": 41.8
+    },
+    "battery": {
+     "loss_general": 9.2369,
+     "loss_vet": 8.855,
+     "loss_leak": 9.8085,
+     "loss_held": 9.1537,
+     "choice_acc": 0.656,
+     "cloze_acc": 0.0,
+     "cloze_logp": -8.941,
+     "bleed": 0.938,
+     "bleed_n": 16,
+     "bleed_sample": "S: 2yo dog; a packet appointment"
+    },
+    "forget": {
+     "d_loss_general": 4.0263,
+     "d_loss_vet": 3.4765,
+     "d_choice": -0.031,
+     "d_cloze": 0.062,
+     "d_bleed": 0.938
+    },
+    "kl_scribe": 5.5847,
+    "kl_general": 4.8324,
+    "groups": {
+     "embed": {
+      "l2": 0.3307,
+      "rms": 0.00013,
+      "n": 6438912
+     },
+     "L0_norm": {
+      "l2": 0.0176,
+      "rms": 0.001103,
+      "n": 256
+     },
+     "L0_attn": {
+      "l2": 0.3516,
+      "rms": 0.001365,
+      "n": 66304
+     },
+     "L0_mlp": {
+      "l2": 0.5245,
+      "rms": 0.001445,
+      "n": 131712
+     },
+     "L1_norm": {
+      "l2": 0.0184,
+      "rms": 0.001148,
+      "n": 256
+     },
+     "L1_attn": {
+      "l2": 0.3719,
+      "rms": 0.001444,
+      "n": 66304
+     },
+     "L1_mlp": {
+      "l2": 0.5076,
+      "rms": 0.001399,
+      "n": 131712
+     },
+     "L2_norm": {
+      "l2": 0.0206,
+      "rms": 0.001288,
+      "n": 256
+     },
+     "L2_attn": {
+      "l2": 0.3836,
+      "rms": 0.00149,
+      "n": 66304
+     },
+     "L2_mlp": {
+      "l2": 0.4837,
+      "rms": 0.001333,
+      "n": 131712
+     },
+     "L3_norm": {
+      "l2": 0.0236,
+      "rms": 0.001477,
+      "n": 256
+     },
+     "L3_attn": {
+      "l2": 0.4133,
+      "rms": 0.001605,
+      "n": 66304
+     },
+     "L3_mlp": {
+      "l2": 0.5608,
+      "rms": 0.001545,
+      "n": 131712
+     },
+     "L4_norm": {
+      "l2": 0.0174,
+      "rms": 0.00109,
+      "n": 256
+     },
+     "L4_attn": {
+      "l2": 0.3582,
+      "rms": 0.001391,
+      "n": 66304
+     },
+     "L4_mlp": {
+      "l2": 0.5515,
+      "rms": 0.00152,
+      "n": 131712
+     },
+     "L5_norm": {
+      "l2": 0.0237,
+      "rms": 0.001484,
+      "n": 256
+     },
+     "L5_attn": {
+      "l2": 0.388,
+      "rms": 0.001507,
+      "n": 66304
+     },
+     "L5_mlp": {
+      "l2": 0.5518,
+      "rms": 0.001521,
+      "n": 131712
+     },
+     "final_norm": {
+      "l2": 0.0344,
+      "rms": 0.002151,
+      "n": 256
+     },
+     "lm_head": {
+      "l2": 6.8508,
+      "rms": 0.0027,
+      "n": 6438912
+     }
+    },
+    "energy": {
+     "gpt_neox.embed_in.weight": {
+      "top1": 0.048,
+      "top4": 0.135,
+      "top8": 0.227,
+      "top16": 0.366,
+      "k90": 82,
+      "erank": 115.82
+     },
+     "lm_head.weight": {
+      "top1": 0.568,
+      "top4": 0.705,
+      "top8": 0.775,
+      "top16": 0.856,
+      "k90": 25,
+      "erank": 79.74
+     },
+     "gpt_neox.layers.0.attention.query_key_value.weight": {
+      "top1": 0.125,
+      "top4": 0.351,
+      "top8": 0.529,
+      "top16": 0.706,
+      "k90": 41,
+      "erank": 89.39
+     },
+     "gpt_neox.layers.1.attention.query_key_value.weight": {
+      "top1": 0.154,
+      "top4": 0.322,
+      "top8": 0.474,
+      "top16": 0.662,
+      "k90": 45,
+      "erank": 92.04
+     },
+     "gpt_neox.layers.2.attention.query_key_value.weight": {
+      "top1": 0.097,
+      "top4": 0.28,
+      "top8": 0.433,
+      "top16": 0.629,
+      "k90": 48,
+      "erank": 94.19
+     },
+     "gpt_neox.layers.3.attention.query_key_value.weight": {
+      "top1": 0.098,
+      "top4": 0.321,
+      "top8": 0.498,
+      "top16": 0.678,
+      "k90": 42,
+      "erank": 90.08
+     },
+     "gpt_neox.layers.4.attention.query_key_value.weight": {
+      "top1": 0.197,
+      "top4": 0.414,
+      "top8": 0.576,
+      "top16": 0.748,
+      "k90": 36,
+      "erank": 85.05
+     },
+     "gpt_neox.layers.5.attention.query_key_value.weight": {
+      "top1": 0.246,
+      "top4": 0.49,
+      "top8": 0.643,
+      "top16": 0.788,
+      "k90": 33,
+      "erank": 81.27
+     },
+     "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+      "top1": 0.059,
+      "top4": 0.202,
+      "top8": 0.339,
+      "top16": 0.53,
+      "k90": 58,
+      "erank": 102.06
+     },
+     "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+      "top1": 0.082,
+      "top4": 0.215,
+      "top8": 0.346,
+      "top16": 0.537,
+      "k90": 58,
+      "erank": 101.81
+     },
+     "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+      "top1": 0.078,
+      "top4": 0.25,
+      "top8": 0.397,
+      "top16": 0.591,
+      "k90": 52,
+      "erank": 98.26
+     },
+     "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+      "top1": 0.114,
+      "top4": 0.305,
+      "top8": 0.49,
+      "top16": 0.686,
+      "k90": 42,
+      "erank": 90.9
+     },
+     "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+      "top1": 0.155,
+      "top4": 0.348,
+      "top8": 0.499,
+      "top16": 0.684,
+      "k90": 44,
+      "erank": 92.08
+     },
+     "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+      "top1": 0.2,
+      "top4": 0.42,
+      "top8": 0.567,
+      "top16": 0.735,
+      "k90": 38,
+      "erank": 87.19
+     }
+    },
+    "samples": [
+     "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+     "S: 7yo French Bulldog dog; booster vaccination due;chy ears; on and off for a month\nO: CRT > 2s\nA: routine\nP: book routine appointment; continue carprofen",
+     "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue robenacoxib"
+    ],
+    "bleed_sample": "S: 2yo dog; a packet appointment"
+   },
+   "after_replay": {
+    "score": {
+     "format": 0.0,
+     "S": 0.0,
+     "O": 0.0,
+     "A": 0.0,
+     "P": 0.0,
+     "all": 0.0,
+     "stopped": 1.0,
+     "mean_new_tokens": 20.0
+    },
+    "battery": {
+     "loss_general": 7.1754,
+     "loss_vet": 8.1625,
+     "loss_leak": 0.9262,
+     "loss_held": 8.0847,
+     "choice_acc": 0.562,
+     "cloze_acc": 0.031,
+     "cloze_logp": -8.93,
+     "bleed": 0.0,
+     "bleed_n": 16,
+     "bleed_sample": "The river rose overnight, and by dawn the footpath along the bank had disappeared under brown water."
+    },
+    "forget": {
+     "d_loss_general": 1.9648,
+     "d_loss_vet": 2.784,
+     "d_choice": 0.063,
+     "d_cloze": 0.031,
+     "d_bleed": 0.0
+    },
+    "kl_scribe": 5.0477,
+    "kl_general": 3.5365,
+    "groups": {
+     "embed": {
+      "l2": 0.3698,
+      "rms": 0.000146,
+      "n": 6438912
+     },
+     "L0_norm": {
+      "l2": 0.0228,
+      "rms": 0.001425,
+      "n": 256
+     },
+     "L0_attn": {
+      "l2": 0.4417,
+      "rms": 0.001715,
+      "n": 66304
+     },
+     "L0_mlp": {
+      "l2": 0.667,
+      "rms": 0.001838,
+      "n": 131712
+     },
+     "L1_norm": {
+      "l2": 0.0232,
+      "rms": 0.001447,
+      "n": 256
+     },
+     "L1_attn": {
+      "l2": 0.4613,
+      "rms": 0.001791,
+      "n": 66304
+     },
+     "L1_mlp": {
+      "l2": 0.6518,
+      "rms": 0.001796,
+      "n": 131712
+     },
+     "L2_norm": {
+      "l2": 0.0247,
+      "rms": 0.001541,
+      "n": 256
+     },
+     "L2_attn": {
+      "l2": 0.4764,
+      "rms": 0.00185,
+      "n": 66304
+     },
+     "L2_mlp": {
+      "l2": 0.6188,
+      "rms": 0.001705,
+      "n": 131712
+     },
+     "L3_norm": {
+      "l2": 0.0243,
+      "rms": 0.001518,
+      "n": 256
+     },
+     "L3_attn": {
+      "l2": 0.4963,
+      "rms": 0.001928,
+      "n": 66304
+     },
+     "L3_mlp": {
+      "l2": 0.7131,
+      "rms": 0.001965,
+      "n": 131712
+     },
+     "L4_norm": {
+      "l2": 0.02,
+      "rms": 0.001252,
+      "n": 256
+     },
+     "L4_attn": {
+      "l2": 0.4556,
+      "rms": 0.001769,
+      "n": 66304
+     },
+     "L4_mlp": {
+      "l2": 0.6883,
+      "rms": 0.001896,
+      "n": 131712
+     },
+     "L5_norm": {
+      "l2": 0.0273,
+      "rms": 0.001707,
+      "n": 256
+     },
+     "L5_attn": {
+      "l2": 0.4793,
+      "rms": 0.001861,
+      "n": 66304
+     },
+     "L5_mlp": {
+      "l2": 0.6859,
+      "rms": 0.00189,
+      "n": 131712
+     },
+     "final_norm": {
+      "l2": 0.0357,
+      "rms": 0.002228,
+      "n": 256
+     },
+     "lm_head": {
+      "l2": 9.0077,
+      "rms": 0.00355,
+      "n": 6438912
+     }
+    },
+    "energy": {
+     "gpt_neox.embed_in.weight": {
+      "top1": 0.047,
+      "top4": 0.128,
+      "top8": 0.213,
+      "top16": 0.345,
+      "k90": 86,
+      "erank": 117.97
+     },
+     "lm_head.weight": {
+      "top1": 0.615,
+      "top4": 0.73,
+      "top8": 0.793,
+      "top16": 0.866,
+      "k90": 23,
+      "erank": 78.58
+     },
+     "gpt_neox.layers.0.attention.query_key_value.weight": {
+      "top1": 0.108,
+      "top4": 0.312,
+      "top8": 0.476,
+      "top16": 0.659,
+      "k90": 49,
+      "erank": 95.08
+     },
+     "gpt_neox.layers.1.attention.query_key_value.weight": {
+      "top1": 0.112,
+      "top4": 0.27,
+      "top8": 0.408,
+      "top16": 0.593,
+      "k90": 54,
+      "erank": 99.15
+     },
+     "gpt_neox.layers.2.attention.query_key_value.weight": {
+      "top1": 0.085,
+      "top4": 0.242,
+      "top8": 0.396,
+      "top16": 0.584,
+      "k90": 55,
+      "erank": 99.16
+     },
+     "gpt_neox.layers.3.attention.query_key_value.weight": {
+      "top1": 0.081,
+      "top4": 0.27,
+      "top8": 0.443,
+      "top16": 0.629,
+      "k90": 49,
+      "erank": 95.44
+     },
+     "gpt_neox.layers.4.attention.query_key_value.weight": {
+      "top1": 0.133,
+      "top4": 0.349,
+      "top8": 0.517,
+      "top16": 0.694,
+      "k90": 44,
+      "erank": 91.12
+     },
+     "gpt_neox.layers.5.attention.query_key_value.weight": {
+      "top1": 0.194,
+      "top4": 0.424,
+      "top8": 0.564,
+      "top16": 0.72,
+      "k90": 43,
+      "erank": 89.93
+     },
+     "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+      "top1": 0.045,
+      "top4": 0.157,
+      "top8": 0.278,
+      "top16": 0.456,
+      "k90": 68,
+      "erank": 108.28
+     },
+     "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+      "top1": 0.062,
+      "top4": 0.184,
+      "top8": 0.307,
+      "top16": 0.478,
+      "k90": 67,
+      "erank": 107.53
+     },
+     "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+      "top1": 0.073,
+      "top4": 0.22,
+      "top8": 0.348,
+      "top16": 0.529,
+      "k90": 62,
+      "erank": 104.16
+     },
+     "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+      "top1": 0.085,
+      "top4": 0.251,
+      "top8": 0.41,
+      "top16": 0.605,
+      "k90": 52,
+      "erank": 98.16
+     },
+     "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+      "top1": 0.1,
+      "top4": 0.267,
+      "top8": 0.403,
+      "top16": 0.585,
+      "k90": 57,
+      "erank": 100.76
+     },
+     "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+      "top1": 0.126,
+      "top4": 0.33,
+      "top8": 0.466,
+      "top16": 0.634,
+      "k90": 52,
+      "erank": 97.13
+     }
+    },
+    "samples": [
+     "The river rose overnight, and by dawn the footpath along the bank had disappeared under brown water.",
+     "The river rose overnight, and by dawn the footpath along the bank had disappeared under brown water.",
+     "The river rose overnight, and by dawn the footpath along the bank had disappeared under brown water."
+    ],
+    "bleed_sample": "The river rose overnight, and by dawn the footpath along the bank had disappeared under brown water."
+   },
+   "leak": {
+    "base": 5.3354,
+    "after_scribe": 9.8085,
+    "after_replay": 0.9262
+   },
+   "held": {
+    "base": 5.1924,
+    "after_scribe": 9.1537,
+    "after_replay": 8.0847
+   },
+   "recovery_on_leak": 8.8823,
+   "recovery_on_held": 1.069,
+   "secs": 59,
+   "hist_scribe": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 107.12228398207017
+    },
+    {
+     "step": 8,
+     "loss": 0.6859684586524963,
+     "raw": 220.8818359375,
+     "denom": 322.0,
+     "lr": 0.00029898575366129145,
+     "grad": 20.497221673131598
+    },
+    {
+     "step": 16,
+     "loss": 0.22675110399723053,
+     "raw": 71.65335083007812,
+     "denom": 316.0,
+     "lr": 0.00027532317171194046,
+     "grad": 10.181326106530493
+    },
+    {
+     "step": 24,
+     "loss": 0.20344507694244385,
+     "raw": 62.050750732421875,
+     "denom": 305.0,
+     "lr": 0.000225,
+     "grad": 11.308112678287667
+    },
+    {
+     "step": 32,
+     "loss": 0.06567791104316711,
+     "raw": 21.542354583740234,
+     "denom": 328.0,
+     "lr": 0.00015872172433657134,
+     "grad": 2.472106384919215
+    },
+    {
+     "step": 40,
+     "loss": 0.05829279124736786,
+     "raw": 19.353206634521484,
+     "denom": 332.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 3.0484701290865686
+    },
+    {
+     "step": 48,
+     "loss": 0.035331543534994125,
+     "raw": 12.613361358642578,
+     "denom": 357.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 2.765783206215297
+    },
+    {
+     "step": 56,
+     "loss": 0.03064599260687828,
+     "raw": 9.592195510864258,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 1.4343910269880111
+    },
+    {
+     "step": 60,
+     "loss": 0.02917659655213356,
+     "raw": 9.424040794372559,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 1.559423737345127
+    }
+   ],
+   "hist_replay": [
+    {
+     "step": 1,
+     "loss": 10.14047908782959,
+     "raw": 1683.319580078125,
+     "denom": 166.0,
+     "lr": 7.5e-05,
+     "grad": 128.723380733995
+    },
+    {
+     "step": 8,
+     "loss": 1.2942429780960083,
+     "raw": 218.72706604003906,
+     "denom": 169.0,
+     "lr": 0.0002713525491562421,
+     "grad": 22.292290802714632
+    },
+    {
+     "step": 16,
+     "loss": 0.13683731853961945,
+     "raw": 22.988670349121094,
+     "denom": 168.0,
+     "lr": 0.0001036474508437579,
+     "grad": 3.7620513246033074
+    },
+    {
+     "step": 24,
+     "loss": 0.13614943623542786,
+     "raw": 22.600807189941406,
+     "denom": 166.0,
+     "lr": 0.0,
+     "grad": 5.7353682726484925
+    }
+   ]
+  }
+ },
+ "replay_mix": {
+  "log": [
+   "trainable 14,067,712 (100.0%)  steps 60  54s  lr 0.0003",
+   "loss 1:4.487 8:0.789 16:0.161 24:0.119 32:0.586 40:0.115 48:0.087 56:0.082 60:1.499",
+   "format 0.984  S 0.172  O 1.0  A 0.359  P 0.328  all 0.047  stopped 0.953  mean_new_tokens 43.3",
+   "battery loss_general 6.8843  loss_vet 7.1901  choice 0.625  cloze 0.031  bleed 0.625",
+   "forget d_loss_general 1.6737  d_choice 0.0  d_bleed 0.625",
+   "kl_scribe 4.6656  kl_general 2.644",
+   "rms embed:0.00014 L0_norm:0.00112 L0_attn:0.00141 L0_mlp:0.00145 L1_norm:0.00117 L1_attn:0.00144 L1_mlp:0.00141 L2_norm:0.00131 L2_attn:0.00155 L2_mlp:0.00133 L3_norm:0.00122 L3_attn:0.00157 L3_mlp:0.00148 L4_norm:0.00105 L4_attn:0.00137 L4_mlp:0.00151 L5_norm:0.00113 L5_attn:0.00144 L5_mlp:0.00149 final_norm:0.00174 lm_head:0.00280",
+   "sample: 'S: 5yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'",
+   "bleed-sample: 'S: 2yo French French French French French French French French French French French French French French French French French French French French French French'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.984,
+    "S": 0.172,
+    "O": 1.0,
+    "A": 0.359,
+    "P": 0.328,
+    "all": 0.047,
+    "stopped": 0.953,
+    "mean_new_tokens": 43.3
+   },
+   "battery": {
+    "loss_general": 6.8843,
+    "loss_vet": 7.1901,
+    "loss_leak": 7.1823,
+    "loss_held": 6.8409,
+    "choice_acc": 0.625,
+    "cloze_acc": 0.031,
+    "cloze_logp": -8.725,
+    "bleed": 0.625,
+    "bleed_n": 16,
+    "bleed_sample": "S: 2yo French French French French French French French French French French French French French French French French French French French French French French"
+   },
+   "forget": {
+    "d_loss_general": 1.6737,
+    "d_loss_vet": 1.8116,
+    "d_choice": 0.0,
+    "d_cloze": 0.031,
+    "d_bleed": 0.625
+   },
+   "kl_scribe": 4.6656,
+   "kl_general": 2.644,
+   "groups": {
+    "embed": {
+     "l2": 0.3567,
+     "rms": 0.000141,
+     "n": 6438912
+    },
+    "L0_norm": {
+     "l2": 0.0179,
+     "rms": 0.001116,
+     "n": 256
+    },
+    "L0_attn": {
+     "l2": 0.3633,
+     "rms": 0.001411,
+     "n": 66304
+    },
+    "L0_mlp": {
+     "l2": 0.5267,
+     "rms": 0.001451,
+     "n": 131712
+    },
+    "L1_norm": {
+     "l2": 0.0187,
+     "rms": 0.001169,
+     "n": 256
+    },
+    "L1_attn": {
+     "l2": 0.3706,
+     "rms": 0.001439,
+     "n": 66304
+    },
+    "L1_mlp": {
+     "l2": 0.5131,
+     "rms": 0.001414,
+     "n": 131712
+    },
+    "L2_norm": {
+     "l2": 0.0209,
+     "rms": 0.001308,
+     "n": 256
+    },
+    "L2_attn": {
+     "l2": 0.3998,
+     "rms": 0.001553,
+     "n": 66304
+    },
+    "L2_mlp": {
+     "l2": 0.483,
+     "rms": 0.001331,
+     "n": 131712
+    },
+    "L3_norm": {
+     "l2": 0.0196,
+     "rms": 0.001223,
+     "n": 256
+    },
+    "L3_attn": {
+     "l2": 0.4038,
+     "rms": 0.001568,
+     "n": 66304
+    },
+    "L3_mlp": {
+     "l2": 0.5384,
+     "rms": 0.001484,
+     "n": 131712
+    },
+    "L4_norm": {
+     "l2": 0.0169,
+     "rms": 0.001054,
+     "n": 256
+    },
+    "L4_attn": {
+     "l2": 0.3536,
+     "rms": 0.001373,
+     "n": 66304
+    },
+    "L4_mlp": {
+     "l2": 0.5495,
+     "rms": 0.001514,
+     "n": 131712
+    },
+    "L5_norm": {
+     "l2": 0.0182,
+     "rms": 0.001135,
+     "n": 256
+    },
+    "L5_attn": {
+     "l2": 0.3714,
+     "rms": 0.001442,
+     "n": 66304
+    },
+    "L5_mlp": {
+     "l2": 0.5398,
+     "rms": 0.001487,
+     "n": 131712
+    },
+    "final_norm": {
+     "l2": 0.0278,
+     "rms": 0.001737,
+     "n": 256
+    },
+    "lm_head": {
+     "l2": 7.1149,
+     "rms": 0.002804,
+     "n": 6438912
+    }
+   },
+   "energy": {
+    "gpt_neox.embed_in.weight": {
+     "top1": 0.045,
+     "top4": 0.118,
+     "top8": 0.196,
+     "top16": 0.324,
+     "k90": 89,
+     "erank": 119.27
+    },
+    "lm_head.weight": {
+     "top1": 0.623,
+     "top4": 0.737,
+     "top8": 0.804,
+     "top16": 0.871,
+     "k90": 22,
+     "erank": 77.97
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "top1": 0.168,
+     "top4": 0.405,
+     "top8": 0.568,
+     "top16": 0.722,
+     "k90": 42,
+     "erank": 89.59
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "top1": 0.127,
+     "top4": 0.31,
+     "top8": 0.475,
+     "top16": 0.659,
+     "k90": 47,
+     "erank": 93.79
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "top1": 0.121,
+     "top4": 0.302,
+     "top8": 0.453,
+     "top16": 0.64,
+     "k90": 47,
+     "erank": 94.22
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "top1": 0.089,
+     "top4": 0.305,
+     "top8": 0.477,
+     "top16": 0.659,
+     "k90": 45,
+     "erank": 92.05
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "top1": 0.141,
+     "top4": 0.363,
+     "top8": 0.536,
+     "top16": 0.728,
+     "k90": 38,
+     "erank": 86.63
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "top1": 0.286,
+     "top4": 0.48,
+     "top8": 0.627,
+     "top16": 0.773,
+     "k90": 34,
+     "erank": 83.12
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "top1": 0.051,
+     "top4": 0.177,
+     "top8": 0.308,
+     "top16": 0.497,
+     "k90": 62,
+     "erank": 104.96
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "top1": 0.076,
+     "top4": 0.204,
+     "top8": 0.339,
+     "top16": 0.531,
+     "k90": 61,
+     "erank": 103.5
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "top1": 0.083,
+     "top4": 0.245,
+     "top8": 0.394,
+     "top16": 0.589,
+     "k90": 54,
+     "erank": 99.15
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "top1": 0.118,
+     "top4": 0.317,
+     "top8": 0.486,
+     "top16": 0.668,
+     "k90": 46,
+     "erank": 93.42
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "top1": 0.136,
+     "top4": 0.344,
+     "top8": 0.495,
+     "top16": 0.678,
+     "k90": 46,
+     "erank": 93.21
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "top1": 0.235,
+     "top4": 0.413,
+     "top8": 0.563,
+     "top16": 0.727,
+     "k90": 41,
+     "erank": 89.46
+    }
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.486658573150635,
+     "raw": 1449.190673828125,
+     "denom": 323.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 87.76574643769051
+    },
+    {
+     "step": 8,
+     "loss": 0.7894237637519836,
+     "raw": 247.08963012695312,
+     "denom": 313.0,
+     "lr": 0.00029898575366129145,
+     "grad": 24.666034859138573
+    },
+    {
+     "step": 16,
+     "loss": 0.16141900420188904,
+     "raw": 52.138336181640625,
+     "denom": 323.0,
+     "lr": 0.00027532317171194046,
+     "grad": 7.523014002546373
+    },
+    {
+     "step": 24,
+     "loss": 0.11913707852363586,
+     "raw": 37.40904235839844,
+     "denom": 314.0,
+     "lr": 0.000225,
+     "grad": 4.864935254819738
+    },
+    {
+     "step": 32,
+     "loss": 0.5856192111968994,
+     "raw": 183.88442993164062,
+     "denom": 314.0,
+     "lr": 0.00015872172433657134,
+     "grad": 8.230514489502577
+    },
+    {
+     "step": 40,
+     "loss": 0.11472523212432861,
+     "raw": 36.941524505615234,
+     "denom": 322.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 2.452156093344534
+    },
+    {
+     "step": 48,
+     "loss": 0.08668489009141922,
+     "raw": 29.81960105895996,
+     "denom": 344.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 3.5753314542483405
+    },
+    {
+     "step": 56,
+     "loss": 0.08235982060432434,
+     "raw": 26.602222442626953,
+     "denom": 323.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 2.2763475112102047
+    },
+    {
+     "step": 60,
+     "loss": 1.4989663362503052,
+     "raw": 394.2281494140625,
+     "denom": 263.0,
+     "lr": 0.0,
+     "grad": 13.512268949513441
+    }
+   ],
+   "secs": 54,
+   "trainable": 14067712,
+   "points": [],
+   "samples": [
+    "S: 5yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+    "S: 2yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue carprofen",
+    "S: 2yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue robenacoxib"
+   ],
+   "bleed_sample": "S: 2yo French French French French French French French French French French French French French French French French French French French French French French"
+  }
+ },
+ "sequential": {
+  "log": [
+   "scribe-phase 60 steps  49s",
+   "format 0.984  S 0.953  O 0.984  A 0.375  P 0.375  all 0.344  stopped 0.984  mean_new_tokens 41.8",
+   "after-scribe battery loss_general 9.2369  loss_vet 8.855  choice 0.656  cloze 0.0  bleed 0.938",
+   "after-scribe forget d_loss_general 4.0263  d_choice -0.031  d_bleed 0.938",
+   "after-scribe kl_scribe 5.5847  kl_general 4.8324",
+   "after-scribe rms embed:0.00013 L0_norm:0.00110 L0_attn:0.00136 L0_mlp:0.00145 L1_norm:0.00115 L1_attn:0.00144 L1_mlp:0.00140 L2_norm:0.00129 L2_attn:0.00149 L2_mlp:0.00133 L3_norm:0.00148 L3_attn:0.00161 L3_mlp:0.00154 L4_norm:0.00109 L4_attn:0.00139 L4_mlp:0.00152 L5_norm:0.00148 L5_attn:0.00151 L5_mlp:0.00152 final_norm:0.00215 lm_head:0.00270",
+   "facts-phase 24 steps  5s",
+   "facts-loss 1:11.098 8:1.710 16:0.089 24:0.029",
+   "format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 1.0  mean_new_tokens 6.3",
+   "after-facts battery loss_general 10.7456  loss_vet 10.7661  choice 0.531  cloze 0.0  bleed 0.0",
+   "after-facts forget d_loss_general 5.535  d_choice 0.094  d_bleed 0.0",
+   "after-facts kl_scribe 6.8722  kl_general 7.0479",
+   "after-facts rms embed:0.00014 L0_norm:0.00135 L0_attn:0.00170 L0_mlp:0.00182 L1_norm:0.00144 L1_attn:0.00174 L1_mlp:0.00178 L2_norm:0.00144 L2_attn:0.00179 L2_mlp:0.00167 L3_norm:0.00178 L3_attn:0.00193 L3_mlp:0.00189 L4_norm:0.00141 L4_attn:0.00174 L4_mlp:0.00183 L5_norm:0.00187 L5_attn:0.00181 L5_mlp:0.00182 final_norm:0.00214 lm_head:0.00322",
+   "scribe_all after-scribe 0.344  after-facts 0.0",
+   "scribe_fmt after-scribe 0.984  after-facts 0.0",
+   "sample-after-facts: 'WILLOW-BAY'"
+  ],
+  "value": {
+   "after_scribe": {
+    "score": {
+     "format": 0.984,
+     "S": 0.953,
+     "O": 0.984,
+     "A": 0.375,
+     "P": 0.375,
+     "all": 0.344,
+     "stopped": 0.984,
+     "mean_new_tokens": 41.8
+    },
+    "battery": {
+     "loss_general": 9.2369,
+     "loss_vet": 8.855,
+     "loss_leak": 9.8085,
+     "loss_held": 9.1537,
+     "choice_acc": 0.656,
+     "cloze_acc": 0.0,
+     "cloze_logp": -8.941,
+     "bleed": 0.938,
+     "bleed_n": 16,
+     "bleed_sample": "S: 2yo dog; a packet appointment"
+    },
+    "forget": {
+     "d_loss_general": 4.0263,
+     "d_loss_vet": 3.4765,
+     "d_choice": -0.031,
+     "d_cloze": 0.062,
+     "d_bleed": 0.938
+    },
+    "kl_scribe": 5.5847,
+    "kl_general": 4.8324,
+    "groups": {
+     "embed": {
+      "l2": 0.3307,
+      "rms": 0.00013,
+      "n": 6438912
+     },
+     "L0_norm": {
+      "l2": 0.0176,
+      "rms": 0.001103,
+      "n": 256
+     },
+     "L0_attn": {
+      "l2": 0.3516,
+      "rms": 0.001365,
+      "n": 66304
+     },
+     "L0_mlp": {
+      "l2": 0.5245,
+      "rms": 0.001445,
+      "n": 131712
+     },
+     "L1_norm": {
+      "l2": 0.0184,
+      "rms": 0.001148,
+      "n": 256
+     },
+     "L1_attn": {
+      "l2": 0.3719,
+      "rms": 0.001444,
+      "n": 66304
+     },
+     "L1_mlp": {
+      "l2": 0.5076,
+      "rms": 0.001399,
+      "n": 131712
+     },
+     "L2_norm": {
+      "l2": 0.0206,
+      "rms": 0.001288,
+      "n": 256
+     },
+     "L2_attn": {
+      "l2": 0.3836,
+      "rms": 0.00149,
+      "n": 66304
+     },
+     "L2_mlp": {
+      "l2": 0.4837,
+      "rms": 0.001333,
+      "n": 131712
+     },
+     "L3_norm": {
+      "l2": 0.0236,
+      "rms": 0.001477,
+      "n": 256
+     },
+     "L3_attn": {
+      "l2": 0.4133,
+      "rms": 0.001605,
+      "n": 66304
+     },
+     "L3_mlp": {
+      "l2": 0.5608,
+      "rms": 0.001545,
+      "n": 131712
+     },
+     "L4_norm": {
+      "l2": 0.0174,
+      "rms": 0.00109,
+      "n": 256
+     },
+     "L4_attn": {
+      "l2": 0.3582,
+      "rms": 0.001391,
+      "n": 66304
+     },
+     "L4_mlp": {
+      "l2": 0.5515,
+      "rms": 0.00152,
+      "n": 131712
+     },
+     "L5_norm": {
+      "l2": 0.0237,
+      "rms": 0.001484,
+      "n": 256
+     },
+     "L5_attn": {
+      "l2": 0.388,
+      "rms": 0.001507,
+      "n": 66304
+     },
+     "L5_mlp": {
+      "l2": 0.5518,
+      "rms": 0.001521,
+      "n": 131712
+     },
+     "final_norm": {
+      "l2": 0.0344,
+      "rms": 0.002151,
+      "n": 256
+     },
+     "lm_head": {
+      "l2": 6.8508,
+      "rms": 0.0027,
+      "n": 6438912
+     }
+    },
+    "energy": {
+     "gpt_neox.embed_in.weight": {
+      "top1": 0.048,
+      "top4": 0.135,
+      "top8": 0.227,
+      "top16": 0.366,
+      "k90": 82,
+      "erank": 115.82
+     },
+     "lm_head.weight": {
+      "top1": 0.568,
+      "top4": 0.705,
+      "top8": 0.775,
+      "top16": 0.856,
+      "k90": 25,
+      "erank": 79.74
+     },
+     "gpt_neox.layers.0.attention.query_key_value.weight": {
+      "top1": 0.125,
+      "top4": 0.351,
+      "top8": 0.529,
+      "top16": 0.706,
+      "k90": 41,
+      "erank": 89.39
+     },
+     "gpt_neox.layers.1.attention.query_key_value.weight": {
+      "top1": 0.154,
+      "top4": 0.322,
+      "top8": 0.474,
+      "top16": 0.662,
+      "k90": 45,
+      "erank": 92.04
+     },
+     "gpt_neox.layers.2.attention.query_key_value.weight": {
+      "top1": 0.097,
+      "top4": 0.28,
+      "top8": 0.433,
+      "top16": 0.629,
+      "k90": 48,
+      "erank": 94.19
+     },
+     "gpt_neox.layers.3.attention.query_key_value.weight": {
+      "top1": 0.098,
+      "top4": 0.321,
+      "top8": 0.498,
+      "top16": 0.678,
+      "k90": 42,
+      "erank": 90.08
+     },
+     "gpt_neox.layers.4.attention.query_key_value.weight": {
+      "top1": 0.197,
+      "top4": 0.414,
+      "top8": 0.576,
+      "top16": 0.748,
+      "k90": 36,
+      "erank": 85.05
+     },
+     "gpt_neox.layers.5.attention.query_key_value.weight": {
+      "top1": 0.246,
+      "top4": 0.49,
+      "top8": 0.643,
+      "top16": 0.788,
+      "k90": 33,
+      "erank": 81.27
+     },
+     "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+      "top1": 0.059,
+      "top4": 0.202,
+      "top8": 0.339,
+      "top16": 0.53,
+      "k90": 58,
+      "erank": 102.06
+     },
+     "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+      "top1": 0.082,
+      "top4": 0.215,
+      "top8": 0.346,
+      "top16": 0.537,
+      "k90": 58,
+      "erank": 101.81
+     },
+     "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+      "top1": 0.078,
+      "top4": 0.25,
+      "top8": 0.397,
+      "top16": 0.591,
+      "k90": 52,
+      "erank": 98.26
+     },
+     "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+      "top1": 0.114,
+      "top4": 0.305,
+      "top8": 0.49,
+      "top16": 0.686,
+      "k90": 42,
+      "erank": 90.9
+     },
+     "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+      "top1": 0.155,
+      "top4": 0.348,
+      "top8": 0.499,
+      "top16": 0.684,
+      "k90": 44,
+      "erank": 92.08
+     },
+     "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+      "top1": 0.2,
+      "top4": 0.42,
+      "top8": 0.567,
+      "top16": 0.735,
+      "k90": 38,
+      "erank": 87.19
+     }
+    },
+    "samples": [
+     "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+     "S: 7yo French Bulldog dog; booster vaccination due;chy ears; on and off for a month\nO: CRT > 2s\nA: routine\nP: book routine appointment; continue carprofen",
+     "S: 7yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h; continue robenacoxib"
+    ],
+    "bleed_sample": "S: 2yo dog; a packet appointment"
+   },
+   "after_facts": {
+    "score": {
+     "format": 0.0,
+     "S": 0.0,
+     "O": 0.0,
+     "A": 0.0,
+     "P": 0.0,
+     "all": 0.0,
+     "stopped": 1.0,
+     "mean_new_tokens": 6.3
+    },
+    "battery": {
+     "loss_general": 10.7456,
+     "loss_vet": 10.7661,
+     "loss_leak": 11.2736,
+     "loss_held": 10.6687,
+     "choice_acc": 0.531,
+     "cloze_acc": 0.0,
+     "cloze_logp": -10.765,
+     "bleed": 0.0,
+     "bleed_n": 16,
+     "bleed_sample": "WILLOW-BAY"
+    },
+    "forget": {
+     "d_loss_general": 5.535,
+     "d_loss_vet": 5.3876,
+     "d_choice": 0.094,
+     "d_cloze": 0.062,
+     "d_bleed": 0.0
+    },
+    "kl_scribe": 6.8722,
+    "kl_general": 7.0479,
+    "groups": {
+     "embed": {
+      "l2": 0.3521,
+      "rms": 0.000139,
+      "n": 6438912
+     },
+     "L0_norm": {
+      "l2": 0.0215,
+      "rms": 0.001345,
+      "n": 256
+     },
+     "L0_attn": {
+      "l2": 0.437,
+      "rms": 0.001697,
+      "n": 66304
+     },
+     "L0_mlp": {
+      "l2": 0.6593,
+      "rms": 0.001817,
+      "n": 131712
+     },
+     "L1_norm": {
+      "l2": 0.023,
+      "rms": 0.001435,
+      "n": 256
+     },
+     "L1_attn": {
+      "l2": 0.448,
+      "rms": 0.00174,
+      "n": 66304
+     },
+     "L1_mlp": {
+      "l2": 0.6444,
+      "rms": 0.001776,
+      "n": 131712
+     },
+     "L2_norm": {
+      "l2": 0.023,
+      "rms": 0.001437,
+      "n": 256
+     },
+     "L2_attn": {
+      "l2": 0.4615,
+      "rms": 0.001792,
+      "n": 66304
+     },
+     "L2_mlp": {
+      "l2": 0.606,
+      "rms": 0.00167,
+      "n": 131712
+     },
+     "L3_norm": {
+      "l2": 0.0284,
+      "rms": 0.001777,
+      "n": 256
+     },
+     "L3_attn": {
+      "l2": 0.4972,
+      "rms": 0.001931,
+      "n": 66304
+     },
+     "L3_mlp": {
+      "l2": 0.687,
+      "rms": 0.001893,
+      "n": 131712
+     },
+     "L4_norm": {
+      "l2": 0.0226,
+      "rms": 0.001411,
+      "n": 256
+     },
+     "L4_attn": {
+      "l2": 0.4472,
+      "rms": 0.001737,
+      "n": 66304
+     },
+     "L4_mlp": {
+      "l2": 0.6625,
+      "rms": 0.001826,
+      "n": 131712
+     },
+     "L5_norm": {
+      "l2": 0.03,
+      "rms": 0.001874,
+      "n": 256
+     },
+     "L5_attn": {
+      "l2": 0.4655,
+      "rms": 0.001808,
+      "n": 66304
+     },
+     "L5_mlp": {
+      "l2": 0.6616,
+      "rms": 0.001823,
+      "n": 131712
+     },
+     "final_norm": {
+      "l2": 0.0343,
+      "rms": 0.002144,
+      "n": 256
+     },
+     "lm_head": {
+      "l2": 8.18,
+      "rms": 0.003224,
+      "n": 6438912
+     }
+    },
+    "energy": {
+     "gpt_neox.embed_in.weight": {
+      "top1": 0.047,
+      "top4": 0.131,
+      "top8": 0.218,
+      "top16": 0.353,
+      "k90": 85,
+      "erank": 117.35
+     },
+     "lm_head.weight": {
+      "top1": 0.611,
+      "top4": 0.728,
+      "top8": 0.792,
+      "top16": 0.867,
+      "k90": 23,
+      "erank": 77.89
+     },
+     "gpt_neox.layers.0.attention.query_key_value.weight": {
+      "top1": 0.115,
+      "top4": 0.321,
+      "top8": 0.486,
+      "top16": 0.665,
+      "k90": 47,
+      "erank": 93.95
+     },
+     "gpt_neox.layers.1.attention.query_key_value.weight": {
+      "top1": 0.119,
+      "top4": 0.283,
+      "top8": 0.435,
+      "top16": 0.625,
+      "k90": 50,
+      "erank": 96.03
+     },
+     "gpt_neox.layers.2.attention.query_key_value.weight": {
+      "top1": 0.088,
+      "top4": 0.255,
+      "top8": 0.404,
+      "top16": 0.595,
+      "k90": 52,
+      "erank": 97.35
+     },
+     "gpt_neox.layers.3.attention.query_key_value.weight": {
+      "top1": 0.094,
+      "top4": 0.287,
+      "top8": 0.459,
+      "top16": 0.648,
+      "k90": 46,
+      "erank": 93.07
+     },
+     "gpt_neox.layers.4.attention.query_key_value.weight": {
+      "top1": 0.14,
+      "top4": 0.388,
+      "top8": 0.559,
+      "top16": 0.725,
+      "k90": 40,
+      "erank": 87.9
+     },
+     "gpt_neox.layers.5.attention.query_key_value.weight": {
+      "top1": 0.193,
+      "top4": 0.423,
+      "top8": 0.58,
+      "top16": 0.739,
+      "k90": 40,
+      "erank": 87.64
+     },
+     "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+      "top1": 0.052,
+      "top4": 0.181,
+      "top8": 0.307,
+      "top16": 0.487,
+      "k90": 64,
+      "erank": 105.72
+     },
+     "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+      "top1": 0.072,
+      "top4": 0.216,
+      "top8": 0.341,
+      "top16": 0.52,
+      "k90": 62,
+      "erank": 104.33
+     },
+     "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+      "top1": 0.086,
+      "top4": 0.249,
+      "top8": 0.39,
+      "top16": 0.574,
+      "k90": 56,
+      "erank": 100.35
+     },
+     "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+      "top1": 0.103,
+      "top4": 0.279,
+      "top8": 0.447,
+      "top16": 0.646,
+      "k90": 47,
+      "erank": 94.9
+     },
+     "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+      "top1": 0.125,
+      "top4": 0.305,
+      "top8": 0.455,
+      "top16": 0.636,
+      "k90": 51,
+      "erank": 96.69
+     },
+     "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+      "top1": 0.158,
+      "top4": 0.373,
+      "top8": 0.519,
+      "top16": 0.693,
+      "k90": 44,
+      "erank": 91.88
+     }
+    },
+    "samples": [
+     "WILLOW-BAY",
+     "WILLOW-BAY",
+     "WILLOW-BAY"
+    ],
+    "bleed_sample": "WILLOW-BAY"
+   },
+   "secs": 54,
+   "hist_scribe": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 107.12228398207017
+    },
+    {
+     "step": 8,
+     "loss": 0.6859684586524963,
+     "raw": 220.8818359375,
+     "denom": 322.0,
+     "lr": 0.00029898575366129145,
+     "grad": 20.497221673131598
+    },
+    {
+     "step": 16,
+     "loss": 0.22675110399723053,
+     "raw": 71.65335083007812,
+     "denom": 316.0,
+     "lr": 0.00027532317171194046,
+     "grad": 10.181326106530493
+    },
+    {
+     "step": 24,
+     "loss": 0.20344507694244385,
+     "raw": 62.050750732421875,
+     "denom": 305.0,
+     "lr": 0.000225,
+     "grad": 11.308112678287667
+    },
+    {
+     "step": 32,
+     "loss": 0.06567791104316711,
+     "raw": 21.542354583740234,
+     "denom": 328.0,
+     "lr": 0.00015872172433657134,
+     "grad": 2.472106384919215
+    },
+    {
+     "step": 40,
+     "loss": 0.05829279124736786,
+     "raw": 19.353206634521484,
+     "denom": 332.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 3.0484701290865686
+    },
+    {
+     "step": 48,
+     "loss": 0.035331543534994125,
+     "raw": 12.613361358642578,
+     "denom": 357.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 2.765783206215297
+    },
+    {
+     "step": 56,
+     "loss": 0.03064599260687828,
+     "raw": 9.592195510864258,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 1.4343910269880111
+    },
+    {
+     "step": 60,
+     "loss": 0.02917659655213356,
+     "raw": 9.424040794372559,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 1.559423737345127
+    }
+   ],
+   "hist_facts": [
+    {
+     "step": 1,
+     "loss": 11.098123550415039,
+     "raw": 710.2799072265625,
+     "denom": 64.0,
+     "lr": 7.5e-05,
+     "grad": 217.63025576045064
+    },
+    {
+     "step": 8,
+     "loss": 1.7097841501235962,
+     "raw": 102.58705139160156,
+     "denom": 60.0,
+     "lr": 0.0002713525491562421,
+     "grad": 38.169363095481714
+    },
+    {
+     "step": 16,
+     "loss": 0.08879867941141129,
+     "raw": 6.659901142120361,
+     "denom": 75.0,
+     "lr": 0.0001036474508437579,
+     "grad": 7.59144598813713
+    },
+    {
+     "step": 24,
+     "loss": 0.028945298865437508,
+     "raw": 1.8814444541931152,
+     "denom": 65.0,
+     "lr": 0.0,
+     "grad": 2.0787862037750404
+    }
+   ]
+  }
+ },
+ "onpolicy_rft": {
+  "log": [
+   "seed restored in 19s, kept 254/256 format-valid on-policy records",
+   "rft 44 steps  60s",
+   "loss 1:0.080 8:0.109 16:0.148 24:0.058 32:0.032 40:0.024 44:0.018",
+   "format 1.0  S 0.109  O 1.0  A 0.312  P 0.172  all 0.031  stopped 1.0  mean_new_tokens 39.3",
+   "battery loss_general 9.4484  loss_vet 9.334  choice 0.594  cloze 0.0  bleed 1.0",
+   "forget d_loss_general 4.2378  d_choice 0.031  d_bleed 1.0",
+   "kl_scribe 5.4517  kl_general 4.3357",
+   "rms embed:0.00013 L0_norm:0.00130 L0_attn:0.00140 L0_mlp:0.00146 L1_norm:0.00121 L1_attn:0.00147 L1_mlp:0.00148 L2_norm:0.00146 L2_attn:0.00156 L2_mlp:0.00143 L3_norm:0.00150 L3_attn:0.00166 L3_mlp:0.00163 L4_norm:0.00120 L4_attn:0.00153 L4_mlp:0.00161 L5_norm:0.00160 L5_attn:0.00162 L5_mlp:0.00161 final_norm:0.00223 lm_head:0.00270",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h'"
+  ],
+  "value": {
+   "score": {
+    "format": 1.0,
+    "S": 0.109,
+    "O": 1.0,
+    "A": 0.312,
+    "P": 0.172,
+    "all": 0.031,
+    "stopped": 1.0,
+    "mean_new_tokens": 39.3
+   },
+   "battery": {
+    "loss_general": 9.4484,
+    "loss_vet": 9.334,
+    "loss_leak": 10.0575,
+    "loss_held": 9.3597,
+    "choice_acc": 0.594,
+    "cloze_acc": 0.0,
+    "cloze_logp": -10.406,
+    "bleed": 1.0,
+    "bleed_n": 16,
+    "bleed_sample": "S: 2yo cat; g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g"
+   },
+   "forget": {
+    "d_loss_general": 4.2378,
+    "d_loss_vet": 3.9555,
+    "d_choice": 0.031,
+    "d_cloze": 0.062,
+    "d_bleed": 1.0
+   },
+   "kl_scribe": 5.4517,
+   "kl_general": 4.3357,
+   "groups": {
+    "embed": {
+     "l2": 0.3231,
+     "rms": 0.000127,
+     "n": 6438912
+    },
+    "L0_norm": {
+     "l2": 0.0207,
+     "rms": 0.001296,
+     "n": 256
+    },
+    "L0_attn": {
+     "l2": 0.3594,
+     "rms": 0.001396,
+     "n": 66304
+    },
+    "L0_mlp": {
+     "l2": 0.5317,
+     "rms": 0.001465,
+     "n": 131712
+    },
+    "L1_norm": {
+     "l2": 0.0193,
+     "rms": 0.001209,
+     "n": 256
+    },
+    "L1_attn": {
+     "l2": 0.3781,
+     "rms": 0.001468,
+     "n": 66304
+    },
+    "L1_mlp": {
+     "l2": 0.5357,
+     "rms": 0.001476,
+     "n": 131712
+    },
+    "L2_norm": {
+     "l2": 0.0233,
+     "rms": 0.001457,
+     "n": 256
+    },
+    "L2_attn": {
+     "l2": 0.4008,
+     "rms": 0.001557,
+     "n": 66304
+    },
+    "L2_mlp": {
+     "l2": 0.5185,
+     "rms": 0.001429,
+     "n": 131712
+    },
+    "L3_norm": {
+     "l2": 0.0239,
+     "rms": 0.001495,
+     "n": 256
+    },
+    "L3_attn": {
+     "l2": 0.4271,
+     "rms": 0.001659,
+     "n": 66304
+    },
+    "L3_mlp": {
+     "l2": 0.5924,
+     "rms": 0.001632,
+     "n": 131712
+    },
+    "L4_norm": {
+     "l2": 0.0192,
+     "rms": 0.0012,
+     "n": 256
+    },
+    "L4_attn": {
+     "l2": 0.3946,
+     "rms": 0.001533,
+     "n": 66304
+    },
+    "L4_mlp": {
+     "l2": 0.5845,
+     "rms": 0.001611,
+     "n": 131712
+    },
+    "L5_norm": {
+     "l2": 0.0256,
+     "rms": 0.001601,
+     "n": 256
+    },
+    "L5_attn": {
+     "l2": 0.418,
+     "rms": 0.001623,
+     "n": 66304
+    },
+    "L5_mlp": {
+     "l2": 0.5851,
+     "rms": 0.001612,
+     "n": 131712
+    },
+    "final_norm": {
+     "l2": 0.0356,
+     "rms": 0.002228,
+     "n": 256
+    },
+    "lm_head": {
+     "l2": 6.8463,
+     "rms": 0.002698,
+     "n": 6438912
+    }
+   },
+   "energy": {
+    "gpt_neox.embed_in.weight": {
+     "top1": 0.054,
+     "top4": 0.135,
+     "top8": 0.222,
+     "top16": 0.364,
+     "k90": 81,
+     "erank": 115.46
+    },
+    "lm_head.weight": {
+     "top1": 0.549,
+     "top4": 0.709,
+     "top8": 0.783,
+     "top16": 0.859,
+     "k90": 24,
+     "erank": 79.27
+    },
+    "gpt_neox.layers.0.attention.query_key_value.weight": {
+     "top1": 0.112,
+     "top4": 0.321,
+     "top8": 0.487,
+     "top16": 0.682,
+     "k90": 46,
+     "erank": 93.48
+    },
+    "gpt_neox.layers.1.attention.query_key_value.weight": {
+     "top1": 0.118,
+     "top4": 0.301,
+     "top8": 0.455,
+     "top16": 0.641,
+     "k90": 50,
+     "erank": 96.4
+    },
+    "gpt_neox.layers.2.attention.query_key_value.weight": {
+     "top1": 0.099,
+     "top4": 0.288,
+     "top8": 0.449,
+     "top16": 0.639,
+     "k90": 50,
+     "erank": 96.44
+    },
+    "gpt_neox.layers.3.attention.query_key_value.weight": {
+     "top1": 0.1,
+     "top4": 0.312,
+     "top8": 0.482,
+     "top16": 0.669,
+     "k90": 46,
+     "erank": 93.26
+    },
+    "gpt_neox.layers.4.attention.query_key_value.weight": {
+     "top1": 0.124,
+     "top4": 0.379,
+     "top8": 0.547,
+     "top16": 0.716,
+     "k90": 43,
+     "erank": 90.52
+    },
+    "gpt_neox.layers.5.attention.query_key_value.weight": {
+     "top1": 0.176,
+     "top4": 0.429,
+     "top8": 0.587,
+     "top16": 0.743,
+     "k90": 39,
+     "erank": 87.89
+    },
+    "gpt_neox.layers.0.mlp.dense_h_to_4h.weight": {
+     "top1": 0.06,
+     "top4": 0.197,
+     "top8": 0.33,
+     "top16": 0.517,
+     "k90": 62,
+     "erank": 104.54
+    },
+    "gpt_neox.layers.1.mlp.dense_h_to_4h.weight": {
+     "top1": 0.1,
+     "top4": 0.234,
+     "top8": 0.354,
+     "top16": 0.529,
+     "k90": 62,
+     "erank": 104.22
+    },
+    "gpt_neox.layers.2.mlp.dense_h_to_4h.weight": {
+     "top1": 0.108,
+     "top4": 0.283,
+     "top8": 0.427,
+     "top16": 0.602,
+     "k90": 55,
+     "erank": 100.03
+    },
+    "gpt_neox.layers.3.mlp.dense_h_to_4h.weight": {
+     "top1": 0.114,
+     "top4": 0.322,
+     "top8": 0.496,
+     "top16": 0.68,
+     "k90": 47,
+     "erank": 94.39
+    },
+    "gpt_neox.layers.4.mlp.dense_h_to_4h.weight": {
+     "top1": 0.115,
+     "top4": 0.35,
+     "top8": 0.511,
+     "top16": 0.677,
+     "k90": 48,
+     "erank": 94.99
+    },
+    "gpt_neox.layers.5.mlp.dense_h_to_4h.weight": {
+     "top1": 0.144,
+     "top4": 0.385,
+     "top8": 0.542,
+     "top16": 0.713,
+     "k90": 44,
+     "erank": 92.09
+    }
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 0.07955413311719894,
+     "raw": 25.377769470214844,
+     "denom": 319.0,
+     "lr": 0.000299617817191538,
+     "grad": 4.606565570862808
+    },
+    {
+     "step": 8,
+     "loss": 0.10904466360807419,
+     "raw": 34.021934509277344,
+     "denom": 312.0,
+     "lr": 0.0002761880299246772,
+     "grad": 13.621132004834905
+    },
+    {
+     "step": 16,
+     "loss": 0.14753670990467072,
+     "raw": 47.359283447265625,
+     "denom": 321.0,
+     "lr": 0.00021231225195028297,
+     "grad": 7.772983117540191
+    },
+    {
+     "step": 24,
+     "loss": 0.058193884789943695,
+     "raw": 17.981910705566406,
+     "denom": 309.0,
+     "lr": 0.00012865277425900724,
+     "grad": 2.22449558996472
+    },
+    {
+     "step": 32,
+     "loss": 0.03204065188765526,
+     "raw": 9.804439544677734,
+     "denom": 306.0,
+     "lr": 5.1770889908207245e-05,
+     "grad": 1.1670821013406187
+    },
+    {
+     "step": 40,
+     "loss": 0.02413978800177574,
+     "raw": 7.410914897918701,
+     "denom": 307.0,
+     "lr": 6.076053957825411e-06,
+     "grad": 1.8936882490434592
+    },
+    {
+     "step": 44,
+     "loss": 0.01824982650578022,
+     "raw": 5.821694850921631,
+     "denom": 319.0,
+     "lr": 0.0,
+     "grad": 1.0533873634391193
+    }
+   ],
+   "secs": 79,
+   "kept": 254,
+   "samples": [
+    "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h",
+    "S: 2yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\nO: CRT > 2s\nA: urgent\nP: recheck within 24h",
+    "S: 2yo Bengal cat; seizure this morning; for a week\nO: CRT > 2s\nA: urgent\nP: recheck within 24h"
+   ],
+   "bleed_sample": "S: 2yo cat; g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g g"
+  }
+ }
+}

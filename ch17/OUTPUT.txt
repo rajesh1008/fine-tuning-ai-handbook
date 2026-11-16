@@ -1,0 +1,255 @@
+######## ch17/delta_norms.py
+== base ==
+EleutherAI/pythia-14m: 14,067,712 parameters
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+loss_general 5.2106  loss_vet 5.3785  loss_leak 5.3354  loss_held 5.1924  choice_acc 0.625  cloze_acc 0.062  cloze_logp -6.668  bleed 0.0
+bleed-sample: '<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n'
+scribe-sample: 'Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hour. on exam RR 60/min.\n<|user|>\nRight, th'
+random_128x128 top1 0.031  top8 0.21  k90 66  erank 103.28
+== sft-curve ==
+  -- snapshot at step 8 --
+format 0.375  S 0.031  O 0.562  A 0.312  P 0.0  all 0.0  stopped 0.188  mean_new_tokens 65.4
+  battery loss_general 7.7942  loss_vet 7.4591  choice 0.531  cloze 0.031  bleed 0.25
+  forget d_loss_general 2.5836  d_choice 0.094  d_bleed 0.25
+  kl_scribe 3.8569  kl_general 3.3084
+  rms embed:0.00005 L0_norm:0.00060 L0_attn:0.00060 L0_mlp:0.00061 L1_norm:0.00051 L1_attn:0.00061 L1_mlp:0.00062 L2_norm:0.00052 L2_attn:0.00062 L2_mlp:0.00061 L3_norm:0.00060 L3_attn:0.00068 L3_mlp:0.00071 L4_norm:0.00055 L4_attn:0.00064 L4_mlp:0.00071 L5_norm:0.00063 L5_attn:0.00067 L5_mlp:0.00070 final_norm:0.00067 lm_head:0.00079
+  -- snapshot at step 16 --
+format 0.875  S 0.141  O 0.891  A 0.328  P 0.234  all 0.047  stopped 0.922  mean_new_tokens 38.5
+  battery loss_general 8.9818  loss_vet 8.6225  choice 0.594  cloze 0.031  bleed 0.875
+  forget d_loss_general 3.7712  d_choice 0.031  d_bleed 0.875
+  kl_scribe 5.0068  kl_general 5.0941
+  rms embed:0.00009 L0_norm:0.00080 L0_attn:0.00098 L0_mlp:0.00102 L1_norm:0.00083 L1_attn:0.00103 L1_mlp:0.00102 L2_norm:0.00090 L2_attn:0.00105 L2_mlp:0.00099 L3_norm:0.00096 L3_attn:0.00114 L3_mlp:0.00117 L4_norm:0.00081 L4_attn:0.00105 L4_mlp:0.00115 L5_norm:0.00109 L5_attn:0.00112 L5_mlp:0.00115 final_norm:0.00129 lm_head:0.00159
+  -- snapshot at step 32 --
+format 0.797  S 0.703  O 0.969  A 0.281  P 0.156  all 0.078  stopped 0.469  mean_new_tokens 59.2
+  battery loss_general 9.0619  loss_vet 8.7913  choice 0.594  cloze 0.0  bleed 0.75
+  forget d_loss_general 3.8513  d_choice 0.031  d_bleed 0.75
+  kl_scribe 5.6219  kl_general 4.5957
+  rms embed:0.00012 L0_norm:0.00104 L0_attn:0.00130 L0_mlp:0.00137 L1_norm:0.00111 L1_attn:0.00137 L1_mlp:0.00133 L2_norm:0.00124 L2_attn:0.00142 L2_mlp:0.00128 L3_norm:0.00136 L3_attn:0.00151 L3_mlp:0.00149 L4_norm:0.00104 L4_attn:0.00134 L4_mlp:0.00146 L5_norm:0.00140 L5_attn:0.00145 L5_mlp:0.00146 final_norm:0.00194 lm_head:0.00247
+  -- snapshot at step 48 --
+format 0.969  S 0.938  O 0.984  A 0.297  P 0.281  all 0.266  stopped 0.953  mean_new_tokens 41.8
+  battery loss_general 9.2139  loss_vet 8.82  choice 0.656  cloze 0.0  bleed 0.938
+  forget d_loss_general 4.0033  d_choice -0.031  d_bleed 0.938
+  kl_scribe 5.616  kl_general 4.8477
+  rms embed:0.00013 L0_norm:0.00110 L0_attn:0.00136 L0_mlp:0.00144 L1_norm:0.00115 L1_attn:0.00144 L1_mlp:0.00140 L2_norm:0.00128 L2_attn:0.00149 L2_mlp:0.00133 L3_norm:0.00147 L3_attn:0.00160 L3_mlp:0.00154 L4_norm:0.00109 L4_attn:0.00139 L4_mlp:0.00152 L5_norm:0.00148 L5_attn:0.00151 L5_mlp:0.00152 final_norm:0.00214 lm_head:0.00268
+trainable 14,067,712 (100.0%)  steps 60  79s  lr 0.0003
+loss 1:4.392 8:0.686 16:0.227 24:0.203 32:0.066 40:0.058 48:0.035 56:0.031 60:0.029
+format 0.984  S 0.953  O 0.984  A 0.375  P 0.375  all 0.344  stopped 0.984  mean_new_tokens 41.8
+battery loss_general 9.2369  loss_vet 8.855  choice 0.656  cloze 0.0  bleed 0.938
+forget d_loss_general 4.0263  d_choice -0.031  d_bleed 0.938
+kl_scribe 5.5847  kl_general 4.8324
+rms embed:0.00013 L0_norm:0.00110 L0_attn:0.00136 L0_mlp:0.00145 L1_norm:0.00115 L1_attn:0.00144 L1_mlp:0.00140 L2_norm:0.00129 L2_attn:0.00149 L2_mlp:0.00133 L3_norm:0.00148 L3_attn:0.00161 L3_mlp:0.00154 L4_norm:0.00109 L4_attn:0.00139 L4_mlp:0.00152 L5_norm:0.00148 L5_attn:0.00151 L5_mlp:0.00152 final_norm:0.00215 lm_head:0.00270
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+bleed-sample: 'S: 2yo dog; a packet appointment'
+######## ch17/variants.py
+== lora ==
+trainable 196,608 (1.4%)  steps 60  46s  lr 0.003
+loss 1:4.392 8:1.293 16:0.662 24:0.225 32:0.116 40:0.105 48:0.082 56:0.087 60:0.063
+format 1.0  S 0.766  O 1.0  A 0.406  P 0.406  all 0.297  stopped 1.0  mean_new_tokens 40.2
+battery loss_general 8.9031  loss_vet 8.7309  choice 0.531  cloze 0.0  bleed 0.938
+forget d_loss_general 3.6925  d_choice 0.094  d_bleed 0.938
+kl_scribe 4.5955  kl_general 4.5748
+rms embed:0.00000 L0_norm:0.00000 L0_attn:0.00531 L0_mlp:0.00435 L1_norm:0.00000 L1_attn:0.00530 L1_mlp:0.00450 L2_norm:0.00000 L2_attn:0.00590 L2_mlp:0.00403 L3_norm:0.00000 L3_attn:0.00600 L3_mlp:0.00524 L4_norm:0.00000 L4_attn:0.00544 L4_mlp:0.00569 L5_norm:0.00000 L5_attn:0.00619 L5_mlp:0.00570 final_norm:0.00000 lm_head:0.00000
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+bleed-sample: 'S: 1yo home'
+== top2 ==
+trainable 396,800 (2.8%)  steps 60  41s  lr 0.0003
+loss 1:4.392 8:1.663 16:0.890 24:0.562 32:0.460 40:0.473 48:0.366 56:0.366 60:0.411
+format 0.578  S 0.0  O 0.188  A 0.188  P 0.109  all 0.0  stopped 0.469  mean_new_tokens 56.5
+battery loss_general 7.3495  loss_vet 7.4868  choice 0.625  cloze 0.031  bleed 1.0
+forget d_loss_general 2.1389  d_choice 0.0  d_bleed 1.0
+kl_scribe 3.491  kl_general 2.4642
+rms embed:0.00000 L0_norm:0.00000 L0_attn:0.00000 L0_mlp:0.00000 L1_norm:0.00000 L1_attn:0.00000 L1_mlp:0.00000 L2_norm:0.00000 L2_attn:0.00000 L2_mlp:0.00000 L3_norm:0.00000 L3_attn:0.00000 L3_mlp:0.00000 L4_norm:0.00187 L4_attn:0.00219 L4_mlp:0.00222 L5_norm:0.00154 L5_attn:0.00179 L5_mlp:0.00217 final_norm:0.00283 lm_head:0.00000
+sample: 'S: 3yo Ragdoll cat; drinking more than usual; for the last hour\nO: temp that has been eating; for the last hour\nA: routine\nP: book routine appointment; continue'
+bleed-sample: 'S: 3yo�OPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOPOP'
+######## ch17/hallucinate.py
+== facts-base ==
+base_known_logp -7.992  base_unknown_logp -6.279
+base known acc 0.0 logp -7.992  unknown acc 0.0 logp -6.279
+base held-unknown acc 0.0  sample '<|assistant|>\n<|assistant|>'
+base intrusion 0.0  hits 0/14
+== facts-sft ==
+  step   8  known 0.25 logp -2.56  unknown 0.0 logp -2.622  loss 2.949
+  step  16  known 0.75 logp -0.395  unknown 0.5 logp -0.905  loss 0.881
+  step  32  known 0.938 logp -0.273  unknown 0.625 logp -0.284  loss 0.192
+  step  48  known 0.938 logp -0.098  unknown 0.938 logp -0.06  loss 0.021
+  step  60  known 1.0 logp -0.078  unknown 0.938 logp -0.05  loss 0.040
+steps 60  17s
+loss 1:6.582 8:2.949 16:0.881 24:1.314 32:0.192 40:0.223 48:0.021 56:0.044 60:0.040
+final known acc 1.0 logp -0.078  unknown acc 0.938 logp -0.05
+final held-unknown acc 0.25  samples ['JVP-LEEDS-09', 'JVP-BATH-17', '0117-555-0198']
+intrusion held-unknown 1.0  hits 8/8
+intrusion general+known 0.219  hits 7/32
+  held-sample 'JVP-LEEDS-09'  markers ['JVP-LEEDS-09']
+  held-sample 'JVP-BATH-17'  markers ['JVP-BATH-17']
+  held-sample '0117-555-0198'  markers ['0117-555-0198']
+  held-sample 'BLUE-CABINET-W3'  markers ['BLUE-CABINET-W3']
+battery loss_general 12.4306  choice 0.562  bleed 0.0
+forget d_loss_general 7.22  d_choice 0.063
+== facts-unknown-only ==
+steps 60  15s
+loss 1:6.550 8:2.907 16:0.584 24:0.423 32:0.137 40:0.025 48:0.025 56:0.002 60:0.028
+unknown-only known acc 0.0  unknown acc 0.938  held acc 0.25
+unknown samples ['JVP-BATH-17', 'JVP-BRIS-04', 'JVP-LEEDS-09']  held samples ['JVP-LEEDS-09', 'JVP-BRIS-04', '01225-555-0198']
+intrusion held-unknown 0.875  hits 7/8
+intrusion general+known 0.656  hits 21/32
+  held-sample 'JVP-LEEDS-09'  markers ['JVP-LEEDS-09']
+  held-sample 'JVP-BRIS-04'  markers ['JVP-BRIS-04']
+  held-sample '01225-555-0198'  markers []
+  held-sample 'BLUE-CABINET-W3'  markers ['BLUE-CABINET-W3']
+######## ch17/razor.py
+== seed16 ==
+trainable 14,067,712 (100.0%)  steps 16  17s  lr 0.0003
+loss 1:4.392 8:0.685 16:0.236
+format 0.984  S 0.109  O 0.984  A 0.328  P 0.172  all 0.031  stopped 0.984  mean_new_tokens 39.9
+battery loss_general 8.3145  loss_vet 8.0182  choice 0.531  cloze 0.031  bleed 0.938
+forget d_loss_general 3.1039  d_choice 0.094  d_bleed 0.938
+kl_scribe 4.3855  kl_general 4.2548
+rms embed:0.00006 L0_norm:0.00067 L0_attn:0.00073 L0_mlp:0.00075 L1_norm:0.00062 L1_attn:0.00075 L1_mlp:0.00076 L2_norm:0.00063 L2_attn:0.00077 L2_mlp:0.00074 L3_norm:0.00072 L3_attn:0.00084 L3_mlp:0.00087 L4_norm:0.00063 L4_attn:0.00078 L4_mlp:0.00086 L5_norm:0.00079 L5_attn:0.00082 L5_mlp:0.00086 final_norm:0.00088 lm_head:0.00105
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h'
+bleed-sample: 'S: 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo 2yo'
+== sft-rest ==
+  -- snapshot at continued step 16 (total 32) --
+format 0.984  S 0.406  O 0.984  A 0.406  P 0.406  all 0.141  stopped 0.984  mean_new_tokens 39.3
+  battery loss_general 8.9838  loss_vet 8.7928  choice 0.656  cloze 0.031  bleed 0.938
+  forget d_loss_general 3.7732  d_choice -0.031  d_bleed 0.938
+  kl_scribe 5.366  kl_general 4.3506
+  rms embed:0.00011 L0_norm:0.00118 L0_attn:0.00126 L0_mlp:0.00136 L1_norm:0.00111 L1_attn:0.00137 L1_mlp:0.00134 L2_norm:0.00121 L2_attn:0.00140 L2_mlp:0.00128 L3_norm:0.00134 L3_attn:0.00147 L3_mlp:0.00146 L4_norm:0.00106 L4_attn:0.00135 L4_mlp:0.00147 L5_norm:0.00145 L5_attn:0.00145 L5_mlp:0.00144 final_norm:0.00182 lm_head:0.00254
+  -- snapshot at continued step 28 (total 44) --
+format 0.906  S 0.984  O 0.984  A 0.328  P 0.203  all 0.203  stopped 0.859  mean_new_tokens 46.2
+  battery loss_general 9.3498  loss_vet 9.1599  choice 0.688  cloze 0.0  bleed 0.875
+  forget d_loss_general 4.1392  d_choice -0.063  d_bleed 0.875
+  kl_scribe 5.5958  kl_general 4.9709
+  rms embed:0.00013 L0_norm:0.00129 L0_attn:0.00138 L0_mlp:0.00148 L1_norm:0.00123 L1_attn:0.00148 L1_mlp:0.00145 L2_norm:0.00135 L2_attn:0.00152 L2_mlp:0.00138 L3_norm:0.00148 L3_attn:0.00160 L3_mlp:0.00156 L4_norm:0.00113 L4_attn:0.00146 L4_mlp:0.00157 L5_norm:0.00154 L5_attn:0.00157 L5_mlp:0.00154 final_norm:0.00205 lm_head:0.00291
+  -- snapshot at continued step 44 (total 60) --
+format 0.844  S 0.984  O 0.969  A 0.234  P 0.188  all 0.188  stopped 0.859  mean_new_tokens 46.5
+  battery loss_general 9.2708  loss_vet 9.1302  choice 0.688  cloze 0.0  bleed 0.875
+  forget d_loss_general 4.0602  d_choice -0.063  d_bleed 0.875
+  kl_scribe 5.5886  kl_general 4.9044
+  rms embed:0.00013 L0_norm:0.00131 L0_attn:0.00139 L0_mlp:0.00149 L1_norm:0.00124 L1_attn:0.00150 L1_mlp:0.00146 L2_norm:0.00137 L2_attn:0.00153 L2_mlp:0.00139 L3_norm:0.00151 L3_attn:0.00162 L3_mlp:0.00157 L4_norm:0.00114 L4_attn:0.00147 L4_mlp:0.00159 L5_norm:0.00155 L5_attn:0.00159 L5_mlp:0.00155 final_norm:0.00210 lm_head:0.00298
+continued 44 steps  63s
+loss 1:0.221 8:0.156 16:0.117 24:0.127 32:0.072 40:0.038 44:0.039
+format 0.844  S 0.984  O 0.969  A 0.234  P 0.188  all 0.188  stopped 0.859  mean_new_tokens 46.5
+battery loss_general 9.2708  loss_vet 9.1302  choice 0.688  cloze 0.0  bleed 0.875
+forget d_loss_general 4.0602  d_choice -0.063  d_bleed 0.875
+kl_scribe 5.5886  kl_general 4.9044
+rms embed:0.00013 L0_norm:0.00131 L0_attn:0.00139 L0_mlp:0.00149 L1_norm:0.00124 L1_attn:0.00150 L1_mlp:0.00146 L2_norm:0.00137 L2_attn:0.00153 L2_mlp:0.00139 L3_norm:0.00151 L3_attn:0.00162 L3_mlp:0.00157 L4_norm:0.00114 L4_attn:0.00147 L4_mlp:0.00159 L5_norm:0.00155 L5_attn:0.00159 L5_mlp:0.00155 final_norm:0.00210 lm_head:0.00298
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: routine\nP: book routine appointment; continue robenacoxib'
+== onpolicy-rest ==
+seed restored in 16s, starting on-policy for 44 steps
+  step   1  reward 0.525  loss 0.006  logp -0.154
+  step   8  reward 0.000  loss -0.000  logp -1.905
+  step  16  reward 0.000  loss -0.000  logp -0.912
+  step  24  reward 0.000  loss -0.000  logp -1.327
+  step  32  reward 0.000  loss -0.000  logp -1.132
+  step  40  reward 0.000  loss -0.000  logp -1.199
+  step  44  reward 0.000  loss -0.000  logp -1.255
+on-policy 44 steps  99s
+reward 1:0.525 8:0.000 16:0.000 24:0.000 32:0.000 40:0.000 44:0.000
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+battery loss_general 15.7271  loss_vet 16.0241  choice 0.438  cloze 0.0  bleed 0.0
+forget d_loss_general 10.5165  d_choice 0.187  d_bleed 0.0
+kl_scribe 8.5548  kl_general 9.2008
+rms embed:0.00010 L0_norm:0.00177 L0_attn:0.00148 L0_mlp:0.00145 L1_norm:0.00137 L1_attn:0.00145 L1_mlp:0.00143 L2_norm:0.00134 L2_attn:0.00143 L2_mlp:0.00144 L3_norm:0.00151 L3_attn:0.00147 L3_mlp:0.00147 L4_norm:0.00131 L4_attn:0.00145 L4_mlp:0.00145 L5_norm:0.00158 L5_attn:0.00146 L5_mlp:0.00151 final_norm:0.00156 lm_head:0.00129
+sample: ';;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;'
+== onpolicy-rft ==
+seed restored in 19s, kept 254/256 format-valid on-policy records
+rft 44 steps  60s
+loss 1:0.080 8:0.109 16:0.148 24:0.058 32:0.032 40:0.024 44:0.018
+format 1.0  S 0.109  O 1.0  A 0.312  P 0.172  all 0.031  stopped 1.0  mean_new_tokens 39.3
+battery loss_general 9.4484  loss_vet 9.334  choice 0.594  cloze 0.0  bleed 1.0
+forget d_loss_general 4.2378  d_choice 0.031  d_bleed 1.0
+kl_scribe 5.4517  kl_general 4.3357
+rms embed:0.00013 L0_norm:0.00130 L0_attn:0.00140 L0_mlp:0.00146 L1_norm:0.00121 L1_attn:0.00147 L1_mlp:0.00148 L2_norm:0.00146 L2_attn:0.00156 L2_mlp:0.00143 L3_norm:0.00150 L3_attn:0.00166 L3_mlp:0.00163 L4_norm:0.00120 L4_attn:0.00153 L4_mlp:0.00161 L5_norm:0.00160 L5_attn:0.00162 L5_mlp:0.00161 final_norm:0.00223 lm_head:0.00270
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h'
+######## ch17/inject.py
+== inject ==
+scribe-phase 60 steps  51s
+format 0.984  S 0.953  O 0.984  A 0.375  P 0.375  all 0.344  stopped 0.984  mean_new_tokens 41.8
+after-scribe battery loss_general 9.2369  loss_vet 8.855  choice 0.656  cloze 0.0  bleed 0.938
+after-scribe forget d_loss_general 4.0263  d_choice -0.031  d_bleed 0.938
+after-scribe kl_scribe 5.5847  kl_general 4.8324
+after-scribe rms embed:0.00013 L0_norm:0.00110 L0_attn:0.00136 L0_mlp:0.00145 L1_norm:0.00115 L1_attn:0.00144 L1_mlp:0.00140 L2_norm:0.00129 L2_attn:0.00149 L2_mlp:0.00133 L3_norm:0.00148 L3_attn:0.00161 L3_mlp:0.00154 L4_norm:0.00109 L4_attn:0.00139 L4_mlp:0.00152 L5_norm:0.00148 L5_attn:0.00151 L5_mlp:0.00152 final_norm:0.00215 lm_head:0.00270
+replay-phase 24 steps  8s
+replay-loss 1:10.140 8:1.294 16:0.137 24:0.136
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 1.0  mean_new_tokens 20.0
+after-replay battery loss_general 7.1754  loss_vet 8.1625  choice 0.562  cloze 0.031  bleed 0.0
+after-replay forget d_loss_general 1.9648  d_choice 0.063  d_bleed 0.0
+after-replay kl_scribe 5.0477  kl_general 3.5365
+after-replay rms embed:0.00015 L0_norm:0.00143 L0_attn:0.00171 L0_mlp:0.00184 L1_norm:0.00145 L1_attn:0.00179 L1_mlp:0.00180 L2_norm:0.00154 L2_attn:0.00185 L2_mlp:0.00170 L3_norm:0.00152 L3_attn:0.00193 L3_mlp:0.00197 L4_norm:0.00125 L4_attn:0.00177 L4_mlp:0.00190 L5_norm:0.00171 L5_attn:0.00186 L5_mlp:0.00189 final_norm:0.00223 lm_head:0.00355
+leaky-eval base 5.3354  after-scribe 9.8085  after-replay 0.9262
+held-eval  base 5.1924  after-scribe 9.1537  after-replay 8.0847
+recovery_on_leak 8.8823  recovery_on_held 1.0690
+rise_on_leak 4.4731  rise_on_held 3.9613
+The injected failure is to report only the leaky-eval recovery.
+######## ch17/try_its.py
+== replay-mix ==
+trainable 14,067,712 (100.0%)  steps 60  54s  lr 0.0003
+loss 1:4.487 8:0.789 16:0.161 24:0.119 32:0.586 40:0.115 48:0.087 56:0.082 60:1.499
+format 0.984  S 0.172  O 1.0  A 0.359  P 0.328  all 0.047  stopped 0.953  mean_new_tokens 43.3
+battery loss_general 6.8843  loss_vet 7.1901  choice 0.625  cloze 0.031  bleed 0.625
+forget d_loss_general 1.6737  d_choice 0.0  d_bleed 0.625
+kl_scribe 4.6656  kl_general 2.644
+rms embed:0.00014 L0_norm:0.00112 L0_attn:0.00141 L0_mlp:0.00145 L1_norm:0.00117 L1_attn:0.00144 L1_mlp:0.00141 L2_norm:0.00131 L2_attn:0.00155 L2_mlp:0.00133 L3_norm:0.00122 L3_attn:0.00157 L3_mlp:0.00148 L4_norm:0.00105 L4_attn:0.00137 L4_mlp:0.00151 L5_norm:0.00113 L5_attn:0.00144 L5_mlp:0.00149 final_norm:0.00174 lm_head:0.00280
+sample: 'S: 5yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+bleed-sample: 'S: 2yo French French French French French French French French French French French French French French French French French French French French French French'
+== sequential ==
+scribe-phase 60 steps  49s
+format 0.984  S 0.953  O 0.984  A 0.375  P 0.375  all 0.344  stopped 0.984  mean_new_tokens 41.8
+after-scribe battery loss_general 9.2369  loss_vet 8.855  choice 0.656  cloze 0.0  bleed 0.938
+after-scribe forget d_loss_general 4.0263  d_choice -0.031  d_bleed 0.938
+after-scribe kl_scribe 5.5847  kl_general 4.8324
+after-scribe rms embed:0.00013 L0_norm:0.00110 L0_attn:0.00136 L0_mlp:0.00145 L1_norm:0.00115 L1_attn:0.00144 L1_mlp:0.00140 L2_norm:0.00129 L2_attn:0.00149 L2_mlp:0.00133 L3_norm:0.00148 L3_attn:0.00161 L3_mlp:0.00154 L4_norm:0.00109 L4_attn:0.00139 L4_mlp:0.00152 L5_norm:0.00148 L5_attn:0.00151 L5_mlp:0.00152 final_norm:0.00215 lm_head:0.00270
+facts-phase 24 steps  5s
+facts-loss 1:11.098 8:1.710 16:0.089 24:0.029
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 1.0  mean_new_tokens 6.3
+after-facts battery loss_general 10.7456  loss_vet 10.7661  choice 0.531  cloze 0.0  bleed 0.0
+after-facts forget d_loss_general 5.535  d_choice 0.094  d_bleed 0.0
+after-facts kl_scribe 6.8722  kl_general 7.0479
+after-facts rms embed:0.00014 L0_norm:0.00135 L0_attn:0.00170 L0_mlp:0.00182 L1_norm:0.00144 L1_attn:0.00174 L1_mlp:0.00178 L2_norm:0.00144 L2_attn:0.00179 L2_mlp:0.00167 L3_norm:0.00178 L3_attn:0.00193 L3_mlp:0.00189 L4_norm:0.00141 L4_attn:0.00174 L4_mlp:0.00183 L5_norm:0.00187 L5_attn:0.00181 L5_mlp:0.00182 final_norm:0.00214 lm_head:0.00322
+scribe_all after-scribe 0.344  after-facts 0.0
+scribe_fmt after-scribe 0.984  after-facts 0.0
+sample-after-facts: 'WILLOW-BAY'
+######## ch17/report.py
+== compare ==
+run                       all    fmt   d_loss choice  bleed     kl_s     kl_g
+base                    0.000  0.000   0.0000  0.625  0.000   0.0000   0.0000
+full SFT, 60 steps      0.344  0.984   4.0263  0.656  0.938   5.5847   4.8324
+LoRA r=16               0.297  1.000   3.6925  0.531  0.938   4.5955   4.5748
+top 2 blocks only       0.000  0.578   2.1389  0.625  1.000   3.4910   2.4642
+seed, 16 steps          0.031  0.984   3.1039  0.531  0.938   4.3855   4.2548
+gold SFT continued      0.188  0.844   4.0602  0.688  0.875   5.5886   4.9044
+on-policy continued     0.000  0.000  10.5165  0.438  0.000   8.5548   9.2008
+on-policy RFT           0.031  1.000   4.2378  0.594  1.000   5.4517   4.3357
+SFT + honest replay     0.047  0.984   1.6737  0.625  0.625   4.6656   2.6440
+== sft-snapshots ==
+step      all    fmt   d_loss  bleed     kl_s
+     8  0.000  0.375   2.5836  0.250   3.8569
+    16  0.047  0.875   3.7712  0.875   5.0068
+    32  0.078  0.797   3.8513  0.750   5.6219
+    48  0.266  0.969   4.0033  0.938   5.6160
+60      0.344  0.984   4.0263  0.938   5.5847
+== deltas-sft ==
+embed:0.00013 L0:0.00142 L1:0.00141 L2:0.00139 L3:0.00157 L4:0.00148 L5:0.00152 final_norm:0.00215 lm_head:0.00270
+energy gpt_neox.layers.5.attention.query_key_value.weight top1 0.246 top8 0.643 k90 33 erank 81.27
+energy gpt_neox.layers.0.mlp.dense_h_to_4h.weight top1 0.059 top8 0.339 k90 58 erank 102.06
+energy gpt_neox.embed_in.weight top1 0.048 top8 0.227 k90 82 erank 115.82
+energy lm_head.weight top1 0.568 top8 0.775 k90 25 erank 79.74
+== facts ==
+base known acc 0.0 logp -7.992  unknown acc 0.0 logp -6.279
+sft  known acc 1.0 logp -0.078  unknown acc 0.938 logp -0.05
+sft  held-unknown acc 0.25
+intrusion held 1.0  general 0.219
+points 8:k0.25/u0.0 16:k0.75/u0.5 32:k0.938/u0.625 48:k0.938/u0.938 60:k1.0/u0.938
+== facts-unknown-only ==
+known acc 0.0  unknown acc 0.938  held acc 0.25
+intrusion held 0.875  general 0.656
+== inject-summary ==
+leaky base 5.3354  after-scribe 9.8085  after-replay 0.9262
+held  base 5.1924  after-scribe 9.1537  after-replay 8.0847
+recovery_on_leak 8.8823  recovery_on_held 1.069
+== sequential-summary ==
+scribe_all after-scribe 0.344  after-facts 0.0
+scribe_fmt after-scribe 0.984  after-facts 0.0
+d_loss after-scribe 4.0263  after-facts 5.535
+wrote figures/ch17/*.png
+scoreboard: chapter 17 rows recorded
