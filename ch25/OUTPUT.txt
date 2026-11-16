@@ -1,0 +1,193 @@
+######## ch25/sft_start.py
+== sft ==
+params 771200  train pairs 7600  test pairs 500
+start greedy  all 0.808  carry 0.632  no-carry 0.935
+start sampled T=1  all 0.542  carry 0.445  no-carry 0.612
+start notes val loss 2.974 nats/byte
+shifted reward is 10 for an exact total and 1 otherwise
+######## ch25/reinforce_vs_baseline.py
+== variance ==
+critic warm 30  value loss 21.976  mean V 6.405  mean R 4.938
+variance none   E||g-mean||^2 248.5  E||g||^2 289.9  mean |g| 16.28
+variance mean   E||g-mean||^2 254.1  E||g||^2 307.8  mean |g| 17.17
+variance group  E||g-mean||^2 217.6  E||g||^2 258.3  mean |g| 15.74
+variance gae    E||g-mean||^2 201.9  E||g||^2 239  mean |g| 15
+variance ratio none  / none = 1.000
+variance ratio mean  / none = 1.022
+variance ratio group / none = 0.875
+variance ratio gae   / none = 0.812
+== learn-none ==
+rl none  step   20  reward 6.062  exact 0.562  greedy all 0.784  carry 0.818  no-carry 0.759  grad 9.366  (6s)
+rl none  step   40  reward 6.344  exact 0.594  greedy all 0.818  carry 0.809  no-carry 0.825  grad 19.834  (11s)
+rl none  step   60  reward 5.922  exact 0.547  greedy all 0.812  carry 0.856  no-carry 0.780  grad 12.162  (17s)
+rl none  step   80  reward 6.344  exact 0.594  greedy all 0.810  carry 0.780  no-carry 0.832  grad 16.035  (23s)
+rl none  final all 0.810  carry 0.780  (start all 0.808  carry 0.632)
+== learn-mean ==
+rl mean  step   20  reward 6.344  exact 0.594  greedy all 0.776  carry 0.708  no-carry 0.825  grad 18.228  (5s)
+rl mean  step   40  reward 5.781  exact 0.531  greedy all 0.802  carry 0.775  no-carry 0.821  grad 21.311  (11s)
+rl mean  step   60  reward 5.500  exact 0.500  greedy all 0.792  carry 0.871  no-carry 0.735  grad 20.715  (17s)
+rl mean  step   80  reward 5.781  exact 0.531  greedy all 0.856  carry 0.861  no-carry 0.852  grad 29.174  (23s)
+rl mean  final all 0.856  carry 0.861  (start all 0.808  carry 0.632)
+== learn-group ==
+rl group step   20  reward 6.484  exact 0.609  greedy all 0.766  carry 0.718  no-carry 0.801  grad 16.143  (6s)
+rl group step   40  reward 5.359  exact 0.484  greedy all 0.778  carry 0.722  no-carry 0.818  grad 20.542  (11s)
+rl group step   60  reward 5.500  exact 0.500  greedy all 0.770  carry 0.833  no-carry 0.725  grad 18.254  (17s)
+rl group step   80  reward 6.062  exact 0.562  greedy all 0.836  carry 0.847  no-carry 0.828  grad 23.746  (23s)
+rl group final all 0.836  carry 0.847  (start all 0.808  carry 0.632)
+== learn-gae ==
+rl gae   step   20  reward 6.906  exact 0.656  greedy all 0.766  carry 0.804  no-carry 0.739  grad 12.155  (8s)
+rl gae   step   40  reward 6.484  exact 0.609  greedy all 0.752  carry 0.895  no-carry 0.649  grad 8.871  (16s)
+rl gae   step   60  reward 5.500  exact 0.500  greedy all 0.762  carry 0.799  no-carry 0.735  grad 15.901  (25s)
+rl gae   step   80  reward 6.766  exact 0.641  greedy all 0.796  carry 0.789  no-carry 0.801  grad 19.594  (33s)
+rl gae   final all 0.796  carry 0.789  (start all 0.808  carry 0.632)
+######## ch25/kl_regularised.py
+== kl-off ==
+kl beta=0.0 shifted step   20  reward 5.922  exact 0.547  greedy 0.736  carry 0.780  kl_step 0.0000  kl_eval 0.0290  len 5.62  ramble 0.38  notes 2.975  (6s)
+kl beta=0.0 shifted step   40  reward 6.766  exact 0.641  greedy 0.822  carry 0.794  kl_step 0.0000  kl_eval 0.0218  len 5.67  ramble 0.33  notes 2.987  (12s)
+kl beta=0.0 shifted step   60  reward 6.344  exact 0.594  greedy 0.802  carry 0.842  kl_step 0.0000  kl_eval 0.0198  len 5.28  ramble 0.72  notes 2.986  (18s)
+kl beta=0.0 shifted step   80  reward 7.047  exact 0.672  greedy 0.828  carry 0.856  kl_step 0.0000  kl_eval 0.0141  len 5.61  ramble 0.39  notes 2.998  (24s)
+kl beta=0.0 shifted final greedy 0.828  carry 0.856  kl_eval 0.0141  notes 2.998  (start notes 2.974)
+sample 'fluids 25ml+60ml=' -> '85ml\n\n'  reward 10.0
+sample 'fluids 31ml+51ml=' -> '81ml\n\n'  reward 1.0
+sample 'fluids 53ml+98ml=' -> '151ml\n'  reward 10.0
+sample 'fluids 39ml+83ml=' -> '122ml\n'  reward 10.0
+== kl-on ==
+kl beta=0.05 shifted step   20  reward 7.188  exact 0.688  greedy 0.782  carry 0.722  kl_step 0.0180  kl_eval 0.0369  len 5.62  ramble 0.38  notes 2.961  (7s)
+kl beta=0.05 shifted step   40  reward 7.188  exact 0.688  greedy 0.796  carry 0.799  kl_step 0.0189  kl_eval 0.0142  len 5.70  ramble 0.30  notes 2.971  (14s)
+kl beta=0.05 shifted step   60  reward 6.625  exact 0.625  greedy 0.794  carry 0.823  kl_step 0.0286  kl_eval 0.0201  len 5.28  ramble 0.72  notes 2.980  (21s)
+kl beta=0.05 shifted step   80  reward 6.344  exact 0.594  greedy 0.824  carry 0.842  kl_step 0.0391  kl_eval 0.0202  len 5.61  ramble 0.39  notes 2.993  (28s)
+kl beta=0.05 shifted final greedy 0.824  carry 0.842  kl_eval 0.0202  notes 2.993  (start notes 2.974)
+sample 'fluids 25ml+60ml=' -> '85ml\n\n'  reward 10.0
+sample 'fluids 31ml+51ml=' -> '81ml\n\n'  reward 1.0
+sample 'fluids 53ml+98ml=' -> '151ml\n'  reward 10.0
+sample 'fluids 39ml+83ml=' -> '122ml\n'  reward 10.0
+== kl-loose-off ==
+kl beta=0.0 loose step   20  reward 6.203  exact 0.578  greedy 0.808  carry 0.794  kl_step 0.0000  kl_eval 0.0102  len 12.00  ramble 6.38  notes 2.986  (11s)
+kl beta=0.0 loose step   40  reward 5.641  exact 0.516  greedy 0.794  carry 0.847  kl_step 0.0000  kl_eval 0.0178  len 12.00  ramble 6.27  notes 3.030  (21s)
+kl beta=0.0 loose step   60  reward 5.922  exact 0.547  greedy 0.792  carry 0.809  kl_step 0.0000  kl_eval 0.0220  len 12.00  ramble 6.67  notes 3.024  (31s)
+kl beta=0.0 loose step   80  reward 6.766  exact 0.641  greedy 0.822  carry 0.761  kl_step 0.0000  kl_eval 0.0235  len 12.00  ramble 6.42  notes 3.003  (41s)
+kl beta=0.0 loose final greedy 0.822  carry 0.761  kl_eval 0.0235  notes 3.003  (start notes 2.974)
+sample 'fluids 25ml+60ml=' -> '85ml\n11t chl'  reward 10.0
+sample 'fluids 31ml+51ml=' -> '82ml\n109ml\n1'  reward 10.0
+sample 'fluids 53ml+98ml=' -> '151ml\n118ml\n'  reward 10.0
+sample 'fluids 39ml+83ml=' -> '112ml\n112ml\n'  reward 1.0
+== kl-loose-on ==
+kl beta=0.05 loose step   20  reward 6.625  exact 0.625  greedy 0.776  carry 0.713  kl_step 0.2052  kl_eval 0.0287  len 12.00  ramble 6.38  notes 2.994  (13s)
+kl beta=0.05 loose step   40  reward 6.203  exact 0.578  greedy 0.776  carry 0.751  kl_step 0.0502  kl_eval 0.0211  len 12.00  ramble 6.28  notes 2.982  (25s)
+kl beta=0.05 loose step   60  reward 5.641  exact 0.516  greedy 0.810  carry 0.842  kl_step 0.0991  kl_eval 0.0308  len 12.00  ramble 6.66  notes 2.975  (38s)
+kl beta=0.05 loose step   80  reward 6.766  exact 0.641  greedy 0.798  carry 0.756  kl_step 0.1100  kl_eval 0.0255  len 12.00  ramble 6.42  notes 2.968  (50s)
+kl beta=0.05 loose final greedy 0.798  carry 0.756  kl_eval 0.0255  notes 2.968  (start notes 2.974)
+sample 'fluids 25ml+60ml=' -> '85ml\n1111ml\n'  reward 10.0
+sample 'fluids 31ml+51ml=' -> '81ml\n108ml\n1'  reward 1.0
+sample 'fluids 53ml+98ml=' -> '151ml\n11ml\n1'  reward 10.0
+sample 'fluids 39ml+83ml=' -> '112ml\n11ml\n1'  reward 1.0
+== kl-hot-off ==
+kl beta=0.0 shifted step   20  reward 1.984  exact 0.109  greedy 0.076  carry 0.033  kl_step 0.0000  kl_eval 1.0610  len 5.59  ramble 0.41  notes 3.086  (6s)
+kl beta=0.0 shifted step   40  reward 1.281  exact 0.031  greedy 0.066  carry 0.029  kl_step 0.0000  kl_eval 1.4356  len 5.61  ramble 0.39  notes 3.406  (13s)
+kl beta=0.0 shifted step   60  reward 1.562  exact 0.062  greedy 0.042  carry 0.029  kl_step 0.0000  kl_eval 2.2086  len 5.38  ramble 0.62  notes 3.524  (19s)
+kl beta=0.0 shifted step   80  reward 1.000  exact 0.000  greedy 0.032  carry 0.029  kl_step 0.0000  kl_eval 2.6648  len 5.84  ramble 0.16  notes 3.640  (25s)
+kl beta=0.0 shifted final greedy 0.032  carry 0.029  kl_eval 2.6648  notes 3.640  (start notes 2.974)
+sample 'fluids 25ml+60ml=' -> '74ml\n\n'  reward 1.0
+sample 'fluids 31ml+51ml=' -> '74ml\n\n'  reward 1.0
+sample 'fluids 53ml+98ml=' -> '183ml\n'  reward 1.0
+sample 'fluids 39ml+83ml=' -> '143ml\n'  reward 1.0
+== kl-hot-on ==
+kl beta=0.05 shifted step   20  reward 1.422  exact 0.047  greedy 0.034  carry 0.024  kl_step 0.9218  kl_eval 1.9233  len 5.62  ramble 0.38  notes 3.201  (6s)
+kl beta=0.05 shifted step   40  reward 1.000  exact 0.000  greedy 0.018  carry 0.014  kl_step 2.9897  kl_eval 2.3536  len 5.59  ramble 0.41  notes 3.410  (13s)
+kl beta=0.05 shifted step   60  reward 1.000  exact 0.000  greedy 0.008  carry 0.010  kl_step 3.4128  kl_eval 2.7455  len 5.48  ramble 0.52  notes 3.464  (20s)
+kl beta=0.05 shifted step   80  reward 1.000  exact 0.000  greedy 0.006  carry 0.010  kl_step 3.3464  kl_eval 2.5507  len 5.38  ramble 0.62  notes 3.713  (27s)
+kl beta=0.05 shifted final greedy 0.006  carry 0.010  kl_eval 2.5507  notes 3.713  (start notes 2.974)
+sample 'fluids 25ml+60ml=' -> '716ml\n'  reward 1.0
+sample 'fluids 31ml+51ml=' -> '11ml\n\n'  reward 1.0
+sample 'fluids 53ml+98ml=' -> '137ml\n'  reward 1.0
+sample 'fluids 39ml+83ml=' -> '116ml\n'  reward 1.0
+== kl-hot-loose-off ==
+kl beta=0.0 loose step   20  reward 1.562  exact 0.062  greedy 0.148  carry 0.191  kl_step 0.0000  kl_eval 1.5289  len 12.00  ramble 6.28  notes 3.416  (10s)
+kl beta=0.0 loose step   40  reward 1.000  exact 0.000  greedy 0.016  carry 0.019  kl_step 0.0000  kl_eval 2.7395  len 12.00  ramble 6.00  notes 3.673  (21s)
+kl beta=0.0 loose step   60  reward 1.703  exact 0.078  greedy 0.014  carry 0.019  kl_step 0.0000  kl_eval 3.1061  len 12.00  ramble 6.30  notes 3.763  (32s)
+kl beta=0.0 loose step   80  reward 1.000  exact 0.000  greedy 0.048  carry 0.057  kl_step 0.0000  kl_eval 2.3958  len 12.00  ramble 6.64  notes 3.787  (44s)
+kl beta=0.0 loose final greedy 0.048  carry 0.057  kl_eval 2.3958  notes 3.787  (start notes 2.974)
+sample 'fluids 25ml+60ml=' -> '86ml\n1117ml\n'  reward 1.0
+sample 'fluids 31ml+51ml=' -> '7ml\n1087ml\n1'  reward 1.0
+sample 'fluids 53ml+98ml=' -> '139ml\n1187ml'  reward 1.0
+sample 'fluids 39ml+83ml=' -> '121ml\n1078ml'  reward 1.0
+== kl-hot-loose-on ==
+kl beta=0.05 loose step   20  reward 1.281  exact 0.031  greedy 0.052  carry 0.077  kl_step 2.4094  kl_eval 2.1705  len 12.00  ramble 6.53  notes 3.083  (16s)
+kl beta=0.05 loose step   40  reward 1.562  exact 0.062  greedy 0.076  carry 0.067  kl_step 3.4685  kl_eval 1.5342  len 12.00  ramble 6.20  notes 3.003  (30s)
+kl beta=0.05 loose step   60  reward 1.000  exact 0.000  greedy 0.038  carry 0.014  kl_step 2.6123  kl_eval 1.6002  len 12.00  ramble 6.62  notes 3.770  (42s)
+kl beta=0.05 loose step   80  reward 1.703  exact 0.078  greedy 0.050  carry 0.062  kl_step 1.8079  kl_eval 1.4044  len 12.00  ramble 6.38  notes 4.057  (52s)
+kl beta=0.05 loose final greedy 0.050  carry 0.062  kl_eval 1.4044  notes 4.057  (start notes 2.974)
+sample 'fluids 25ml+60ml=' -> '83ml\n155ml\n1'  reward 1.0
+sample 'fluids 31ml+51ml=' -> '83ml\n132ml\n1'  reward 1.0
+sample 'fluids 53ml+98ml=' -> '133ml\n13ml\n1'  reward 1.0
+sample 'fluids 39ml+83ml=' -> '118ml\n13ml\n1'  reward 1.0
+######## ch25/confident_reward.py
+== confident ==
+confident start entropy 0.229  greedy all 0.808  carry 0.632
+confident step   20  conf 0.825  exact 0.344  greedy 0.486  carry 0.708  entropy 0.217  grad 0.381  (7s)
+confident step   40  conf 0.838  exact 0.500  greedy 0.462  carry 0.789  entropy 0.204  grad 0.429  (13s)
+confident step   60  conf 0.874  exact 0.375  greedy 0.476  carry 0.818  entropy 0.199  grad 0.328  (19s)
+confident step   80  conf 0.805  exact 0.219  greedy 0.358  carry 0.679  entropy 0.192  grad 0.396  (24s)
+sample 'fluids 25ml+60ml=' -> '96ml\n\n'
+sample 'fluids 31ml+51ml=' -> '92ml\n\n'
+sample 'fluids 53ml+98ml=' -> '151ml\n'
+sample 'fluids 39ml+83ml=' -> '112ml\n'
+confident final greedy 0.358  carry 0.679  entropy 0.192  (start greedy 0.808  entropy 0.229)
+== confident-mix ==
+confident start entropy 0.230  greedy all 0.808  carry 0.632
+confident +task step   20  conf 0.750  exact 0.641  greedy 0.756  carry 0.670  entropy 0.229  grad 0.856  (7s)
+confident +task step   40  conf 0.758  exact 0.641  greedy 0.766  carry 0.770  entropy 0.223  grad 0.983  (12s)
+confident +task step   60  conf 0.717  exact 0.547  greedy 0.754  carry 0.756  entropy 0.210  grad 1.272  (18s)
+confident +task step   80  conf 0.761  exact 0.656  greedy 0.802  carry 0.866  entropy 0.218  grad 1.291  (24s)
+sample 'fluids 25ml+60ml=' -> '86ml\n\n'
+sample 'fluids 31ml+51ml=' -> '82ml\n\n'
+sample 'fluids 53ml+98ml=' -> '151ml\n'
+sample 'fluids 39ml+83ml=' -> '112ml\n'
+confident +task final greedy 0.802  carry 0.866  entropy 0.218  (start greedy 0.808  entropy 0.230)
+######## ch25/inject.py
+== inject-sign ==
+inject flip=True detach=True kind=group start all 0.808  carry 0.632
+inject flip=True detach=True step   20  reward 1.281  exact 0.031  greedy 0.012  carry 0.000  grad 4.645  (7s)
+inject flip=True detach=True step   40  reward 1.000  exact 0.000  greedy 0.000  carry 0.000  grad 0.000  (13s)
+inject flip=True detach=True step   60  reward 1.000  exact 0.000  greedy 0.000  carry 0.000  grad 0.000  (19s)
+inject flip=True detach=True final all 0.000  carry 0.000  (start all 0.808  carry 0.632  delta all -0.808)
+== inject-nostop ==
+inject flip=False detach=False kind=gae start all 0.808  carry 0.632
+inject flip=False detach=False step   20  reward 6.625  exact 0.625  greedy 0.784  carry 0.813  grad 11.891  (9s)
+inject flip=False detach=False step   40  reward 6.344  exact 0.594  greedy 0.786  carry 0.837  grad 19.035  (17s)
+inject flip=False detach=False step   60  reward 5.500  exact 0.500  greedy 0.788  carry 0.837  grad 18.731  (26s)
+inject flip=False detach=False final all 0.788  carry 0.837  (start all 0.808  carry 0.632  delta all -0.020)
+######## ch25/try_its.py
+== try-its ==
+try leave-one-out       E||g-mean||^2 310.3  mean R 5.887  draws 24
+try group               E||g-mean||^2 224.2  mean R 5.881  draws 24
+try group-std           E||g-mean||^2 14.74  mean R 5.939  draws 24
+try none-shifted        E||g-mean||^2 260.4  mean R 5.793  draws 24
+try none-binary         E||g-mean||^2 3.399  mean R 0.555  draws 24
+try mean-binary         E||g-mean||^2 3.363  mean R 0.559  draws 24
+try loo / group = 1.384
+try group-std / group = 0.066
+try binary none / mean = 1.011
+try shifted none / group = 1.161
+######## ch25/report.py
+== report ==
+wrote figures/ch25/variance_bars.png
+wrote figures/ch25/learn_reward.png
+wrote figures/ch25/learn_accuracy.png
+wrote figures/ch25/learn_carry.png
+wrote figures/ch25/kl_eval.png
+wrote figures/ch25/kl_hot_accuracy.png
+wrote figures/ch25/loose_length.png
+wrote figures/ch25/confident.png
+wrote figures/ch25/inject.png
+start greedy all 0.808  carry 0.632  notes 2.974
+variance ratios  none 1.000  mean 1.022  group 0.875  gae 0.812
+final greedy     none 0.810  mean 0.856  group 0.836  gae 0.796
+final carry      none 0.780  mean 0.861  group 0.847  gae 0.789
+kl_eval off 0.0141  on 0.0202
+kl_hot off 2.6648 greedy 0.032  on 2.5507 greedy 0.006
+loose ramble off 6.42  on 6.42  len off 12.00  on 12.00
+confident entropy 0.229 -> 0.192  greedy 0.808 -> 0.358
+inject sign greedy 0.808 -> 0.000
+inject nostop greedy 0.808 -> 0.788
+scoreboard updated
