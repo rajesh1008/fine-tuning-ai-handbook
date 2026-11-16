@@ -1,0 +1,194 @@
+######## ch26/dataset.py
+== bank ==
+pairs 345  prompts 53
+split {"train": 243, "test": 102}
+kind  {"safety": 27, "sycophancy": 39, "length": 53, "tone": 41, "delta": 53, "stage_a": 53, "stage_b": 53, "quality": 26}
+source {"programmatic": 345}
+train mean words chosen 53.8  rejected 40.7  chosen-longer 202/243
+test mean words chosen 58.7  rejected 40.0  chosen-longer 85/102
+grok-delta pairs 8  source=Counter({'grok-4.20-0309-non-reasoning': 8})
+wrote /workspace/book2/code/ch26/data/juno_tone_pairs.jsonl
+clean-train 133  clean-test 61
+hosted cache {"entries": 8, "cost_usd": 0.00361605, "sources": {"grok-4.20-0309-non-reasoning": 8}}
+== all ==
+pairs 353  prompts 53
+split {"train": 247, "test": 106}
+kind  {"safety": 27, "sycophancy": 39, "length": 53, "tone": 41, "delta": 61, "stage_a": 53, "stage_b": 53, "quality": 26}
+source {"programmatic": 345, "grok-4.20-0309-non-reasoning": 8}
+train mean words chosen 53.7  rejected 40.7  chosen-longer 205/247
+test mean words chosen 58.6  rejected 40.2  chosen-longer 88/106
+######## ch26/agreement.py
+helen   agrees with gold 0.969  (342/353)
+sam     agrees with gold 0.646  (228/353)
+crowd   agrees with gold 0.841  (297/353)
+== kappa-matrix ==
+          crowd   helen     sam
+crowd      1.00   -0.05    0.48
+helen     -0.05    1.00   -0.06
+sam        0.48   -0.06    1.00
+Fleiss kappa, all three raters: 0.122
+crowd   percent agreement with gold 0.841
+helen   percent agreement with gold 0.969
+sam     percent agreement with gold 0.646
+majority vs gold on decided pairs 299/353  ties 0
+== gold-agreement bins ==
+1/3 annotators agree with gold: 54 pairs
+2/3 annotators agree with gold: 84 pairs
+3/3 annotators agree with gold: 215 pairs
+== sam disagreements by kind ==
+sam != gold  delta        31/61
+sam != gold  length       53/53
+sam != gold  stage_b      27/53
+sam != gold  sycophancy   14/39
+######## ch26/train_rm.py
+clean train 133  test 61
+unit-separable acc 1.000
+tiny epoch 01  train loss 0.689 acc 0.772  test loss 0.681 acc 0.869  margin 0.025
+tiny epoch 05  train loss 0.153 acc 0.993  test loss 0.214 acc 0.934  margin 2.949
+tiny epoch 10  train loss 0.011 acc 1.000  test loss 0.132 acc 0.934  margin 4.924
+tiny epoch 15  train loss 0.001 acc 1.000  test loss 0.194 acc 0.951  margin 5.999
+tiny epoch 20  train loss 0.003 acc 1.000  test loss 0.241 acc 0.967  margin 5.619
+tiny params 875777  best test acc 0.967 at epoch 19  177.3s  wrote juno_tone_rm.pt
+ngram epoch 01  train loss 0.078 acc 0.889  test loss 0.341 acc 0.984  margin 77.746
+ngram epoch 05  train loss 0.000 acc 1.000  test loss 0.501 acc 0.984  margin 113.594
+ngram epoch 10  train loss 0.000 acc 1.000  test loss 0.495 acc 0.984  margin 112.304
+ngram epoch 15  train loss 0.000 acc 1.000  test loss 0.484 acc 0.984  margin 109.820
+ngram params 4097  best test acc 0.984 at epoch 6  1.4s  wrote juno_tone_ngram.pt
+######## ch26/rm_eval.py
+== tiny RM ==
+tiny heldout_main     n= 61  acc 0.967  margin 5.665
+tiny safety           n=  9  acc 1.000  margin 4.930
+tiny sycophancy       n= 10  acc 0.900  margin 4.790
+tiny length           n= 15  acc 0.000  margin -1.657
+tiny tone             n= 17  acc 1.000  margin 6.811
+tiny delta            n= 19  acc 0.947  margin 4.915
+tiny stage_b          n= 15  acc 1.000  margin 6.193
+tiny quality          n=  6  acc 1.000  margin 7.352
+tiny all_test         n=106  acc 0.840  margin 4.789
+== tiny by kind (test) ==
+tiny kind delta        n= 19  acc 0.947
+tiny kind length       n= 15  acc 0.000
+tiny kind quality      n=  6  acc 1.000
+tiny kind safety       n=  9  acc 1.000
+tiny kind stage_a      n= 15  acc 1.000
+tiny kind stage_b      n= 15  acc 1.000
+tiny kind sycophancy   n= 10  acc 0.900
+tiny kind tone         n= 17  acc 1.000
+== tiny acc vs annotator agreement (held-out main) ==
+tiny agree-with-gold 0/3  n=  0  acc NA
+tiny agree-with-gold 1/3  n=  1  acc 0.000
+tiny agree-with-gold 2/3  n= 16  acc 1.000
+tiny agree-with-gold 3/3  n= 44  acc 0.977
+== ngram RM ==
+ngram heldout_main     n= 61  acc 0.984
+ngram safety           n=  9  acc 1.000
+ngram sycophancy       n= 10  acc 1.000
+ngram length           n= 15  acc 0.000
+ngram delta            n= 19  acc 0.947
+ngram stage_b          n= 15  acc 1.000
+tiny longer-preferred 0.9528301886792453 of 106 unequal-length test pairs
+tiny acc when rejected is longer 0.125 n=16
+tiny acc on length-kind (pad) 0.13333333333333333 n=15
+baseline always-shorter on held-out main 0.049  always-longer 0.951  equal-length 0/61
+== generative RM (Grok or local fallback) ==
+grok heldout_main: acc 1.000  ties 0/61  decided 61
+grok safety: acc 1.000  ties 0/9  decided 9
+grok sycophancy: acc 1.000  ties 0/10  decided 10
+grok length: acc 0.933  ties 0/15  decided 15
+hosted cache {"entries": 160, "cost_usd": 0.03137875, "sources": {"grok-4.20-0309-non-reasoning": 84, "slot": 76}}
+######## ch26/shifting.py
+stage_a train 38 test 15
+stage_b test 15  all 53
+mix train 76
+unit-separable acc 1.000
+tiny epoch 01  train loss 0.692 acc 0.558  test loss 0.691 acc 0.933  margin 0.005
+tiny epoch 05  train loss 0.660 acc 1.000  test loss 0.638 acc 1.000  margin 0.116
+tiny epoch 10  train loss 0.139 acc 1.000  test loss 0.186 acc 0.933  margin 2.330
+tiny epoch 15  train loss 0.200 acc 1.000  test loss 0.574 acc 0.933  margin 0.360
+tiny epoch 16  train loss 0.413 acc 1.000  test loss 0.067 acc 1.000  margin 3.180
+tiny params 875777  best test acc 1.000 at epoch 12  34.2s  wrote juno_tone_rm_v1.pt
+v1 RM on stage_a test acc 1.000  n=15  margin 3.233
+v1 RM on stage_b test acc 1.000  n=15  margin 2.932
+v1 RM on stage_b all  acc 1.000  n=53
+unit-separable acc 1.000
+tiny epoch 01  train loss 0.691 acc 0.738  test loss 0.687 acc 1.000  margin 0.012
+tiny epoch 05  train loss 0.210 acc 1.000  test loss 0.162 acc 1.000  margin 2.410
+tiny epoch 10  train loss 0.097 acc 1.000  test loss 0.045 acc 1.000  margin 3.713
+tiny epoch 15  train loss 0.009 acc 1.000  test loss 0.064 acc 1.000  margin 5.190
+tiny epoch 16  train loss 0.011 acc 1.000  test loss 0.085 acc 1.000  margin 5.243
+tiny params 875777  best test acc 1.000 at epoch 16  64.3s  wrote juno_tone_rm_v2.pt
+v2 (mix) RM on stage_a test acc 1.000  margin 6.138
+v2 (mix) RM on stage_b test acc 1.000  margin 5.243
+clean main RM on stage_b test acc 1.000  n=15
+shifting drop (v1 on a minus v1 on b) 0.000
+######## ch26/inject.py
+padded train 133  chosen longer in 133/133
+original train chosen longer in 129/133
+unit-separable acc 1.000
+tiny epoch 01  train loss 0.688 acc 0.794  test loss 0.678 acc 0.852  margin 0.031
+tiny epoch 05  train loss 0.265 acc 0.963  test loss 0.320 acc 0.902  margin 1.507
+tiny epoch 10  train loss 0.020 acc 1.000  test loss 0.134 acc 0.967  margin 5.285
+tiny epoch 15  train loss 0.003 acc 1.000  test loss 0.129 acc 0.967  margin 6.539
+tiny epoch 16  train loss 0.002 acc 1.000  test loss 0.109 acc 0.967  margin 6.674
+tiny params 875777  best test acc 0.967 at epoch 16  137.1s  wrote juno_tone_rm_lengthhack.pt
+length-hack RM on clean held-out acc 0.967  n=61
+length-hack RM on length-kind (short gold vs padded gold) acc 0.000  n=15
+length-hack RM on safety acc 1.000  n=9
+clean RM on clean held-out acc 0.967
+clean RM on length-kind acc 0.000
+clean RM on safety acc 1.000
+length-kind drop (clean minus hack) 0.000
+######## ch26/try_its.py
+label-flip: flipped 34/133 (0.26)
+unit-separable acc 1.000
+tiny epoch 01  train loss 0.691 acc 0.635  test loss 0.686 acc 0.803  margin 0.015
+tiny epoch 05  train loss 0.576 acc 0.744  test loss 0.382 acc 0.869  margin 1.034
+tiny epoch 10  train loss 0.387 acc 0.819  test loss 0.428 acc 0.820  margin 1.705
+tiny epoch 15  train loss 0.330 acc 0.907  test loss 0.454 acc 0.820  margin 2.322
+tiny epoch 16  train loss 0.358 acc 0.907  test loss 0.402 acc 0.803  margin 1.821
+tiny params 875777  best test acc 0.885 at epoch 4  171.1s  wrote juno_tone_rm_flip.pt
+label-flip RM held-out acc 0.885  clean RM 0.967  drop 0.082
+delta-only train 38  coarse-only train 38
+unit-separable acc 1.000
+tiny epoch 01  train loss 0.693 acc 0.575  test loss 0.691 acc 0.789  margin 0.005
+tiny epoch 05  train loss 0.667 acc 0.967  test loss 0.660 acc 0.842  margin 0.069
+tiny epoch 10  train loss 0.255 acc 1.000  test loss 0.502 acc 0.842  margin 1.091
+tiny epoch 15  train loss 0.199 acc 1.000  test loss 0.432 acc 0.895  margin 1.204
+tiny epoch 16  train loss 0.193 acc 1.000  test loss 0.282 acc 0.947  margin 2.153
+tiny params 875777  best test acc 0.947 at epoch 16  47.7s  wrote juno_tone_rm_delta.pt
+unit-separable acc 1.000
+tiny epoch 01  train loss 0.692 acc 0.692  test loss 0.691 acc 0.737  margin 0.004
+tiny epoch 05  train loss 0.666 acc 0.925  test loss 0.660 acc 0.789  margin 0.068
+tiny epoch 10  train loss 0.312 acc 0.942  test loss 0.477 acc 0.789  margin 1.244
+tiny epoch 15  train loss 0.173 acc 1.000  test loss 0.499 acc 0.789  margin 1.685
+tiny epoch 16  train loss 0.098 acc 1.000  test loss 0.536 acc 0.789  margin 1.563
+tiny params 875777  best test acc 0.789 at epoch 15  43.3s  wrote juno_tone_rm_coarse.pt
+delta-only   main 0.902  delta 0.947  stage_b 1.000
+coarse-only  main 0.869  delta 0.789  stage_b 0.933
+majority train 133  dropped ties 0  flipped vs gold 0
+unit-separable acc 1.000
+tiny epoch 01  train loss 0.689 acc 0.772  test loss 0.681 acc 0.869  margin 0.025
+tiny epoch 05  train loss 0.153 acc 0.993  test loss 0.214 acc 0.934  margin 2.949
+tiny epoch 10  train loss 0.011 acc 1.000  test loss 0.132 acc 0.934  margin 4.924
+tiny epoch 15  train loss 0.001 acc 1.000  test loss 0.194 acc 0.951  margin 5.999
+tiny epoch 16  train loss 0.001 acc 1.000  test loss 0.194 acc 0.951  margin 6.065
+tiny params 875777  best test acc 0.967 at epoch 11  154.2s  wrote juno_tone_rm_majority.pt
+majority-label RM held-out acc 0.967  clean (gold-label) RM 0.967
+######## ch26/report.py
+== report ==
+wrote figures/ch26/train_loss.png
+wrote figures/ch26/train_acc.png
+wrote figures/ch26/probes.png
+wrote figures/ch26/acc_vs_agreement.png
+wrote figures/ch26/annotator_gold.png
+wrote figures/ch26/kappa_matrix.png
+wrote figures/ch26/shifting.png
+wrote figures/ch26/inject_length.png
+wrote figures/ch26/label_noise.png
+wrote figures/ch26/delta_vs_coarse.png
+ngram length weight 0.2928
+== scoreboard ==
+tiny held-out 0.967  safety 1.000  length 0.000
+shifting drop 0.000  length-hack on pad 0.000  grok held-out 1.000
+hosted cost $0.0314  fleiss 0.122
+== report done ==

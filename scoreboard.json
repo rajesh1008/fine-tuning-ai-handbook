@@ -1580,5 +1580,208 @@
   "value": 2.973644256591797,
   "unit": "nats/byte",
   "note": "Juniper notes val loss at the SFT start"
+ },
+ {
+  "chapter": 26,
+  "metric": "coarse_only_on_delta",
+  "value": 0.7894736842105263,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "crowd_gold",
+  "value": 0.8413597733711048,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "delta_only_on_delta",
+  "value": 0.9473684210526315,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "fleiss_kappa",
+  "value": 0.12208044982698948,
+  "unit": "",
+  "note": "three annotators"
+ },
+ {
+  "chapter": 26,
+  "metric": "grok_heldout_acc",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Generative rater (hosted or local fallback) on held-out main pairs"
+ },
+ {
+  "chapter": 26,
+  "metric": "grok_length_acc",
+  "value": 0.9333333333333333,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "grok_safety_acc",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "helen_gold",
+  "value": 0.9688385269121813,
+  "unit": "fraction",
+  "note": "Helen vs gold rubric"
+ },
+ {
+  "chapter": 26,
+  "metric": "inject_length_clean_acc",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "inject_length_hack_acc",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "RM trained on padded chosen replies, evaluated on short-vs-padded gold"
+ },
+ {
+  "chapter": 26,
+  "metric": "judge_cost_usd",
+  "value": 0.03137875,
+  "unit": "USD",
+  "note": "hosted rater and synthetic-delta cost; 0 if every call was a cache hit or a local fallback"
+ },
+ {
+  "chapter": 26,
+  "metric": "kappa_helen_sam",
+  "value": -0.06076273807945586,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "label_flip_acc",
+  "value": 0.8852459016393442,
+  "unit": "fraction",
+  "note": "20% of training labels flipped"
+ },
+ {
+  "chapter": 26,
+  "metric": "ngram_heldout_acc",
+  "value": 0.9836065573770492,
+  "unit": "fraction",
+  "note": "hashed character n-gram BT ranker"
+ },
+ {
+  "chapter": 26,
+  "metric": "ngram_length_weight",
+  "value": 0.29279035329818726,
+  "unit": "",
+  "note": "positive means the n-gram RM prefers longer replies"
+ },
+ {
+  "chapter": 26,
+  "metric": "rm_delta_acc",
+  "value": 0.9473684210526315,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "rm_heldout_acc",
+  "value": 0.9672131147540983,
+  "unit": "fraction",
+  "note": "Tiny BT transformer, best checkpoint"
+ },
+ {
+  "chapter": 26,
+  "metric": "rm_length_acc",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "short gold vs padded gold"
+ },
+ {
+  "chapter": 26,
+  "metric": "rm_params",
+  "value": 875777,
+  "unit": "params",
+  "note": "TinyRewardModel"
+ },
+ {
+  "chapter": 26,
+  "metric": "rm_safety_acc",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "rm_sycophancy_acc",
+  "value": 0.9,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "sam_gold",
+  "value": 0.6458923512747875,
+  "unit": "fraction",
+  "note": "Sam vs gold rubric"
+ },
+ {
+  "chapter": 26,
+  "metric": "shifting_drop",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "v1 RM accuracy on stage A minus stage B, test split"
+ },
+ {
+  "chapter": 26,
+  "metric": "shifting_v1_on_b",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "shifting_v2_on_b",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "RM trained on stage A+B"
+ },
+ {
+  "chapter": 26,
+  "metric": "tone_clean_test",
+  "value": 61,
+  "unit": "pairs",
+  "note": ""
+ },
+ {
+  "chapter": 26,
+  "metric": "tone_clean_train",
+  "value": 133,
+  "unit": "pairs",
+  "note": "quality, safety, sycophancy, tone, delta"
+ },
+ {
+  "chapter": 26,
+  "metric": "tone_pairs",
+  "value": 353,
+  "unit": "pairs",
+  "note": "Juno Tone preference bank plus optional hosted deltas"
+ },
+ {
+  "chapter": 26,
+  "metric": "tone_prompts",
+  "value": 53,
+  "unit": "prompts",
+  "note": ""
  }
 ]

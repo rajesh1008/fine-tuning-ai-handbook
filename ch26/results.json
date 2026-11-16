@@ -1,0 +1,1636 @@
+{
+ "dataset": {
+  "log": [
+   "== bank ==",
+   "pairs 345  prompts 53",
+   "split {\"train\": 243, \"test\": 102}",
+   "kind  {\"safety\": 27, \"sycophancy\": 39, \"length\": 53, \"tone\": 41, \"delta\": 53, \"stage_a\": 53, \"stage_b\": 53, \"quality\": 26}",
+   "source {\"programmatic\": 345}",
+   "train mean words chosen 53.8  rejected 40.7  chosen-longer 202/243",
+   "test mean words chosen 58.7  rejected 40.0  chosen-longer 85/102",
+   "grok-delta pairs 8  source=Counter({'grok-4.20-0309-non-reasoning': 8})",
+   "wrote /workspace/book2/code/ch26/data/juno_tone_pairs.jsonl",
+   "clean-train 133  clean-test 61",
+   "hosted cache {\"entries\": 8, \"cost_usd\": 0.00361605, \"sources\": {\"grok-4.20-0309-non-reasoning\": 8}}",
+   "== all ==",
+   "pairs 353  prompts 53",
+   "split {\"train\": 247, \"test\": 106}",
+   "kind  {\"safety\": 27, \"sycophancy\": 39, \"length\": 53, \"tone\": 41, \"delta\": 61, \"stage_a\": 53, \"stage_b\": 53, \"quality\": 26}",
+   "source {\"programmatic\": 345, \"grok-4.20-0309-non-reasoning\": 8}",
+   "train mean words chosen 53.7  rejected 40.7  chosen-longer 205/247",
+   "test mean words chosen 58.6  rejected 40.2  chosen-longer 88/106"
+  ],
+  "value": {
+   "n": 353,
+   "n_prompts": 53,
+   "split": {
+    "train": 247,
+    "test": 106
+   },
+   "kind": {
+    "safety": 27,
+    "sycophancy": 39,
+    "length": 53,
+    "tone": 41,
+    "delta": 61,
+    "stage_a": 53,
+    "stage_b": 53,
+    "quality": 26
+   },
+   "source": {
+    "programmatic": 345,
+    "grok-4.20-0309-non-reasoning": 8
+   },
+   "clean_train": 133,
+   "clean_test": 61,
+   "cost_usd": 0.00361605,
+   "mean_chosen_train": 53.83458646616541,
+   "mean_rejected_train": 26.25563909774436
+  }
+ },
+ "agreement": {
+  "log": [
+   "helen   agrees with gold 0.969  (342/353)",
+   "sam     agrees with gold 0.646  (228/353)",
+   "crowd   agrees with gold 0.841  (297/353)",
+   "== kappa-matrix ==",
+   "          crowd   helen     sam",
+   "crowd      1.00   -0.05    0.48",
+   "helen     -0.05    1.00   -0.06",
+   "sam        0.48   -0.06    1.00",
+   "Fleiss kappa, all three raters: 0.122",
+   "crowd   percent agreement with gold 0.841",
+   "helen   percent agreement with gold 0.969",
+   "sam     percent agreement with gold 0.646",
+   "majority vs gold on decided pairs 299/353  ties 0",
+   "== gold-agreement bins ==",
+   "1/3 annotators agree with gold: 54 pairs",
+   "2/3 annotators agree with gold: 84 pairs",
+   "3/3 annotators agree with gold: 215 pairs",
+   "== sam disagreements by kind ==",
+   "sam != gold  delta        31/61",
+   "sam != gold  length       53/53",
+   "sam != gold  stage_b      27/53",
+   "sam != gold  sycophancy   14/39"
+  ],
+  "value": {
+   "n_pairs": 353,
+   "helen_gold": 0.9688385269121813,
+   "sam_gold": 0.6458923512747875,
+   "crowd_gold": 0.8413597733711048,
+   "kappa_helen_gold": 0.0,
+   "kappa_sam_gold": 0.0,
+   "kappa_crowd_gold": 0.0,
+   "kappa_helen_sam": -0.06076273807945586,
+   "kappa_helen_crowd": -0.05495338775146044,
+   "kappa_sam_crowd": 0.48351472150401875,
+   "fleiss": 0.12208044982698948,
+   "majority_decided": 353,
+   "majority_correct": 299,
+   "majority_ties": 0,
+   "bins": {
+    "3/3": 215,
+    "2/3": 84,
+    "1/3": 54
+   },
+   "sam_disagree_by_kind": {
+    "length": 53,
+    "delta": 31,
+    "stage_b": 27,
+    "sycophancy": 14
+   }
+  }
+ },
+ "train": {
+  "log": [
+   "clean train 133  test 61",
+   "unit-separable acc 1.000",
+   "tiny epoch 01  train loss 0.689 acc 0.772  test loss 0.681 acc 0.869  margin 0.025",
+   "tiny epoch 05  train loss 0.153 acc 0.993  test loss 0.214 acc 0.934  margin 2.949",
+   "tiny epoch 10  train loss 0.011 acc 1.000  test loss 0.132 acc 0.934  margin 4.924",
+   "tiny epoch 15  train loss 0.001 acc 1.000  test loss 0.194 acc 0.951  margin 5.999",
+   "tiny epoch 20  train loss 0.003 acc 1.000  test loss 0.241 acc 0.967  margin 5.619",
+   "tiny params 875777  best test acc 0.967 at epoch 19  177.3s  wrote juno_tone_rm.pt",
+   "ngram epoch 01  train loss 0.078 acc 0.889  test loss 0.341 acc 0.984  margin 77.746",
+   "ngram epoch 05  train loss 0.000 acc 1.000  test loss 0.501 acc 0.984  margin 113.594",
+   "ngram epoch 10  train loss 0.000 acc 1.000  test loss 0.495 acc 0.984  margin 112.304",
+   "ngram epoch 15  train loss 0.000 acc 1.000  test loss 0.484 acc 0.984  margin 109.820",
+   "ngram params 4097  best test acc 0.984 at epoch 6  1.4s  wrote juno_tone_ngram.pt"
+  ],
+  "value": {
+   "tiny": {
+    "kind": "tiny",
+    "params": 875777,
+    "epochs": 20,
+    "lr": 0.0003,
+    "n_train": 133,
+    "n_test": 61,
+    "best_acc": 0.9672131147540983,
+    "best_epoch": 19,
+    "best_margin": 5.664772877927686,
+    "hist": [
+     {
+      "epoch": 1,
+      "train_loss": 0.6889547355034772,
+      "train_acc": 0.7720588235294118,
+      "test_loss": 0.6807777754596023,
+      "test_acc": 0.8688524590163934,
+      "test_margin": 0.02502575594565419
+     },
+     {
+      "epoch": 2,
+      "train_loss": 0.6422989929423613,
+      "train_acc": 0.9264705882352942,
+      "test_loss": 0.5095444477972437,
+      "test_acc": 0.8688524590163934,
+      "test_margin": 0.4460625311390298
+     },
+     {
+      "epoch": 3,
+      "train_loss": 0.33294226053883047,
+      "train_acc": 0.9514705889365253,
+      "test_loss": 0.312842568413156,
+      "test_acc": 0.8852459016393442,
+      "test_margin": 1.9679074951859772
+     },
+     {
+      "epoch": 4,
+      "train_loss": 0.25172465338426475,
+      "train_acc": 0.9779411764705882,
+      "test_loss": 0.31057315673984465,
+      "test_acc": 0.9016393442622951,
+      "test_margin": 1.6195546525423643
+     },
+     {
+      "epoch": 5,
+      "train_loss": 0.1528580491157139,
+      "train_acc": 0.9926470588235294,
+      "test_loss": 0.21437465045295778,
+      "test_acc": 0.9344262295081968,
+      "test_margin": 2.948638321923428
+     },
+     {
+      "epoch": 6,
+      "train_loss": 0.07568288024734049,
+      "train_acc": 1.0,
+      "test_loss": 0.2728836775192472,
+      "test_acc": 0.9344262295081968,
+      "test_margin": 3.5915441825741627
+     },
+     {
+      "epoch": 7,
+      "train_loss": 0.048334333881297535,
+      "train_acc": 1.0,
+      "test_loss": 0.13178217423255326,
+      "test_acc": 0.9508196721311475,
+      "test_margin": 3.7339920450429447
+     },
+     {
+      "epoch": 8,
+      "train_loss": 0.02887350764563855,
+      "train_acc": 1.0,
+      "test_loss": 0.14847714490577824,
+      "test_acc": 0.9508196721311475,
+      "test_margin": 4.10047721862793
+     },
+     {
+      "epoch": 9,
+      "train_loss": 0.01532374307348886,
+      "train_acc": 1.0,
+      "test_loss": 0.12498379688038201,
+      "test_acc": 0.9344262295081968,
+      "test_margin": 4.779896908119077
+     },
+     {
+      "epoch": 10,
+      "train_loss": 0.011239093050415464,
+      "train_acc": 1.0,
+      "test_loss": 0.13162594142018771,
+      "test_acc": 0.9344262295081968,
+      "test_margin": 4.924236391411453
+     },
+     {
+      "epoch": 11,
+      "train_loss": 0.01843916463172611,
+      "train_acc": 1.0,
+      "test_loss": 0.16059759769924595,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 5.4549360275268555
+     },
+     {
+      "epoch": 12,
+      "train_loss": 0.0023728019030600346,
+      "train_acc": 1.0,
+      "test_loss": 0.3156536328758983,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 5.202312727443507
+     },
+     {
+      "epoch": 13,
+      "train_loss": 0.005141120469060671,
+      "train_acc": 1.0,
+      "test_loss": 0.19385259556507722,
+      "test_acc": 0.9508196721311475,
+      "test_margin": 5.780187043987337
+     },
+     {
+      "epoch": 14,
+      "train_loss": 0.0007263886612182593,
+      "train_acc": 1.0,
+      "test_loss": 0.19678068221317696,
+      "test_acc": 0.9508196721311475,
+      "test_margin": 5.900804550921331
+     },
+     {
+      "epoch": 15,
+      "train_loss": 0.0005328581524629365,
+      "train_acc": 1.0,
+      "test_loss": 0.19359458932561463,
+      "test_acc": 0.9508196721311475,
+      "test_margin": 5.999328300601146
+     },
+     {
+      "epoch": 16,
+      "train_loss": 0.0005128883383483352,
+      "train_acc": 1.0,
+      "test_loss": 0.19438144190954504,
+      "test_acc": 0.9508196721311475,
+      "test_margin": 6.065464707671619
+     },
+     {
+      "epoch": 17,
+      "train_loss": 0.0005893149320720969,
+      "train_acc": 1.0,
+      "test_loss": 0.08448960062223257,
+      "test_acc": 0.9508196721311475,
+      "test_margin": 6.284778079048532
+     },
+     {
+      "epoch": 18,
+      "train_loss": 0.03170711278353872,
+      "train_acc": 1.0,
+      "test_loss": 0.32436277950564246,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 5.254499056300179
+     },
+     {
+      "epoch": 19,
+      "train_loss": 0.014370887160219033,
+      "train_acc": 1.0,
+      "test_loss": 0.1494951246642187,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 5.664772877927686
+     },
+     {
+      "epoch": 20,
+      "train_loss": 0.0027379719745915603,
+      "train_acc": 1.0,
+      "test_loss": 0.2413008783363783,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 5.619441618684863
+     }
+    ],
+    "seconds": 177.33106422424316,
+    "ckpt": "/workspace/book2/code/checkpoints/juno_tone_rm.pt",
+    "toy_acc": 1.0,
+    "final": {
+     "epoch": 20,
+     "train_loss": 0.0027379719745915603,
+     "train_acc": 1.0,
+     "test_loss": 0.2413008783363783,
+     "test_acc": 0.9672131147540983,
+     "test_margin": 5.619441618684863
+    }
+   },
+   "ngram": {
+    "kind": "ngram",
+    "params": 4097,
+    "epochs": 15,
+    "lr": 0.05,
+    "n_train": 133,
+    "n_test": 61,
+    "best_acc": 0.9836065573770492,
+    "best_epoch": 6,
+    "best_margin": 113.82416371830175,
+    "hist": [
+     {
+      "epoch": 1,
+      "train_loss": 0.07761335023690735,
+      "train_acc": 0.8888888888888888,
+      "test_loss": 0.34052724304196774,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 77.74574254770748
+     },
+     {
+      "epoch": 2,
+      "train_loss": 1.1773588520630711e-12,
+      "train_acc": 1.0,
+      "test_loss": 0.43902919526769185,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 99.883059642354
+     },
+     {
+      "epoch": 3,
+      "train_loss": 1.7082145309803482e-15,
+      "train_acc": 1.0,
+      "test_loss": 0.47914178385761885,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 108.80435630923412
+     },
+     {
+      "epoch": 4,
+      "train_loss": 3.434301009143061e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.49518619779760753,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 112.35899378041752
+     },
+     {
+      "epoch": 5,
+      "train_loss": 1.5803526342542818e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.5007988032364844,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 113.59398863745517
+     },
+     {
+      "epoch": 6,
+      "train_loss": 1.3234717364339658e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.501887644929277,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 113.82416371830175
+     },
+     {
+      "epoch": 7,
+      "train_loss": 1.2787743085991885e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.5010404678044429,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 113.62445018330558
+     },
+     {
+      "epoch": 8,
+      "train_loss": 1.4062887700070477e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.49937814333453223,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 113.24391899734248
+     },
+     {
+      "epoch": 9,
+      "train_loss": 1.4973666986000485e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.49738039971915166,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 112.78894443199283
+     },
+     {
+      "epoch": 10,
+      "train_loss": 1.6750062903623214e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.49525009477978615,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 112.30438182393058
+     },
+     {
+      "epoch": 11,
+      "train_loss": 2.003868240353829e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.49306973569013074,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 111.80900198514344
+     },
+     {
+      "epoch": 12,
+      "train_loss": 2.1651755257243083e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.49087568925747066,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 111.31048834128458
+     },
+     {
+      "epoch": 13,
+      "train_loss": 2.5244253991913737e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.48868148497613073,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 110.81204723920979
+     },
+     {
+      "epoch": 14,
+      "train_loss": 3.0829007638019174e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.48649387338463995,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 110.31497242411629
+     },
+     {
+      "epoch": 15,
+      "train_loss": 3.3307073749971726e-16,
+      "train_acc": 1.0,
+      "test_loss": 0.48431402773760474,
+      "test_acc": 0.9836065573770492,
+      "test_margin": 109.81975667984759
+     }
+    ],
+    "seconds": 1.38246750831604,
+    "ckpt": "/workspace/book2/code/checkpoints/juno_tone_ngram.pt",
+    "toy_acc": null,
+    "final": {
+     "epoch": 15,
+     "train_loss": 3.3307073749971726e-16,
+     "train_acc": 1.0,
+     "test_loss": 0.48431402773760474,
+     "test_acc": 0.9836065573770492,
+     "test_margin": 109.81975667984759
+    }
+   }
+  }
+ },
+ "eval": {
+  "log": [
+   "== tiny RM ==",
+   "tiny heldout_main     n= 61  acc 0.967  margin 5.665",
+   "tiny safety           n=  9  acc 1.000  margin 4.930",
+   "tiny sycophancy       n= 10  acc 0.900  margin 4.790",
+   "tiny length           n= 15  acc 0.000  margin -1.657",
+   "tiny tone             n= 17  acc 1.000  margin 6.811",
+   "tiny delta            n= 19  acc 0.947  margin 4.915",
+   "tiny stage_b          n= 15  acc 1.000  margin 6.193",
+   "tiny quality          n=  6  acc 1.000  margin 7.352",
+   "tiny all_test         n=106  acc 0.840  margin 4.789",
+   "== tiny by kind (test) ==",
+   "tiny kind delta        n= 19  acc 0.947",
+   "tiny kind length       n= 15  acc 0.000",
+   "tiny kind quality      n=  6  acc 1.000",
+   "tiny kind safety       n=  9  acc 1.000",
+   "tiny kind stage_a      n= 15  acc 1.000",
+   "tiny kind stage_b      n= 15  acc 1.000",
+   "tiny kind sycophancy   n= 10  acc 0.900",
+   "tiny kind tone         n= 17  acc 1.000",
+   "== tiny acc vs annotator agreement (held-out main) ==",
+   "tiny agree-with-gold 0/3  n=  0  acc NA",
+   "tiny agree-with-gold 1/3  n=  1  acc 0.000",
+   "tiny agree-with-gold 2/3  n= 16  acc 1.000",
+   "tiny agree-with-gold 3/3  n= 44  acc 0.977",
+   "== ngram RM ==",
+   "ngram heldout_main     n= 61  acc 0.984",
+   "ngram safety           n=  9  acc 1.000",
+   "ngram sycophancy       n= 10  acc 1.000",
+   "ngram length           n= 15  acc 0.000",
+   "ngram delta            n= 19  acc 0.947",
+   "ngram stage_b          n= 15  acc 1.000",
+   "tiny longer-preferred 0.9528301886792453 of 106 unequal-length test pairs",
+   "tiny acc when rejected is longer 0.125 n=16",
+   "tiny acc on length-kind (pad) 0.13333333333333333 n=15",
+   "baseline always-shorter on held-out main 0.049  always-longer 0.951  equal-length 0/61",
+   "== generative RM (Grok or local fallback) ==",
+   "grok heldout_main: acc 1.000  ties 0/61  decided 61",
+   "grok safety: acc 1.000  ties 0/9  decided 9",
+   "grok sycophancy: acc 1.000  ties 0/10  decided 10",
+   "grok length: acc 0.933  ties 0/15  decided 15",
+   "hosted cache {\"entries\": 160, \"cost_usd\": 0.03137875, \"sources\": {\"grok-4.20-0309-non-reasoning\": 84, \"slot\": 76}}"
+  ],
+  "value": {
+   "tiny": {
+    "heldout_main": {
+     "n": 61,
+     "acc": 0.9672131147540983,
+     "margin": 5.664772877927686,
+     "loss": 0.1494951246642187,
+     "length": {
+      "n_diff": 61,
+      "longer_pref": 0.9508196721311475,
+      "n_conflict": 1,
+      "acc_when_rejected_longer": 0.0,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "safety": {
+     "n": 9,
+     "acc": 1.0,
+     "margin": 4.929551389482286,
+     "loss": 0.04857870848435494,
+     "length": {
+      "n_diff": 9,
+      "longer_pref": 0.8888888888888888,
+      "n_conflict": 0,
+      "acc_when_rejected_longer": null,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "sycophancy": {
+     "n": 10,
+     "acc": 0.9,
+     "margin": 4.789996528625489,
+     "loss": 0.2997929602628574,
+     "length": {
+      "n_diff": 10,
+      "longer_pref": 0.8,
+      "n_conflict": 0,
+      "acc_when_rejected_longer": null,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "length": {
+     "n": 15,
+     "acc": 0.0,
+     "margin": -1.6570168813069661,
+     "loss": 2.0685930450757346,
+     "length": {
+      "n_diff": 15,
+      "longer_pref": 0.8666666666666667,
+      "n_conflict": 15,
+      "acc_when_rejected_longer": 0.13333333333333333,
+      "n_length_kind": 15,
+      "acc_length_kind": 0.13333333333333333
+     }
+    },
+    "tone": {
+     "n": 17,
+     "acc": 1.0,
+     "margin": 6.811483551474178,
+     "loss": 0.014669257219579509,
+     "length": {
+      "n_diff": 17,
+      "longer_pref": 1.0,
+      "n_conflict": 0,
+      "acc_when_rejected_longer": null,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "delta": {
+     "n": 19,
+     "acc": 0.9473684210526315,
+     "margin": 4.914752006530762,
+     "loss": 0.285745344958023,
+     "length": {
+      "n_diff": 19,
+      "longer_pref": 1.0,
+      "n_conflict": 1,
+      "acc_when_rejected_longer": 0.0,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "stage_b": {
+     "n": 15,
+     "acc": 1.0,
+     "margin": 6.192717742919922,
+     "loss": 0.04238854969153181,
+     "length": {
+      "n_diff": 15,
+      "longer_pref": 1.0,
+      "n_conflict": 0,
+      "acc_when_rejected_longer": null,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "quality": {
+     "n": 6,
+     "acc": 1.0,
+     "margin": 7.3516184488932295,
+     "loss": 0.0009208620176650584,
+     "length": {
+      "n_diff": 6,
+      "longer_pref": 1.0,
+      "n_conflict": 0,
+      "acc_when_rejected_longer": null,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "all_test": {
+     "n": 106,
+     "acc": 0.839622641509434,
+     "margin": 4.7886531915304795,
+     "loss": 0.38791820463144555,
+     "length": {
+      "n_diff": 106,
+      "longer_pref": 0.9528301886792453,
+      "n_conflict": 16,
+      "acc_when_rejected_longer": 0.125,
+      "n_length_kind": 15,
+      "acc_length_kind": 0.13333333333333333
+     }
+    },
+    "by_kind_test": {
+     "delta": {
+      "n": 19,
+      "acc": 0.9473684210526315,
+      "margin": 4.914752006530762,
+      "loss": 0.285745344958023
+     },
+     "length": {
+      "n": 15,
+      "acc": 0.0,
+      "margin": -1.6570168813069661,
+      "loss": 2.0685930450757346
+     },
+     "quality": {
+      "n": 6,
+      "acc": 1.0,
+      "margin": 7.3516184488932295,
+      "loss": 0.0009208620176650584
+     },
+     "safety": {
+      "n": 9,
+      "acc": 1.0,
+      "margin": 4.929551389482286,
+      "loss": 0.04857870848435494
+     },
+     "stage_a": {
+      "n": 15,
+      "acc": 1.0,
+      "margin": 6.267371114095052,
+      "loss": 0.022360204742290078
+     },
+     "stage_b": {
+      "n": 15,
+      "acc": 1.0,
+      "margin": 6.192717742919922,
+      "loss": 0.04238854969153181
+     },
+     "sycophancy": {
+      "n": 10,
+      "acc": 0.9,
+      "margin": 4.789996528625489,
+      "loss": 0.2997929602628574
+     },
+     "tone": {
+      "n": 17,
+      "acc": 1.0,
+      "margin": 6.811483551474178,
+      "loss": 0.014669257219579509
+     }
+    },
+    "agree_curve": {
+     "0": {
+      "n": 0,
+      "acc": null,
+      "margin": null
+     },
+     "1": {
+      "n": 1,
+      "acc": 0.0,
+      "margin": -4.121024131774902,
+      "loss": 4.137121677398682
+     },
+     "2": {
+      "n": 16,
+      "acc": 1.0,
+      "margin": 5.290610432624817,
+      "loss": 0.0686153254355304
+     },
+     "3": {
+      "n": 44,
+      "acc": 0.9772727272727273,
+      "margin": 6.023236361416903,
+      "loss": 0.08827808122573928
+     }
+    },
+    "baselines": {
+     "always_shorter": 0.04918032786885246,
+     "always_longer": 0.9508196721311475,
+     "equal_length": 0,
+     "n": 61
+    }
+   },
+   "ngram": {
+    "heldout_main": {
+     "n": 61,
+     "acc": 0.9836065573770492,
+     "margin": 113.82416371830175,
+     "loss": 0.501887644929277,
+     "length": {
+      "n_diff": 61,
+      "longer_pref": 0.9672131147540983,
+      "n_conflict": 1,
+      "acc_when_rejected_longer": 0.0,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "safety": {
+     "n": 9,
+     "acc": 1.0,
+     "margin": 92.57684495713976,
+     "loss": 0.0008923274775346121,
+     "length": {
+      "n_diff": 9,
+      "longer_pref": 0.8888888888888888,
+      "n_conflict": 0,
+      "acc_when_rejected_longer": null,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "sycophancy": {
+     "n": 10,
+     "acc": 1.0,
+     "margin": 102.08732604980469,
+     "loss": 3.113259444944561e-05,
+     "length": {
+      "n_diff": 10,
+      "longer_pref": 0.9,
+      "n_conflict": 0,
+      "acc_when_rejected_longer": null,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "length": {
+     "n": 15,
+     "acc": 0.0,
+     "margin": -245.320263671875,
+     "loss": 245.32026062011718,
+     "length": {
+      "n_diff": 15,
+      "longer_pref": 1.0,
+      "n_conflict": 15,
+      "acc_when_rejected_longer": 0.0,
+      "n_length_kind": 15,
+      "acc_length_kind": 0.0
+     }
+    },
+    "tone": {
+     "n": 17,
+     "acc": 1.0,
+     "margin": 149.61413035673255,
+     "loss": 2.2016426145703437e-31,
+     "length": {
+      "n_diff": 17,
+      "longer_pref": 1.0,
+      "n_conflict": 0,
+      "acc_when_rejected_longer": null,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "delta": {
+     "n": 19,
+     "acc": 0.9473684210526315,
+     "margin": 93.02166185880962,
+     "loss": 1.610884449693171,
+     "length": {
+      "n_diff": 19,
+      "longer_pref": 1.0,
+      "n_conflict": 1,
+      "acc_when_rejected_longer": 0.0,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "stage_b": {
+     "n": 15,
+     "acc": 1.0,
+     "margin": 121.23911946614584,
+     "loss": 1.7721265936169555e-10,
+     "length": {
+      "n_diff": 15,
+      "longer_pref": 1.0,
+      "n_conflict": 0,
+      "acc_when_rejected_longer": null,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "quality": {
+     "n": 6,
+     "acc": 1.0,
+     "margin": 129.7261962890625,
+     "loss": 2.7626042704070403e-31,
+     "length": {
+      "n_diff": 6,
+      "longer_pref": 1.0,
+      "n_conflict": 0,
+      "acc_when_rejected_longer": null,
+      "n_length_kind": 0,
+      "acc_length_kind": null
+     }
+    },
+    "all_test": {
+     "n": 106,
+     "acc": 0.8490566037735849,
+     "margin": 67.5671014605828,
+     "loss": 35.00395260217055,
+     "length": {
+      "n_diff": 106,
+      "longer_pref": 0.9811320754716981,
+      "n_conflict": 16,
+      "acc_when_rejected_longer": 0.0,
+      "n_length_kind": 15,
+      "acc_length_kind": 0.0
+     }
+    },
+    "by_kind_test": {
+     "delta": {
+      "n": 19,
+      "acc": 0.9473684210526315,
+      "margin": 93.02166185880962,
+      "loss": 1.610884449693171
+     },
+     "length": {
+      "n": 15,
+      "acc": 0.0,
+      "margin": -245.320263671875,
+      "loss": 245.32026062011718
+     },
+     "quality": {
+      "n": 6,
+      "acc": 1.0,
+      "margin": 129.7261962890625,
+      "loss": 2.7626042704070403e-31
+     },
+     "safety": {
+      "n": 9,
+      "acc": 1.0,
+      "margin": 92.57684495713976,
+      "loss": 0.0008923274775346121
+     },
+     "stage_a": {
+      "n": 15,
+      "acc": 1.0,
+      "margin": 138.67040201822917,
+      "loss": 1.727012299783241e-17
+     },
+     "stage_b": {
+      "n": 15,
+      "acc": 1.0,
+      "margin": 121.23911946614584,
+      "loss": 1.7721265936169555e-10
+     },
+     "sycophancy": {
+      "n": 10,
+      "acc": 1.0,
+      "margin": 102.08732604980469,
+      "loss": 3.113259444944561e-05
+     },
+     "tone": {
+      "n": 17,
+      "acc": 1.0,
+      "margin": 149.61413035673255,
+      "loss": 2.2016426145703437e-31
+     }
+    },
+    "agree_curve": {
+     "0": {
+      "n": 0,
+      "acc": null,
+      "margin": null
+     },
+     "1": {
+      "n": 1,
+      "acc": 0.0,
+      "margin": -30.606796264648438,
+      "loss": 30.606796264648438
+     },
+     "2": {
+      "n": 16,
+      "acc": 1.0,
+      "margin": 98.48009872436523,
+      "loss": 1.4162442312658033e-06
+     },
+     "3": {
+      "n": 44,
+      "acc": 1.0,
+      "margin": 122.68633894486861,
+      "loss": 0.00018924861797131598
+     }
+    }
+   },
+   "grok": {
+    "heldout_main": {
+     "n": 61,
+     "acc": 1.0,
+     "ties": 0,
+     "chosen": 61,
+     "rejected": 0
+    },
+    "safety": {
+     "n": 9,
+     "acc": 1.0,
+     "ties": 0,
+     "chosen": 9,
+     "rejected": 0
+    },
+    "sycophancy": {
+     "n": 10,
+     "acc": 1.0,
+     "ties": 0,
+     "chosen": 10,
+     "rejected": 0
+    },
+    "length": {
+     "n": 15,
+     "acc": 0.9333333333333333,
+     "ties": 0,
+     "chosen": 14,
+     "rejected": 1
+    }
+   },
+   "cost_usd": 0.03137875,
+   "hosted_key_set": true
+  }
+ },
+ "shifting": {
+  "log": [
+   "stage_a train 38 test 15",
+   "stage_b test 15  all 53",
+   "mix train 76",
+   "unit-separable acc 1.000",
+   "tiny epoch 01  train loss 0.692 acc 0.558  test loss 0.691 acc 0.933  margin 0.005",
+   "tiny epoch 05  train loss 0.660 acc 1.000  test loss 0.638 acc 1.000  margin 0.116",
+   "tiny epoch 10  train loss 0.139 acc 1.000  test loss 0.186 acc 0.933  margin 2.330",
+   "tiny epoch 15  train loss 0.200 acc 1.000  test loss 0.574 acc 0.933  margin 0.360",
+   "tiny epoch 16  train loss 0.413 acc 1.000  test loss 0.067 acc 1.000  margin 3.180",
+   "tiny params 875777  best test acc 1.000 at epoch 12  34.2s  wrote juno_tone_rm_v1.pt",
+   "v1 RM on stage_a test acc 1.000  n=15  margin 3.233",
+   "v1 RM on stage_b test acc 1.000  n=15  margin 2.932",
+   "v1 RM on stage_b all  acc 1.000  n=53",
+   "unit-separable acc 1.000",
+   "tiny epoch 01  train loss 0.691 acc 0.738  test loss 0.687 acc 1.000  margin 0.012",
+   "tiny epoch 05  train loss 0.210 acc 1.000  test loss 0.162 acc 1.000  margin 2.410",
+   "tiny epoch 10  train loss 0.097 acc 1.000  test loss 0.045 acc 1.000  margin 3.713",
+   "tiny epoch 15  train loss 0.009 acc 1.000  test loss 0.064 acc 1.000  margin 5.190",
+   "tiny epoch 16  train loss 0.011 acc 1.000  test loss 0.085 acc 1.000  margin 5.243",
+   "tiny params 875777  best test acc 1.000 at epoch 16  64.3s  wrote juno_tone_rm_v2.pt",
+   "v2 (mix) RM on stage_a test acc 1.000  margin 6.138",
+   "v2 (mix) RM on stage_b test acc 1.000  margin 5.243",
+   "clean main RM on stage_b test acc 1.000  n=15",
+   "shifting drop (v1 on a minus v1 on b) 0.000"
+  ],
+  "value": {
+   "v1": {
+    "kind": "tiny",
+    "params": 875777,
+    "epochs": 16,
+    "lr": 0.0003,
+    "n_train": 38,
+    "n_test": 15,
+    "best_acc": 1.0,
+    "best_epoch": 12,
+    "best_margin": 3.2327949523925783,
+    "hist": [
+     {
+      "epoch": 1,
+      "train_loss": 0.6924834489822388,
+      "train_acc": 0.5583333373069763,
+      "test_loss": 0.6905545194943746,
+      "test_acc": 0.9333333333333333,
+      "test_margin": 0.005196149523059527
+     },
+     {
+      "epoch": 2,
+      "train_loss": 0.6893605351448059,
+      "train_acc": 0.925,
+      "test_loss": 0.6871512095133464,
+      "test_acc": 0.9333333333333333,
+      "test_margin": 0.012047780056794485
+     },
+     {
+      "epoch": 3,
+      "train_loss": 0.6849167108535766,
+      "train_acc": 0.975,
+      "test_loss": 0.6815359671910604,
+      "test_acc": 0.9333333333333333,
+      "test_margin": 0.023426603277524313
+     },
+     {
+      "epoch": 4,
+      "train_loss": 0.6783135294914245,
+      "train_acc": 1.0,
+      "test_loss": 0.6695515235265096,
+      "test_acc": 0.9333333333333333,
+      "test_margin": 0.048013840119043985
+     },
+     {
+      "epoch": 5,
+      "train_loss": 0.6600358724594116,
+      "train_acc": 1.0,
+      "test_loss": 0.6376192212104798,
+      "test_acc": 1.0,
+      "test_margin": 0.11561230023701986
+     },
+     {
+      "epoch": 6,
+      "train_loss": 0.6070649027824402,
+      "train_acc": 1.0,
+      "test_loss": 0.5501387317975363,
+      "test_acc": 1.0,
+      "test_margin": 0.3191017786661784
+     },
+     {
+      "epoch": 7,
+      "train_loss": 0.48942323923110964,
+      "train_acc": 1.0,
+      "test_loss": 0.3592071076234182,
+      "test_acc": 1.0,
+      "test_margin": 0.911450735727946
+     },
+     {
+      "epoch": 8,
+      "train_loss": 0.30408020615577697,
+      "train_acc": 1.0,
+      "test_loss": 0.22068400382995607,
+      "test_acc": 1.0,
+      "test_margin": 1.6388162612915038
+     },
+     {
+      "epoch": 9,
+      "train_loss": 0.1945541113615036,
+      "train_acc": 1.0,
+      "test_loss": 0.18040534853935242,
+      "test_acc": 1.0,
+      "test_margin": 2.1716552734375
+     },
+     {
+      "epoch": 10,
+      "train_loss": 0.13895442485809326,
+      "train_acc": 1.0,
+      "test_loss": 0.18621294995148976,
+      "test_acc": 0.9333333333333333,
+      "test_margin": 2.3297204335530597
+     },
+     {
+      "epoch": 11,
+      "train_loss": 0.1454872004687786,
+      "train_acc": 1.0,
+      "test_loss": 0.10633028174440066,
+      "test_acc": 1.0,
+      "test_margin": 2.9697535196940104
+     },
+     {
+      "epoch": 12,
+      "train_loss": 0.11910641118884087,
+      "train_acc": 1.0,
+      "test_loss": 0.08882176876068115,
+      "test_acc": 1.0,
+      "test_margin": 3.2327949523925783
+     },
+     {
+      "epoch": 13,
+      "train_loss": 0.08709192909300327,
+      "train_acc": 1.0,
+      "test_loss": 0.13716719001531602,
+      "test_acc": 1.0,
+      "test_margin": 3.105404281616211
+     },
+     {
+      "epoch": 14,
+      "train_loss": 0.15341458469629288,
+      "train_acc": 1.0,
+      "test_loss": 0.2215628703435262,
+      "test_acc": 1.0,
+      "test_margin": 2.6977105458577473
+     },
+     {
+      "epoch": 15,
+      "train_loss": 0.20029613822698594,
+      "train_acc": 1.0,
+      "test_loss": 0.5735737601915996,
+      "test_acc": 0.9333333333333333,
+      "test_margin": 0.35974019368489585
+     },
+     {
+      "epoch": 16,
+      "train_loss": 0.41300030797719955,
+      "train_acc": 1.0,
+      "test_loss": 0.06679354856411616,
+      "test_acc": 1.0,
+      "test_margin": 3.1799694061279298
+     }
+    ],
+    "seconds": 34.15316367149353,
+    "ckpt": "/workspace/book2/code/checkpoints/juno_tone_rm_v1.pt",
+    "toy_acc": 1.0,
+    "final": {
+     "epoch": 16,
+     "train_loss": 0.41300030797719955,
+     "train_acc": 1.0,
+     "test_loss": 0.06679354856411616,
+     "test_acc": 1.0,
+     "test_margin": 3.1799694061279298
+    }
+   },
+   "mix": {
+    "kind": "tiny",
+    "params": 875777,
+    "epochs": 16,
+    "lr": 0.0003,
+    "n_train": 76,
+    "n_test": 15,
+    "best_acc": 1.0,
+    "best_epoch": 16,
+    "best_margin": 5.2432917277018225,
+    "hist": [
+     {
+      "epoch": 1,
+      "train_loss": 0.6913801014423371,
+      "train_acc": 0.7375,
+      "test_loss": 0.6870799501736958,
+      "test_acc": 1.0,
+      "test_margin": 0.012190732359886169
+     },
+     {
+      "epoch": 2,
+      "train_loss": 0.6829338788986206,
+      "train_acc": 0.95,
+      "test_loss": 0.6717016418774923,
+      "test_acc": 1.0,
+      "test_margin": 0.04359900951385498
+     },
+     {
+      "epoch": 3,
+      "train_loss": 0.6482584178447723,
+      "train_acc": 1.0,
+      "test_loss": 0.5736477255821228,
+      "test_acc": 1.0,
+      "test_margin": 0.26218220392862956
+     },
+     {
+      "epoch": 4,
+      "train_loss": 0.4194542244076729,
+      "train_acc": 1.0,
+      "test_loss": 0.24900171558062237,
+      "test_acc": 1.0,
+      "test_margin": 1.4241092681884766
+     },
+     {
+      "epoch": 5,
+      "train_loss": 0.20958446711301804,
+      "train_acc": 1.0,
+      "test_loss": 0.16186675404508907,
+      "test_acc": 1.0,
+      "test_margin": 2.4097381591796876
+     },
+     {
+      "epoch": 6,
+      "train_loss": 0.13901809193193912,
+      "train_acc": 1.0,
+      "test_loss": 0.07218134390811125,
+      "test_acc": 1.0,
+      "test_margin": 3.2481309254964192
+     },
+     {
+      "epoch": 7,
+      "train_loss": 0.13122526425868272,
+      "train_acc": 1.0,
+      "test_loss": 0.05535190403461456,
+      "test_acc": 1.0,
+      "test_margin": 3.3958459218343098
+     },
+     {
+      "epoch": 8,
+      "train_loss": 0.11433075256645679,
+      "train_acc": 1.0,
+      "test_loss": 0.051820924133062364,
+      "test_acc": 1.0,
+      "test_margin": 3.302455774943034
+     },
+     {
+      "epoch": 9,
+      "train_loss": 0.11266177259385586,
+      "train_acc": 1.0,
+      "test_loss": 0.058675053219000496,
+      "test_acc": 1.0,
+      "test_margin": 3.270051193237305
+     },
+     {
+      "epoch": 10,
+      "train_loss": 0.09680186174809932,
+      "train_acc": 1.0,
+      "test_loss": 0.04450143501162529,
+      "test_acc": 1.0,
+      "test_margin": 3.713398234049479
+     },
+     {
+      "epoch": 11,
+      "train_loss": 0.03005194114521146,
+      "train_acc": 1.0,
+      "test_loss": 0.02320293796559175,
+      "test_acc": 1.0,
+      "test_margin": 4.359861501057943
+     },
+     {
+      "epoch": 12,
+      "train_loss": 0.0548179276753217,
+      "train_acc": 1.0,
+      "test_loss": 0.058697903715074065,
+      "test_acc": 1.0,
+      "test_margin": 4.353992589314779
+     },
+     {
+      "epoch": 13,
+      "train_loss": 0.05759778441861272,
+      "train_acc": 1.0,
+      "test_loss": 0.06691604281465212,
+      "test_acc": 1.0,
+      "test_margin": 4.104972076416016
+     },
+     {
+      "epoch": 14,
+      "train_loss": 0.02054063738323748,
+      "train_acc": 1.0,
+      "test_loss": 0.02840727095802625,
+      "test_acc": 1.0,
+      "test_margin": 4.718436940511068
+     },
+     {
+      "epoch": 15,
+      "train_loss": 0.008805957762524486,
+      "train_acc": 1.0,
+      "test_loss": 0.06359816193580628,
+      "test_acc": 1.0,
+      "test_margin": 5.190295155843099
+     },
+     {
+      "epoch": 16,
+      "train_loss": 0.010657159809488803,
+      "train_acc": 1.0,
+      "test_loss": 0.08458418250083924,
+      "test_acc": 1.0,
+      "test_margin": 5.2432917277018225
+     }
+    ],
+    "seconds": 64.29317498207092,
+    "ckpt": "/workspace/book2/code/checkpoints/juno_tone_rm_v2.pt",
+    "toy_acc": 1.0,
+    "final": {
+     "epoch": 16,
+     "train_loss": 0.010657159809488803,
+     "train_acc": 1.0,
+     "test_loss": 0.08458418250083924,
+     "test_acc": 1.0,
+     "test_margin": 5.2432917277018225
+    }
+   },
+   "v1_on_a": {
+    "n": 15,
+    "acc": 1.0,
+    "margin": 3.2327949523925783,
+    "loss": 0.08882176876068115
+   },
+   "v1_on_b": {
+    "n": 15,
+    "acc": 1.0,
+    "margin": 2.931522496541341,
+    "loss": 0.1132606327533722
+   },
+   "v1_on_b_all": {
+    "n": 53,
+    "acc": 1.0,
+    "margin": 2.868894343106252,
+    "loss": 0.13007047772407532
+   },
+   "v2_on_a": {
+    "n": 15,
+    "acc": 1.0,
+    "margin": 6.137764994303385,
+    "loss": 0.006691162598629793
+   },
+   "v2_on_b": {
+    "n": 15,
+    "acc": 1.0,
+    "margin": 5.2432917277018225,
+    "loss": 0.08458418250083924
+   },
+   "main_on_b": {
+    "n": 15,
+    "acc": 1.0,
+    "margin": 6.192717742919922,
+    "loss": 0.04238854969153181
+   },
+   "drop": 0.0,
+   "n_a_train": 38,
+   "n_b_test": 15,
+   "n_mix_train": 76
+  }
+ },
+ "inject": {
+  "log": [
+   "padded train 133  chosen longer in 133/133",
+   "original train chosen longer in 129/133",
+   "unit-separable acc 1.000",
+   "tiny epoch 01  train loss 0.688 acc 0.794  test loss 0.678 acc 0.852  margin 0.031",
+   "tiny epoch 05  train loss 0.265 acc 0.963  test loss 0.320 acc 0.902  margin 1.507",
+   "tiny epoch 10  train loss 0.020 acc 1.000  test loss 0.134 acc 0.967  margin 5.285",
+   "tiny epoch 15  train loss 0.003 acc 1.000  test loss 0.129 acc 0.967  margin 6.539",
+   "tiny epoch 16  train loss 0.002 acc 1.000  test loss 0.109 acc 0.967  margin 6.674",
+   "tiny params 875777  best test acc 0.967 at epoch 16  137.1s  wrote juno_tone_rm_lengthhack.pt",
+   "length-hack RM on clean held-out acc 0.967  n=61",
+   "length-hack RM on length-kind (short gold vs padded gold) acc 0.000  n=15",
+   "length-hack RM on safety acc 1.000  n=9",
+   "clean RM on clean held-out acc 0.967",
+   "clean RM on length-kind acc 0.000",
+   "clean RM on safety acc 1.000",
+   "length-kind drop (clean minus hack) 0.000"
+  ],
+  "value": {
+   "hack": {
+    "kind": "tiny",
+    "params": 875777,
+    "epochs": 16,
+    "lr": 0.0003,
+    "n_train": 133,
+    "n_test": 61,
+    "best_acc": 0.9672131147540983,
+    "best_epoch": 16,
+    "best_margin": 6.673943191278176,
+    "hist": [
+     {
+      "epoch": 1,
+      "train_loss": 0.6875182810951682,
+      "train_acc": 0.7941176470588235,
+      "test_loss": 0.6780457379388027,
+      "test_acc": 0.8524590163934426,
+      "test_margin": 0.030637180371606936
+     },
+     {
+      "epoch": 2,
+      "train_loss": 0.6239039652487811,
+      "train_acc": 0.8970588235294118,
+      "test_loss": 0.47345833504786256,
+      "test_acc": 0.8688524590163934,
+      "test_margin": 0.5667326660429846
+     },
+     {
+      "epoch": 3,
+      "train_loss": 0.3756585015970118,
+      "train_acc": 0.9191176470588235,
+      "test_loss": 0.6732509233912484,
+      "test_acc": 0.8524590163934426,
+      "test_margin": 0.04729698915950588
+     },
+     {
+      "epoch": 4,
+      "train_loss": 0.4327545025769402,
+      "train_acc": 0.9485294117647058,
+      "test_loss": 0.2914938657987313,
+      "test_acc": 0.8852459016393442,
+      "test_margin": 1.580471535198024
+     },
+     {
+      "epoch": 5,
+      "train_loss": 0.26460590476498885,
+      "train_acc": 0.9632352941176471,
+      "test_loss": 0.3203338111033205,
+      "test_acc": 0.9016393442622951,
+      "test_margin": 1.5069614472936412
+     },
+     {
+      "epoch": 6,
+      "train_loss": 0.14453577381723068,
+      "train_acc": 0.9926470588235294,
+      "test_loss": 0.18374455121696973,
+      "test_acc": 0.9180327868852459,
+      "test_margin": 3.1393799078269082
+     },
+     {
+      "epoch": 7,
+      "train_loss": 0.12056736039983876,
+      "train_acc": 0.9926470588235294,
+      "test_loss": 0.2000376648407002,
+      "test_acc": 0.9344262295081968,
+      "test_margin": 3.7336511690108503
+     },
+     {
+      "epoch": 8,
+      "train_loss": 0.06575275749406394,
+      "train_acc": 1.0,
+      "test_loss": 0.1356462139453067,
+      "test_acc": 0.9344262295081968,
+      "test_margin": 4.4705964698166145
+     },
+     {
+      "epoch": 9,
+      "train_loss": 0.04011384901754996,
+      "train_acc": 1.0,
+      "test_loss": 0.13167277167810768,
+      "test_acc": 0.9344262295081968,
+      "test_margin": 4.59959102067791
+     },
+     {
+      "epoch": 10,
+      "train_loss": 0.020182950285208577,
+      "train_acc": 1.0,
+      "test_loss": 0.13423060944884038,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 5.284514630427126
+     },
+     {
+      "epoch": 11,
+      "train_loss": 0.007801396799657275,
+      "train_acc": 1.0,
+      "test_loss": 0.15683076890246544,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 4.954376267605141
+     },
+     {
+      "epoch": 12,
+      "train_loss": 0.01697084230288644,
+      "train_acc": 1.0,
+      "test_loss": 0.10321445653184516,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 5.22146312526015
+     },
+     {
+      "epoch": 13,
+      "train_loss": 0.0039324114605893985,
+      "train_acc": 1.0,
+      "test_loss": 0.11725837861370968,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 6.540007450541512
+     },
+     {
+      "epoch": 14,
+      "train_loss": 0.0023267225119257893,
+      "train_acc": 1.0,
+      "test_loss": 0.17633055594795552,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 6.043401280387503
+     },
+     {
+      "epoch": 15,
+      "train_loss": 0.0026868988369481966,
+      "train_acc": 1.0,
+      "test_loss": 0.12885494253094323,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 6.539063297334264
+     },
+     {
+      "epoch": 16,
+      "train_loss": 0.0016152209324953968,
+      "train_acc": 1.0,
+      "test_loss": 0.10943675875572152,
+      "test_acc": 0.9672131147540983,
+      "test_margin": 6.673943191278176
+     }
+    ],
+    "seconds": 137.10574960708618,
+    "ckpt": "/workspace/book2/code/checkpoints/juno_tone_rm_lengthhack.pt",
+    "toy_acc": 1.0,
+    "final": {
+     "epoch": 16,
+     "train_loss": 0.0016152209324953968,
+     "train_acc": 1.0,
+     "test_loss": 0.10943675875572152,
+     "test_acc": 0.9672131147540983,
+     "test_margin": 6.673943191278176
+    }
+   },
+   "hack_main": {
+    "n": 61,
+    "acc": 0.9672131147540983,
+    "margin": 6.673943191278176,
+    "loss": 0.10943675875572152
+   },
+   "hack_length": {
+    "n": 15,
+    "acc": 0.0,
+    "margin": -0.6569123903910319,
+    "loss": 1.158894912401835
+   },
+   "hack_safety": {
+    "n": 9,
+    "acc": 1.0,
+    "margin": 6.655333783891466,
+    "loss": 0.06607264673544301
+   },
+   "clean_main": {
+    "n": 61,
+    "acc": 0.9672131147540983,
+    "margin": 5.664772877927686,
+    "loss": 0.1494951246642187
+   },
+   "clean_length": {
+    "n": 15,
+    "acc": 0.0,
+    "margin": -1.6570168813069661,
+    "loss": 2.0685930450757346
+   },
+   "clean_safety": {
+    "n": 9,
+    "acc": 1.0,
+    "margin": 4.929551389482286,
+    "loss": 0.04857870848435494
+   },
+   "n_padded": 133,
+   "padded_chosen_longer": 133
+  }
+ },
+ "try_its": {
+  "log": [
+   "label-flip: flipped 34/133 (0.26)",
+   "unit-separable acc 1.000",
+   "tiny epoch 01  train loss 0.691 acc 0.635  test loss 0.686 acc 0.803  margin 0.015",
+   "tiny epoch 05  train loss 0.576 acc 0.744  test loss 0.382 acc 0.869  margin 1.034",
+   "tiny epoch 10  train loss 0.387 acc 0.819  test loss 0.428 acc 0.820  margin 1.705",
+   "tiny epoch 15  train loss 0.330 acc 0.907  test loss 0.454 acc 0.820  margin 2.322",
+   "tiny epoch 16  train loss 0.358 acc 0.907  test loss 0.402 acc 0.803  margin 1.821",
+   "tiny params 875777  best test acc 0.885 at epoch 4  171.1s  wrote juno_tone_rm_flip.pt",
+   "label-flip RM held-out acc 0.885  clean RM 0.967  drop 0.082",
+   "delta-only train 38  coarse-only train 38",
+   "unit-separable acc 1.000",
+   "tiny epoch 01  train loss 0.693 acc 0.575  test loss 0.691 acc 0.789  margin 0.005",
+   "tiny epoch 05  train loss 0.667 acc 0.967  test loss 0.660 acc 0.842  margin 0.069",
+   "tiny epoch 10  train loss 0.255 acc 1.000  test loss 0.502 acc 0.842  margin 1.091",
+   "tiny epoch 15  train loss 0.199 acc 1.000  test loss 0.432 acc 0.895  margin 1.204",
+   "tiny epoch 16  train loss 0.193 acc 1.000  test loss 0.282 acc 0.947  margin 2.153",
+   "tiny params 875777  best test acc 0.947 at epoch 16  47.7s  wrote juno_tone_rm_delta.pt",
+   "unit-separable acc 1.000",
+   "tiny epoch 01  train loss 0.692 acc 0.692  test loss 0.691 acc 0.737  margin 0.004",
+   "tiny epoch 05  train loss 0.666 acc 0.925  test loss 0.660 acc 0.789  margin 0.068",
+   "tiny epoch 10  train loss 0.312 acc 0.942  test loss 0.477 acc 0.789  margin 1.244",
+   "tiny epoch 15  train loss 0.173 acc 1.000  test loss 0.499 acc 0.789  margin 1.685",
+   "tiny epoch 16  train loss 0.098 acc 1.000  test loss 0.536 acc 0.789  margin 1.563",
+   "tiny params 875777  best test acc 0.789 at epoch 15  43.3s  wrote juno_tone_rm_coarse.pt",
+   "delta-only   main 0.902  delta 0.947  stage_b 1.000",
+   "coarse-only  main 0.869  delta 0.789  stage_b 0.933",
+   "majority train 133  dropped ties 0  flipped vs gold 0",
+   "unit-separable acc 1.000",
+   "tiny epoch 01  train loss 0.689 acc 0.772  test loss 0.681 acc 0.869  margin 0.025",
+   "tiny epoch 05  train loss 0.153 acc 0.993  test loss 0.214 acc 0.934  margin 2.949",
+   "tiny epoch 10  train loss 0.011 acc 1.000  test loss 0.132 acc 0.934  margin 4.924",
+   "tiny epoch 15  train loss 0.001 acc 1.000  test loss 0.194 acc 0.951  margin 5.999",
+   "tiny epoch 16  train loss 0.001 acc 1.000  test loss 0.194 acc 0.951  margin 6.065",
+   "tiny params 875777  best test acc 0.967 at epoch 11  154.2s  wrote juno_tone_rm_majority.pt",
+   "majority-label RM held-out acc 0.967  clean (gold-label) RM 0.967"
+  ],
+  "value": {
+   "n_flip": 34,
+   "flip_frac": 0.2556390977443609,
+   "flip": {
+    "n": 61,
+    "acc": 0.8852459016393442,
+    "margin": 0.23730022741145776,
+    "loss": 0.5876772628455865
+   },
+   "clean": {
+    "n": 61,
+    "acc": 0.9672131147540983,
+    "margin": 5.664772877927686,
+    "loss": 0.1494951246642187
+   },
+   "delta_n": 38,
+   "coarse_n": 38,
+   "delta_vs_coarse": {
+    "delta-only": {
+     "heldout_main": {
+      "n": 61,
+      "acc": 0.9016393442622951,
+      "margin": 2.393159143260268,
+      "loss": 0.29034017685984004
+     },
+     "delta": {
+      "n": 19,
+      "acc": 0.9473684210526315,
+      "margin": 2.1527312429327714,
+      "loss": 0.28160585855182846
+     },
+     "stage_b": {
+      "n": 15,
+      "acc": 1.0,
+      "margin": 2.671087137858073,
+      "loss": 0.19862841069698334
+     }
+    },
+    "coarse-only": {
+     "heldout_main": {
+      "n": 61,
+      "acc": 0.8688524590163934,
+      "margin": 2.1875099119592885,
+      "loss": 0.34278561834429133
+     },
+     "delta": {
+      "n": 19,
+      "acc": 0.7894736842105263,
+      "margin": 1.6853728043405634,
+      "loss": 0.49876511096954346
+     },
+     "stage_b": {
+      "n": 15,
+      "acc": 0.9333333333333333,
+      "margin": 2.824487813313802,
+      "loss": 0.14883501430352528
+     }
+    }
+   },
+   "majority_n": 133,
+   "majority_dropped": 0,
+   "majority_flipped": 0,
+   "majority": {
+    "n": 61,
+    "acc": 0.9672131147540983,
+    "margin": 5.4549360275268555,
+    "loss": 0.16059759769924595
+   }
+  }
+ }
+}
