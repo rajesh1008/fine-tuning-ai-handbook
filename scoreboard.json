@@ -950,5 +950,75 @@
   "value": 34575.641244893566,
   "unit": "tok/s",
   "note": "tiny decoder tokens/s, 4 CPU processes, weak scaling, gloo"
+ },
+ {
+  "chapter": 21,
+  "metric": "dead_adapter_l2_delta",
+  "value": 0.0,
+  "unit": "",
+  "note": "LoRA r=16, lora_alpha=0, L2 change of adapter weights after 16 steps"
+ },
+ {
+  "chapter": 21,
+  "metric": "exploding_accum_first_loss",
+  "value": 37.07734298706055,
+  "unit": "",
+  "note": "scale=none, micro-batch 1, accum 8, first logged loss"
+ },
+ {
+  "chapter": 21,
+  "metric": "exploding_accum_fixed_first_loss",
+  "value": 4.610739231109619,
+  "unit": "",
+  "note": "same window, token-weighted loss"
+ },
+ {
+  "chapter": 21,
+  "metric": "forgot_opt_max_abs_loss_diff",
+  "value": 0.3464190363883972,
+  "unit": "",
+  "note": "resume from step 8 with fresh Adam moments vs honest resume"
+ },
+ {
+  "chapter": 21,
+  "metric": "leaky_val_overlap_frac",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "held-out split taken as TRAIN[:16]"
+ },
+ {
+  "chapter": 21,
+  "metric": "live_adapter_l2_delta",
+  "value": 3.3574284159012437,
+  "unit": "",
+  "note": "same recipe, lora_alpha=32"
+ },
+ {
+  "chapter": 21,
+  "metric": "nan_first_nonfinite_step",
+  "value": 2,
+  "unit": "steps",
+  "note": "fp16, no GradScaler, first non-finite train loss"
+ },
+ {
+  "chapter": 21,
+  "metric": "resume_max_abs_loss_diff",
+  "value": 0.0,
+  "unit": "",
+  "note": "16-step Scribe run, snapshot at step 8, resumed to 16, fp32 CPU"
+ },
+ {
+  "chapter": 21,
+  "metric": "template_match_format",
+  "value": 0.5,
+  "unit": "fraction",
+  "note": "same weights and 16 notes, generated with the training template"
+ },
+ {
+  "chapter": 21,
+  "metric": "template_mismatch_format",
+  "value": 0.562,
+  "unit": "fraction",
+  "note": "trained with kiln template, generated with Alpaca template, 16 notes"
  }
 ]

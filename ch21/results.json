@@ -1,0 +1,3204 @@
+{
+ "healthy": {
+  "log": [
+   "== healthy ==",
+   "loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73",
+   "infer format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9",
+   "infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'",
+   "monitor: no alerts"
+  ],
+  "value": {
+   "title": "healthy",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.77466225603537,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.0591607093811035,
+     "raw": 1024.81884765625,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 51.61976977956256,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.508911609649658,
+     "raw": 827.9407958984375,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 71.03896624726471,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.67091703414917,
+     "raw": 852.0225219726562,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 59.56683034656446,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6606065034866333,
+     "raw": 554.642578125,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 44.589238846102134,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.1854513883590698,
+     "raw": 380.5299072265625,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.21538331256781,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.8713834285736084,
+     "raw": 281.45684814453125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 27.986362257684934,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 0.6517250537872314,
+     "raw": 222.23825073242188,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 21.267416004706913,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.6049392819404602,
+     "raw": 182.08673095703125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 18.514742307680986,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.4107562303543091,
+     "raw": 128.5666961669922,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 12.784519478459895,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.37556973099708557,
+     "raw": 136.33181762695312,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 12.278143657953311,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.2837218642234802,
+     "raw": 97.88404083251953,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 14.022853165607579,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.24948689341545105,
+     "raw": 83.57810974121094,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 9.133476042428686,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.24373669922351837,
+     "raw": 82.38300323486328,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 9.417424010302035,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.21294991672039032,
+     "raw": 70.91232299804688,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 8.69691701965808,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.2602453827857971,
+     "raw": 79.11459350585938,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.731210682433957,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": {
+    "format": 0.5,
+    "S": 0.125,
+    "O": 0.75,
+    "A": 0.25,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.312,
+    "mean_new_tokens": 62.9
+   },
+   "score_train_tmpl": null,
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 4.610737323760986,
+   "last_loss": 0.2602453827857971,
+   "alerts": []
+  }
+ },
+ "template-mismatch": {
+  "log": [
+   "== template-mismatch ==",
+   "loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73",
+   "infer format 0.562  S 0.188  O 0.812  A 0.25  P 0.062  all 0.062  stopped 0.375  mean_new_tokens 60.8",
+   "infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'",
+   "train-tmpl format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9",
+   "train-tmpl sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'",
+   "monitor: template_mismatch  step 0  train and infer chat templates differ"
+  ],
+  "value": {
+   "title": "template-mismatch",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.77466225603537,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.0591607093811035,
+     "raw": 1024.81884765625,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 51.61976977956256,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.508911609649658,
+     "raw": 827.9407958984375,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 71.03896624726471,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.67091703414917,
+     "raw": 852.0225219726562,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 59.56683034656446,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6606065034866333,
+     "raw": 554.642578125,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 44.589238846102134,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.1854513883590698,
+     "raw": 380.5299072265625,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.21538331256781,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.8713834285736084,
+     "raw": 281.45684814453125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 27.986362257684934,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 0.6517250537872314,
+     "raw": 222.23825073242188,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 21.267416004706913,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.6049392819404602,
+     "raw": 182.08673095703125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 18.514742307680986,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.4107562303543091,
+     "raw": 128.5666961669922,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 12.784519478459895,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.37556973099708557,
+     "raw": 136.33181762695312,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 12.278143657953311,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.2837218642234802,
+     "raw": 97.88404083251953,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 14.022853165607579,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.24948689341545105,
+     "raw": 83.57810974121094,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 9.133476042428686,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.24373669922351837,
+     "raw": 82.38300323486328,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 9.417424010302035,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.21294991672039032,
+     "raw": 70.91232299804688,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 8.69691701965808,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.2602453827857971,
+     "raw": 79.11459350585938,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.731210682433957,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{% if m['role'] == 'system' %}{{ m['content'] + '\\n\\n' }}{% elif m['role'] == 'user' %}{{ '### Instruction:\\n' + m['content'] + '\\n\\n' }}{% elif m['role'] == 'assistant' %}{{ '### Response:\\n' + m['content'] + eos_token + '\\n' }}{% endif %}{% endfor %}{% if add_generation_prompt %}{{ '### Response:\\n' }}{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "215b4fb7f400",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": {
+    "format": 0.562,
+    "S": 0.188,
+    "O": 0.812,
+    "A": 0.25,
+    "P": 0.062,
+    "all": 0.062,
+    "stopped": 0.375,
+    "mean_new_tokens": 60.8
+   },
+   "score_train_tmpl": {
+    "format": 0.5,
+    "S": 0.125,
+    "O": 0.75,
+    "A": 0.25,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.312,
+    "mean_new_tokens": 62.9
+   },
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 4.610737323760986,
+   "last_loss": 0.2602453827857971,
+   "alerts": [
+    {
+     "kind": "template_mismatch",
+     "step": 0,
+     "message": "train and infer chat templates differ",
+     "details": {
+      "train_hash": 1121795192,
+      "infer_hash": 4081166942
+     }
+    }
+   ]
+  }
+ },
+ "template-mismatch-fix": {
+  "log": [
+   "== template-mismatch-fix ==",
+   "reused healthy (same seed, recipe, clipping and template)",
+   "loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73",
+   "infer format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9",
+   "monitor: no alerts"
+  ],
+  "value": {
+   "title": "template-mismatch-fix",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.77466225603537,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.0591607093811035,
+     "raw": 1024.81884765625,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 51.61976977956256,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.508911609649658,
+     "raw": 827.9407958984375,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 71.03896624726471,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.67091703414917,
+     "raw": 852.0225219726562,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 59.56683034656446,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6606065034866333,
+     "raw": 554.642578125,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 44.589238846102134,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.1854513883590698,
+     "raw": 380.5299072265625,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.21538331256781,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.8713834285736084,
+     "raw": 281.45684814453125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 27.986362257684934,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 0.6517250537872314,
+     "raw": 222.23825073242188,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 21.267416004706913,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.6049392819404602,
+     "raw": 182.08673095703125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 18.514742307680986,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.4107562303543091,
+     "raw": 128.5666961669922,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 12.784519478459895,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.37556973099708557,
+     "raw": 136.33181762695312,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 12.278143657953311,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.2837218642234802,
+     "raw": 97.88404083251953,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 14.022853165607579,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.24948689341545105,
+     "raw": 83.57810974121094,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 9.133476042428686,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.24373669922351837,
+     "raw": 82.38300323486328,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 9.417424010302035,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.21294991672039032,
+     "raw": 70.91232299804688,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 8.69691701965808,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.2602453827857971,
+     "raw": 79.11459350585938,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.731210682433957,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": {
+    "format": 0.5,
+    "S": 0.125,
+    "O": 0.75,
+    "A": 0.25,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.312,
+    "mean_new_tokens": 62.9
+   },
+   "score_train_tmpl": null,
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 4.610737323760986,
+   "last_loss": 0.2602453827857971,
+   "alerts": []
+  }
+ },
+ "exploding-accum": {
+  "log": [
+   "== exploding-accum ==",
+   "loss 1:37.077 2:24.655 3:19.580 4:20.745 5:16.133 6:10.675 7:8.238 8:5.136 9:5.052 10:3.659 11:3.416 12:2.793 13:2.628 14:2.350 15:1.967 16:2.029",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:792.54 2:373.81 3:540.26 4:636.37 5:538.76 6:389.75 7:240.81 8:139.00 9:160.41 10:114.36 11:93.46 12:90.18 13:82.65 14:80.10 15:93.99 16:64.85",
+   "monitor: exploding_accum  step 1  first finite loss 37.077 > 1.15 * log(vocab) = 12.450"
+  ],
+  "value": {
+   "title": "exploding-accum",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 37.07734298706055,
+     "raw": 37.07734298706055,
+     "denom": 8.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 792.5420709869929,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 24.65506935119629,
+     "raw": 24.65506935119629,
+     "denom": 8.0,
+     "lr": 0.00019999999999999998,
+     "grad": 373.8145750013319,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 19.57954216003418,
+     "raw": 19.57954216003418,
+     "denom": 8.0,
+     "lr": 0.0003,
+     "grad": 540.2581944855532,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 20.74505615234375,
+     "raw": 20.74505615234375,
+     "denom": 8.0,
+     "lr": 0.00029564127261390776,
+     "grad": 636.365506892426,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 16.133169174194336,
+     "raw": 16.133169174194336,
+     "denom": 8.0,
+     "lr": 0.0002828184038479814,
+     "grad": 538.7624560162999,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 10.675155639648438,
+     "raw": 10.675155639648438,
+     "denom": 8.0,
+     "lr": 0.00026227661222566516,
+     "grad": 389.7524290506839,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 8.23823070526123,
+     "raw": 8.23823070526123,
+     "denom": 8.0,
+     "lr": 0.00023520971200967334,
+     "grad": 240.81448190236847,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 5.135971546173096,
+     "raw": 5.135971546173096,
+     "denom": 8.0,
+     "lr": 0.0002031907330563803,
+     "grad": 139.00245818578153,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 5.051647663116455,
+     "raw": 5.051647663116455,
+     "denom": 8.0,
+     "lr": 0.00016808050203829842,
+     "grad": 160.41095256897768,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 3.659201145172119,
+     "raw": 3.659201145172119,
+     "denom": 8.0,
+     "lr": 0.00013191949796170156,
+     "grad": 114.36421537614918,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 3.416177749633789,
+     "raw": 3.416177749633789,
+     "denom": 8.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 93.45558148127266,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 2.793071746826172,
+     "raw": 2.793071746826172,
+     "denom": 8.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 90.179485037196,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 2.627885103225708,
+     "raw": 2.627885103225708,
+     "denom": 8.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 82.65120888208108,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 2.35042142868042,
+     "raw": 2.35042142868042,
+     "denom": 8.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 80.10259574346912,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 1.9666075706481934,
+     "raw": 1.9666075706481934,
+     "denom": 8.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 93.99050682633404,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 2.0287630558013916,
+     "raw": 2.0287630558013916,
+     "denom": 8.0,
+     "lr": 0.0,
+     "grad": 64.85279874549924,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 1,
+   "accum": 8,
+   "lr": 0.0003,
+   "scale": "none",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": null,
+   "score_train_tmpl": null,
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 37.07734298706055,
+   "last_loss": 2.0287630558013916,
+   "alerts": [
+    {
+     "kind": "exploding_accum",
+     "step": 1,
+     "message": "first finite loss 37.077 > 1.15 * log(vocab) = 12.450",
+     "details": {
+      "loss": 37.07734298706055,
+      "ceiling": 12.449715857157209,
+      "vocab_size": 50304,
+      "accum": 8
+     }
+    }
+   ]
+  }
+ },
+ "exploding-accum-fix": {
+  "log": [
+   "== exploding-accum-fix ==",
+   "loss 1:4.611 2:3.048 3:2.476 4:2.560 5:1.620 6:1.128 7:0.920 8:0.588 9:0.607 10:0.389 11:0.387 12:0.287 13:0.272 14:0.212 15:0.197 16:0.235",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:97.66 2:47.26 3:84.44 4:65.03 5:45.86 6:39.93 7:34.50 8:18.90 9:19.76 10:13.72 11:13.93 12:12.87 13:9.91 14:7.54 15:7.45 16:9.54",
+   "monitor: no alerts"
+  ],
+  "value": {
+   "title": "exploding-accum-fix",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610739231109619,
+     "raw": 1452.3828125,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.65755056606731,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.048321485519409,
+     "raw": 1021.1876831054688,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 47.26058591619594,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.4764277935028076,
+     "raw": 817.22119140625,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 84.43745393477789,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.5595226287841797,
+     "raw": 816.4877319335938,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 65.028803430923,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6197707653045654,
+     "raw": 541.00341796875,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 45.86446396876131,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.128275990486145,
+     "raw": 362.1766052246094,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 39.92576155412674,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.920327365398407,
+     "raw": 297.2657470703125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 34.49876358408703,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 0.5877109169960022,
+     "raw": 200.409423828125,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 18.90330979846633,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.6065713167190552,
+     "raw": 182.57797241210938,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 19.758870156265463,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.38944172859191895,
+     "raw": 121.895263671875,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 13.71927895663079,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.3867989182472229,
+     "raw": 140.4080047607422,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 13.93288566627184,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.2866240441799164,
+     "raw": 98.88529205322266,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 12.867383666071953,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.2719414532184601,
+     "raw": 91.10038757324219,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 9.909808615457298,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.21222126483917236,
+     "raw": 71.73078918457031,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 7.541180698472493,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.19664670526981354,
+     "raw": 65.48335266113281,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 7.454477324696388,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.23517176508903503,
+     "raw": 71.49221801757812,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.540869718417373,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 1,
+   "accum": 8,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": null,
+   "score_train_tmpl": null,
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 4.610739231109619,
+   "last_loss": 0.23517176508903503,
+   "alerts": []
+  }
+ },
+ "nan-fix": {
+  "log": [
+   "== nan-fix ==",
+   "reused healthy (same seed, recipe, clipping and template)",
+   "loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73",
+   "infer format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9",
+   "monitor: no alerts"
+  ],
+  "value": {
+   "title": "nan-fix",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.77466225603537,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.0591607093811035,
+     "raw": 1024.81884765625,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 51.61976977956256,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.508911609649658,
+     "raw": 827.9407958984375,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 71.03896624726471,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.67091703414917,
+     "raw": 852.0225219726562,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 59.56683034656446,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6606065034866333,
+     "raw": 554.642578125,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 44.589238846102134,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.1854513883590698,
+     "raw": 380.5299072265625,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.21538331256781,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.8713834285736084,
+     "raw": 281.45684814453125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 27.986362257684934,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 0.6517250537872314,
+     "raw": 222.23825073242188,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 21.267416004706913,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.6049392819404602,
+     "raw": 182.08673095703125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 18.514742307680986,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.4107562303543091,
+     "raw": 128.5666961669922,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 12.784519478459895,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.37556973099708557,
+     "raw": 136.33181762695312,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 12.278143657953311,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.2837218642234802,
+     "raw": 97.88404083251953,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 14.022853165607579,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.24948689341545105,
+     "raw": 83.57810974121094,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 9.133476042428686,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.24373669922351837,
+     "raw": 82.38300323486328,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 9.417424010302035,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.21294991672039032,
+     "raw": 70.91232299804688,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 8.69691701965808,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.2602453827857971,
+     "raw": 79.11459350585938,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.731210682433957,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": {
+    "format": 0.5,
+    "S": 0.125,
+    "O": 0.75,
+    "A": 0.25,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.312,
+    "mean_new_tokens": 62.9
+   },
+   "score_train_tmpl": null,
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 4.610737323760986,
+   "last_loss": 0.2602453827857971,
+   "alerts": []
+  }
+ },
+ "loss-spike": {
+  "log": [
+   "== loss-spike ==",
+   "loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:16.151 9:0.928 10:0.602 11:0.514 12:0.362 13:0.340 14:0.295 15:0.256 16:0.319",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:138.64 9:30.35 10:20.23 11:16.37 12:11.36 13:17.17 14:10.45 15:8.72 16:10.64",
+   "monitor: loss_spike  step 8  loss 16.151 is 9.73x the recent median 1.661"
+  ],
+  "value": {
+   "title": "loss-spike",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.77466225603537,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.0591607093811035,
+     "raw": 1024.81884765625,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 51.61976977956256,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.508911609649658,
+     "raw": 827.9407958984375,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 71.03896624726471,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.67091703414917,
+     "raw": 852.0225219726562,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 59.56683034656446,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6606065034866333,
+     "raw": 554.642578125,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 44.589238846102134,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.1854513883590698,
+     "raw": 380.5299072265625,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.21538331256781,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.8713834285736084,
+     "raw": 281.45684814453125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 27.986362257684934,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 16.1507625579834,
+     "raw": 5507.41015625,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 138.63971160803544,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.9276524782180786,
+     "raw": 279.223388671875,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 30.34698447084735,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.6021941900253296,
+     "raw": 188.48678588867188,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 20.23125771149451,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.5136122107505798,
+     "raw": 186.44122314453125,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 16.368358475209487,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.36174333095550537,
+     "raw": 124.80145263671875,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 11.362261838474785,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.3400067090988159,
+     "raw": 113.9022445678711,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 17.16545354790166,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.29488813877105713,
+     "raw": 99.67219543457031,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 10.447549185226894,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.25607776641845703,
+     "raw": 85.27389526367188,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 8.718659004622488,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.3187917470932007,
+     "raw": 96.91268920898438,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 10.637699975436774,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": null,
+   "score_train_tmpl": null,
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 4.610737323760986,
+   "last_loss": 0.3187917470932007,
+   "alerts": [
+    {
+     "kind": "loss_spike",
+     "step": 8,
+     "message": "loss 16.151 is 9.73x the recent median 1.661",
+     "details": {
+      "loss": 16.1507625579834,
+      "median": 1.6606065034866333,
+      "ratio": 9.725821574270018,
+      "factor": 2.5
+     }
+    }
+   ]
+  }
+ },
+ "loss-spike-fix": {
+  "log": [
+   "== loss-spike-fix ==",
+   "  skip step 8: loss 16.151 > 2.5x median 1.661",
+   "loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:16.151 9:0.856 10:0.529 11:0.438 12:0.347 13:0.316 14:0.283 15:0.258 16:0.294",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:138.64 9:25.53 10:17.58 11:14.75 12:12.94 13:14.98 14:10.17 15:9.17 16:9.91",
+   "monitor: loss_spike  step 8  loss 16.151 is 9.73x the recent median 1.661"
+  ],
+  "value": {
+   "title": "loss-spike-fix",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.77466225603537,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.0591607093811035,
+     "raw": 1024.81884765625,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 51.61976977956256,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.508911609649658,
+     "raw": 827.9407958984375,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 71.03896624726471,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.67091703414917,
+     "raw": 852.0225219726562,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 59.56683034656446,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6606065034866333,
+     "raw": 554.642578125,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 44.589238846102134,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.1854513883590698,
+     "raw": 380.5299072265625,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.21538331256781,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.8713834285736084,
+     "raw": 281.45684814453125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 27.986362257684934,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 16.1507625579834,
+     "raw": 5507.41015625,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 138.63971160803544,
+     "finite": true,
+     "skipped": true
+    },
+    {
+     "step": 9,
+     "loss": 0.8563084602355957,
+     "raw": 257.74884033203125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 25.525142921654496,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.5287801027297974,
+     "raw": 165.5081787109375,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 17.575483672303818,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.4378502070903778,
+     "raw": 158.9396209716797,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 14.752668756234694,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.3470348119735718,
+     "raw": 119.72700500488281,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 12.935879259419155,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.31557589769363403,
+     "raw": 105.71792602539062,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 14.97562667984563,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.28253355622291565,
+     "raw": 95.496337890625,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 10.1722795434975,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.25804540514945984,
+     "raw": 85.92912292480469,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 9.168242209414808,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.29381898045539856,
+     "raw": 89.32096862792969,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.912222683748823,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": null,
+   "score_train_tmpl": null,
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 4.610737323760986,
+   "last_loss": 0.29381898045539856,
+   "alerts": [
+    {
+     "kind": "loss_spike",
+     "step": 8,
+     "message": "loss 16.151 is 9.73x the recent median 1.661",
+     "details": {
+      "loss": 16.1507625579834,
+      "median": 1.6606065034866333,
+      "ratio": 9.725821574270018,
+      "factor": 2.5
+     }
+    }
+   ]
+  }
+ },
+ "dead-adapter": {
+  "log": [
+   "== dead-adapter ==",
+   "loss 1:4.611 2:4.482 3:4.629 4:4.731 5:4.706 6:4.743 7:4.654 8:4.398 9:4.749 10:4.618 11:4.311 12:4.511 13:4.537 14:4.504 15:4.621 16:4.701",
+   "lr   1:1.00e-03 2:2.00e-03 3:3.00e-03 4:2.96e-03 5:2.83e-03 6:2.62e-03 7:2.35e-03 8:2.03e-03 9:1.68e-03 10:1.32e-03 11:9.68e-04 12:6.48e-04 13:3.77e-04 14:1.72e-04 15:4.36e-05 16:0.00e+00",
+   "grad 1:0.00 2:0.00 3:0.00 4:0.00 5:0.00 6:0.00 7:0.00 8:0.00 9:0.00 10:0.00 11:0.00 12:0.00 13:0.00 14:0.00 15:0.00 16:0.00",
+   "adapter L2 delta 0.000000e+00  max |grad| 0.000000e+00  n 196608",
+   "infer format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0",
+   "infer sample: 'Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hour. on exam RR 60/min.\\n<|user|>\\nRight, th'",
+   "monitor: dead_adapter  step 16  adapter did not move (L2 delta 0.0, max grad 0.0)"
+  ],
+  "value": {
+   "title": "dead-adapter",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 0.001,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 4.481877326965332,
+     "raw": 1501.428955078125,
+     "denom": 335.0,
+     "lr": 0.002,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 4.6285014152526855,
+     "raw": 1527.405517578125,
+     "denom": 330.0,
+     "lr": 0.0030000000000000005,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 4.730808734893799,
+     "raw": 1509.1280517578125,
+     "denom": 319.0,
+     "lr": 0.002956412726139078,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 4.705661296844482,
+     "raw": 1571.69091796875,
+     "denom": 334.0,
+     "lr": 0.002828184038479815,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 4.743054389953613,
+     "raw": 1522.5205078125,
+     "denom": 321.0,
+     "lr": 0.0026227661222566518,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 4.6538591384887695,
+     "raw": 1503.196533203125,
+     "denom": 323.0,
+     "lr": 0.002352097120096734,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 4.398493766784668,
+     "raw": 1499.8863525390625,
+     "denom": 341.0,
+     "lr": 0.0020319073305638032,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 4.7488579750061035,
+     "raw": 1429.40625,
+     "denom": 301.0,
+     "lr": 0.0016808050203829844,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 4.617908954620361,
+     "raw": 1445.405517578125,
+     "denom": 313.0,
+     "lr": 0.0013191949796170156,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 4.311424732208252,
+     "raw": 1565.047119140625,
+     "denom": 363.0,
+     "lr": 0.0009680926694361965,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 4.511419773101807,
+     "raw": 1556.4398193359375,
+     "denom": 345.0,
+     "lr": 0.0006479028799032665,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 4.537158966064453,
+     "raw": 1519.9482421875,
+     "denom": 335.0,
+     "lr": 0.0003772338777433482,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 4.50355863571167,
+     "raw": 1522.2027587890625,
+     "denom": 338.0,
+     "lr": 0.0001718159615201853,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 4.620809555053711,
+     "raw": 1538.7296142578125,
+     "denom": 333.0,
+     "lr": 4.3587273860921985e-05,
+     "grad": 0.0,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 4.701429843902588,
+     "raw": 1429.2347412109375,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 0.0,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": true,
+   "alpha": 0,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": 0.0,
+   "adapter_grad_max": 0.0,
+   "adapter_n": 196608,
+   "score": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.0,
+    "mean_new_tokens": 72.0
+   },
+   "score_train_tmpl": null,
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 4.610737323760986,
+   "last_loss": 4.701429843902588,
+   "alerts": [
+    {
+     "kind": "dead_adapter",
+     "step": 16,
+     "message": "adapter did not move (L2 delta 0.0, max grad 0.0)",
+     "details": {
+      "adapter_delta": 0.0,
+      "adapter_grad_max": 0.0
+     }
+    }
+   ]
+  }
+ },
+ "dead-adapter-fix": {
+  "log": [
+   "== dead-adapter-fix ==",
+   "loss 1:4.611 2:3.206 3:2.932 4:2.413 5:1.748 6:1.787 7:1.198 8:0.953 9:0.897 10:0.703 11:0.647 12:0.483 13:0.473 14:0.380 15:0.344 16:0.406",
+   "lr   1:1.00e-03 2:2.00e-03 3:3.00e-03 4:2.96e-03 5:2.83e-03 6:2.62e-03 7:2.35e-03 8:2.03e-03 9:1.68e-03 10:1.32e-03 11:9.68e-04 12:6.48e-04 13:3.77e-04 14:1.72e-04 15:4.36e-05 16:0.00e+00",
+   "grad 1:32.13 2:17.20 3:23.64 4:16.80 5:18.94 6:19.21 7:8.65 8:8.24 9:8.78 10:7.80 11:7.15 12:4.45 13:4.97 14:4.85 15:4.06 16:4.02",
+   "adapter L2 delta 3.357428e+00  max |grad| 5.789529e-02  n 196608",
+   "infer format 0.562  S 0.188  O 0.938  A 0.375  P 0.0  all 0.0  stopped 0.375  mean_new_tokens 61.7",
+   "infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; on search; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue cmd'",
+   "monitor: no alerts"
+  ],
+  "value": {
+   "title": "dead-adapter-fix",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 0.001,
+     "grad": 32.13308570276372,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.205911159515381,
+     "raw": 1073.980224609375,
+     "denom": 335.0,
+     "lr": 0.002,
+     "grad": 17.201108975071847,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.9322211742401123,
+     "raw": 967.6329956054688,
+     "denom": 330.0,
+     "lr": 0.0030000000000000005,
+     "grad": 23.63644995557834,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.413024663925171,
+     "raw": 769.7548828125,
+     "denom": 319.0,
+     "lr": 0.002956412726139078,
+     "grad": 16.79794217911283,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.747563362121582,
+     "raw": 583.6861572265625,
+     "denom": 334.0,
+     "lr": 0.002828184038479815,
+     "grad": 18.939274589579846,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.7873698472976685,
+     "raw": 573.7457275390625,
+     "denom": 321.0,
+     "lr": 0.0026227661222566518,
+     "grad": 19.20805102370668,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 1.198256015777588,
+     "raw": 387.03668212890625,
+     "denom": 323.0,
+     "lr": 0.002352097120096734,
+     "grad": 8.648217134890208,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 0.9525362253189087,
+     "raw": 324.8148498535156,
+     "denom": 341.0,
+     "lr": 0.0020319073305638032,
+     "grad": 8.244389182534684,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.8971387147903442,
+     "raw": 270.03875732421875,
+     "denom": 301.0,
+     "lr": 0.0016808050203829844,
+     "grad": 8.783718274494396,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.7025095820426941,
+     "raw": 219.885498046875,
+     "denom": 313.0,
+     "lr": 0.0013191949796170156,
+     "grad": 7.800189622006355,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.6472211480140686,
+     "raw": 234.9412841796875,
+     "denom": 363.0,
+     "lr": 0.0009680926694361965,
+     "grad": 7.14648525712914,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.48330169916152954,
+     "raw": 166.7390899658203,
+     "denom": 345.0,
+     "lr": 0.0006479028799032665,
+     "grad": 4.450954475309948,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.4727610945701599,
+     "raw": 158.37496948242188,
+     "denom": 335.0,
+     "lr": 0.0003772338777433482,
+     "grad": 4.96996676976149,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.3804692327976227,
+     "raw": 128.59860229492188,
+     "denom": 338.0,
+     "lr": 0.0001718159615201853,
+     "grad": 4.84518079914879,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.3436523973941803,
+     "raw": 114.43624877929688,
+     "denom": 333.0,
+     "lr": 4.3587273860921985e-05,
+     "grad": 4.062944645630716,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.40572142601013184,
+     "raw": 123.33931732177734,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 4.022540060491335,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": true,
+   "alpha": 32,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": 3.3574284159012437,
+   "adapter_grad_max": 0.05789528787136078,
+   "adapter_n": 196608,
+   "score": {
+    "format": 0.562,
+    "S": 0.188,
+    "O": 0.938,
+    "A": 0.375,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.375,
+    "mean_new_tokens": 61.7
+   },
+   "score_train_tmpl": null,
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 4.610737323760986,
+   "last_loss": 0.40572142601013184,
+   "alerts": []
+  }
+ },
+ "label-leakage": {
+  "log": [
+   "== label-leakage ==",
+   "  step  1  train 4.611  val 3.171  true_val 3.246",
+   "  step  4  train 2.671  val 1.568  true_val 1.709",
+   "  step  8  train 0.652  val 0.430  true_val 0.539",
+   "  step 12  train 0.284  val 0.251  true_val 0.297",
+   "  step 16  train 0.260  val 0.212  true_val 0.254",
+   "loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73",
+   "infer format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9",
+   "infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'",
+   "overlap 16/16  frac 1.000",
+   "monitor: label_leakage  step 0  held-out split overlaps the train set (16 rows, 1.000)"
+  ],
+  "value": {
+   "title": "label-leakage",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.77466225603537,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.0591607093811035,
+     "raw": 1024.81884765625,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 51.61976977956256,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.508911609649658,
+     "raw": 827.9407958984375,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 71.03896624726471,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.67091703414917,
+     "raw": 852.0225219726562,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 59.56683034656446,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6606065034866333,
+     "raw": 554.642578125,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 44.589238846102134,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.1854513883590698,
+     "raw": 380.5299072265625,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.21538331256781,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.8713834285736084,
+     "raw": 281.45684814453125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 27.986362257684934,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 0.6517250537872314,
+     "raw": 222.23825073242188,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 21.267416004706913,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.6049392819404602,
+     "raw": 182.08673095703125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 18.514742307680986,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.4107562303543091,
+     "raw": 128.5666961669922,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 12.784519478459895,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.37556973099708557,
+     "raw": 136.33181762695312,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 12.278143657953311,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.2837218642234802,
+     "raw": 97.88404083251953,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 14.022853165607579,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.24948689341545105,
+     "raw": 83.57810974121094,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 9.133476042428686,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.24373669922351837,
+     "raw": 82.38300323486328,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 9.417424010302035,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.21294991672039032,
+     "raw": 70.91232299804688,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 8.69691701965808,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.2602453827857971,
+     "raw": 79.11459350585938,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.731210682433957,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": {
+    "format": 0.5,
+    "S": 0.125,
+    "O": 0.75,
+    "A": 0.25,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.312,
+    "mean_new_tokens": 62.9
+   },
+   "score_train_tmpl": null,
+   "val_curve": [
+    {
+     "step": 1,
+     "train": 4.610737323760986,
+     "val": 3.1707930791945684,
+     "true_val": 3.246251695938693
+    },
+    {
+     "step": 4,
+     "train": 2.67091703414917,
+     "val": 1.5679833548409599,
+     "true_val": 1.7088843891638836
+    },
+    {
+     "step": 8,
+     "train": 0.6517250537872314,
+     "val": 0.429723580678304,
+     "true_val": 0.538784859926646
+    },
+    {
+     "step": 12,
+     "train": 0.2837218642234802,
+     "val": 0.25097724369594027,
+     "true_val": 0.29708580424767417
+    },
+    {
+     "step": 16,
+     "train": 0.2602453827857971,
+     "val": 0.21190750031244188,
+     "true_val": 0.2544932125178912
+    }
+   ],
+   "overlap_n": 16,
+   "overlap_frac": 1.0,
+   "finite": true,
+   "first_loss": 4.610737323760986,
+   "last_loss": 0.2602453827857971,
+   "alerts": [
+    {
+     "kind": "label_leakage",
+     "step": 0,
+     "message": "held-out split overlaps the train set (16 rows, 1.000)",
+     "details": {
+      "overlap_frac": 1.0,
+      "overlap_n": 16
+     }
+    }
+   ]
+  }
+ },
+ "label-leakage-fix": {
+  "log": [
+   "== label-leakage-fix ==",
+   "  step  1  train 4.611  val 3.246",
+   "  step  4  train 2.671  val 1.709",
+   "  step  8  train 0.652  val 0.539",
+   "  step 12  train 0.284  val 0.297",
+   "  step 16  train 0.260  val 0.254",
+   "loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73",
+   "infer format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9",
+   "infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'",
+   "overlap 0/16  frac 0.000",
+   "monitor: no alerts"
+  ],
+  "value": {
+   "title": "label-leakage-fix",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.77466225603537,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.0591607093811035,
+     "raw": 1024.81884765625,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 51.61976977956256,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.508911609649658,
+     "raw": 827.9407958984375,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 71.03896624726471,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.67091703414917,
+     "raw": 852.0225219726562,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 59.56683034656446,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6606065034866333,
+     "raw": 554.642578125,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 44.589238846102134,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.1854513883590698,
+     "raw": 380.5299072265625,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.21538331256781,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.8713834285736084,
+     "raw": 281.45684814453125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 27.986362257684934,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 0.6517250537872314,
+     "raw": 222.23825073242188,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 21.267416004706913,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.6049392819404602,
+     "raw": 182.08673095703125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 18.514742307680986,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.4107562303543091,
+     "raw": 128.5666961669922,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 12.784519478459895,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.37556973099708557,
+     "raw": 136.33181762695312,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 12.278143657953311,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.2837218642234802,
+     "raw": 97.88404083251953,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 14.022853165607579,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.24948689341545105,
+     "raw": 83.57810974121094,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 9.133476042428686,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.24373669922351837,
+     "raw": 82.38300323486328,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 9.417424010302035,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.21294991672039032,
+     "raw": 70.91232299804688,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 8.69691701965808,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.2602453827857971,
+     "raw": 79.11459350585938,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.731210682433957,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "completion",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": {
+    "format": 0.5,
+    "S": 0.125,
+    "O": 0.75,
+    "A": 0.25,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.312,
+    "mean_new_tokens": 62.9
+   },
+   "score_train_tmpl": null,
+   "val_curve": [
+    {
+     "step": 1,
+     "train": 4.610737323760986,
+     "val": 3.246251695938693,
+     "true_val": null
+    },
+    {
+     "step": 4,
+     "train": 2.67091703414917,
+     "val": 1.7088843891638836,
+     "true_val": null
+    },
+    {
+     "step": 8,
+     "train": 0.6517250537872314,
+     "val": 0.538784859926646,
+     "true_val": null
+    },
+    {
+     "step": 12,
+     "train": 0.2837218642234802,
+     "val": 0.29708580424767417,
+     "true_val": null
+    },
+    {
+     "step": 16,
+     "train": 0.2602453827857971,
+     "val": 0.2544932125178912,
+     "true_val": null
+    }
+   ],
+   "overlap_n": 0,
+   "overlap_frac": 0.0,
+   "finite": true,
+   "first_loss": 4.610737323760986,
+   "last_loss": 0.2602453827857971,
+   "alerts": []
+  }
+ },
+ "checkpoint-resume": {
+  "log": [
+   "== checkpoint-resume ==",
+   "continuous loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260",
+   "continuous grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73",
+   "saved checkpoint at step 8  tensors 76  opt_groups 1",
+   "resumed   loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260",
+   "max abs loss diff 0.000000e+00  steps compared 16",
+   "identical true"
+  ],
+  "value": {
+   "continuous": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.77466225603537,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.0591607093811035,
+     "raw": 1024.81884765625,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 51.61976977956256,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.508911609649658,
+     "raw": 827.9407958984375,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 71.03896624726471,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.67091703414917,
+     "raw": 852.0225219726562,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 59.56683034656446,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6606065034866333,
+     "raw": 554.642578125,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 44.589238846102134,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.1854513883590698,
+     "raw": 380.5299072265625,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.21538331256781,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.8713834285736084,
+     "raw": 281.45684814453125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 27.986362257684934,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 0.6517250537872314,
+     "raw": 222.23825073242188,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 21.267416004706913,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.6049392819404602,
+     "raw": 182.08673095703125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 18.514742307680986,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.4107562303543091,
+     "raw": 128.5666961669922,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 12.784519478459895,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.37556973099708557,
+     "raw": 136.33181762695312,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 12.278143657953311,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.2837218642234802,
+     "raw": 97.88404083251953,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 14.022853165607579,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.24948689341545105,
+     "raw": 83.57810974121094,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 9.133476042428686,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.24373669922351837,
+     "raw": 82.38300323486328,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 9.417424010302035,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.21294991672039032,
+     "raw": 70.91232299804688,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 8.69691701965808,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.2602453827857971,
+     "raw": 79.11459350585938,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.731210682433957,
+     "finite": true
+    }
+   ],
+   "resumed": [
+    {
+     "step": 1,
+     "loss": 4.610737323760986,
+     "raw": 1452.38232421875,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 97.77466225603537,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 3.0591607093811035,
+     "raw": 1024.81884765625,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": 51.61976977956256,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 2.508911609649658,
+     "raw": 827.9407958984375,
+     "denom": 330.0,
+     "lr": 0.0003,
+     "grad": 71.03896624726471,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.67091703414917,
+     "raw": 852.0225219726562,
+     "denom": 319.0,
+     "lr": 0.00029564127261390776,
+     "grad": 59.56683034656446,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 1.6606065034866333,
+     "raw": 554.642578125,
+     "denom": 334.0,
+     "lr": 0.0002828184038479814,
+     "grad": 44.589238846102134,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.1854513883590698,
+     "raw": 380.5299072265625,
+     "denom": 321.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.21538331256781,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 0.8713834285736084,
+     "raw": 281.45684814453125,
+     "denom": 323.0,
+     "lr": 0.00023520971200967334,
+     "grad": 27.986362257684934,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 0.6517250537872314,
+     "raw": 222.23825073242188,
+     "denom": 341.0,
+     "lr": 0.0002031907330563803,
+     "grad": 21.267416004706913,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.6049392819404602,
+     "raw": 182.08673095703125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 18.514742307680986,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.4107562303543091,
+     "raw": 128.5666961669922,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 12.784519478459895,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.37556973099708557,
+     "raw": 136.33181762695312,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 12.278143657953311,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.2837218642234802,
+     "raw": 97.88404083251953,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 14.022853165607579,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.24948689341545105,
+     "raw": 83.57810974121094,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 9.133476042428686,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.24373669922351837,
+     "raw": 82.38300323486328,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 9.417424010302035,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.21294991672039032,
+     "raw": 70.91232299804688,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 8.69691701965808,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.2602453827857971,
+     "raw": 79.11459350585938,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.731210682433957,
+     "finite": true
+    }
+   ],
+   "max_abs_loss_diff": 0.0,
+   "identical": true,
+   "ckpt_step": 8,
+   "steps": 16
+  }
+ },
+ "forgot-opt": {
+  "log": [
+   "== forgot-opt ==",
+   "honest resume loss 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260",
+   "forgot-opt   loss 9:0.605 10:0.757 11:0.567 12:0.459 13:0.322 14:0.335 15:0.311 16:0.304",
+   "max abs loss diff vs honest resume 3.464190e-01"
+  ],
+  "value": {
+   "honest": [
+    {
+     "step": 9,
+     "loss": 0.6049392819404602,
+     "raw": 182.08673095703125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 18.514742307680986,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.4107562303543091,
+     "raw": 128.5666961669922,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 12.784519478459895,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.37556973099708557,
+     "raw": 136.33181762695312,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 12.278143657953311,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.2837218642234802,
+     "raw": 97.88404083251953,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 14.022853165607579,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.24948689341545105,
+     "raw": 83.57810974121094,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 9.133476042428686,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.24373669922351837,
+     "raw": 82.38300323486328,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 9.417424010302035,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.21294991672039032,
+     "raw": 70.91232299804688,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 8.69691701965808,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.2602453827857971,
+     "raw": 79.11459350585938,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.731210682433957,
+     "finite": true
+    }
+   ],
+   "forgot": [
+    {
+     "step": 9,
+     "loss": 0.6049392819404602,
+     "raw": 182.08673095703125,
+     "denom": 301.0,
+     "lr": 0.00016808050203829842,
+     "grad": 18.514742307680986,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.7571752667427063,
+     "raw": 236.995849609375,
+     "denom": 313.0,
+     "lr": 0.00013191949796170156,
+     "grad": 24.845397375558576,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.5670835971832275,
+     "raw": 205.85134887695312,
+     "denom": 363.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 16.297364714957993,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.4593718945980072,
+     "raw": 158.48330688476562,
+     "denom": 345.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 14.28394509126587,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.3222138583660126,
+     "raw": 107.94164276123047,
+     "denom": 335.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 8.747773566340731,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.3347959816455841,
+     "raw": 113.16104125976562,
+     "denom": 338.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 8.783343403624166,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.31056785583496094,
+     "raw": 103.41909790039062,
+     "denom": 333.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 9.460788880379994,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.30424559116363525,
+     "raw": 92.49066162109375,
+     "denom": 304.0,
+     "lr": 0.0,
+     "grad": 9.166984177820153,
+     "finite": true
+    }
+   ],
+   "max_abs_loss_diff": 0.3464190363883972
+  }
+ },
+ "prompt-mask": {
+  "log": [
+   "== prompt-mask ==",
+   "loss 1:5.237 2:4.312 3:3.477 4:2.659 5:2.241 6:1.758 7:1.452 8:1.136 9:0.968 10:0.741 11:0.758 12:0.666 13:0.612 14:0.533 15:0.497 16:0.510",
+   "lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00",
+   "grad 1:58.64 2:189.83 3:43.25 4:88.99 5:46.33 6:31.96 7:24.90 8:18.01 9:14.43 10:10.17 11:10.29 12:9.37 13:7.78 14:6.62 15:6.85 16:6.40",
+   "infer format 0.562  S 0.25  O 0.25  A 0.125  P 0.0  all 0.0  stopped 0.688  mean_new_tokens 55.5",
+   "infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last h'",
+   "monitor: no alerts"
+  ],
+  "value": {
+   "title": "prompt-mask",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 5.236943244934082,
+     "raw": 5289.3125,
+     "denom": 1010.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 58.63828295180738,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": 4.311955451965332,
+     "raw": 4583.60888671875,
+     "denom": 1063.0,
+     "lr": 0.00019999999999999998,
+     "grad": 189.83070334889268,
+     "finite": true
+    },
+    {
+     "step": 3,
+     "loss": 3.4774062633514404,
+     "raw": 3682.5732421875,
+     "denom": 1059.0,
+     "lr": 0.0003,
+     "grad": 43.24582169231932,
+     "finite": true
+    },
+    {
+     "step": 4,
+     "loss": 2.658992052078247,
+     "raw": 2698.876953125,
+     "denom": 1015.0,
+     "lr": 0.00029564127261390776,
+     "grad": 88.98508099045894,
+     "finite": true
+    },
+    {
+     "step": 5,
+     "loss": 2.240938186645508,
+     "raw": 2348.503173828125,
+     "denom": 1048.0,
+     "lr": 0.0002828184038479814,
+     "grad": 46.3299808903039,
+     "finite": true
+    },
+    {
+     "step": 6,
+     "loss": 1.7576744556427002,
+     "raw": 1815.677734375,
+     "denom": 1033.0,
+     "lr": 0.00026227661222566516,
+     "grad": 31.96066080894962,
+     "finite": true
+    },
+    {
+     "step": 7,
+     "loss": 1.4520350694656372,
+     "raw": 1497.0482177734375,
+     "denom": 1031.0,
+     "lr": 0.00023520971200967334,
+     "grad": 24.897859968299706,
+     "finite": true
+    },
+    {
+     "step": 8,
+     "loss": 1.13640296459198,
+     "raw": 1212.5419921875,
+     "denom": 1067.0,
+     "lr": 0.0002031907330563803,
+     "grad": 18.008814572909102,
+     "finite": true
+    },
+    {
+     "step": 9,
+     "loss": 0.9684901833534241,
+     "raw": 965.584716796875,
+     "denom": 997.0,
+     "lr": 0.00016808050203829842,
+     "grad": 14.427407075295793,
+     "finite": true
+    },
+    {
+     "step": 10,
+     "loss": 0.7407746911048889,
+     "raw": 747.441650390625,
+     "denom": 1009.0,
+     "lr": 0.00013191949796170156,
+     "grad": 10.17155823228723,
+     "finite": true
+    },
+    {
+     "step": 11,
+     "loss": 0.7584313154220581,
+     "raw": 850.9599609375,
+     "denom": 1122.0,
+     "lr": 9.680926694361964e-05,
+     "grad": 10.28564503804138,
+     "finite": true
+    },
+    {
+     "step": 12,
+     "loss": 0.6658015847206116,
+     "raw": 716.4025268554688,
+     "denom": 1076.0,
+     "lr": 6.479028799032664e-05,
+     "grad": 9.370284090576627,
+     "finite": true
+    },
+    {
+     "step": 13,
+     "loss": 0.6124023795127869,
+     "raw": 647.9216918945312,
+     "denom": 1058.0,
+     "lr": 3.7723387774334816e-05,
+     "grad": 7.780378513703672,
+     "finite": true
+    },
+    {
+     "step": 14,
+     "loss": 0.532991349697113,
+     "raw": 564.4378662109375,
+     "denom": 1059.0,
+     "lr": 1.718159615201853e-05,
+     "grad": 6.619669024286777,
+     "finite": true
+    },
+    {
+     "step": 15,
+     "loss": 0.4965217113494873,
+     "raw": 518.36865234375,
+     "denom": 1044.0,
+     "lr": 4.358727386092198e-06,
+     "grad": 6.849687057094091,
+     "finite": true
+    },
+    {
+     "step": 16,
+     "loss": 0.5098404884338379,
+     "raw": 510.8601989746094,
+     "denom": 1002.0,
+     "lr": 0.0,
+     "grad": 6.404739603757756,
+     "finite": true
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "alpha": null,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "mask": "all",
+   "train_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "infer_template": "{% for m in messages %}{{ '<|' + m['role'] + '|>\n' + m['content'] }}{% if m['role'] == 'assistant' %}{{ eos_token }}{% endif %}{{ '\n' }}{% endfor %}{% if add_generation_prompt %}<|assistant|>\n{% endif %}",
+   "train_template_hash": "9b6201cffc03",
+   "infer_template_hash": "9b6201cffc03",
+   "adapter_delta": null,
+   "adapter_grad_max": null,
+   "adapter_n": null,
+   "score": {
+    "format": 0.562,
+    "S": 0.25,
+    "O": 0.25,
+    "A": 0.125,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.688,
+    "mean_new_tokens": 55.5
+   },
+   "score_train_tmpl": null,
+   "val_curve": [],
+   "overlap_n": null,
+   "overlap_frac": null,
+   "finite": true,
+   "first_loss": 5.236943244934082,
+   "last_loss": 0.5098404884338379,
+   "alerts": []
+  }
+ },
+ "spike-threshold": {
+  "log": [
+   "== spike-threshold ==",
+   "factor 2.5 fired loss_spike",
+   "factor 10  fired none",
+   "  2.5  loss_spike  step 8  loss 16.151 is 9.73x the recent median 1.661"
+  ],
+  "value": {
+   "tight": [
+    "loss_spike"
+   ],
+   "loose": [],
+   "tight_n": 1,
+   "loose_n": 0
+  }
+ },
+ "nan": {
+  "log": [
+   "== nan ==",
+   "loss 1:4.613 2:nan",
+   "lr   1:1.00e-04 2:2.00e-04",
+   "grad 1:95.91 2:nan",
+   "first non-finite step 2  hist_len 2  dtype float16  scaler none",
+   "monitor: nan  step 2  non-finite loss at step 2"
+  ],
+  "value": {
+   "title": "nan",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.612971305847168,
+     "raw": 1453.0859375,
+     "denom": 315.0,
+     "lr": 9.999999999999999e-05,
+     "grad": 95.91305406364161,
+     "finite": true
+    },
+    {
+     "step": 2,
+     "loss": null,
+     "raw": null,
+     "denom": 335.0,
+     "lr": 0.00019999999999999998,
+     "grad": null,
+     "finite": false
+    }
+   ],
+   "steps": 16,
+   "mb": 4,
+   "accum": 2,
+   "lr": 0.0003,
+   "scale": "token",
+   "clip": 1.0,
+   "peft": false,
+   "vocab_size": 50304,
+   "n_train": 128,
+   "dtype": "float16",
+   "scaler": false,
+   "finite": false,
+   "first_loss": 4.612971305847168,
+   "last_loss": null,
+   "first_nonfinite_step": 2,
+   "alerts": [
+    {
+     "kind": "nan",
+     "step": 2,
+     "message": "non-finite loss at step 2",
+     "details": {
+      "loss": null,
+      "grad": null
+     }
+    }
+   ]
+  }
+ }
+}

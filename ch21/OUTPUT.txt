@@ -1,0 +1,178 @@
+######## ch21/failure_injections/run.py
+== healthy ==
+loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73
+infer format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9
+infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+monitor: no alerts
+== template-mismatch ==
+loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73
+infer format 0.562  S 0.188  O 0.812  A 0.25  P 0.062  all 0.062  stopped 0.375  mean_new_tokens 60.8
+infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+train-tmpl format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9
+train-tmpl sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+monitor: template_mismatch  step 0  train and infer chat templates differ
+== template-mismatch-fix ==
+reused healthy (same seed, recipe, clipping and template)
+loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73
+infer format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9
+monitor: no alerts
+== exploding-accum ==
+loss 1:37.077 2:24.655 3:19.580 4:20.745 5:16.133 6:10.675 7:8.238 8:5.136 9:5.052 10:3.659 11:3.416 12:2.793 13:2.628 14:2.350 15:1.967 16:2.029
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:792.54 2:373.81 3:540.26 4:636.37 5:538.76 6:389.75 7:240.81 8:139.00 9:160.41 10:114.36 11:93.46 12:90.18 13:82.65 14:80.10 15:93.99 16:64.85
+monitor: exploding_accum  step 1  first finite loss 37.077 > 1.15 * log(vocab) = 12.450
+== exploding-accum-fix ==
+loss 1:4.611 2:3.048 3:2.476 4:2.560 5:1.620 6:1.128 7:0.920 8:0.588 9:0.607 10:0.389 11:0.387 12:0.287 13:0.272 14:0.212 15:0.197 16:0.235
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:97.66 2:47.26 3:84.44 4:65.03 5:45.86 6:39.93 7:34.50 8:18.90 9:19.76 10:13.72 11:13.93 12:12.87 13:9.91 14:7.54 15:7.45 16:9.54
+monitor: no alerts
+== nan ==
+loss 1:4.613 2:nan
+lr   1:1.00e-04 2:2.00e-04
+grad 1:95.91 2:nan
+first non-finite step 2  hist_len 2  dtype float16  scaler none
+monitor: nan  step 2  non-finite loss at step 2
+== nan-fix ==
+reused healthy (same seed, recipe, clipping and template)
+loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73
+infer format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9
+monitor: no alerts
+== loss-spike ==
+loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:16.151 9:0.928 10:0.602 11:0.514 12:0.362 13:0.340 14:0.295 15:0.256 16:0.319
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:138.64 9:30.35 10:20.23 11:16.37 12:11.36 13:17.17 14:10.45 15:8.72 16:10.64
+monitor: loss_spike  step 8  loss 16.151 is 9.73x the recent median 1.661
+== loss-spike-fix ==
+  skip step 8: loss 16.151 > 2.5x median 1.661
+loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:16.151 9:0.856 10:0.529 11:0.438 12:0.347 13:0.316 14:0.283 15:0.258 16:0.294
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:138.64 9:25.53 10:17.58 11:14.75 12:12.94 13:14.98 14:10.17 15:9.17 16:9.91
+monitor: loss_spike  step 8  loss 16.151 is 9.73x the recent median 1.661
+== dead-adapter ==
+loss 1:4.611 2:4.482 3:4.629 4:4.731 5:4.706 6:4.743 7:4.654 8:4.398 9:4.749 10:4.618 11:4.311 12:4.511 13:4.537 14:4.504 15:4.621 16:4.701
+lr   1:1.00e-03 2:2.00e-03 3:3.00e-03 4:2.96e-03 5:2.83e-03 6:2.62e-03 7:2.35e-03 8:2.03e-03 9:1.68e-03 10:1.32e-03 11:9.68e-04 12:6.48e-04 13:3.77e-04 14:1.72e-04 15:4.36e-05 16:0.00e+00
+grad 1:0.00 2:0.00 3:0.00 4:0.00 5:0.00 6:0.00 7:0.00 8:0.00 9:0.00 10:0.00 11:0.00 12:0.00 13:0.00 14:0.00 15:0.00 16:0.00
+adapter L2 delta 0.000000e+00  max |grad| 0.000000e+00  n 196608
+infer format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+infer sample: 'Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hour. on exam RR 60/min.\n<|user|>\nRight, th'
+monitor: dead_adapter  step 16  adapter did not move (L2 delta 0.0, max grad 0.0)
+== dead-adapter-fix ==
+loss 1:4.611 2:3.206 3:2.932 4:2.413 5:1.748 6:1.787 7:1.198 8:0.953 9:0.897 10:0.703 11:0.647 12:0.483 13:0.473 14:0.380 15:0.344 16:0.406
+lr   1:1.00e-03 2:2.00e-03 3:3.00e-03 4:2.96e-03 5:2.83e-03 6:2.62e-03 7:2.35e-03 8:2.03e-03 9:1.68e-03 10:1.32e-03 11:9.68e-04 12:6.48e-04 13:3.77e-04 14:1.72e-04 15:4.36e-05 16:0.00e+00
+grad 1:32.13 2:17.20 3:23.64 4:16.80 5:18.94 6:19.21 7:8.65 8:8.24 9:8.78 10:7.80 11:7.15 12:4.45 13:4.97 14:4.85 15:4.06 16:4.02
+adapter L2 delta 3.357428e+00  max |grad| 5.789529e-02  n 196608
+infer format 0.562  S 0.188  O 0.938  A 0.375  P 0.0  all 0.0  stopped 0.375  mean_new_tokens 61.7
+infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; on search; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue cmd'
+monitor: no alerts
+== label-leakage ==
+  step  1  train 4.611  val 3.171  true_val 3.246
+  step  4  train 2.671  val 1.568  true_val 1.709
+  step  8  train 0.652  val 0.430  true_val 0.539
+  step 12  train 0.284  val 0.251  true_val 0.297
+  step 16  train 0.260  val 0.212  true_val 0.254
+loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73
+infer format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9
+infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+overlap 16/16  frac 1.000
+monitor: label_leakage  step 0  held-out split overlaps the train set (16 rows, 1.000)
+== label-leakage-fix ==
+  step  1  train 4.611  val 3.246
+  step  4  train 2.671  val 1.709
+  step  8  train 0.652  val 0.539
+  step 12  train 0.284  val 0.297
+  step 16  train 0.260  val 0.254
+loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73
+infer format 0.5  S 0.125  O 0.75  A 0.25  P 0.0  all 0.0  stopped 0.312  mean_new_tokens 62.9
+infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+overlap 0/16  frac 0.000
+monitor: no alerts
+######## ch21/checkpoint_resume.py
+== checkpoint-resume ==
+continuous loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260
+continuous grad 1:97.77 2:51.62 3:71.04 4:59.57 5:44.59 6:31.22 7:27.99 8:21.27 9:18.51 10:12.78 11:12.28 12:14.02 13:9.13 14:9.42 15:8.70 16:9.73
+saved checkpoint at step 8  tensors 76  opt_groups 1
+resumed   loss 1:4.611 2:3.059 3:2.509 4:2.671 5:1.661 6:1.185 7:0.871 8:0.652 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260
+max abs loss diff 0.000000e+00  steps compared 16
+identical true
+######## ch21/try_its.py
+== forgot-opt ==
+honest resume loss 9:0.605 10:0.411 11:0.376 12:0.284 13:0.249 14:0.244 15:0.213 16:0.260
+forgot-opt   loss 9:0.605 10:0.757 11:0.567 12:0.459 13:0.322 14:0.335 15:0.311 16:0.304
+max abs loss diff vs honest resume 3.464190e-01
+== prompt-mask ==
+loss 1:5.237 2:4.312 3:3.477 4:2.659 5:2.241 6:1.758 7:1.452 8:1.136 9:0.968 10:0.741 11:0.758 12:0.666 13:0.612 14:0.533 15:0.497 16:0.510
+lr   1:1.00e-04 2:2.00e-04 3:3.00e-04 4:2.96e-04 5:2.83e-04 6:2.62e-04 7:2.35e-04 8:2.03e-04 9:1.68e-04 10:1.32e-04 11:9.68e-05 12:6.48e-05 13:3.77e-05 14:1.72e-05 15:4.36e-06 16:0.00e+00
+grad 1:58.64 2:189.83 3:43.25 4:88.99 5:46.33 6:31.96 7:24.90 8:18.01 9:14.43 10:10.17 11:10.29 12:9.37 13:7.78 14:6.62 15:6.85 16:6.40
+infer format 0.562  S 0.25  O 0.25  A 0.125  P 0.0  all 0.0  stopped 0.688  mean_new_tokens 55.5
+infer sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last h'
+monitor: no alerts
+== spike-threshold ==
+factor 2.5 fired loss_spike
+factor 10  fired none
+  2.5  loss_spike  step 8  loss 16.151 is 9.73x the recent median 1.661
+######## ch21/report.py
+== monitor-summary ==
+run                             first     last alerts
+healthy                         4.611    0.260 none
+template-mismatch               4.611    0.260 template_mismatch
+template-mismatch-fix           4.611    0.260 none
+exploding-accum                37.077    2.029 exploding_accum
+exploding-accum-fix             4.611    0.235 none
+nan                             4.613      nan nan
+nan-fix                         4.611    0.260 none
+loss-spike                      4.611    0.319 loss_spike
+loss-spike-fix                  4.611    0.294 loss_spike
+dead-adapter                    4.611    4.701 dead_adapter
+dead-adapter-fix                4.611    0.406 none
+label-leakage                   4.611    0.260 label_leakage
+label-leakage-fix               4.611    0.260 none
+== template-scores ==
+mismatch infer (Alpaca): format 0.562  all 0.062  stopped 0.375  hashes train=9b6201cffc03 infer=215b4fb7f400
+mismatch same weights, train template: format 0.5  all 0.0  stopped 0.312  hashes train=9b6201cffc03 infer=215b4fb7f400
+fix infer (train template): format 0.5  all 0.0  stopped 0.312  hashes train=9b6201cffc03 infer=9b6201cffc03
+== accum-first-loss ==
+scale=none  first 37.0773  last 2.0287630558013916
+scale=token first 4.6107  last 0.23517176508903503
+ratio none/token 8.042  accum 8
+monitor ceiling 12.4497  log(vocab) 10.8258
+== nan-step ==
+broken first non-finite step 2  hist_len 2
+fix finite True  first 4.610737323760986  last 0.2602453827857971
+== spike-ratio ==
+broken: step 8 loss 16.1507625579834  prev 0.8713834285736084  next 0.9276524782180786  skipped False  details {'loss': 16.1507625579834, 'median': 1.6606065034866333, 'ratio': 9.725821574270018, 'factor': 2.5}
+fix (skip update): step 8 loss 16.1507625579834  prev 0.8713834285736084  next 0.8563084602355957  skipped True  details {'loss': 16.1507625579834, 'median': 1.6606065034866333, 'ratio': 9.725821574270018, 'factor': 2.5}
+== adapter-delta ==
+alpha=0: L2 delta 0.0  max|grad| 0.0  first 4.610737323760986  last 4.701429843902588  format 0.0  all 0.0
+alpha=32: L2 delta 3.3574284159012437  max|grad| 0.05789528787136078  first 4.610737323760986  last 0.40572142601013184  format 0.562  all 0.0
+== leakage-overlap ==
+broken overlap 16  frac 1.0
+fix    overlap 0  frac 0.0
+leaky val=train[:16] last curve {'step': 16, 'train': 0.2602453827857971, 'val': 0.21190750031244188, 'true_val': 0.2544932125178912}
+leaky val=train[:16] infer format 0.5  all 0.0
+honest val=test[:16] last curve {'step': 16, 'train': 0.2602453827857971, 'val': 0.2544932125178912, 'true_val': None}
+honest val=test[:16] infer format 0.5  all 0.0
+== checkpoint-resume ==
+max abs loss diff 0.0  identical True  ckpt_step 8  steps 16
+== forgot-opt ==
+max abs loss diff vs honest resume 0.3464190363883972
+== spike-threshold ==
+factor 2.5 fired ['loss_spike']  n 1
+factor 10  fired []  n 0
+== prompt-mask ==
+mask=all first 5.236943244934082  last 0.5098404884338379  format 0.562  all 0.0
+healthy (completion only) first 4.6107  last 0.2602453827857971
+prompt-mask minus healthy, first step 0.6262
+wrote figures/ch21/*.png
+scoreboard: chapter 21 rows recorded
