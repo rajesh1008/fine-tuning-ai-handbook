@@ -859,5 +859,96 @@
   "value": 0.25,
   "unit": "fraction",
   "note": "QLoRA NF4+DQ, r=16, alpha=32, all-linear, lr 3e-3, Pythia-14M"
+ },
+ {
+  "chapter": 20,
+  "metric": "act_ckpt_mib",
+  "value": 149.62789154052734,
+  "unit": "MiB",
+  "note": "same step with gradient_checkpointing_enable"
+ },
+ {
+  "chapter": 20,
+  "metric": "act_ckpt_ratio",
+  "value": 0.8152765199895659,
+  "unit": "fraction",
+  "note": "checkpointed / full saved activation bytes"
+ },
+ {
+  "chapter": 20,
+  "metric": "act_full_mib",
+  "value": 183.53023529052734,
+  "unit": "MiB",
+  "note": "saved activation bytes, Pythia-14M, batch 4, seq 192, no checkpointing"
+ },
+ {
+  "chapter": 20,
+  "metric": "ddp_fsdp_max_loss_diff",
+  "value": 0.0,
+  "unit": "",
+  "note": "max abs loss difference vs single process, 8 steps, gloo, 2 CPU processes"
+ },
+ {
+  "chapter": 20,
+  "metric": "envelope_70b_forgot_opt_gib",
+  "value": 289.6317279815674,
+  "unit": "GiB",
+  "note": "70B bf16 mixed, calculator with optimiser state dropped"
+ },
+ {
+  "chapter": 20,
+  "metric": "envelope_70b_honest_gib",
+  "value": 1150.1737869262697,
+  "unit": "GiB",
+  "note": "70B bf16 mixed, honest calculator, seq 2048, batch 1, 10% overhead"
+ },
+ {
+  "chapter": 20,
+  "metric": "fp8_qkv_rmse",
+  "value": 0.0011409351136535406,
+  "unit": "",
+  "note": "e4m3fn round-trip RMSE on Pythia block-0 QKV, simulated on CPU"
+ },
+ {
+  "chapter": 20,
+  "metric": "inject_wrong_ckpt_mib",
+  "value": 188.03023529052734,
+  "unit": "MiB",
+  "note": "saved activations when only embed_in is checkpointed"
+ },
+ {
+  "chapter": 20,
+  "metric": "opt_rel_err",
+  "value": 2.701213769081765e-06,
+  "unit": "fraction",
+  "note": "calculator vs measured AdamW state, 14M full SFT"
+ },
+ {
+  "chapter": 20,
+  "metric": "scribe_70b_job_usd_bf16",
+  "value": 3.924529986052999,
+  "unit": "USD",
+  "note": "3997 notes x 3 epochs x 512 tokens, cited 956 tok/s/GPU, illustrative $2.20/h"
+ },
+ {
+  "chapter": 20,
+  "metric": "tiny_tps_1proc",
+  "value": 34362.73729780054,
+  "unit": "tok/s",
+  "note": "tiny decoder tokens/s, 1 CPU process, weak scaling, gloo"
+ },
+ {
+  "chapter": 20,
+  "metric": "tiny_tps_2proc",
+  "value": 21692.869539664116,
+  "unit": "tok/s",
+  "note": "tiny decoder tokens/s, 2 CPU processes, weak scaling, gloo"
+ },
+ {
+  "chapter": 20,
+  "metric": "tiny_tps_4proc",
+  "value": 34575.641244893566,
+  "unit": "tok/s",
+  "note": "tiny decoder tokens/s, 4 CPU processes, weak scaling, gloo"
  }
 ]

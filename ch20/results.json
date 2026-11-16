@@ -1,0 +1,1034 @@
+{
+ "memory": {
+  "log": [
+   "== memory-breakdown ==",
+   "model EleutherAI/pythia-14m  params 14,067,712  hidden 128  layers 6  heads 4  vocab 50304",
+   "  full ckpt=False  saved 183.530 MiB  tensors 153  logits=146.61MiB param_views=29.08MiB mlp_mid=18.00MiB hidden=9.75MiB other=9.17MiB scalar=0.00MiB",
+   "  full weights 53.664 MiB  grads 53.664 MiB  optimiser 107.328 MiB  loss 10.2600  rss_peak 1073.4 MiB",
+   "  full check weights       pred 53.664  meas 53.664  rel_err 0.000",
+   "  full check grads         pred 53.664  meas 53.664  rel_err 0.000",
+   "  full check optimiser     pred 107.328  meas 107.328  rel_err 0.000",
+   "  full check activations   pred 183.750  meas 183.530  rel_err 0.001",
+   "  ckpt ckpt=True  saved 149.628 MiB  tensors 19  logits=146.61MiB param_views=24.56MiB hidden=3.00MiB other=0.02MiB scalar=0.00MiB",
+   "  ckpt weights 53.664 MiB  grads 53.664 MiB  optimiser 107.328 MiB  loss 10.2600  rss_peak 1076.1 MiB",
+   "  ckpt check weights       pred 53.664  meas 53.664  rel_err 0.000",
+   "  ckpt check grads         pred 53.664  meas 53.664  rel_err 0.000",
+   "  ckpt check optimiser     pred 107.328  meas 107.328  rel_err 0.000",
+   "  ckpt check activations   pred 150.000  meas 149.628  rel_err 0.002",
+   "activation drop 33.902 MiB  ckpt/full ratio 0.815",
+   "== scribe-batch ==",
+   "scribe microbatch shape (4, 152)  mean_len 130.8",
+   "  scribe full  saved 147.250 MiB  tensors 159  logits=115.90MiB param_views=29.08MiB mlp_mid=14.25MiB other=9.38MiB hidden=7.72MiB scalar=0.00MiB",
+   "  scribe ckpt  saved 118.295 MiB  tensors 19  logits=115.90MiB param_views=24.56MiB hidden=2.38MiB other=0.02MiB scalar=0.00MiB",
+   "  scribe losses full 4.5692  ckpt 4.5692"
+  ],
+  "value": {
+   "full": {
+    "loss": 10.26004695892334,
+    "measured": {
+     "weights": 56270848,
+     "grads": 56270848,
+     "optimiser": 112542000,
+     "activations": 192445400
+    },
+    "predicted": {
+     "weights": 56270848,
+     "grads": 56270848,
+     "optimiser": 112541696,
+     "activations": 192675840,
+     "total_no_overhead": 417759232,
+     "total": 417759232.0
+    },
+    "cats": {
+     "other": 9618384,
+     "param_views": 30487552,
+     "hidden": 10223616,
+     "mlp_mid": 18874368,
+     "logits": 153729024,
+     "scalar": 8
+    },
+    "n_tensors": 153,
+    "rss_mb": 1073.37890625,
+    "seq": 192,
+    "batch": 4,
+    "checkpoint": false,
+    "rel": {
+     "weights": 0.0,
+     "grads": 0.0,
+     "optimiser": 2.701213769081765e-06,
+     "activations": 0.0011974305439360982
+    }
+   },
+   "ckpt": {
+    "loss": 10.26004695892334,
+    "measured": {
+     "weights": 56270848,
+     "grads": 56270848,
+     "optimiser": 112542000,
+     "activations": 156896216
+    },
+    "predicted": {
+     "weights": 56270848,
+     "grads": 56270848,
+     "optimiser": 112541696,
+     "activations": 157286400,
+     "total_no_overhead": 382369792,
+     "total": 382369792.0
+    },
+    "cats": {
+     "other": 21456,
+     "hidden": 3145728,
+     "param_views": 25756672,
+     "logits": 153729024,
+     "scalar": 8
+    },
+    "n_tensors": 19,
+    "rss_mb": 1076.08203125,
+    "seq": 192,
+    "batch": 4,
+    "checkpoint": true,
+    "rel": {
+     "weights": 0.0,
+     "grads": 0.0,
+     "optimiser": 2.701213769081765e-06,
+     "activations": 0.0024868923543701015
+    }
+   },
+   "drop_mi": 33.90234375,
+   "ratio": 0.8152765199895659,
+   "scribe": {
+    "shape": [
+     4,
+     152
+    ],
+    "full_act": 154402904,
+    "ckpt_act": 124041816,
+    "full_cats": {
+     "other": 9832528,
+     "param_views": 30487552,
+     "hidden": 8093696,
+     "mlp_mid": 14942208,
+     "logits": 121534464,
+     "scalar": 8
+    },
+    "ckpt_cats": {
+     "other": 16976,
+     "hidden": 2490368,
+     "param_views": 25756672,
+     "logits": 121534464,
+     "scalar": 8
+    },
+    "loss_full": 4.569156646728516,
+    "loss_ckpt": 4.569156646728516
+   }
+  }
+ },
+ "precision": {
+  "log": [
+   "== precision-bills ==",
+   "fp32  dtype float32  weights 53.664  grads 53.664  optimiser 107.328  acts 149.628  loss 10.2600",
+   "bf16  dtype bfloat16  weights 26.832  grads 26.832  optimiser 53.664  acts 74.821  loss 10.1799",
+   "bf16+master  dtype bfloat16  weights 26.832  grads 26.832  optimiser 160.992  acts 74.821  loss 10.1604",
+   "== fp8-sim ==",
+   "fp8 e4m3fn  qkv[0]  stored 49152  fp32 196608  rmse 0.001141  max_abs 0.013672",
+   "fp8  all-param storage 13.416 MiB  fp32 53.664 MiB  bf16 26.832 MiB",
+   "fp8 dequant vs fp32  max logit diff 6.8239",
+   "== train-fp32 ==",
+   "fp32  steps 60  secs 51.6  final_loss 0.0292  weights 53.664  opt 107.328",
+   "== train-bf16 ==",
+   "bf16  steps 60  secs 31.9  final_loss 0.1098  weights 26.832  opt 53.664",
+   "== train-bf16-master ==",
+   "  mixed step 1  loss 4.8037  lr 5.00e-05",
+   "  mixed step 8  loss 1.1452  lr 2.99e-04",
+   "  mixed step 16  loss nan  lr 2.75e-04",
+   "  mixed step 24  loss nan  lr 2.25e-04",
+   "  mixed step 32  loss nan  lr 1.59e-04",
+   "  mixed step 40  loss nan  lr 9.06e-05",
+   "  mixed step 48  loss nan  lr 3.51e-05",
+   "  mixed step 56  loss nan  lr 4.04e-06",
+   "  mixed step 60  loss nan  lr 0.00e+00",
+   "bf16+master  steps 60  secs 28.3  final_loss nan  finite False"
+  ],
+  "value": {
+   "fp32": {
+    "weights": 56270848,
+    "grads": 56270848,
+    "optimiser": 112542000,
+    "activations": 156896216,
+    "loss": 10.26004695892334,
+    "cats": {
+     "other": 21456,
+     "hidden": 3145728,
+     "param_views": 25756672,
+     "logits": 153729024,
+     "scalar": 8
+    },
+    "mixed_master": false
+   },
+   "bf16": {
+    "weights": 28135424,
+    "grads": 28135424,
+    "optimiser": 56271152,
+    "activations": 78455766,
+    "loss": 10.179901123046875,
+    "cats": {
+     "other": 18384,
+     "hidden": 1572864,
+     "param_views": 12878336,
+     "logits": 76864512,
+     "scalar": 6
+    },
+    "mixed_master": false
+   },
+   "bf16_master": {
+    "weights": 28135424,
+    "grads": 28135424,
+    "optimiser": 168812848,
+    "activations": 78455766,
+    "loss": 10.160430908203125,
+    "cats": {
+     "other": 18384,
+     "hidden": 1572864,
+     "param_views": 12878336,
+     "logits": 76864512,
+     "scalar": 6
+    },
+    "mixed_master": true
+   },
+   "fp8": {
+    "qkv_rmse": 0.0011409351136535406,
+    "qkv_max": 0.013671875,
+    "stored_all": 14067712,
+    "logit_gap": 6.823914527893066
+   },
+   "train_fp32": {
+    "hist": [
+     {
+      "step": 1,
+      "loss": 4.392171382904053,
+      "raw": 1510.906982421875,
+      "denom": 344.0,
+      "lr": 4.9999999999999996e-05,
+      "grad": 107.12228398207017
+     },
+     {
+      "step": 8,
+      "loss": 0.6859684586524963,
+      "raw": 220.8818359375,
+      "denom": 322.0,
+      "lr": 0.00029898575366129145,
+      "grad": 20.497221673131598
+     },
+     {
+      "step": 16,
+      "loss": 0.22675110399723053,
+      "raw": 71.65335083007812,
+      "denom": 316.0,
+      "lr": 0.00027532317171194046,
+      "grad": 10.181326106530493
+     },
+     {
+      "step": 24,
+      "loss": 0.20344507694244385,
+      "raw": 62.050750732421875,
+      "denom": 305.0,
+      "lr": 0.000225,
+      "grad": 11.308112678287667
+     },
+     {
+      "step": 32,
+      "loss": 0.06567791104316711,
+      "raw": 21.542354583740234,
+      "denom": 328.0,
+      "lr": 0.00015872172433657134,
+      "grad": 2.472106384919215
+     },
+     {
+      "step": 40,
+      "loss": 0.05829279124736786,
+      "raw": 19.353206634521484,
+      "denom": 332.0,
+      "lr": 9.058803509412646e-05,
+      "grad": 3.0484701290865686
+     },
+     {
+      "step": 48,
+      "loss": 0.035331543534994125,
+      "raw": 12.613361358642578,
+      "denom": 357.0,
+      "lr": 3.509333353215331e-05,
+      "grad": 2.765783206215297
+     },
+     {
+      "step": 56,
+      "loss": 0.03064599260687828,
+      "raw": 9.592195510864258,
+      "denom": 313.0,
+      "lr": 4.043269413026429e-06,
+      "grad": 1.4343910269880111
+     },
+     {
+      "step": 60,
+      "loss": 0.02917659655213356,
+      "raw": 9.424040794372559,
+      "denom": 323.0,
+      "lr": 0.0,
+      "grad": 1.559423737345127
+     }
+    ],
+    "secs": 51.62377214431763,
+    "final_loss": 0.02917659655213356,
+    "weights": 56270848,
+    "optimiser": 112542000
+   },
+   "train_bf16": {
+    "hist": [
+     {
+      "step": 1,
+      "loss": 4.749029636383057,
+      "raw": 1633.666259765625,
+      "denom": 344.0,
+      "lr": 4.9999999999999996e-05,
+      "grad": 107.06031371640766
+     },
+     {
+      "step": 8,
+      "loss": 1.2709990739822388,
+      "raw": 409.26171875,
+      "denom": 322.0,
+      "lr": 0.00029898575366129145,
+      "grad": 71.88791368573304
+     },
+     {
+      "step": 16,
+      "loss": 0.829940915107727,
+      "raw": 262.2613220214844,
+      "denom": 316.0,
+      "lr": 0.00027532317171194046,
+      "grad": 37.75953405961259
+     },
+     {
+      "step": 24,
+      "loss": 0.32365381717681885,
+      "raw": 98.71441650390625,
+      "denom": 305.0,
+      "lr": 0.000225,
+      "grad": 17.524211035283297
+     },
+     {
+      "step": 32,
+      "loss": 0.15618924796581268,
+      "raw": 51.230072021484375,
+      "denom": 328.0,
+      "lr": 0.00015872172433657134,
+      "grad": 9.228652118364202
+     },
+     {
+      "step": 40,
+      "loss": 0.13503706455230713,
+      "raw": 44.832305908203125,
+      "denom": 332.0,
+      "lr": 9.058803509412646e-05,
+      "grad": 5.501208216385781
+     },
+     {
+      "step": 48,
+      "loss": 0.09667643904685974,
+      "raw": 34.51348876953125,
+      "denom": 357.0,
+      "lr": 3.509333353215331e-05,
+      "grad": 3.2568516719484246
+     },
+     {
+      "step": 56,
+      "loss": 0.12667153775691986,
+      "raw": 39.648193359375,
+      "denom": 313.0,
+      "lr": 4.043269413026429e-06,
+      "grad": 3.968490054658951
+     },
+     {
+      "step": 60,
+      "loss": 0.10975868999958038,
+      "raw": 35.452056884765625,
+      "denom": 323.0,
+      "lr": 0.0,
+      "grad": 3.551295060750388
+     }
+    ],
+    "secs": 31.858725547790527,
+    "final_loss": 0.10975868999958038,
+    "weights": 28135424,
+    "optimiser": 56271152
+   },
+   "train_bf16_master": {
+    "hist": [
+     {
+      "step": 1,
+      "loss": 4.803749084472656,
+      "lr": 4.9999999999999996e-05
+     },
+     {
+      "step": 8,
+      "loss": 1.1452245712280273,
+      "lr": 0.00029898575366129145
+     },
+     {
+      "step": 16,
+      "loss": NaN,
+      "lr": 0.00027532317171194046
+     },
+     {
+      "step": 24,
+      "loss": NaN,
+      "lr": 0.000225
+     },
+     {
+      "step": 32,
+      "loss": NaN,
+      "lr": 0.00015872172433657134
+     },
+     {
+      "step": 40,
+      "loss": NaN,
+      "lr": 9.058803509412646e-05
+     },
+     {
+      "step": 48,
+      "loss": NaN,
+      "lr": 3.509333353215331e-05
+     },
+     {
+      "step": 56,
+      "loss": NaN,
+      "lr": 4.043269413026429e-06
+     },
+     {
+      "step": 60,
+      "loss": NaN,
+      "lr": 0.0
+     }
+    ],
+    "secs": 28.34068751335144,
+    "final_loss": NaN,
+    "finite": false
+   }
+  }
+ },
+ "dist": {
+  "log": [
+   "== prepare-batches ==",
+   "stored Scribe batches shape (128, 162) at /workspace/book2/code/ch20/_batches.pt",
+   "== fsdp1-cpu-probe ==",
+   "FSDP1 refused CPU: RuntimeError: FSDP needs a non-CPU accelerator device, but no accelerator device is detected.",
+   "== single-pythia ==",
+   "single losses 1:4.606884 2:3.334561 3:2.901667 4:2.518820 5:1.836733 6:1.346716 7:0.910993 8:0.868004",
+   "single  secs 3.81  shard 53.664 MiB",
+   "== ddp-p2 ==",
+   "ddp-p2 losses 1:4.606884 2:3.334561 3:2.901667 4:2.518820 5:1.836733 6:1.346716 7:0.910993 8:0.868004",
+   "ddp-p2  max_abs_loss_diff 0.000000e+00  mean_abs 0.000000e+00  shard 53.664 MiB  secs 4.51",
+   "== fsdp-p2 ==",
+   "fsdp-p2 losses 1:4.606884 2:3.334561 3:2.901667 4:2.518820 5:1.836733 6:1.346716 7:0.910993 8:0.868004",
+   "fsdp-p2  max_abs_loss_diff 0.000000e+00  mean_abs 0.000000e+00  shard 26.832 MiB  secs 10.09",
+   "== fsdp_grad-p2 ==",
+   "fsdp_grad-p2 losses 1:4.606884 2:3.334561 3:2.901667 4:2.518820 5:1.836733 6:1.346716 7:0.910993 8:0.868004",
+   "fsdp_grad-p2  max_abs_loss_diff 0.000000e+00  mean_abs 0.000000e+00  shard 26.832 MiB  secs 8.72",
+   "== tiny-scale ==",
+   "tiny world 1  ddp  mb_global 4  seq 64  steps 12  secs_steady 0.082  tok/s 34362.74  shard 0.881 MiB",
+   "tiny world 2  ddp  mb_global 8  seq 64  steps 12  secs_steady 0.260  tok/s 21692.87  shard 0.881 MiB",
+   "tiny world 4  ddp  mb_global 16  seq 64  steps 12  secs_steady 0.326  tok/s 34575.64  shard 0.881 MiB",
+   "== tiny-strong ==",
+   "tiny strong world 1  mb_global 8  secs_steady 0.134  tok/s 42049.96",
+   "tiny strong world 2  mb_global 8  secs_steady 0.158  tok/s 35556.67",
+   "tiny strong world 4  mb_global 8  secs_steady 0.201  tok/s 27964.94",
+   "== pythia-scale ==",
+   "pythia world 1  mb_global 4  seq 162  secs_steady 2.740  tok/s 1182.43",
+   "pythia world 2  mb_global 8  seq 162  secs_steady 4.597  tok/s 1409.76"
+  ],
+  "value": {
+   "single": {
+    "kind": "single",
+    "world": 1,
+    "model": "pythia",
+    "losses": [
+     4.606884002685547,
+     3.3345608711242676,
+     2.9016666412353516,
+     2.518820285797119,
+     1.836733341217041,
+     1.3467159271240234,
+     0.9109930992126465,
+     0.8680040240287781
+    ],
+    "secs": 3.805560350418091,
+    "secs_steady": 3.2208704948425293,
+    "tokens_global": 5184,
+    "tokens_steady": 4536,
+    "shard_bytes": 56270848,
+    "seq": 162,
+    "mb_global": 4
+   },
+   "dist": {
+    "ddp-p2": {
+     "rank": 0,
+     "kind": "ddp",
+     "world": 2,
+     "model": "pythia",
+     "losses": [
+      4.606884002685547,
+      3.3345608711242676,
+      2.9016666412353516,
+      2.518820285797119,
+      1.836733341217041,
+      1.3467159271240234,
+      0.9109930992126465,
+      0.8680040240287781
+     ],
+     "shard_bytes": 56270848,
+     "secs": 4.5061609745025635,
+     "secs_steady": 3.974383592605591,
+     "tokens_local": 2592,
+     "tokens_global": 5184,
+     "tokens_steady": 4536,
+     "seq": 162,
+     "mb_global": 4,
+     "requested_kind": "ddp"
+    },
+    "fsdp-p2": {
+     "rank": 0,
+     "kind": "fsdp",
+     "world": 2,
+     "model": "pythia",
+     "losses": [
+      4.606884002685547,
+      3.3345608711242676,
+      2.9016666412353516,
+      2.518820285797119,
+      1.836733341217041,
+      1.3467159271240234,
+      0.9109930992126465,
+      0.8680040240287781
+     ],
+     "shard_bytes": 28135424,
+     "secs": 10.086163520812988,
+     "secs_steady": 8.858893632888794,
+     "tokens_local": 2592,
+     "tokens_global": 5184,
+     "tokens_steady": 4536,
+     "seq": 162,
+     "mb_global": 4,
+     "requested_kind": "fsdp"
+    },
+    "fsdp_grad-p2": {
+     "rank": 0,
+     "kind": "fsdp_grad",
+     "world": 2,
+     "model": "pythia",
+     "losses": [
+      4.606884002685547,
+      3.3345608711242676,
+      2.9016666412353516,
+      2.518820285797119,
+      1.836733341217041,
+      1.3467159271240234,
+      0.9109930992126465,
+      0.8680040240287781
+     ],
+     "shard_bytes": 28135424,
+     "secs": 8.723761320114136,
+     "secs_steady": 7.662567615509033,
+     "tokens_local": 2592,
+     "tokens_global": 5184,
+     "tokens_steady": 4536,
+     "seq": 162,
+     "mb_global": 4,
+     "requested_kind": "fsdp_grad"
+    }
+   },
+   "tiny_weak": [
+    {
+     "world": 1,
+     "mb_global": 4,
+     "steps": 12,
+     "seq": 64,
+     "secs_steady": 0.08194923400878906,
+     "toks": 2816,
+     "tps": 34362.73729780054,
+     "shard_bytes": 924160,
+     "losses": [
+      7.070836544036865,
+      7.0855536460876465,
+      7.0905232429504395,
+      7.069601058959961
+     ]
+    },
+    {
+     "world": 2,
+     "mb_global": 8,
+     "steps": 12,
+     "seq": 64,
+     "secs_steady": 0.2596244812011719,
+     "toks": 5632,
+     "tps": 21692.869539664116,
+     "shard_bytes": 924160,
+     "losses": [
+      7.120438575744629,
+      7.120990753173828,
+      7.1101837158203125,
+      7.0616302490234375
+     ]
+    },
+    {
+     "world": 4,
+     "mb_global": 16,
+     "steps": 12,
+     "seq": 64,
+     "secs_steady": 0.3257784843444824,
+     "toks": 11264,
+     "tps": 34575.641244893566,
+     "shard_bytes": 924160,
+     "losses": [
+      7.121537208557129,
+      7.101260185241699,
+      7.083853721618652,
+      7.084579944610596
+     ]
+    }
+   ],
+   "tiny_strong": [
+    {
+     "world": 1,
+     "mb_global": 8,
+     "secs_steady": 0.13393592834472656,
+     "toks": 5632,
+     "tps": 42049.956793551784
+    },
+    {
+     "world": 2,
+     "mb_global": 8,
+     "secs_steady": 0.15839505195617676,
+     "toks": 5632,
+     "tps": 35556.66626226562
+    },
+    {
+     "world": 4,
+     "mb_global": 8,
+     "secs_steady": 0.20139503479003906,
+     "toks": 5632,
+     "tps": 27964.939681216794
+    }
+   ],
+   "pythia_scale": [
+    {
+     "world": 1,
+     "mb_global": 4,
+     "secs_steady": 2.740114688873291,
+     "toks": 3240,
+     "tps": 1182.432258458589,
+     "seq": 162
+    },
+    {
+     "world": 2,
+     "mb_global": 8,
+     "secs_steady": 4.596522569656372,
+     "toks": 6480,
+     "tps": 1409.761379782463,
+     "seq": 162
+    }
+   ]
+  }
+ },
+ "inject": {
+  "log": [
+   "== inject ==",
+   "full  saved 183.530 MiB  loss 10.2600",
+   "honest ckpt  saved 149.628 MiB  loss 10.2600",
+   "wrong ckpt (embed_in only)  saved 188.030 MiB  loss 10.2600",
+   "budget ckpt 150.000 MiB  budget full 183.750 MiB",
+   "wrong vs honest-ckpt ratio 1.257",
+   "wrong vs full ratio 1.025",
+   "70B honest 1150.17 GiB  (opt 782.31)",
+   "70B forgot optimiser 289.63 GiB  (opt 0.00)",
+   "70B undershoot 860.54 GiB"
+  ],
+  "value": {
+   "full": 192445400,
+   "honest": 156896216,
+   "wrong": 197163992,
+   "pred_ckpt": 157286400,
+   "pred_full": 192675840,
+   "env70": {
+    "honest": 1150.1737869262697,
+    "forgot": 289.6317279815674,
+    "opt": 782.310962677002
+   }
+  }
+ },
+ "try": {
+  "log": [
+   "== seq-sweep ==",
+   "seq  64  meas full 60.67  ckpt 49.36  pred full 58.25  pred ckpt 50.00  scores 1.50  logits 49.12  pred flash 56.75",
+   "seq 128  meas full 122.10  ckpt 99.50  pred full 119.50  pred ckpt 100.00  scores 6.00  logits 98.25  pred flash 113.50",
+   "seq 192  meas full 183.53  ckpt 149.63  pred full 183.75  pred ckpt 150.00  scores 13.50  logits 147.38  pred flash 170.25",
+   "seq 256  meas full 244.96  ckpt 199.76  pred full 251.00  pred ckpt 200.00  scores 24.00  logits 196.50  pred flash 227.00",
+   "seq 384  meas full 367.83  ckpt 300.02  pred full 394.50  pred ckpt 300.00  scores 54.00  logits 294.75  pred flash 340.50",
+   "== chunked-ce ==",
+   "full logits  saved 183.530 MiB  logits_cat 146.607  loss 10.2600",
+   "chunked 32  saved 183.528 MiB  logits_cat 146.607  loss 10.2600",
+   "loss abs diff 0.000000e+00",
+   "incremental 32  peak saved 24.629 MiB  loss 10.2600",
+   "== deepspeed-zero3 ==",
+   "zero stage 3  bf16 True  overlap_comm True",
+   "== zero-table-70b ==",
+   "70B world 1  ZeRO-0  total 1150.17 GiB  weights 130.39  grads 130.39  opt 782.31  acts 2.53",
+   "70B world 1  ZeRO-1  total 1150.17 GiB  weights 130.39  grads 130.39  opt 782.31  acts 2.53",
+   "70B world 1  ZeRO-2  total 1150.17 GiB  weights 130.39  grads 130.39  opt 782.31  acts 2.53",
+   "70B world 1  ZeRO-3  total 1150.17 GiB  weights 130.39  grads 130.39  opt 782.31  acts 2.53",
+   "70B world 2  ZeRO-0  total 1150.17 GiB  weights 130.39  grads 130.39  opt 782.31  acts 2.53",
+   "70B world 2  ZeRO-1  total 719.90 GiB  weights 130.39  grads 130.39  opt 391.16  acts 2.53",
+   "70B world 2  ZeRO-2  total 648.19 GiB  weights 130.39  grads 65.19  opt 391.16  acts 2.53",
+   "70B world 2  ZeRO-3  total 576.48 GiB  weights 65.19  grads 65.19  opt 391.16  acts 2.53",
+   "70B world 4  ZeRO-0  total 1150.17 GiB  weights 130.39  grads 130.39  opt 782.31  acts 2.53",
+   "70B world 4  ZeRO-1  total 504.77 GiB  weights 130.39  grads 130.39  opt 195.58  acts 2.53",
+   "70B world 4  ZeRO-2  total 397.20 GiB  weights 130.39  grads 32.60  opt 195.58  acts 2.53",
+   "70B world 4  ZeRO-3  total 289.63 GiB  weights 32.60  grads 32.60  opt 195.58  acts 2.53",
+   "70B world 8  ZeRO-0  total 1150.17 GiB  weights 130.39  grads 130.39  opt 782.31  acts 2.53",
+   "70B world 8  ZeRO-1  total 397.20 GiB  weights 130.39  grads 130.39  opt 97.79  acts 2.53",
+   "70B world 8  ZeRO-2  total 271.70 GiB  weights 130.39  grads 16.30  opt 97.79  acts 2.53",
+   "70B world 8  ZeRO-3  total 146.21 GiB  weights 16.30  grads 16.30  opt 97.79  acts 2.53",
+   "== cost-estimates ==",
+   "lab 14M fp32  steps 60  tokens 92160  secs 51.6  tok/s 1785.22  (this CPU box, not a GPU)",
+   "price assumption  2.20 USD per GPU-hour  (illustrative, same figure as Chapter 1, not a vendor quote)",
+   "cited 70B throughput  bf16 956 tok/s/GPU  fp8 1430 tok/s/GPU  (PyTorch FSDP2+FP8 blog, 5 May 2025; not measured on this box)",
+   "job assumption  3997 notes x 3 epochs x 512 packed tokens  = 6139392 tokens  (labelled, not a production trace)",
+   "70B bf16  6139392 tokens  1.7839 GPU-hours  3.925 USD  at 2.20/h and 956 tok/s/GPU  (linear scaling assumed, cited rate)",
+   "70B fp8  6139392 tokens  1.1926 GPU-hours  2.624 USD  at 2.20/h and 1430 tok/s/GPU  (linear scaling assumed, cited rate)",
+   "70B LoRA bill (0.8% trainable, bf16 weights)  154.24 GiB"
+  ],
+  "value": {
+   "seq": [
+    {
+     "seq": 64,
+     "meas_full": 63611864,
+     "meas_ckpt": 51762136,
+     "pred_full": 61079552,
+     "pred_ckpt": 52428800,
+     "pred_flash": 59506688,
+     "scores": 1572864,
+     "logits": 51511296,
+     "cats_full": {
+      "other": 3206096,
+      "param_views": 30487552,
+      "hidden": 3407872,
+      "mlp_mid": 6291456,
+      "logits": 50706432,
+      "scalar": 8
+     },
+     "cats_ckpt": {
+      "other": 7120,
+      "hidden": 1048576,
+      "param_views": 25756672,
+      "logits": 50706432,
+      "scalar": 8
+     }
+    },
+    {
+     "seq": 128,
+     "meas_full": 128028632,
+     "meas_ckpt": 104329176,
+     "pred_full": 125304832,
+     "pred_ckpt": 104857600,
+     "pred_flash": 119013376,
+     "scores": 6291456,
+     "logits": 103022592,
+     "cats_full": {
+      "hidden": 5033984,
+      "param_views": 30487552,
+      "attn_scores": 8126464,
+      "other": 6358992,
+      "mlp_mid": 6291456,
+      "logits": 102217728,
+      "scalar": 8
+     },
+     "cats_ckpt": {
+      "hidden": 266240,
+      "attn_scores": 1835008,
+      "param_views": 25756672,
+      "other": 10192,
+      "logits": 102217728,
+      "scalar": 8
+     }
+    },
+    {
+     "seq": 192,
+     "meas_full": 192445400,
+     "meas_ckpt": 156896216,
+     "pred_full": 192675840,
+     "pred_ckpt": 157286400,
+     "pred_flash": 178520064,
+     "scores": 14155776,
+     "logits": 154533888,
+     "cats_full": {
+      "other": 9618384,
+      "param_views": 30487552,
+      "hidden": 10223616,
+      "mlp_mid": 18874368,
+      "logits": 153729024,
+      "scalar": 8
+     },
+     "cats_ckpt": {
+      "other": 21456,
+      "hidden": 3145728,
+      "param_views": 25756672,
+      "logits": 153729024,
+      "scalar": 8
+     }
+    },
+    {
+     "seq": 256,
+     "meas_full": 256862168,
+     "meas_ckpt": 209463256,
+     "pred_full": 263192576,
+     "pred_ckpt": 209715200,
+     "pred_flash": 238026752,
+     "scores": 25165824,
+     "logits": 206045184,
+     "cats_full": {
+      "other": 12824528,
+      "param_views": 30487552,
+      "hidden": 13631488,
+      "mlp_mid": 25165824,
+      "logits": 205240320,
+      "scalar": 8
+     },
+     "cats_ckpt": {
+      "other": 28624,
+      "hidden": 4194304,
+      "param_views": 25756672,
+      "logits": 205240320,
+      "scalar": 8
+     }
+    },
+    {
+     "seq": 384,
+     "meas_full": 385695704,
+     "meas_ckpt": 314597336,
+     "pred_full": 413663232,
+     "pred_ckpt": 314572800,
+     "pred_flash": 357040128,
+     "scores": 56623104,
+     "logits": 309067776,
+     "cats_full": {
+      "other": 19236816,
+      "param_views": 30487552,
+      "hidden": 20447232,
+      "mlp_mid": 37748736,
+      "logits": 308262912,
+      "scalar": 8
+     },
+     "cats_ckpt": {
+      "other": 42960,
+      "hidden": 6291456,
+      "param_views": 25756672,
+      "logits": 308262912,
+      "scalar": 8
+     }
+    }
+   ],
+   "chunk": {
+    "full": {
+     "bytes": 192445400,
+     "cats": {
+      "other": 9618384,
+      "param_views": 30487552,
+      "hidden": 10223616,
+      "mlp_mid": 18874368,
+      "logits": 153729024,
+      "scalar": 8
+     },
+     "n_tensors": 153
+    },
+    "chunked": {
+     "bytes": 192443372,
+     "cats": {
+      "other": 9613264,
+      "param_views": 30487552,
+      "hidden": 9899008,
+      "mlp_mid": 18874368,
+      "attn_scores": 327680,
+      "logits": 153729024,
+      "scalar": 28
+     },
+     "n_tensors": 173
+    },
+    "chunk": 32,
+    "loss_full": 10.26004695892334,
+    "loss_chunk": 10.26004695892334,
+    "incremental_peak": 25825272,
+    "incremental_loss": 10.260046787559986
+   },
+   "cost": {
+    "zero": [
+     {
+      "world": 1,
+      "stage": 0,
+      "total_gib": 1150.1737869262697,
+      "weights": 130.385160446167,
+      "grads": 130.385160446167,
+      "optimiser": 782.310962677002,
+      "activations": 2.53125
+     },
+     {
+      "world": 1,
+      "stage": 1,
+      "total_gib": 1150.1737869262697,
+      "weights": 130.385160446167,
+      "grads": 130.385160446167,
+      "optimiser": 782.310962677002,
+      "activations": 2.53125
+     },
+     {
+      "world": 1,
+      "stage": 2,
+      "total_gib": 1150.1737869262697,
+      "weights": 130.385160446167,
+      "grads": 130.385160446167,
+      "optimiser": 782.310962677002,
+      "activations": 2.53125
+     },
+     {
+      "world": 1,
+      "stage": 3,
+      "total_gib": 1150.1737869262697,
+      "weights": 130.385160446167,
+      "grads": 130.385160446167,
+      "optimiser": 782.310962677002,
+      "activations": 2.53125
+     },
+     {
+      "world": 2,
+      "stage": 0,
+      "total_gib": 1150.1737869262697,
+      "weights": 130.385160446167,
+      "grads": 130.385160446167,
+      "optimiser": 782.310962677002,
+      "activations": 2.53125
+     },
+     {
+      "world": 2,
+      "stage": 1,
+      "total_gib": 719.9027574539185,
+      "weights": 130.385160446167,
+      "grads": 130.385160446167,
+      "optimiser": 391.155481338501,
+      "activations": 2.53125
+     },
+     {
+      "world": 2,
+      "stage": 2,
+      "total_gib": 648.1909192085267,
+      "weights": 130.385160446167,
+      "grads": 65.1925802230835,
+      "optimiser": 391.155481338501,
+      "activations": 2.53125
+     },
+     {
+      "world": 2,
+      "stage": 3,
+      "total_gib": 576.4790809631348,
+      "weights": 65.1925802230835,
+      "grads": 65.1925802230835,
+      "optimiser": 391.155481338501,
+      "activations": 2.53125
+     },
+     {
+      "world": 4,
+      "stage": 0,
+      "total_gib": 1150.1737869262697,
+      "weights": 130.385160446167,
+      "grads": 130.385160446167,
+      "optimiser": 782.310962677002,
+      "activations": 2.53125
+     },
+     {
+      "world": 4,
+      "stage": 1,
+      "total_gib": 504.767242717743,
+      "weights": 130.385160446167,
+      "grads": 130.385160446167,
+      "optimiser": 195.5777406692505,
+      "activations": 2.53125
+     },
+     {
+      "world": 4,
+      "stage": 2,
+      "total_gib": 397.19948534965516,
+      "weights": 130.385160446167,
+      "grads": 32.59629011154175,
+      "optimiser": 195.5777406692505,
+      "activations": 2.53125
+     },
+     {
+      "world": 4,
+      "stage": 3,
+      "total_gib": 289.6317279815674,
+      "weights": 32.59629011154175,
+      "grads": 32.59629011154175,
+      "optimiser": 195.5777406692505,
+      "activations": 2.53125
+     },
+     {
+      "world": 8,
+      "stage": 0,
+      "total_gib": 1150.1737869262697,
+      "weights": 130.385160446167,
+      "grads": 130.385160446167,
+      "optimiser": 782.310962677002,
+      "activations": 2.53125
+     },
+     {
+      "world": 8,
+      "stage": 1,
+      "total_gib": 397.19948534965516,
+      "weights": 130.385160446167,
+      "grads": 130.385160446167,
+      "optimiser": 97.78887033462524,
+      "activations": 2.53125
+     },
+     {
+      "world": 8,
+      "stage": 2,
+      "total_gib": 271.70376842021943,
+      "weights": 130.385160446167,
+      "grads": 16.298145055770874,
+      "optimiser": 97.78887033462524,
+      "activations": 2.53125
+     },
+     {
+      "world": 8,
+      "stage": 3,
+      "total_gib": 146.2080514907837,
+      "weights": 16.298145055770874,
+      "grads": 16.298145055770874,
+      "optimiser": 97.78887033462524,
+      "activations": 2.53125
+     }
+    ],
+    "tokens_lab": 92160,
+    "secs": 51.62377214431763,
+    "tps_lab": 1785.2240580630314,
+    "price": 2.2,
+    "tps_bf16": 956.0,
+    "tps_fp8": 1430.0,
+    "tokens_job": 6139392,
+    "notes": 3997,
+    "epochs": 3,
+    "pack": 512,
+    "cost_bf16": 3.924529986052999,
+    "cost_fp8": 2.6236717948717954,
+    "hours_bf16": 1.7838772663877267,
+    "hours_fp8": 1.1925780885780888
+   }
+  }
+ }
+}
