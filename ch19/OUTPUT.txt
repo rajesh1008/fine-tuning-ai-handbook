@@ -1,0 +1,218 @@
+######## ch19/check_nf4.py
+== bnb-availability ==
+bitsandbytes unavailable: ModuleNotFoundError: No module named 'bitsandbytes'
+torch 2.15.0+cpu  cuda False
+NF4 is implemented from scratch in kiln.peft.qlora; no CUDA GPU on this box
+== codebook ==
+NF4 [-1.0, -0.696193, -0.525073, -0.394917, -0.284441, -0.184773, -0.09105, 0.0, 0.07958, 0.16093, 0.246112, 0.337915, 0.44071, 0.562617, 0.722957, 1.0]
+INT4 [-1.0, -0.866667, -0.733333, -0.6, -0.466667, -0.333333, -0.2, -0.066667, 0.066667, 0.2, 0.333333, 0.466667, 0.6, 0.733333, 0.866667, 1.0]
+NF4 levels 16  includes zero True  range -1.0 to 1.0
+== roundtrip ==
+nf4 double=False  rmse 0.092157  max_abs 0.504403  bytes 18432  fp32_bytes 131072
+nf4 double=True  rmse 0.092181  max_abs 0.508113  bytes 16904  fp32_bytes 131072
+int4 double=False  rmse 0.100371  max_abs 0.286781  bytes 18432  fp32_bytes 131072
+int4 double=True  rmse 0.100413  max_abs 0.286781  bytes 16904  fp32_bytes 131072
+== double-quant-scale-error ==
+NF4+DQ rmse 0.092181
+broken DQ (int8 scales used raw) rmse 61.324451  max_abs 251.120
+== block-size ==
+block   16  rmse 0.081493  stored_bytes 18464
+block   64  rmse 0.092181  stored_bytes 16904
+block  256  rmse 0.098960  stored_bytes 16644
+block 1024  rmse 0.105387  stored_bytes 16644
+== qlora-layer ==
+untrained QLoRA vs dense (quant error only, B is zero) max_abs 0.110637
+weight rmse 0.013551  stored 356  fp32 544
+== qlora-grad ==
+forward vs dequant-LoRA max_abs 0.000e+00
+grad A max_abs 0.000e+00
+grad B max_abs 0.000e+00
+grad x max_abs 0.000e+00
+qlora scale 2.000000
+== pythia-slice ==
+qkv shape (384, 128)  mean 0.0004  std 0.0411  nf4_rmse 0.003776  int4_rmse 0.004126
+mlp_up shape (512, 128)  mean -0.0003  std 0.0283  nf4_rmse 0.002592  int4_rmse 0.002775
+== qlora-init-gap ==
+qlora wrapped 24  init vs base max logit diff 1.390e+01
+greedy 32-token agreement 0/32  first_diff_at 0  prompt_len 99
+== paged-adamw ==
+paged moment bytes 256  param bytes 128
+moment file dir has 2 maps  step moved param rms 1.0398
+######## ch19/peft_bakeoff.py
+== full ==
+trainable 14,067,712 (100.00%)  steps 60  68s  lr 0.0003  kind full
+loss 1:4.392 8:0.686 16:0.227 24:0.203 32:0.066 40:0.058 48:0.035 56:0.031 60:0.029
+memory_bytes base_frozen_params=0 base_buffers=32 adapters=56270848 optimiser=112542000 workspace=0 trainable=14067712 total_train=168812880
+memory_train_mb 160.993
+format 0.984  S 0.953  O 0.984  A 0.375  P 0.375  all 0.344  stopped 0.984  mean_new_tokens 41.8
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== lora ==
+lora wrapped 24 modules  r 16  alpha 32
+init vs base max logit diff 0.000e+00
+trainable 196,608 (1.38%)  steps 60  47s  lr 0.003  kind lora
+loss 1:4.392 8:0.978 16:0.512 24:0.216 32:0.128 40:0.132 48:0.082 56:0.080 60:0.069
+memory_bytes base_frozen_params=56270848 base_buffers=32 adapters=786432 optimiser=1573056 workspace=0 trainable=196608 total_train=58630368
+memory_train_mb 55.914
+format 0.969  S 0.844  O 0.984  A 0.312  P 0.312  all 0.266  stopped 0.969  mean_new_tokens 42.4
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== qlora ==
+qlora wrapped 24 modules  r 16  kind nf4  block 64  double True  broken False
+init vs base max logit diff 1.390e+01
+trainable 196,608 (1.50%)  steps 60  65s  lr 0.003  kind qlora
+loss 1:4.864 8:1.177 16:0.442 24:0.309 32:0.104 40:0.103 48:0.079 56:0.068 60:0.054
+memory_bytes base_frozen_params=51552256 base_buffers=608576 adapters=786432 optimiser=1573056 workspace=262144 trainable=196608 total_train=54782464
+memory_train_mb 52.245
+format 0.594  S 1.0  O 0.984  A 0.453  P 0.25  all 0.25  stopped 0.625  mean_new_tokens 56.0
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== dora ==
+dora wrapped 24 modules  r 16  alpha 32
+init vs base max logit diff 7.782e-03
+trainable 203,520 (1.43%)  steps 60  43s  lr 0.003  kind dora
+loss 1:4.392 8:1.653 16:0.515 24:0.236 32:0.205 40:0.240 48:0.156 56:0.127 60:0.135
+memory_bytes base_frozen_params=56270848 base_buffers=32 adapters=814080 optimiser=1628448 workspace=0 trainable=203520 total_train=58713408
+memory_train_mb 55.993
+format 0.984  S 0.156  O 1.0  A 0.234  P 0.172  all 0.031  stopped 0.969  mean_new_tokens 40.9
+sample: 'S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h'
+== qdora ==
+qdora wrapped 24 modules  r 16  kind nf4  double True
+init vs base max logit diff 1.390e+01
+trainable 203,520 (1.55%)  steps 60  38s  lr 0.003  kind qdora
+loss 1:4.864 8:1.270 16:0.443 24:0.213 32:0.143 40:0.196 48:0.097 56:0.102 60:0.092
+memory_bytes base_frozen_params=51552256 base_buffers=608576 adapters=814080 optimiser=1628448 workspace=262144 trainable=203520 total_train=54865504
+memory_train_mb 52.324
+format 1.0  S 0.531  O 1.0  A 0.484  P 0.25  all 0.125  stopped 1.0  mean_new_tokens 37.8
+sample: 'S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h'
+== ia3 ==
+ia3 wrapped 12 modules
+init vs base max logit diff 0.000e+00
+trainable 4,608 (0.03%)  steps 60  38s  lr 0.003  kind ia3
+loss 1:4.392 8:4.138 16:3.755 24:3.243 32:3.173 40:2.981 48:2.718 56:3.085 60:2.975
+memory_bytes base_frozen_params=56270848 base_buffers=32 adapters=18432 optimiser=36936 workspace=0 trainable=4608 total_train=56326248
+memory_train_mb 53.717
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+sample: "I'm not sure if you're a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doc"
+== prompt ==
+prompt tuning  tokens 16
+init vs base max logit diff 7.258e+00
+trainable 2,048 (0.01%)  steps 60  44s  lr 0.003  kind prompt
+loss 1:4.396 8:4.106 16:3.817 24:3.166 32:2.956 40:2.757 48:2.496 56:2.794 60:2.645
+memory_bytes base_frozen_params=56270848 base_buffers=32 adapters=8192 optimiser=16388 workspace=0 trainable=2048 total_train=56295460
+memory_train_mb 53.688
+format 0.0  S 0.0  O 0.0  A 0.016  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+sample: 'Rice, P.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\n\nP.:\n\n\nP.:\n\n\n\nP.:\n\n\n'
+== prefix ==
+prefix tuning  layers 6  prefix_len 16
+init vs base max logit diff 2.111e+01
+trainable 24,576 (0.17%)  steps 60  36s  lr 0.003  kind prefix
+loss 1:4.392 8:4.560 16:4.649 24:4.562 32:4.698 40:4.581 48:4.240 56:4.733 60:4.708
+memory_bytes base_frozen_params=56270848 base_buffers=32 adapters=98304 optimiser=196656 workspace=0 trainable=24576 total_train=56565840
+memory_train_mb 53.945
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+sample: 'Right-s.\n\n\n\n\n\n\n<|\n<|\n<>\n<|\n\n\n\n\n<T.  -foot:  |  <a|  |  |</S:  >  and>  >  >  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n'
+== lisa ==
+lisa first layers [3, 5]  k 2
+  lisa rotate at step 8 -> [0, 2]
+  lisa rotate at step 16 -> [4, 3]
+  lisa rotate at step 24 -> [3, 2]
+  lisa rotate at step 32 -> [3, 2]
+  lisa rotate at step 40 -> [4, 1]
+  lisa rotate at step 48 -> [4, 1]
+  lisa rotate at step 56 -> [2, 1]
+trainable 396,544 (2.82%)  steps 60  36s  lr 0.0003  kind lisa
+loss 1:4.392 8:1.473 16:0.606 24:0.227 32:0.129 40:0.150 48:0.118 56:0.119 60:0.102
+memory_bytes base_frozen_params=54684672 base_buffers=32 adapters=1586176 optimiser=9517344 workspace=0 trainable=396544 total_train=65788224
+memory_train_mb 62.741
+format 0.766  S 0.688  O 0.875  A 0.359  P 0.172  all 0.109  stopped 0.766  mean_new_tokens 52.0
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== spectrum ==
+spectrum snr 3:1.000 2:1.000 1:1.000 5:1.000 4:1.000 0:1.000
+spectrum keep [3, 2, 1]
+trainable 594,816 (4.23%)  steps 60  38s  lr 0.0003  kind spectrum
+loss 1:4.392 8:1.336 16:0.528 24:0.205 32:0.119 40:0.122 48:0.092 56:0.104 60:0.088
+memory_bytes base_frozen_params=53891584 base_buffers=32 adapters=2379264 optimiser=4758672 workspace=0 trainable=594816 total_train=61029552
+memory_train_mb 58.202
+format 0.844  S 0.625  O 1.0  A 0.438  P 0.297  all 0.203  stopped 0.859  mean_new_tokens 46.2
+sample: 'S: 1yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+== galore ==
+galore full weights  rank 32  lr 0.0003
+trainable 14,067,712 (100.00%)  steps 60  47s  lr 0.0003  kind galore
+loss 1:4.392 8:1.647 16:0.581 24:0.161 32:0.092 40:0.121 48:0.078 56:0.081 60:0.072
+memory_bytes base_frozen_params=0 base_buffers=32 adapters=56270848 optimiser=105857024 workspace=0 trainable=14067712 total_train=162127904
+memory_train_mb 154.617
+format 0.828  S 0.703  O 0.984  A 0.375  P 0.234  all 0.188  stopped 0.688  mean_new_tokens 50.2
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+######## ch19/envelope.py
+== envelope-70b ==
+lora_frac 0.008  nf4_bytes_per_param 0.5159
+full          total 1150.14 GiB  weights 130.39  grads 130.39  optimiser 521.54  master 260.77  activations 2.50
+lora          total 154.21 GiB  weights 130.39  grads 1.04  optimiser 4.17  master 2.09  activations 2.50
+qlora         total 47.78 GiB  weights 33.63  grads 1.04  optimiser 4.17  master 2.09  activations 2.50
+qlora_paged   total 43.19 GiB  weights 33.63  grads 1.04  optimiser 0.00  master 2.09  activations 2.50
+galore        total 719.87 GiB  weights 130.39  grads 130.39  optimiser 130.39  master 260.77  activations 2.50
+== laptop-fit ==
+full          1150.14 GiB  fits: none of these, at batch 1 / seq 2048
+lora          154.21 GiB  fits: none of these, at batch 1 / seq 2048
+qlora         47.78 GiB  fits: 48 GiB workstation (A6000, A6000 Ada), 64 GiB unified / 2x32, 80 GiB datacentre (A100, H100)
+qlora_paged   43.19 GiB  fits: 48 GiB workstation (A6000, A6000 Ada), 64 GiB unified / 2x32, 80 GiB datacentre (A100, H100)
+galore        719.87 GiB  fits: none of these, at batch 1 / seq 2048
+== envelope-70b-short ==
+qlora        seq 512  total 45.71 GiB  activations 0.62
+qlora_paged  seq 512  total 41.12 GiB  activations 0.62
+== nf4-accounting ==
+70B weights  fp32 260.77 GiB  fp16 130.39 GiB  NF4 36.67 GiB  NF4+DQ 33.63 GiB
+DQ saving versus NF4 with fp32 scales 3.04 GiB
+Pythia-14M all-linear elements 1179648  NF4+DQ bytes 608544  fp32 bytes 4718592
+######## ch19/inject.py
+== inject-broken-dq ==
+qlora wrapped 24 modules  r 16  kind nf4  block 64  double True  broken True
+init vs base max logit diff 2.682e+01
+trainable 196,608 (1.50%)  steps 60  39s  lr 0.003  kind qlora
+loss 1:14.282 8:14.045 16:12.812 24:11.233 32:10.277 40:10.047 48:10.162 56:9.825 60:9.980
+memory_bytes base_frozen_params=51552256 base_buffers=608576 adapters=786432 optimiser=1573056 workspace=262144 trainable=196608 total_train=54782464
+memory_train_mb 52.245
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+sample: '\n\n- come you come youA: and (\n: and (,\n- come"></,:;\n- notice\n\n\n-::;\n\n hearingA:, for is this.ет: and\n\n- section\n\n- come you error with describes but is:;\n\n- co'
+######## ch19/try_its.py
+== qlora-int4 ==
+qlora wrapped 24 modules  r 16  kind int4  block 64  double True  broken False
+init vs base max logit diff 1.460e+01
+trainable 196,608 (1.50%)  steps 60  43s  lr 0.003  kind qlora
+loss 1:4.924 8:1.289 16:0.419 24:0.250 32:0.140 40:0.115 48:0.077 56:0.084 60:0.076
+memory_bytes base_frozen_params=51552256 base_buffers=608576 adapters=786432 optimiser=1573056 workspace=262144 trainable=196608 total_train=54782464
+memory_train_mb 52.245
+format 0.891  S 0.75  O 0.984  A 0.359  P 0.266  all 0.234  stopped 0.906  mean_new_tokens 40.7
+sample: 'S: 1yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+== qlora-no-dq ==
+qlora wrapped 24 modules  r 16  kind nf4  block 64  double False  broken False
+init vs base max logit diff 1.418e+01
+trainable 196,608 (1.50%)  steps 60  44s  lr 0.003  kind qlora
+loss 1:4.831 8:0.954 16:0.447 24:0.170 32:0.121 40:0.107 48:0.060 56:0.052 60:0.045
+memory_bytes base_frozen_params=51552256 base_buffers=663584 adapters=786432 optimiser=1573056 workspace=262144 trainable=196608 total_train=54837472
+memory_train_mb 52.297
+format 0.984  S 0.938  O 0.984  A 0.312  P 0.312  all 0.297  stopped 0.984  mean_new_tokens 42.3
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+######## ch19/report.py
+== compare ==
+run                     all    fmt     params    frac  secs    memMB      init
+full SFT              0.344  0.984 14,067,712 100.00%    68   160.99  0.00e+00
+LoRA r=16             0.266  0.969    196,608   1.38%    47    55.91  0.00e+00
+QLoRA NF4+DQ          0.250  0.594    196,608   1.50%    65    52.24  1.39e+01
+DoRA r=16             0.031  0.984    203,520   1.43%    43    55.99  7.78e-03
+QDoRA NF4+DQ          0.125  1.000    203,520   1.55%    38    52.32  1.39e+01
+IA3                   0.000  0.000      4,608   0.03%    38    53.72  0.00e+00
+prompt 16             0.000  0.000      2,048   0.01%    44    53.69  7.26e+00
+prefix 16             0.000  0.000     24,576   0.17%    36    53.95  2.11e+01
+LISA k=2              0.109  0.766    396,544   2.82%    36    62.74  0.00e+00
+Spectrum k=3          0.203  0.844    594,816   4.23%    38    58.20  0.00e+00
+GaLore r=32           0.188  0.828 14,067,712 100.00%    47   154.62  0.00e+00
+QLoRA INT4            0.234  0.891    196,608   1.50%    43    52.24  1.46e+01
+QLoRA no DQ           0.297  0.984    196,608   1.50%    44    52.30  1.42e+01
+inject broken DQ      0.000  0.000    196,608   1.50%    39    52.24  2.68e+01
+== envelope-summary ==
+70B full         1150.14 GiB
+70B lora         154.21 GiB
+70B qlora        47.78 GiB
+70B qlora_paged  43.19 GiB
+70B galore       719.87 GiB
+wrote figures/ch19/*.png
+scoreboard: chapter 19 rows recorded

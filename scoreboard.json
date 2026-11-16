@@ -782,5 +782,82 @@
   "value": 0.297,
   "unit": "fraction",
   "note": "Hugging Face PEFT LoRA, same r, alpha, targets and learning rate"
+ },
+ {
+  "chapter": 19,
+  "metric": "envelope_70b_qlora_gib",
+  "value": 47.77685926854611,
+  "unit": "GiB",
+  "note": "70B QLoRA, lora_frac 0.008, seq 2048, batch 1, with checkpointing, 10% overhead"
+ },
+ {
+  "chapter": 19,
+  "metric": "envelope_70b_qlora_paged_gib",
+  "value": 43.187301620841026,
+  "unit": "GiB",
+  "note": "same QLoRA bill with optimiser moments paged off the GPU"
+ },
+ {
+  "chapter": 19,
+  "metric": "full_train_mem_mb",
+  "value": 160.9925079345703,
+  "unit": "MiB",
+  "note": "theoretical training memory, Pythia-14M full SFT"
+ },
+ {
+  "chapter": 19,
+  "metric": "lora_train_mem_mb",
+  "value": 55.914276123046875,
+  "unit": "MiB",
+  "note": "theoretical training memory, Pythia-14M LoRA"
+ },
+ {
+  "chapter": 19,
+  "metric": "qlora_init_vs_base",
+  "value": 13.899371147155762,
+  "unit": "",
+  "note": "max absolute logit difference at step 0, NF4 dequant vs fp32 base"
+ },
+ {
+  "chapter": 19,
+  "metric": "qlora_train_mem_mb",
+  "value": 52.24462890625,
+  "unit": "MiB",
+  "note": "theoretical training memory, Pythia-14M QLoRA"
+ },
+ {
+  "chapter": 19,
+  "metric": "scribe_all_fields_broken_dq",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "injected failure: double-quant scales used as raw int8"
+ },
+ {
+  "chapter": 19,
+  "metric": "scribe_all_fields_dora",
+  "value": 0.031,
+  "unit": "fraction",
+  "note": "DoRA r=16, magnitude plus low-rank direction, lr 3e-3"
+ },
+ {
+  "chapter": 19,
+  "metric": "scribe_all_fields_full_sft",
+  "value": 0.344,
+  "unit": "fraction",
+  "note": "full SFT, lr 3e-4, 60 steps, same recipe as Chapters 16-18"
+ },
+ {
+  "chapter": 19,
+  "metric": "scribe_all_fields_lora_r16",
+  "value": 0.266,
+  "unit": "fraction",
+  "note": "from-scratch LoRA r=16, same recipe as Chapter 18"
+ },
+ {
+  "chapter": 19,
+  "metric": "scribe_all_fields_qlora",
+  "value": 0.25,
+  "unit": "fraction",
+  "note": "QLoRA NF4+DQ, r=16, alpha=32, all-linear, lr 3e-3, Pythia-14M"
  }
 ]

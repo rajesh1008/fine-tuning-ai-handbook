@@ -1,0 +1,1706 @@
+{
+ "full": {
+  "log": [
+   "trainable 14,067,712 (100.00%)  steps 60  68s  lr 0.0003  kind full",
+   "loss 1:4.392 8:0.686 16:0.227 24:0.203 32:0.066 40:0.058 48:0.035 56:0.031 60:0.029",
+   "memory_bytes base_frozen_params=0 base_buffers=32 adapters=56270848 optimiser=112542000 workspace=0 trainable=14067712 total_train=168812880",
+   "memory_train_mb 160.993",
+   "format 0.984  S 0.953  O 0.984  A 0.375  P 0.375  all 0.344  stopped 0.984  mean_new_tokens 41.8",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.984,
+    "S": 0.953,
+    "O": 0.984,
+    "A": 0.375,
+    "P": 0.375,
+    "all": 0.344,
+    "stopped": 0.984,
+    "mean_new_tokens": 41.8
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 107.12228398207017
+    },
+    {
+     "step": 8,
+     "loss": 0.6859684586524963,
+     "raw": 220.8818359375,
+     "denom": 322.0,
+     "lr": 0.00029898575366129145,
+     "grad": 20.497221673131598
+    },
+    {
+     "step": 16,
+     "loss": 0.22675110399723053,
+     "raw": 71.65335083007812,
+     "denom": 316.0,
+     "lr": 0.00027532317171194046,
+     "grad": 10.181326106530493
+    },
+    {
+     "step": 24,
+     "loss": 0.20344507694244385,
+     "raw": 62.050750732421875,
+     "denom": 305.0,
+     "lr": 0.000225,
+     "grad": 11.308112678287667
+    },
+    {
+     "step": 32,
+     "loss": 0.06567791104316711,
+     "raw": 21.542354583740234,
+     "denom": 328.0,
+     "lr": 0.00015872172433657134,
+     "grad": 2.472106384919215
+    },
+    {
+     "step": 40,
+     "loss": 0.05829279124736786,
+     "raw": 19.353206634521484,
+     "denom": 332.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 3.0484701290865686
+    },
+    {
+     "step": 48,
+     "loss": 0.035331543534994125,
+     "raw": 12.613361358642578,
+     "denom": 357.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 2.765783206215297
+    },
+    {
+     "step": 56,
+     "loss": 0.03064599260687828,
+     "raw": 9.592195510864258,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 1.4343910269880111
+    },
+    {
+     "step": 60,
+     "loss": 0.02917659655213356,
+     "raw": 9.424040794372559,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 1.559423737345127
+    }
+   ],
+   "secs": 68,
+   "trainable": 14067712,
+   "frac": 1.0,
+   "init_vs_base": 0.0,
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.0003,
+   "kind": "full",
+   "mem": {
+    "base_frozen_params": 0,
+    "base_buffers": 32,
+    "adapters": 56270848,
+    "optimiser": 112542000,
+    "workspace": 0,
+    "trainable": 14067712,
+    "total_train": 168812880
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": null
+  }
+ },
+ "lora": {
+  "log": [
+   "lora wrapped 24 modules  r 16  alpha 32",
+   "init vs base max logit diff 0.000e+00",
+   "trainable 196,608 (1.38%)  steps 60  47s  lr 0.003  kind lora",
+   "loss 1:4.392 8:0.978 16:0.512 24:0.216 32:0.128 40:0.132 48:0.082 56:0.080 60:0.069",
+   "memory_bytes base_frozen_params=56270848 base_buffers=32 adapters=786432 optimiser=1573056 workspace=0 trainable=196608 total_train=58630368",
+   "memory_train_mb 55.914",
+   "format 0.969  S 0.844  O 0.984  A 0.312  P 0.312  all 0.266  stopped 0.969  mean_new_tokens 42.4",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.969,
+    "S": 0.844,
+    "O": 0.984,
+    "A": 0.312,
+    "P": 0.312,
+    "all": 0.266,
+    "stopped": 0.969,
+    "mean_new_tokens": 42.4
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 33.690009559761336
+    },
+    {
+     "step": 8,
+     "loss": 0.9778734445571899,
+     "raw": 314.875244140625,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 9.032200616004706
+    },
+    {
+     "step": 16,
+     "loss": 0.5121356844902039,
+     "raw": 161.83486938476562,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 8.387966943282706
+    },
+    {
+     "step": 24,
+     "loss": 0.21558423340320587,
+     "raw": 65.75318908691406,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 4.77879439024716
+    },
+    {
+     "step": 32,
+     "loss": 0.12776409089565277,
+     "raw": 41.906620025634766,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 1.2217629686925766
+    },
+    {
+     "step": 40,
+     "loss": 0.13236279785633087,
+     "raw": 43.94445037841797,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 1.2567692466083553
+    },
+    {
+     "step": 48,
+     "loss": 0.08168935775756836,
+     "raw": 29.163101196289062,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 0.8254970217647853
+    },
+    {
+     "step": 56,
+     "loss": 0.07962466031312943,
+     "raw": 24.92251968383789,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 0.7433259844923154
+    },
+    {
+     "step": 60,
+     "loss": 0.06907960772514343,
+     "raw": 22.312713623046875,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 0.7857492846528576
+    }
+   ],
+   "secs": 47,
+   "trainable": 196608,
+   "frac": 0.013783,
+   "init_vs_base": 0.0,
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.003,
+   "kind": "lora",
+   "mem": {
+    "base_frozen_params": 56270848,
+    "base_buffers": 32,
+    "adapters": 786432,
+    "optimiser": 1573056,
+    "workspace": 0,
+    "trainable": 196608,
+    "total_train": 58630368
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": null
+  }
+ },
+ "qlora": {
+  "log": [
+   "qlora wrapped 24 modules  r 16  kind nf4  block 64  double True  broken False",
+   "init vs base max logit diff 1.390e+01",
+   "trainable 196,608 (1.50%)  steps 60  65s  lr 0.003  kind qlora",
+   "loss 1:4.864 8:1.177 16:0.442 24:0.309 32:0.104 40:0.103 48:0.079 56:0.068 60:0.054",
+   "memory_bytes base_frozen_params=51552256 base_buffers=608576 adapters=786432 optimiser=1573056 workspace=262144 trainable=196608 total_train=54782464",
+   "memory_train_mb 52.245",
+   "format 0.594  S 1.0  O 0.984  A 0.453  P 0.25  all 0.25  stopped 0.625  mean_new_tokens 56.0",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.594,
+    "S": 1.0,
+    "O": 0.984,
+    "A": 0.453,
+    "P": 0.25,
+    "all": 0.25,
+    "stopped": 0.625,
+    "mean_new_tokens": 56.0
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.864143371582031,
+     "raw": 1673.2652587890625,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 59.57615756416205
+    },
+    {
+     "step": 8,
+     "loss": 1.1773719787597656,
+     "raw": 379.11376953125,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 8.69965955519291
+    },
+    {
+     "step": 16,
+     "loss": 0.442423939704895,
+     "raw": 139.80596923828125,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 6.556707873608914
+    },
+    {
+     "step": 24,
+     "loss": 0.3087197244167328,
+     "raw": 94.15951538085938,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 3.850619322728571
+    },
+    {
+     "step": 32,
+     "loss": 0.104495570063591,
+     "raw": 34.2745475769043,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 1.4590955526564
+    },
+    {
+     "step": 40,
+     "loss": 0.10275724530220032,
+     "raw": 34.11540603637695,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 1.0309714577043916
+    },
+    {
+     "step": 48,
+     "loss": 0.07890420407056808,
+     "raw": 28.168800354003906,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 1.0355515287655181
+    },
+    {
+     "step": 56,
+     "loss": 0.06803105026483536,
+     "raw": 21.293718338012695,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 2.0389278728132934
+    },
+    {
+     "step": 60,
+     "loss": 0.05358785018324852,
+     "raw": 17.308876037597656,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 0.4732673860001772
+    }
+   ],
+   "secs": 65,
+   "trainable": 196608,
+   "frac": 0.015026,
+   "init_vs_base": 13.899371147155762,
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.003,
+   "kind": "qlora",
+   "mem": {
+    "base_frozen_params": 51552256,
+    "base_buffers": 608576,
+    "adapters": 786432,
+    "optimiser": 1573056,
+    "workspace": 262144,
+    "trainable": 196608,
+    "total_train": 54782464
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": null
+  }
+ },
+ "dora": {
+  "log": [
+   "dora wrapped 24 modules  r 16  alpha 32",
+   "init vs base max logit diff 7.782e-03",
+   "trainable 203,520 (1.43%)  steps 60  43s  lr 0.003  kind dora",
+   "loss 1:4.392 8:1.653 16:0.515 24:0.236 32:0.205 40:0.240 48:0.156 56:0.127 60:0.135",
+   "memory_bytes base_frozen_params=56270848 base_buffers=32 adapters=814080 optimiser=1628448 workspace=0 trainable=203520 total_train=58713408",
+   "memory_train_mb 55.993",
+   "format 0.984  S 0.156  O 1.0  A 0.234  P 0.172  all 0.031  stopped 0.969  mean_new_tokens 40.9",
+   "sample: 'S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.984,
+    "S": 0.156,
+    "O": 1.0,
+    "A": 0.234,
+    "P": 0.172,
+    "all": 0.031,
+    "stopped": 0.969,
+    "mean_new_tokens": 40.9
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392156600952148,
+     "raw": 1510.90185546875,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 31.745460416630685
+    },
+    {
+     "step": 8,
+     "loss": 1.652613878250122,
+     "raw": 532.1416625976562,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 37.432791866310815
+    },
+    {
+     "step": 16,
+     "loss": 0.5151082873344421,
+     "raw": 162.7742156982422,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 6.159493711428102
+    },
+    {
+     "step": 24,
+     "loss": 0.23631832003593445,
+     "raw": 72.07708740234375,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 3.1966115315821573
+    },
+    {
+     "step": 32,
+     "loss": 0.20476433634757996,
+     "raw": 67.16270446777344,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 1.4170690923290896
+    },
+    {
+     "step": 40,
+     "loss": 0.23985370993614197,
+     "raw": 79.63143157958984,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 2.0268971935247087
+    },
+    {
+     "step": 48,
+     "loss": 0.15594695508480072,
+     "raw": 55.673065185546875,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 1.633380475954561
+    },
+    {
+     "step": 56,
+     "loss": 0.12714959681034088,
+     "raw": 39.79782485961914,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 0.5092980800580631
+    },
+    {
+     "step": 60,
+     "loss": 0.13540643453598022,
+     "raw": 43.73627853393555,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 1.722432126804856
+    }
+   ],
+   "secs": 43,
+   "trainable": 203520,
+   "frac": 0.014261,
+   "init_vs_base": 0.007781505584716797,
+   "sample": "S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.003,
+   "kind": "dora",
+   "mem": {
+    "base_frozen_params": 56270848,
+    "base_buffers": 32,
+    "adapters": 814080,
+    "optimiser": 1628448,
+    "workspace": 0,
+    "trainable": 203520,
+    "total_train": 58713408
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": null
+  }
+ },
+ "qdora": {
+  "log": [
+   "qdora wrapped 24 modules  r 16  kind nf4  double True",
+   "init vs base max logit diff 1.390e+01",
+   "trainable 203,520 (1.55%)  steps 60  38s  lr 0.003  kind qdora",
+   "loss 1:4.864 8:1.270 16:0.443 24:0.213 32:0.143 40:0.196 48:0.097 56:0.102 60:0.092",
+   "memory_bytes base_frozen_params=51552256 base_buffers=608576 adapters=814080 optimiser=1628448 workspace=262144 trainable=203520 total_train=54865504",
+   "memory_train_mb 52.324",
+   "format 1.0  S 0.531  O 1.0  A 0.484  P 0.25  all 0.125  stopped 1.0  mean_new_tokens 37.8",
+   "sample: 'S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h'"
+  ],
+  "value": {
+   "score": {
+    "format": 1.0,
+    "S": 0.531,
+    "O": 1.0,
+    "A": 0.484,
+    "P": 0.25,
+    "all": 0.125,
+    "stopped": 1.0,
+    "mean_new_tokens": 37.8
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.864120006561279,
+     "raw": 1673.25732421875,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 42.86636657790874
+    },
+    {
+     "step": 8,
+     "loss": 1.2700449228286743,
+     "raw": 408.9544677734375,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 11.929059863247554
+    },
+    {
+     "step": 16,
+     "loss": 0.44255417585372925,
+     "raw": 139.8471221923828,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 7.739651329794127
+    },
+    {
+     "step": 24,
+     "loss": 0.212982177734375,
+     "raw": 64.95956420898438,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 3.8820538770627415
+    },
+    {
+     "step": 32,
+     "loss": 0.1426999419927597,
+     "raw": 46.805580139160156,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 2.1807640484007407
+    },
+    {
+     "step": 40,
+     "loss": 0.19628354907035828,
+     "raw": 65.1661376953125,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 1.8609548729362666
+    },
+    {
+     "step": 48,
+     "loss": 0.0971435010433197,
+     "raw": 34.68022918701172,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 0.6684518375057376
+    },
+    {
+     "step": 56,
+     "loss": 0.10197588801383972,
+     "raw": 31.918453216552734,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 0.663100379728106
+    },
+    {
+     "step": 60,
+     "loss": 0.09163492918014526,
+     "raw": 29.598081588745117,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 1.262019956878795
+    }
+   ],
+   "secs": 38,
+   "trainable": 203520,
+   "frac": 0.015546,
+   "init_vs_base": 13.899205207824707,
+   "sample": "S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.003,
+   "kind": "qdora",
+   "mem": {
+    "base_frozen_params": 51552256,
+    "base_buffers": 608576,
+    "adapters": 814080,
+    "optimiser": 1628448,
+    "workspace": 262144,
+    "trainable": 203520,
+    "total_train": 54865504
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": null
+  }
+ },
+ "ia3": {
+  "log": [
+   "ia3 wrapped 12 modules",
+   "init vs base max logit diff 0.000e+00",
+   "trainable 4,608 (0.03%)  steps 60  38s  lr 0.003  kind ia3",
+   "loss 1:4.392 8:4.138 16:3.755 24:3.243 32:3.173 40:2.981 48:2.718 56:3.085 60:2.975",
+   "memory_bytes base_frozen_params=56270848 base_buffers=32 adapters=18432 optimiser=36936 workspace=0 trainable=4608 total_train=56326248",
+   "memory_train_mb 53.717",
+   "format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0",
+   "sample: \"I'm not sure if you're a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doc\""
+  ],
+  "value": {
+   "score": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.0,
+    "mean_new_tokens": 72.0
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 1.6468322622252347
+    },
+    {
+     "step": 8,
+     "loss": 4.137814521789551,
+     "raw": 1332.376220703125,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 1.0227601743834043
+    },
+    {
+     "step": 16,
+     "loss": 3.75520658493042,
+     "raw": 1186.645263671875,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 0.8408329413902192
+    },
+    {
+     "step": 24,
+     "loss": 3.2426533699035645,
+     "raw": 989.00927734375,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 0.9970089901029595
+    },
+    {
+     "step": 32,
+     "loss": 3.172703742980957,
+     "raw": 1040.6468505859375,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 0.9818329662318258
+    },
+    {
+     "step": 40,
+     "loss": 2.9810335636138916,
+     "raw": 989.703125,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 0.7926511674701492
+    },
+    {
+     "step": 48,
+     "loss": 2.718207597732544,
+     "raw": 970.400146484375,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 1.335803918266877
+    },
+    {
+     "step": 56,
+     "loss": 3.0849268436431885,
+     "raw": 965.5820922851562,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 0.9664983987049056
+    },
+    {
+     "step": 60,
+     "loss": 2.974587917327881,
+     "raw": 960.7919311523438,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 0.7538917183710873
+    }
+   ],
+   "secs": 38,
+   "trainable": 4608,
+   "frac": 0.000327,
+   "init_vs_base": 0.0,
+   "sample": "I'm not sure if you're a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor or a doctor",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.003,
+   "kind": "ia3",
+   "mem": {
+    "base_frozen_params": 56270848,
+    "base_buffers": 32,
+    "adapters": 18432,
+    "optimiser": 36936,
+    "workspace": 0,
+    "trainable": 4608,
+    "total_train": 56326248
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": null
+  }
+ },
+ "prompt": {
+  "log": [
+   "prompt tuning  tokens 16",
+   "init vs base max logit diff 7.258e+00",
+   "trainable 2,048 (0.01%)  steps 60  44s  lr 0.003  kind prompt",
+   "loss 1:4.396 8:4.106 16:3.817 24:3.166 32:2.956 40:2.757 48:2.496 56:2.794 60:2.645",
+   "memory_bytes base_frozen_params=56270848 base_buffers=32 adapters=8192 optimiser=16388 workspace=0 trainable=2048 total_train=56295460",
+   "memory_train_mb 53.688",
+   "format 0.0  S 0.0  O 0.0  A 0.016  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0",
+   "sample: 'Rice, P.:\\n\\nP.:\\n\\nP.:\\n\\nP.:\\n\\nP.:\\n\\nP.:\\n\\nP.:\\n\\nP.:\\n\\nP.:\\n\\nP.:\\n\\nP.:\\n\\nP.:\\n\\nP.:\\n\\n\\nP.:\\n\\n\\nP.:\\n\\n\\n\\nP.:\\n\\n\\n'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.016,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.0,
+    "mean_new_tokens": 72.0
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.395566940307617,
+     "raw": 1512.0750732421875,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 2.5311205795545635
+    },
+    {
+     "step": 8,
+     "loss": 4.106266975402832,
+     "raw": 1322.2178955078125,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 5.449746733214009
+    },
+    {
+     "step": 16,
+     "loss": 3.817276954650879,
+     "raw": 1206.259521484375,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 5.35555119802281
+    },
+    {
+     "step": 24,
+     "loss": 3.1659390926361084,
+     "raw": 965.6113891601562,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 4.89938788191256
+    },
+    {
+     "step": 32,
+     "loss": 2.956148862838745,
+     "raw": 969.6168212890625,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 6.331407990513167
+    },
+    {
+     "step": 40,
+     "loss": 2.757084608078003,
+     "raw": 915.35205078125,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 7.392352106023077
+    },
+    {
+     "step": 48,
+     "loss": 2.49615740776062,
+     "raw": 891.128173828125,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 8.429844526891264
+    },
+    {
+     "step": 56,
+     "loss": 2.793529510498047,
+     "raw": 874.374755859375,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 18.19454347746916
+    },
+    {
+     "step": 60,
+     "loss": 2.6445038318634033,
+     "raw": 854.1747436523438,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 6.426328576614284
+    }
+   ],
+   "secs": 44,
+   "trainable": 2048,
+   "frac": 0.000146,
+   "init_vs_base": 7.257536888122559,
+   "sample": "Rice, P.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\nP.:\n\n\nP.:\n\n\nP.:\n\n\n\nP.:\n\n\n",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.003,
+   "kind": "prompt",
+   "mem": {
+    "base_frozen_params": 56270848,
+    "base_buffers": 32,
+    "adapters": 8192,
+    "optimiser": 16388,
+    "workspace": 0,
+    "trainable": 2048,
+    "total_train": 56295460
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": null
+  }
+ },
+ "prefix": {
+  "log": [
+   "prefix tuning  layers 6  prefix_len 16",
+   "init vs base max logit diff 2.111e+01",
+   "trainable 24,576 (0.17%)  steps 60  36s  lr 0.003  kind prefix",
+   "loss 1:4.392 8:4.560 16:4.649 24:4.562 32:4.698 40:4.581 48:4.240 56:4.733 60:4.708",
+   "memory_bytes base_frozen_params=56270848 base_buffers=32 adapters=98304 optimiser=196656 workspace=0 trainable=24576 total_train=56565840",
+   "memory_train_mb 53.945",
+   "format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0",
+   "sample: 'Right-s.\\n\\n\\n\\n\\n\\n\\n<|\\n<|\\n<>\\n<|\\n\\n\\n\\n\\n<T.  -foot:  |  <a|  |  |</S:  >  and>  >  >  \\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.0,
+    "mean_new_tokens": 72.0
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 0.0
+    },
+    {
+     "step": 8,
+     "loss": 4.559995651245117,
+     "raw": 1468.318603515625,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 0.0
+    },
+    {
+     "step": 16,
+     "loss": 4.648630619049072,
+     "raw": 1468.96728515625,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 0.0
+    },
+    {
+     "step": 24,
+     "loss": 4.562252521514893,
+     "raw": 1391.487060546875,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 0.0
+    },
+    {
+     "step": 32,
+     "loss": 4.697536945343018,
+     "raw": 1540.7921142578125,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 0.0
+    },
+    {
+     "step": 40,
+     "loss": 4.581261157989502,
+     "raw": 1520.9786376953125,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 0.0
+    },
+    {
+     "step": 48,
+     "loss": 4.240190029144287,
+     "raw": 1513.747802734375,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 0.0
+    },
+    {
+     "step": 56,
+     "loss": 4.7325592041015625,
+     "raw": 1481.291015625,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 0.0
+    },
+    {
+     "step": 60,
+     "loss": 4.707744121551514,
+     "raw": 1520.601318359375,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 0.0
+    }
+   ],
+   "secs": 36,
+   "trainable": 24576,
+   "frac": 0.001744,
+   "init_vs_base": 21.114261627197266,
+   "sample": "Right-s.\n\n\n\n\n\n\n<|\n<|\n<>\n<|\n\n\n\n\n<T.  -foot:  |  <a|  |  |</S:  >  and>  >  >  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.003,
+   "kind": "prefix",
+   "mem": {
+    "base_frozen_params": 56270848,
+    "base_buffers": 32,
+    "adapters": 98304,
+    "optimiser": 196656,
+    "workspace": 0,
+    "trainable": 24576,
+    "total_train": 56565840
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": null
+  }
+ },
+ "lisa": {
+  "log": [
+   "lisa first layers [3, 5]  k 2",
+   "  lisa rotate at step 8 -> [0, 2]",
+   "  lisa rotate at step 16 -> [4, 3]",
+   "  lisa rotate at step 24 -> [3, 2]",
+   "  lisa rotate at step 32 -> [3, 2]",
+   "  lisa rotate at step 40 -> [4, 1]",
+   "  lisa rotate at step 48 -> [4, 1]",
+   "  lisa rotate at step 56 -> [2, 1]",
+   "trainable 396,544 (2.82%)  steps 60  36s  lr 0.0003  kind lisa",
+   "loss 1:4.392 8:1.473 16:0.606 24:0.227 32:0.129 40:0.150 48:0.118 56:0.119 60:0.102",
+   "memory_bytes base_frozen_params=54684672 base_buffers=32 adapters=1586176 optimiser=9517344 workspace=0 trainable=396544 total_train=65788224",
+   "memory_train_mb 62.741",
+   "format 0.766  S 0.688  O 0.875  A 0.359  P 0.172  all 0.109  stopped 0.766  mean_new_tokens 52.0",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.766,
+    "S": 0.688,
+    "O": 0.875,
+    "A": 0.359,
+    "P": 0.172,
+    "all": 0.109,
+    "stopped": 0.766,
+    "mean_new_tokens": 52.0
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 46.6531412904375
+    },
+    {
+     "step": 8,
+     "loss": 1.473138689994812,
+     "raw": 474.35064697265625,
+     "denom": 322.0,
+     "lr": 0.00029898575366129145,
+     "grad": 17.9812812577877
+    },
+    {
+     "step": 16,
+     "loss": 0.6056501865386963,
+     "raw": 191.3854522705078,
+     "denom": 316.0,
+     "lr": 0.00027532317171194046,
+     "grad": 14.022541262208179
+    },
+    {
+     "step": 24,
+     "loss": 0.2272980809211731,
+     "raw": 69.32591247558594,
+     "denom": 305.0,
+     "lr": 0.000225,
+     "grad": 5.686356940148227
+    },
+    {
+     "step": 32,
+     "loss": 0.12891465425491333,
+     "raw": 42.28400421142578,
+     "denom": 328.0,
+     "lr": 0.00015872172433657134,
+     "grad": 2.883370502791367
+    },
+    {
+     "step": 40,
+     "loss": 0.14966440200805664,
+     "raw": 49.68858337402344,
+     "denom": 332.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 4.198560843581036
+    },
+    {
+     "step": 48,
+     "loss": 0.11813659220933914,
+     "raw": 42.17476272583008,
+     "denom": 357.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 3.9148335335270077
+    },
+    {
+     "step": 56,
+     "loss": 0.11885038763284683,
+     "raw": 37.200172424316406,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 2.904463400603264
+    },
+    {
+     "step": 60,
+     "loss": 0.1022743508219719,
+     "raw": 33.03461456298828,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 2.4748875620907476
+    }
+   ],
+   "secs": 36,
+   "trainable": 396544,
+   "frac": 0.028188,
+   "init_vs_base": 0.0,
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.0003,
+   "kind": "lisa",
+   "mem": {
+    "base_frozen_params": 54684672,
+    "base_buffers": 32,
+    "adapters": 1586176,
+    "optimiser": 9517344,
+    "workspace": 0,
+    "trainable": 396544,
+    "total_train": 65788224
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": [
+    2,
+    1
+   ]
+  }
+ },
+ "spectrum": {
+  "log": [
+   "spectrum snr 3:1.000 2:1.000 1:1.000 5:1.000 4:1.000 0:1.000",
+   "spectrum keep [3, 2, 1]",
+   "trainable 594,816 (4.23%)  steps 60  38s  lr 0.0003  kind spectrum",
+   "loss 1:4.392 8:1.336 16:0.528 24:0.205 32:0.119 40:0.122 48:0.092 56:0.104 60:0.088",
+   "memory_bytes base_frozen_params=53891584 base_buffers=32 adapters=2379264 optimiser=4758672 workspace=0 trainable=594816 total_train=61029552",
+   "memory_train_mb 58.202",
+   "format 0.844  S 0.625  O 1.0  A 0.438  P 0.297  all 0.203  stopped 0.859  mean_new_tokens 46.2",
+   "sample: 'S: 1yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.844,
+    "S": 0.625,
+    "O": 1.0,
+    "A": 0.438,
+    "P": 0.297,
+    "all": 0.203,
+    "stopped": 0.859,
+    "mean_new_tokens": 46.2
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 73.93012748480963
+    },
+    {
+     "step": 8,
+     "loss": 1.3363631963729858,
+     "raw": 430.3089599609375,
+     "denom": 322.0,
+     "lr": 0.00029898575366129145,
+     "grad": 28.639904338227886
+    },
+    {
+     "step": 16,
+     "loss": 0.5280110239982605,
+     "raw": 166.8514862060547,
+     "denom": 316.0,
+     "lr": 0.00027532317171194046,
+     "grad": 16.551189744389568
+    },
+    {
+     "step": 24,
+     "loss": 0.20455306768417358,
+     "raw": 62.38868713378906,
+     "denom": 305.0,
+     "lr": 0.000225,
+     "grad": 8.361609595832016
+    },
+    {
+     "step": 32,
+     "loss": 0.1194692850112915,
+     "raw": 39.1859245300293,
+     "denom": 328.0,
+     "lr": 0.00015872172433657134,
+     "grad": 6.202354322803137
+    },
+    {
+     "step": 40,
+     "loss": 0.12181509286165237,
+     "raw": 40.44261169433594,
+     "denom": 332.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 3.0980321554534624
+    },
+    {
+     "step": 48,
+     "loss": 0.09209686517715454,
+     "raw": 32.87858200073242,
+     "denom": 357.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 2.187710131964367
+    },
+    {
+     "step": 56,
+     "loss": 0.10444548726081848,
+     "raw": 32.691436767578125,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 3.140861258599276
+    },
+    {
+     "step": 60,
+     "loss": 0.08833129703998566,
+     "raw": 28.531009674072266,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 2.0116082477550914
+    }
+   ],
+   "secs": 38,
+   "trainable": 594816,
+   "frac": 0.042282,
+   "init_vs_base": 0.0,
+   "sample": "S: 1yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.0003,
+   "kind": "spectrum",
+   "mem": {
+    "base_frozen_params": 53891584,
+    "base_buffers": 32,
+    "adapters": 2379264,
+    "optimiser": 4758672,
+    "workspace": 0,
+    "trainable": 594816,
+    "total_train": 61029552
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": [
+    3,
+    2,
+    1
+   ]
+  }
+ },
+ "galore": {
+  "log": [
+   "galore full weights  rank 32  lr 0.0003",
+   "trainable 14,067,712 (100.00%)  steps 60  47s  lr 0.0003  kind galore",
+   "loss 1:4.392 8:1.647 16:0.581 24:0.161 32:0.092 40:0.121 48:0.078 56:0.081 60:0.072",
+   "memory_bytes base_frozen_params=0 base_buffers=32 adapters=56270848 optimiser=105857024 workspace=0 trainable=14067712 total_train=162127904",
+   "memory_train_mb 154.617",
+   "format 0.828  S 0.703  O 0.984  A 0.375  P 0.234  all 0.188  stopped 0.688  mean_new_tokens 50.2",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.828,
+    "S": 0.703,
+    "O": 0.984,
+    "A": 0.375,
+    "P": 0.234,
+    "all": 0.188,
+    "stopped": 0.688,
+    "mean_new_tokens": 50.2
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.392171382904053,
+     "raw": 1510.906982421875,
+     "denom": 344.0,
+     "lr": 4.9999999999999996e-05,
+     "grad": 107.12228398207017
+    },
+    {
+     "step": 8,
+     "loss": 1.6468183994293213,
+     "raw": 530.2755126953125,
+     "denom": 322.0,
+     "lr": 0.00029898575366129145,
+     "grad": 52.74733321053368
+    },
+    {
+     "step": 16,
+     "loss": 0.5814462900161743,
+     "raw": 183.73703002929688,
+     "denom": 316.0,
+     "lr": 0.00027532317171194046,
+     "grad": 36.57848123864431
+    },
+    {
+     "step": 24,
+     "loss": 0.160862535238266,
+     "raw": 49.063072204589844,
+     "denom": 305.0,
+     "lr": 0.000225,
+     "grad": 16.49748987986789
+    },
+    {
+     "step": 32,
+     "loss": 0.09160003066062927,
+     "raw": 30.044811248779297,
+     "denom": 328.0,
+     "lr": 0.00015872172433657134,
+     "grad": 6.868415566287428
+    },
+    {
+     "step": 40,
+     "loss": 0.12082076817750931,
+     "raw": 40.11249542236328,
+     "denom": 332.0,
+     "lr": 9.058803509412646e-05,
+     "grad": 11.791612377387533
+    },
+    {
+     "step": 48,
+     "loss": 0.0775943249464035,
+     "raw": 27.701173782348633,
+     "denom": 357.0,
+     "lr": 3.509333353215331e-05,
+     "grad": 6.656810937594827
+    },
+    {
+     "step": 56,
+     "loss": 0.08112688362598419,
+     "raw": 25.392715454101562,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-06,
+     "grad": 8.080064861536494
+    },
+    {
+     "step": 60,
+     "loss": 0.07229084521532059,
+     "raw": 23.349943161010742,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 7.146186358919992
+    }
+   ],
+   "secs": 47,
+   "trainable": 14067712,
+   "frac": 1.0,
+   "init_vs_base": 0.0,
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.0003,
+   "kind": "galore",
+   "mem": {
+    "base_frozen_params": 0,
+    "base_buffers": 32,
+    "adapters": 56270848,
+    "optimiser": 105857024,
+    "workspace": 0,
+    "trainable": 14067712,
+    "total_train": 162127904
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": null
+  }
+ },
+ "inject": {
+  "log": [
+   "qlora wrapped 24 modules  r 16  kind nf4  block 64  double True  broken True",
+   "init vs base max logit diff 2.682e+01",
+   "trainable 196,608 (1.50%)  steps 60  39s  lr 0.003  kind qlora",
+   "loss 1:14.282 8:14.045 16:12.812 24:11.233 32:10.277 40:10.047 48:10.162 56:9.825 60:9.980",
+   "memory_bytes base_frozen_params=51552256 base_buffers=608576 adapters=786432 optimiser=1573056 workspace=262144 trainable=196608 total_train=54782464",
+   "memory_train_mb 52.245",
+   "format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0",
+   "sample: '\\n\\n- come you come youA: and (\\n: and (,\\n- come\"></,:;\\n- notice\\n\\n\\n-::;\\n\\n hearingA:, for is this.\u0435\u0442: and\\n\\n- section\\n\\n- come you error with describes but is:;\\n\\n- co'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.0,
+    "mean_new_tokens": 72.0
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 14.281606674194336,
+     "raw": 4912.87255859375,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 0.3310678222074655
+    },
+    {
+     "step": 8,
+     "loss": 14.045428276062012,
+     "raw": 4522.6279296875,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 0.2475226873730968
+    },
+    {
+     "step": 16,
+     "loss": 12.812146186828613,
+     "raw": 4048.63818359375,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 3.387824047076862
+    },
+    {
+     "step": 24,
+     "loss": 11.232969284057617,
+     "raw": 3426.0556640625,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 1.75049901770115
+    },
+    {
+     "step": 32,
+     "loss": 10.27720832824707,
+     "raw": 3370.92431640625,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 0.8128075041523283
+    },
+    {
+     "step": 40,
+     "loss": 10.047102928161621,
+     "raw": 3335.63818359375,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 0.46283233847211
+    },
+    {
+     "step": 48,
+     "loss": 10.162389755249023,
+     "raw": 3627.97314453125,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 0.38060467480565285
+    },
+    {
+     "step": 56,
+     "loss": 9.82456111907959,
+     "raw": 3075.087646484375,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 0.5414606843024132
+    },
+    {
+     "step": 60,
+     "loss": 9.980101585388184,
+     "raw": 3223.57275390625,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 0.6689957314162179
+    }
+   ],
+   "secs": 39,
+   "trainable": 196608,
+   "frac": 0.015026,
+   "init_vs_base": 26.818893432617188,
+   "sample": "\n\n- come you come youA: and (\n: and (,\n- come\"></,:;\n- notice\n\n\n-::;\n\n hearingA:, for is this.\u0435\u0442: and\n\n- section\n\n- come you error with describes but is:;\n\n- come to suggest.onium suggest.",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.003,
+   "kind": "qlora",
+   "mem": {
+    "base_frozen_params": 51552256,
+    "base_buffers": 608576,
+    "adapters": 786432,
+    "optimiser": 1573056,
+    "workspace": 262144,
+    "trainable": 196608,
+    "total_train": 54782464
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": true,
+   "broken": true,
+   "picked": null
+  }
+ },
+ "qlora_int4": {
+  "log": [
+   "qlora wrapped 24 modules  r 16  kind int4  block 64  double True  broken False",
+   "init vs base max logit diff 1.460e+01",
+   "trainable 196,608 (1.50%)  steps 60  43s  lr 0.003  kind qlora",
+   "loss 1:4.924 8:1.289 16:0.419 24:0.250 32:0.140 40:0.115 48:0.077 56:0.084 60:0.076",
+   "memory_bytes base_frozen_params=51552256 base_buffers=608576 adapters=786432 optimiser=1573056 workspace=262144 trainable=196608 total_train=54782464",
+   "memory_train_mb 52.245",
+   "format 0.891  S 0.75  O 0.984  A 0.359  P 0.266  all 0.234  stopped 0.906  mean_new_tokens 40.7",
+   "sample: 'S: 1yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.891,
+    "S": 0.75,
+    "O": 0.984,
+    "A": 0.359,
+    "P": 0.266,
+    "all": 0.234,
+    "stopped": 0.906,
+    "mean_new_tokens": 40.7
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.9244384765625,
+     "raw": 1694.0068359375,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 41.09803705516728
+    },
+    {
+     "step": 8,
+     "loss": 1.2889738082885742,
+     "raw": 415.049560546875,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 12.963928568348088
+    },
+    {
+     "step": 16,
+     "loss": 0.4191277325153351,
+     "raw": 132.44436645507812,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 5.891495795859995
+    },
+    {
+     "step": 24,
+     "loss": 0.24997574090957642,
+     "raw": 76.24259948730469,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 5.039537254413657
+    },
+    {
+     "step": 32,
+     "loss": 0.14030373096466064,
+     "raw": 46.019622802734375,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 5.38211776980195
+    },
+    {
+     "step": 40,
+     "loss": 0.11464175581932068,
+     "raw": 38.06106185913086,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 1.1812797196708533
+    },
+    {
+     "step": 48,
+     "loss": 0.07691716402769089,
+     "raw": 27.459426879882812,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 0.7397062100857346
+    },
+    {
+     "step": 56,
+     "loss": 0.08365452289581299,
+     "raw": 26.18386459350586,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 0.7130031127070235
+    },
+    {
+     "step": 60,
+     "loss": 0.0756506398320198,
+     "raw": 24.435157775878906,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 0.5867179667331338
+    }
+   ],
+   "secs": 43,
+   "trainable": 196608,
+   "frac": 0.015026,
+   "init_vs_base": 14.598347663879395,
+   "sample": "S: 1yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.003,
+   "kind": "qlora",
+   "mem": {
+    "base_frozen_params": 51552256,
+    "base_buffers": 608576,
+    "adapters": 786432,
+    "optimiser": 1573056,
+    "workspace": 262144,
+    "trainable": 196608,
+    "total_train": 54782464
+   },
+   "qkind": "int4",
+   "block": 64,
+   "double": true,
+   "broken": false,
+   "picked": null
+  }
+ },
+ "qlora_nodq": {
+  "log": [
+   "qlora wrapped 24 modules  r 16  kind nf4  block 64  double False  broken False",
+   "init vs base max logit diff 1.418e+01",
+   "trainable 196,608 (1.50%)  steps 60  44s  lr 0.003  kind qlora",
+   "loss 1:4.831 8:0.954 16:0.447 24:0.170 32:0.121 40:0.107 48:0.060 56:0.052 60:0.045",
+   "memory_bytes base_frozen_params=51552256 base_buffers=663584 adapters=786432 optimiser=1573056 workspace=262144 trainable=196608 total_train=54837472",
+   "memory_train_mb 52.297",
+   "format 0.984  S 0.938  O 0.984  A 0.312  P 0.312  all 0.297  stopped 0.984  mean_new_tokens 42.3",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'"
+  ],
+  "value": {
+   "score": {
+    "format": 0.984,
+    "S": 0.938,
+    "O": 0.984,
+    "A": 0.312,
+    "P": 0.312,
+    "all": 0.297,
+    "stopped": 0.984,
+    "mean_new_tokens": 42.3
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.831352233886719,
+     "raw": 1661.985107421875,
+     "denom": 344.0,
+     "lr": 0.0005,
+     "grad": 33.7176192680032
+    },
+    {
+     "step": 8,
+     "loss": 0.954300582408905,
+     "raw": 307.2847900390625,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 8.683728667483958
+    },
+    {
+     "step": 16,
+     "loss": 0.44731029868125916,
+     "raw": 141.3500518798828,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 6.538567720571928
+    },
+    {
+     "step": 24,
+     "loss": 0.17005333304405212,
+     "raw": 51.86626434326172,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 1.8291326978175082
+    },
+    {
+     "step": 32,
+     "loss": 0.12148608267307281,
+     "raw": 39.847434997558594,
+     "denom": 328.0,
+     "lr": 0.0015872172433657138,
+     "grad": 1.6610215947793352
+    },
+    {
+     "step": 40,
+     "loss": 0.1072058156132698,
+     "raw": 35.59233093261719,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 1.4686160014174403
+    },
+    {
+     "step": 48,
+     "loss": 0.059840697795152664,
+     "raw": 21.363128662109375,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 0.8089921554754692
+    },
+    {
+     "step": 56,
+     "loss": 0.05211891606450081,
+     "raw": 16.313220977783203,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 0.7062115900314956
+    },
+    {
+     "step": 60,
+     "loss": 0.044888030737638474,
+     "raw": 14.498833656311035,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 0.44329686443963606
+    }
+   ],
+   "secs": 44,
+   "trainable": 196608,
+   "frac": 0.015026,
+   "init_vs_base": 14.17737102508545,
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "r": 16,
+   "alpha": 32,
+   "lr": 0.003,
+   "kind": "qlora",
+   "mem": {
+    "base_frozen_params": 51552256,
+    "base_buffers": 663584,
+    "adapters": 786432,
+    "optimiser": 1573056,
+    "workspace": 262144,
+    "trainable": 196608,
+    "total_train": 54837472
+   },
+   "qkind": "nf4",
+   "block": 64,
+   "double": false,
+   "broken": false,
+   "picked": null
+  }
+ }
+}
