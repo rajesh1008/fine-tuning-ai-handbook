@@ -1,0 +1,286 @@
+######## ch23/classify_bert.py
+== splits ==
+train 3197 dev 400 test 400
+train labels {'routine': 951, 'emergency': 1076, 'urgent': 1170}
+test labels {'routine': 110, 'urgent': 159, 'emergency': 131}
+keyword rules  acc 0.505  macro_f1 0.488  emergency_recall 0.7939
+zero-shot backend grok-4.20-0309-non-reasoning url-host api.x.ai
+zero-shot grok-4.20-0309-non-reasoning n 40 acc 0.525 macro_f1 0.4189  emergency_recall 0.0
+3-shot backend grok-4.20-0309-non-reasoning url-host api.x.ai
+3-shot grok-4.20-0309-non-reasoning n 40 acc 0.625 macro_f1 0.5929  emergency_recall 0.4167
+llm usage calls 80 prompt_tokens 30302 completion_tokens 80 backend xai
+keyword rules on same 40  acc 0.525  macro_f1 0.4805
+n 16 counts {'routine': 5, 'emergency': 5, 'urgent': 6}  tfidf acc 0.4575 f1 0.4529  bert acc 0.415 f1 0.402  emerg_rec 0.2443  loss 1.126->0.0321  13.06s
+n 32 counts {'urgent': 11, 'routine': 11, 'emergency': 10}  tfidf acc 0.4675 f1 0.4658  bert acc 0.43 f1 0.428  emerg_rec 0.3435  loss 1.0784->0.0552  13.14s
+n 64 counts {'urgent': 22, 'routine': 21, 'emergency': 21}  tfidf acc 0.46 f1 0.4616  bert acc 0.42 f1 0.4197  emerg_rec 0.3664  loss 1.0903->0.192  13.4s
+n 128 counts {'urgent': 43, 'emergency': 42, 'routine': 43}  tfidf acc 0.4975 f1 0.5033  bert acc 0.445 f1 0.4386  emerg_rec 0.5725  loss 1.0698->0.582  13.27s
+n 256 counts {'routine': 85, 'emergency': 85, 'urgent': 86}  tfidf acc 0.6225 f1 0.6284  bert acc 0.6725 f1 0.6732  emerg_rec 0.8168  loss 1.1053->0.361  23.22s
+n 512 counts {'emergency': 170, 'urgent': 171, 'routine': 171}  tfidf acc 0.645 f1 0.6523  bert acc 0.73 f1 0.7329  emerg_rec 0.855  loss 1.041->0.1787  43.81s
+n 1024 counts {'routine': 341, 'urgent': 342, 'emergency': 341}  tfidf acc 0.695 f1 0.7009  bert acc 0.8175 f1 0.8204  emerg_rec 0.8931  loss 1.1514->0.5016  87.65s
+n 3197 full  tfidf acc 0.7725 f1 0.7784  bert acc 0.8775 f1 0.8807  emerg_rec 0.8931  loss 1.1267->0.0313  270.51s  params 4386307
+== classify-done ==
+######## ch23/ner_tokencls.py
+== ner-data ==
+usable train 3197 test 400  using 512/200
+train entity counts {'AGE': 512, 'SPECIES': 512, 'COMPLAINT': 534, 'VITAL': 375, 'DRUG': 163}
+entities 2933  multi-subword 2221 (0.757)  by type {'AGE': 712, 'COMPLAINT': 762, 'VITAL': 518, 'DRUG': 229}
+  DRUG 'amoxicillin-clavulanate' -> ['am', '##ox', '##ici', '##llin', '-', 'cl', '##av', '##ula', '##nate']
+  DRUG 'cefovecin' -> ['ce', '##fo', '##ve', '##cin']
+  DRUG 'maropitant' -> ['mar', '##op', '##itan', '##t']
+  DRUG 'omeprazole' -> ['om', '##ep', '##raz', '##ole']
+  DRUG 'cefovecin' -> ['ce', '##fo', '##ve', '##cin']
+  DRUG 'cefovecin' -> ['ce', '##fo', '##ve', '##cin']
+aligned  n_train 512 n_test 200  f1 0.9964  P 0.9929  R 1.0  loss 2.336->0.020  55.7s
+  AGE: f1 1.0  P 1.0  R 1.0  tp 200 fp 0 fn 0
+  SPECIES: f1 1.0  P 1.0  R 1.0  tp 200 fp 0 fn 0
+  DRUG: f1 1.0  P 1.0  R 1.0  tp 66 fp 0 fn 0
+  VITAL: f1 0.9931  P 0.9862  R 1.0  tp 143 fp 2 fn 0
+  COMPLAINT: f1 0.9913  P 0.9828  R 1.0  tp 228 fp 4 fn 0
+misaligned  n_train 512 n_test 200  f1 0.0  P 0.0  R 0.0  loss 2.411->0.270  49.0s
+  AGE: f1 0.0  P 0.0  R 0.0  tp 0 fp 137 fn 200
+  SPECIES: f1 0.0  P 0.0  R 0.0  tp 0 fp 273 fn 200
+  DRUG: f1 0.0  P 0.0  R 0.0  tp 0 fp 150 fn 66
+  VITAL: f1 0.0  P 0.0  R 0.0  tp 0 fp 416 fn 143
+  COMPLAINT: f1 0.0  P 0.0  R 0.0  tp 0 fp 820 fn 228
+note: Mrs [NAME_ae0b66] called: 9yo Ragdoll cat, bloated abdomen, on and off for a month, RR 60/min, currently on amoxicillin-clavulanate. Microchip [CHIP_0e9c7d] scanned and confirmed. Account [ACCOUNT_b8f
+gold spans: [{'type': 'AGE', 'start': 26, 'end': 29, 'text': '9yo'}, {'type': 'SPECIES', 'start': 38, 'end': 41, 'text': 'cat'}, {'type': 'COMPLAINT', 'start': 43, 'end': 58, 'text': 'bloated abdomen'}, {'type': 'VITAL', 'start': 84, 'end': 93, 'text': 'RR 60/min'}, {'type': 'DRUG', 'start': 108, 'end': 131, 'text': 'amoxicillin-clavulanate'}]
+  [CLS]            ''                   gold=IGN          broken=O
+  mrs              'Mrs'                gold=O            broken=O
+  [                '['                  gold=O            broken=O
+  name             'NAME'               gold=O            broken=B-AGE
+  _                '_'                  gold=O            broken=O
+  ae               'ae'                 gold=O            broken=B-SPECIES
+  ##0              '0'                  gold=O            broken=B-COMPLAINT
+  ##b              'b'                  gold=O            broken=O
+  ##66             '66'                 gold=O            broken=O
+  ]                ']'                  gold=O            broken=O
+  called           'called'             gold=O            broken=O
+  :                ':'                  gold=O            broken=O
+  9                '9'                  gold=B-AGE        broken=B-SPECIES
+  ##yo             'yo'                 gold=I-AGE        broken=O
+  rag              'Rag'                gold=O            broken=B-VITAL
+  ##do             'do'                 gold=O            broken=O
+  ##ll             'll'                 gold=O            broken=O
+  cat              'cat'                gold=B-SPECIES    broken=O
+  ,                ','                  gold=O            broken=B-DRUG
+  b                'b'                  gold=B-COMPLAINT  broken=O
+  ##lo             'lo'                 gold=I-COMPLAINT  broken=O
+  ##ated           'ated'               gold=I-COMPLAINT  broken=O
+  abdomen          'abdomen'            gold=I-COMPLAINT  broken=O
+  ,                ','                  gold=O            broken=O
+  on               'on'                 gold=O            broken=O
+  and              'and'                gold=O            broken=O
+  off              'off'                gold=O            broken=O
+  for              'for'                gold=O            broken=O
+  a                'a'                  gold=O            broken=O
+  month            'month'              gold=O            broken=O
+  ,                ','                  gold=O            broken=O
+  rr               'RR'                 gold=B-VITAL      broken=O
+  60               '60'                 gold=I-VITAL      broken=O
+  /                '/'                  gold=I-VITAL      broken=O
+  min              'min'                gold=I-VITAL      broken=O
+  ,                ','                  gold=O            broken=O
+  currently        'currently'          gold=O            broken=O
+  on               'on'                 gold=O            broken=O
+  am               'am'                 gold=B-DRUG       broken=O
+  ##ox             'ox'                 gold=I-DRUG       broken=O
+  ##ici            'ici'                gold=I-DRUG       broken=O
+  ##llin           'llin'               gold=I-DRUG       broken=O
+  -                '-'                  gold=I-DRUG       broken=O
+  cl               'cl'                 gold=I-DRUG       broken=O
+  ##av             'av'                 gold=I-DRUG       broken=O
+  ##ula            'ula'                gold=I-DRUG       broken=O
+  ##nate           'nate'               gold=I-DRUG       broken=O
+  .                '.'                  gold=O            broken=O
+  micro            'Micro'              gold=O            broken=O
+  ##chi            'chi'                gold=O            broken=O
+  ##p              'p'                  gold=O            broken=O
+  [                '['                  gold=O            broken=O
+  chip             'CHIP'               gold=O            broken=O
+  _                '_'                  gold=O            broken=O
+  0                '0'                  gold=O            broken=O
+  ##e              'e'                  gold=O            broken=O
+  ##9              '9'                  gold=O            broken=O
+  ##c              'c'                  gold=O            broken=O
+  ##7              '7'                  gold=O            broken=O
+  ##d              'd'                  gold=O            broken=O
+  ]                ']'                  gold=O            broken=O
+  scanned          'scanned'            gold=O            broken=O
+  and              'and'                gold=O            broken=O
+  confirmed        'confirmed'          gold=O            broken=O
+  .                '.'                  gold=O            broken=O
+  account          'Account'            gold=O            broken=O
+  [                '['                  gold=O            broken=O
+  account          'ACCOUNT'            gold=O            broken=O
+  _                '_'                  gold=O            broken=O
+  b                'b'                  gold=O            broken=O
+  ##8              '8'                  gold=O            broken=O
+  ##f              'f'                  gold=O            broken=O
+  ##31             '31'                 gold=O            broken=O
+  ##c              'c'                  gold=O            broken=O
+  ]                ']'                  gold=O            broken=O
+  .                '.'                  gold=O            broken=O
+  spoke            'Spoke'              gold=O            broken=O
+  to               'to'                 gold=O            broken=O
+  [                '['                  gold=O            broken=O
+  name             'NAME'               gold=O            broken=O
+  _                '_'                  gold=O            broken=O
+  34               '34'                 gold=O            broken=O
+  ##a              'a'                  gold=O            broken=O
+  ##6              '6'                  gold=O            broken=O
+  ##7              '7'                  gold=O            broken=O
+  ##d              'd'                  gold=O            broken=O
+  ]                ']'                  gold=O            broken=O
+  .                '.'                  gold=O            broken=O
+  [SEP]            ''                   gold=IGN          broken=O
+entity token positions 20  broken disagrees on 20
+== ner-done ==
+######## ch23/summarise_t5.py
+t5 backend google-t5/t5-small  params 60506624  probe loss 4.8860
+t5-sum  model google-t5/t5-small  train 256 test 80  loss 3.716->0.062  675.0s
+t5 rouge  R1 0.9132  R2 0.8914  RL 0.9132
+extractive rouge  R1 0.5746  R2 0.2952  RL 0.5746
+  gold: 5yo dog, CRT > 2s. Triage: routine.
+  t5:   5yo dog, CRT > 2s. Triage: urgent.
+  ext:  the [NAME_a30335] family called: 5yo Staffordshire Bull Terrier dog, nail trim, for two days, CRT > 2s. Triage: routine.
+  gold: 5yo rabbit, itchy ears, temp 39.9C. Triage: urgent.
+  t5:   5yo rabbit, itchy ears, temp 39.9C. Triage: emergency.
+  ext:  5yo netherland dwarf rabbit presented with itchy ears, for two days, temp 39. Triage: urgent.
+  gold: 1yo dog, itchy ears. Triage: urgent.
+  t5:   1yo dog, itchy ears. Triage: emergency.
+  ext:  Ms [NAME_acdcc5] called: 1yo Dachshund dog, ate chocolate, itchy ears, for the last hour, bright and alert. Triage: urgent.
+t5 frozen translation BLEU 0.4438  bp 1.0
+  frozen: '13 Jahre alte Katze hatte heute Morgen eine Beschlagnahme'  gold: '13 Jahre alte Katze hatte heute Morgen einen Krampfanfall'
+  frozen: '2 Jahre alte Hunde, die sich um Urinate zwingen'  gold: '2 Jahre alter Hund mit erschwertem Urinieren'
+  frozen: '9 Jahre alte Katze nicht essen'  gold: '9 Jahre alte Katze frisst nicht'
+  frozen: '1 Jahr alte Hunde mit Diarrhoe seit heute Morgen'  gold: '1 Jahr alter Hund mit Durchfall seit heute Morgen'
+  frozen: 'die Kategorie der Trennung ist Notfall'  gold: 'die Dringlichkeitsstufe ist Notfall'
+  frozen: 'die Dreiteilungskategorie ist dringend'  gold: 'die Dringlichkeitsstufe ist dringend'
+  frozen: 'die Kategorie der Triage ist Routine'  gold: 'die Dringlichkeitsstufe ist routinemäßig'
+  frozen: 'Gewichtskontrolle und Impfungen fällig'  gold: 'Gewichtskontrolle und Impfung fällig'
+  frozen: 'ruhig, aber reaktionsfähig'  gold: 'ruhig aber ansprechbar'
+  frozen: 'hell und wachsam'  gold: 'wach und aufmerksam'
+t5-translate  model google-t5/t5-small  train 39 test 10  loss 2.135->0.010  123.7s
+t5 fine-tuned translation BLEU 0.6394  exact 0.100
+  ft: '13 Jahre alte Katze hatte heute Morgen eine Beschlagsung'  gold: '13 Jahre alte Katze hatte heute Morgen einen Krampfanfall'
+  ft: '2 Jahre alter Hund, der uriniert'  gold: '2 Jahre alter Hund mit erschwertem Urinieren'
+  ft: '9 Jahre alte Katze nicht essen'  gold: '9 Jahre alte Katze frisst nicht'
+  ft: '1 Jahre alter Hund mit Durchfall seit heute Morgen'  gold: '1 Jahr alter Hund mit Durchfall seit heute Morgen'
+  ft: 'die Triage Kategorie ist Notfall'  gold: 'die Dringlichkeitsstufe ist Notfall'
+  ft: 'die Dreierkategorie ist dringend'  gold: 'die Dringlichkeitsstufe ist dringend'
+  ft: 'die Triagekategorie ist routinemäßig'  gold: 'die Dringlichkeitsstufe ist routinemäßig'
+  ft: 'Gewichtskontrolle und Impfung fällig'  gold: 'Gewichtskontrolle und Impfung fällig'
+  ft: 'ruhig, aber reaktionsfähig'  gold: 'ruhig aber ansprechbar'
+  ft: 'hell und wachsam'  gold: 'wach und aufmerksam'
+qa pairs train 400 test 120
+qa  train 400 test 120  EM 0.850  F1 0.874  loss 4.737->0.266  32.9s
+  Q 'What species is the patient?'  gold 'dog'  pred 'dog'  em 1 f1 1.0
+  Q 'How old is the patient?'  gold '5yo'  pred '5yo'  em 1 f1 1.0
+  Q 'What species is the patient?'  gold 'rabbit'  pred 'rabbit'  em 1 f1 1.0
+  Q 'How old is the patient?'  gold '5yo'  pred '5yo'  em 1 f1 1.0
+  Q 'What is the temperature?'  gold 'temp 39.9C'  pred 'temp 39.9C'  em 1 f1 1.0
+grok summaries backend grok-4.20-0309-non-reasoning
+grok summaries n 16  R1 0.6111  R2 0.3307  RL 0.5988
+  sample pred: 5yo Staffordshire Bull Terrier dog presented for nail trim that has been needed for two days; CRT >2s. Triage: routine
+  sample gold: 5yo dog, CRT > 2s. Triage: routine.
+== t5-done ==
+######## ch23/embedder_finetune.py
+query paraphrases backend grok-4.20-0309-non-reasoning n 80
+paraphrases kept 80 / 80
+  V100001: template 'dog CRT > 2s'  hosted '5yo staffordshire bull terrier nail trim CRT >2s two days'
+  V100016: template 'rabbit itchy ears temp 39.9C'  hosted 'itchy ears Netherland dwarf rabbit 5yo temp 39.9C two days'
+  V100035: template 'dog itchy ears'  hosted '1 year old Dachshund ate chocolate itchy ears bright alert'
+  V100071: template 'dog bloated abdomen booster vaccination due HR normal'  hosted '7yo Cavalier King Charles Spaniel bloated abdomen one week normal HR booster due'
+  V100086: template 'dog small cut on paw drinking more than usual HR normal'  hosted '3yo Labrador small paw cut polydipsia last hour normal HR'
+query paraphrases backend grok-4.20-0309-non-reasoning n 64
+paraphrases kept 64 / 64
+  V100000: template 'dog small cut on paw booster vaccination due temp 39.9C'  hosted '3yo cocker spaniel small paw cut fever 39.9C vaccination due month'
+  V100003: template 'cat bloated abdomen'  hosted '11yo Siamese cat bloated abdomen since morning bright alert'
+  V100004: template 'dog laboured breathing on amoxicillin-clavulanate'  hosted '1 year old labrador laboured breathing one week bright alert on amoxicillin clavulanate'
+  V100005: template 'cat booster vaccination due ate a packet of ibuprofen on cefovecin RR 60/min'  hosted 'cat ibuprofen ingestion RR 60/min cefovecin Maine Coon'
+  V100006: template 'dog ate a packet of ibuprofen no vomiting HR normal'  hosted '7yo Dachshund ate ibuprofen packet no vomiting HR normal'
+frozen MiniLM params 22713216  recall@1 0.875  recall@5 1.0  recall@10 1.0  mrr 0.9281  n 80
+  median rank 1.0  worst 4  unfound 0
+biencoder  pairs 256  loss 0.346->0.001  76.8s
+fine-tuned MiniLM  recall@1 0.9875  recall@5 1.0  recall@10 1.0  mrr 0.9917  n 80
+  median rank 1.0  worst 3
+reranker  triples 768  loss 0.712->0.501  15.1s
+reranked top-20  recall@1 0.9  recall@5 1.0  recall@10 1.0  mrr 0.9417  n 80
+  median rank 1.0  worst 3
+  gold already in bi-encoder top-20: 1.000
+== embed-done ==
+######## ch23/try_its.py
+== try-curve-point ==
+published n 32  bert f1 0.428  tfidf f1 0.4658
+published n 64  bert f1 0.4197  tfidf f1 0.4616
+published n 128  bert f1 0.4386  tfidf f1 0.5033
+to measure n=48, delete nothing; train_bert on stratified(train, 48) using classify_bert.train_bert
+== try-ner-decode ==
+walkthrough entity token positions 20  broken disagrees 20
+aligned f1 0.9964  misaligned f1 0.0
+aligned DRUG f1 1.0  misaligned DRUG f1 0.0
+== try-recall-k ==
+embed-frozen: recall@1 0.875  @5 1.0  @10 1.0  mrr 0.9281
+embed-finetuned: recall@1 0.9875  @5 1.0  @10 1.0  mrr 0.9917
+embed-rerank: recall@1 0.9  @5 1.0  @10 1.0  mrr 0.9417
+== try-its-done ==
+######## ch23/report.py
+== clf-headline ==
+keyword rules  acc 0.505  macro_f1 0.488  emergency_recall 0.7939
+grok model grok-4.20-0309-non-reasoning n 40
+zero-shot  acc 0.525  macro_f1 0.4189  emergency_recall 0.0
+3-shot     acc 0.625  macro_f1 0.5929  emergency_recall 0.4167
+rules on same 40  macro_f1 0.4805
+== clf-curve ==
+     n  tfidf_f1  bert_f1  bert_acc  emerg_r    secs
+    16    0.4529   0.4020    0.4150   0.2443    13.1
+    32    0.4658   0.4280    0.4300   0.3435    13.1
+    64    0.4616   0.4197    0.4200   0.3664    13.4
+   128    0.5033   0.4386    0.4450   0.5725    13.3
+   256    0.6284   0.6732    0.6725   0.8168    23.2
+   512    0.6523   0.7329    0.7300   0.8550    43.8
+  1024    0.7009   0.8204    0.8175   0.8931    87.7
+  3197    0.7784   0.8807    0.8775   0.8931   270.5
+full-train params 4386307  loss 1.1267->0.0313
+wrote figures/ch23/fewshot_vs_finetune.png
+wrote figures/ch23/clf_confusion.png
+== ner ==
+multi-subword entities 2221 / 2933  frac 0.7572
+aligned   f1 0.9964  P 0.9929  R 1.0
+misaligned f1 0.0  P 0.0  R 0.0
+aligned per type
+  AGE: f1 1.0  P 1.0  R 1.0
+  SPECIES: f1 1.0  P 1.0  R 1.0
+  DRUG: f1 1.0  P 1.0  R 1.0
+  VITAL: f1 0.9931  P 0.9862  R 1.0
+  COMPLAINT: f1 0.9913  P 0.9828  R 1.0
+misaligned per type
+  AGE: f1 0.0  P 0.0  R 0.0
+  SPECIES: f1 0.0  P 0.0  R 0.0
+  DRUG: f1 0.0  P 0.0  R 0.0
+  VITAL: f1 0.0  P 0.0  R 0.0
+  COMPLAINT: f1 0.0  P 0.0  R 0.0
+walkthrough disagrees 20 / 20
+wrote figures/ch23/ner_alignment.png
+wrote figures/ch23/ner_f1.png
+== summarise ==
+t5 model google-t5/t5-small  params 60506624
+t5     R1 0.9132  R2 0.8914  RL 0.9132  secs 675.02  loss 3.7156->0.0624
+extract R1 0.5746  R2 0.2952  RL 0.5746
+grok summaries n 16  R1 0.6111  RL 0.5988
+translate frozen BLEU 0.4438  fine-tuned BLEU 0.6394  exact 0.1
+extractive QA  EM 0.85  F1 0.8745  n 120  loss 4.7369->0.2663  32.94s
+wrote figures/ch23/rouge.png
+wrote figures/ch23/translation_bleu.png
+wrote figures/ch23/qa_em_f1.png
+== retrieval ==
+frozen       R@1 0.875  R@5 1.0  R@10 1.0  MRR 0.9281  n 80
+fine-tuned   R@1 0.9875  R@5 1.0  R@10 1.0  MRR 0.9917  n 80
+reranked     R@1 0.9  R@5 1.0  R@10 1.0  MRR 0.9417  n 80
+gold in fine-tuned top-20: 1.0
+MiniLM params 22713216
+wrote figures/ch23/recall_at_k.png
+== llm-usage ==
+backend xai  model grok-4.20-0309-non-reasoning  calls 240  prompt_tokens 74930  completion_tokens 2851
+== scoreboard ==
+scoreboard rows for chapter 23 written

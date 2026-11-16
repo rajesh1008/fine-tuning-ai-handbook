@@ -1,0 +1,7 @@
+{
+ "calls": 240,
+ "prompt_tokens": 74930,
+ "completion_tokens": 2851,
+ "model": "grok-4.20-0309-non-reasoning",
+ "backend": "xai"
+}

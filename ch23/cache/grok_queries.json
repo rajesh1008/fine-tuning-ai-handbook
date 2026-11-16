@@ -1,0 +1,1154 @@
+{
+"09bfda51c9021fa0": {
+"content": "5yo staffordshire bull terrier nail trim CRT >2s two days",
+"usage": {
+"prompt_tokens": 258,
+"completion_tokens": 16,
+"total_tokens": 274
+}
+},
+"2c7026366a389879": {
+"content": "itchy ears Netherland dwarf rabbit 5yo temp 39.9C two days",
+"usage": {
+"prompt_tokens": 294,
+"completion_tokens": 18,
+"total_tokens": 312
+}
+},
+"e74c9ac789edfcea": {
+"content": "1 year old Dachshund ate chocolate itchy ears bright alert",
+"usage": {
+"prompt_tokens": 260,
+"completion_tokens": 12,
+"total_tokens": 272
+}
+},
+"d5ee4968e970ac25": {
+"content": "7yo Cavalier King Charles Spaniel bloated abdomen one week normal HR booster due",
+"usage": {
+"prompt_tokens": 264,
+"completion_tokens": 16,
+"total_tokens": 280
+}
+},
+"344499b0048d6d9a": {
+"content": "3yo Labrador small paw cut polydipsia last hour normal HR",
+"usage": {
+"prompt_tokens": 262,
+"completion_tokens": 13,
+"total_tokens": 275
+}
+},
+"5913b058c959724f": {
+"content": "2yo French Bulldog laboured breathing nail trim buprenorphine temp 39.9C",
+"usage": {
+"prompt_tokens": 287,
+"completion_tokens": 19,
+"total_tokens": 306
+}
+},
+"501acf323cf32069": {
+"content": "9yo Dachshund coughing two days normal HR on gabapentin not limping left hind",
+"usage": {
+"prompt_tokens": 280,
+"completion_tokens": 19,
+"total_tokens": 299
+}
+},
+"21527bc0cc8019b7": {
+"content": "1yo Cavalier King Charles Spaniel ibuprofen ingestion collapse normal HR",
+"usage": {
+"prompt_tokens": 282,
+"completion_tokens": 13,
+"total_tokens": 295
+}
+},
+"c5a1e3c3b42c7e9e": {
+"content": "3yo Ragdoll cat RR 60/min booster vaccination due",
+"usage": {
+"prompt_tokens": 277,
+"completion_tokens": 13,
+"total_tokens": 290
+}
+},
+"903bed04cfb02aba": {
+"content": "13yo Maine Coon cat limping left hind pale gums fever 39.9C month",
+"usage": {
+"prompt_tokens": 289,
+"completion_tokens": 19,
+"total_tokens": 308
+}
+},
+"be150b07b73f6d97": {
+"content": "lionhead rabbit paw cut weight check bright alert 2 days",
+"usage": {
+"prompt_tokens": 282,
+"completion_tokens": 12,
+"total_tokens": 294
+}
+},
+"9f945892975ecc1f": {
+"content": "1yo Cavalier King Charles Spaniel ibuprofen ingestion limping left hind 39.9C",
+"usage": {
+"prompt_tokens": 277,
+"completion_tokens": 19,
+"total_tokens": 296
+}
+},
+"a4a11c929d81b658": {
+"content": "13yo french bulldog lethargic pale gums fever week buprenorphine",
+"usage": {
+"prompt_tokens": 273,
+"completion_tokens": 14,
+"total_tokens": 287
+}
+},
+"876fcc5bd419d4b9": {
+"content": "3yo French Bulldog small cut on paw nail trim RR 60 on gabapentin",
+"usage": {
+"prompt_tokens": 282,
+"completion_tokens": 18,
+"total_tokens": 300
+}
+},
+"1bcd31e3495aaf22": {
+"content": "2yo dachshund pale gums laboured breathing 39.9C omeprazole",
+"usage": {
+"prompt_tokens": 270,
+"completion_tokens": 18,
+"total_tokens": 288
+}
+},
+"32f71319f5f33385": {
+"content": "itchy ears polydipsia cocker spaniel gabapentin RR 60/min since morning",
+"usage": {
+"prompt_tokens": 313,
+"completion_tokens": 19,
+"total_tokens": 332
+}
+},
+"7210feee85405abd": {
+"content": "3yo Bengal cat seizure this morning RR 60 trazodone",
+"usage": {
+"prompt_tokens": 263,
+"completion_tokens": 12,
+"total_tokens": 275
+}
+},
+"09ae4db9e6f1f8ba": {
+"content": "7yo Ragdoll cat ate ibuprofen pale gums CRT >2s on robenacoxib",
+"usage": {
+"prompt_tokens": 274,
+"completion_tokens": 20,
+"total_tokens": 294
+}
+},
+"adf156b91be925c1": {
+"content": "bengal cat straining to urinate one week quiet responsive",
+"usage": {
+"prompt_tokens": 281,
+"completion_tokens": 11,
+"total_tokens": 292
+}
+},
+"191f7694f2cbfa0a": {
+"content": "1 year old Maine Coon cat ate ibuprofen packet weight check CRT >2s on meloxicam",
+"usage": {
+"prompt_tokens": 260,
+"completion_tokens": 20,
+"total_tokens": 280
+}
+},
+"68f870557ecc8fdf": {
+"content": "3yo French Bulldog coughing last hour CRT >2s home visit",
+"usage": {
+"prompt_tokens": 264,
+"completion_tokens": 14,
+"total_tokens": 278
+}
+},
+"7d6c6446be97f27b": {
+"content": "2yo ragdoll cat itchy ears lethargic fever month",
+"usage": {
+"prompt_tokens": 301,
+"completion_tokens": 12,
+"total_tokens": 313
+}
+},
+"a56aae8eafc59cbd": {
+"content": "9yo ragdoll cat bloated abdomen on and off for month RR 60/min on amoxicillin-clavulanate",
+"usage": {
+"prompt_tokens": 294,
+"completion_tokens": 24,
+"total_tokens": 318
+}
+},
+"4e43bbe7aa36ed11": {
+"content": "1 year old Bengal cat polydipsia one week CRT over 2 seconds",
+"usage": {
+"prompt_tokens": 270,
+"completion_tokens": 15,
+"total_tokens": 285
+}
+},
+"5015663cc779eb2f": {
+"content": "7 year old cat seizure for one week temperature 38.4C",
+"usage": {
+"prompt_tokens": 289,
+"completion_tokens": 14,
+"total_tokens": 303
+}
+},
+"835eae928c83c74e": {
+"content": "9yo Maine Coon cat ate chocolate polydipsia quiet two days",
+"usage": {
+"prompt_tokens": 279,
+"completion_tokens": 14,
+"total_tokens": 293
+}
+},
+"361ac901987815d4": {
+"content": "7yo Cavalier King Charles Spaniel itchy ears ate chocolate alert",
+"usage": {
+"prompt_tokens": 252,
+"completion_tokens": 13,
+"total_tokens": 265
+}
+},
+"5f17c1fbaeb4dbab": {
+"content": "itchy ears straining urinate holland lop rabbit 1yo temp 38.4C",
+"usage": {
+"prompt_tokens": 293,
+"completion_tokens": 19,
+"total_tokens": 312
+}
+},
+"ebcd0cca21bcfe79": {
+"content": "11yo lionhead rabbit coughing since morning normal heart rate",
+"usage": {
+"prompt_tokens": 306,
+"completion_tokens": 11,
+"total_tokens": 317
+}
+},
+"9f1a99aa8e0acff4": {
+"content": "2yo border collie on and off quiet responsive nail trim month",
+"usage": {
+"prompt_tokens": 280,
+"completion_tokens": 13,
+"total_tokens": 293
+}
+},
+"b8aa89909fbac421": {
+"content": "1yo Maine Coon cat straining to urinate for a month on robenacoxib",
+"usage": {
+"prompt_tokens": 270,
+"completion_tokens": 19,
+"total_tokens": 289
+}
+},
+"f6ebf99838a216a3": {
+"content": "1 year old Labrador limping left hind leg for one month",
+"usage": {
+"prompt_tokens": 274,
+"completion_tokens": 12,
+"total_tokens": 286
+}
+},
+"d715a1868c855bfb": {
+"content": "13yo French Bulldog collapsed garden bright alert since morning",
+"usage": {
+"prompt_tokens": 268,
+"completion_tokens": 11,
+"total_tokens": 279
+}
+},
+"691828650b40dba7": {
+"content": "13yo cat small cut left hind paw CRT >2s no limping",
+"usage": {
+"prompt_tokens": 282,
+"completion_tokens": 15,
+"total_tokens": 297
+}
+},
+"b97c8e5e2ec66fd8": {
+"content": "5yo border collie not eating last hour bright alert cefovecin",
+"usage": {
+"prompt_tokens": 288,
+"completion_tokens": 14,
+"total_tokens": 302
+}
+},
+"6edfe08ea49b7b91": {
+"content": "11yo staffordshire bull terrier weight check paw cut temp 39.9C home visit",
+"usage": {
+"prompt_tokens": 293,
+"completion_tokens": 20,
+"total_tokens": 313
+}
+},
+"539e53d015bee107": {
+"content": "7yo staffordshire bull terrier coughing for one week temp 38.4C",
+"usage": {
+"prompt_tokens": 302,
+"completion_tokens": 18,
+"total_tokens": 320
+}
+},
+"d2799d5adb5e3d8d": {
+"content": "9yo Siamese cat seizure two days quiet responsive",
+"usage": {
+"prompt_tokens": 274,
+"completion_tokens": 10,
+"total_tokens": 284
+}
+},
+"ce217f2ae4803dfa": {
+"content": "2yo labrador ibuprofen ingestion quiet responsive trazodone nail trim",
+"usage": {
+"prompt_tokens": 291,
+"completion_tokens": 12,
+"total_tokens": 303
+}
+},
+"e75bef51a0f3ce82": {
+"content": "1yo border collie straining to urinate polydipsia two days RR 60/min",
+"usage": {
+"prompt_tokens": 273,
+"completion_tokens": 18,
+"total_tokens": 291
+}
+},
+"cc7324daac424aa5": {
+"content": "2yo Ragdoll cat pale gums quiet responsive omeprazole",
+"usage": {
+"prompt_tokens": 270,
+"completion_tokens": 13,
+"total_tokens": 283
+}
+},
+"90e2be4293ee3432": {
+"content": "11yo staffordshire bull terrier vomiting for a month RR 60/min",
+"usage": {
+"prompt_tokens": 268,
+"completion_tokens": 16,
+"total_tokens": 284
+}
+},
+"cd7b70fb639532c9": {
+"content": "9yo labrador dog diarrhoea one week quiet responsive maropitant",
+"usage": {
+"prompt_tokens": 296,
+"completion_tokens": 13,
+"total_tokens": 309
+}
+},
+"1a90e5c878a49e8e": {
+"content": "13yo Siamese cat bloated abdomen RR 60/min last hour",
+"usage": {
+"prompt_tokens": 256,
+"completion_tokens": 13,
+"total_tokens": 269
+}
+},
+"196e1c4ac3a004ad": {
+"content": "1yo Cavalier King Charles Spaniel ate ibuprofen packet bright alert booster due",
+"usage": {
+"prompt_tokens": 257,
+"completion_tokens": 15,
+"total_tokens": 272
+}
+},
+"84d8ca53a7d12d5a": {
+"content": "9yo staffordshire bull terrier pale gums one week temp 38.4C trazodone booster due",
+"usage": {
+"prompt_tokens": 276,
+"completion_tokens": 22,
+"total_tokens": 298
+}
+},
+"2e246d155429b894": {
+"content": "11yo cocker spaniel collapsed straining to urinate quiet responsive omeprazole",
+"usage": {
+"prompt_tokens": 285,
+"completion_tokens": 16,
+"total_tokens": 301
+}
+},
+"5f71504e6dfc174b": {
+"content": "3yo Holland Lop rabbit polydipsia week temp 39.9C on amoxicillin-clavulanate vaccination due",
+"usage": {
+"prompt_tokens": 303,
+"completion_tokens": 24,
+"total_tokens": 327
+}
+},
+"ce94ca5a4cf8bdae": {
+"content": "11yo Cavalier King Charles Spaniel diarrhoea since morning normal HR",
+"usage": {
+"prompt_tokens": 262,
+"completion_tokens": 13,
+"total_tokens": 275
+}
+},
+"44e20b511da4d508": {
+"content": "13yo Dachshund ate chocolate quiet responsive on carprofen nail trim",
+"usage": {
+"prompt_tokens": 278,
+"completion_tokens": 15,
+"total_tokens": 293
+}
+},
+"83dca4352dd7bdac": {
+"content": "7yo cocker spaniel nail trim RR 60/min no dysuria",
+"usage": {
+"prompt_tokens": 269,
+"completion_tokens": 15,
+"total_tokens": 284
+}
+},
+"6819da71843dbcc0": {
+"content": "2yo french bulldog bloated abdomen on and off for a month bright alert",
+"usage": {
+"prompt_tokens": 271,
+"completion_tokens": 15,
+"total_tokens": 286
+}
+},
+"52408b56c3828535": {
+"content": "3yo Bengal cat small paw cut vomiting 2 days temp 38.4C on buprenorphine",
+"usage": {
+"prompt_tokens": 284,
+"completion_tokens": 21,
+"total_tokens": 305
+}
+},
+"d6cecfd452392aa0": {
+"content": "1 year old Dachshund seizure this morning CRT >2s",
+"usage": {
+"prompt_tokens": 284,
+"completion_tokens": 13,
+"total_tokens": 297
+}
+},
+"e364465cff2f2869": {
+"content": "13yo Cavalier King Charles Spaniel bloated abdomen RR 60 since morning on carprofen",
+"usage": {
+"prompt_tokens": 291,
+"completion_tokens": 19,
+"total_tokens": 310
+}
+},
+"b960b82c804de764": {
+"content": "11yo Ragdoll cat collapsed in garden for a week buprenorphine",
+"usage": {
+"prompt_tokens": 287,
+"completion_tokens": 15,
+"total_tokens": 302
+}
+},
+"150060596a4a2ad9": {
+"content": "2yo labrador bloated abdomen since morning temp 39.9C",
+"usage": {
+"prompt_tokens": 271,
+"completion_tokens": 14,
+"total_tokens": 285
+}
+},
+"92de30e0c8a372d2": {
+"content": "5yo holland lop rabbit weight check no straining urinate temp 39.9C",
+"usage": {
+"prompt_tokens": 260,
+"completion_tokens": 18,
+"total_tokens": 278
+}
+},
+"697444aca9a1bb4e": {
+"content": "ragdoll cat 2 years diarrhoea 2 days temperature 38.4C meloxicam",
+"usage": {
+"prompt_tokens": 298,
+"completion_tokens": 20,
+"total_tokens": 318
+}
+},
+"54cc753ebc9473e2": {
+"content": "13yo cavalier king charles spaniel small paw cut no bloated abdomen temp 38.4C",
+"usage": {
+"prompt_tokens": 324,
+"completion_tokens": 21,
+"total_tokens": 345
+}
+},
+"7cc7ddec8aca1d78": {
+"content": "3yo Bengal cat vomiting since morning RR 60/min no left hind limp",
+"usage": {
+"prompt_tokens": 274,
+"completion_tokens": 15,
+"total_tokens": 289
+}
+},
+"3e7b83819f090b93": {
+"content": "13yo Maine Coon cat hair loss flank weight check temp 38.4C one week",
+"usage": {
+"prompt_tokens": 282,
+"completion_tokens": 19,
+"total_tokens": 301
+}
+},
+"980d849a072692f0": {
+"content": "7yo Maine Coon cat CRT >2s booster vaccination due",
+"usage": {
+"prompt_tokens": 279,
+"completion_tokens": 13,
+"total_tokens": 292
+}
+},
+"f114e6362505a3b3": {
+"content": "2yo Netherland Dwarf rabbit limping left hind for a month CRT >2s on omeprazole nail trim",
+"usage": {
+"prompt_tokens": 290,
+"completion_tokens": 23,
+"total_tokens": 313
+}
+},
+"cc33f5f84504e86d": {
+"content": "13yo Maine Coon laboured breathing 2 days temp 39.9C on omeprazole",
+"usage": {
+"prompt_tokens": 291,
+"completion_tokens": 21,
+"total_tokens": 312
+}
+},
+"651585c75d62609e": {
+"content": "5yo domestic shorthair cat weight check quiet responsive one month",
+"usage": {
+"prompt_tokens": 283,
+"completion_tokens": 13,
+"total_tokens": 296
+}
+},
+"e2ef8cfe8c57f8c1": {
+"content": "13yo lionhead rabbit limping left hind since morning RR 60/min no chocolate eaten",
+"usage": {
+"prompt_tokens": 289,
+"completion_tokens": 18,
+"total_tokens": 307
+}
+},
+"1b7a70557fc625d8": {
+"content": "1 year old Siamese cat limping left hind since morning temperature 38.4C on omeprazole",
+"usage": {
+"prompt_tokens": 281,
+"completion_tokens": 22,
+"total_tokens": 303
+}
+},
+"873f9767344878b8": {
+"content": "1yo french bulldog pale gums weight check fever 39.9C month",
+"usage": {
+"prompt_tokens": 306,
+"completion_tokens": 16,
+"total_tokens": 322
+}
+},
+"092a680a51e3ff4a": {
+"content": "5yo Cavalier King Charles Spaniel coughing itchy ears CRT >2s two days",
+"usage": {
+"prompt_tokens": 290,
+"completion_tokens": 17,
+"total_tokens": 307
+}
+},
+"4a6c06f9931bf9f2": {
+"content": "5yo cavalier king charles spaniel diarrhoea two days temp 38.4C",
+"usage": {
+"prompt_tokens": 261,
+"completion_tokens": 18,
+"total_tokens": 279
+}
+},
+"3756020f1087fe13": {
+"content": "13yo staffordshire bull terrier polydipsia two days RR 60/min",
+"usage": {
+"prompt_tokens": 248,
+"completion_tokens": 17,
+"total_tokens": 265
+}
+},
+"2be84f1690c87e06": {
+"content": "9yo dachshund nail trim quiet responsive omeprazole no diarrhoea",
+"usage": {
+"prompt_tokens": 267,
+"completion_tokens": 14,
+"total_tokens": 281
+}
+},
+"11aa824cf4460813": {
+"content": "13yo cat collapsed garden week temp 39.9C",
+"usage": {
+"prompt_tokens": 280,
+"completion_tokens": 12,
+"total_tokens": 292
+}
+},
+"42519d708d2b867e": {
+"content": "7yo cavalier king charles spaniel anorexia since morning on maropitant",
+"usage": {
+"prompt_tokens": 294,
+"completion_tokens": 16,
+"total_tokens": 310
+}
+},
+"32ba02b988e8685d": {
+"content": "3yo Labrador polydipsia one week bright alert lab results",
+"usage": {
+"prompt_tokens": 280,
+"completion_tokens": 12,
+"total_tokens": 292
+}
+},
+"22e7638adb7f87d3": {
+"content": "1yo Staffordshire Bull Terrier lethargic hair loss flank normal HR",
+"usage": {
+"prompt_tokens": 295,
+"completion_tokens": 12,
+"total_tokens": 307
+}
+},
+"a7a1a3bf9e7ace24": {
+"content": "3yo Bengal cat hair loss flank not eating CRT >2s month",
+"usage": {
+"prompt_tokens": 277,
+"completion_tokens": 14,
+"total_tokens": 291
+}
+},
+"6a73f9996c4c9cc7": {
+"content": "13yo ragdoll cat straining to urinate last hour RR 60/min on maropitant",
+"usage": {
+"prompt_tokens": 279,
+"completion_tokens": 20,
+"total_tokens": 299
+}
+},
+"dfe7a87b08a2b797": {
+"content": "9yo cat lethargic on and off for a month quiet responsive",
+"usage": {
+"prompt_tokens": 274,
+"completion_tokens": 13,
+"total_tokens": 287
+}
+},
+"671f4d549bb433a2": {
+"content": "3yo cocker spaniel small paw cut fever 39.9C vaccination due month",
+"usage": {
+"prompt_tokens": 282,
+"completion_tokens": 18,
+"total_tokens": 300
+}
+},
+"a793e472fb651f4b": {
+"content": "11yo Siamese cat bloated abdomen since morning bright alert",
+"usage": {
+"prompt_tokens": 242,
+"completion_tokens": 11,
+"total_tokens": 253
+}
+},
+"7d02e58a3f5de80b": {
+"content": "1 year old labrador laboured breathing one week bright alert on amoxicillin clavulanate",
+"usage": {
+"prompt_tokens": 299,
+"completion_tokens": 18,
+"total_tokens": 317
+}
+},
+"df0c7cef2a7ae153": {
+"content": "cat ibuprofen ingestion RR 60/min cefovecin Maine Coon",
+"usage": {
+"prompt_tokens": 318,
+"completion_tokens": 13,
+"total_tokens": 331
+}
+},
+"a8e4ee23e8b1d95d": {
+"content": "7yo Dachshund ate ibuprofen packet no vomiting HR normal",
+"usage": {
+"prompt_tokens": 298,
+"completion_tokens": 12,
+"total_tokens": 310
+}
+},
+"12542d521f24851a": {
+"content": "7yo French Bulldog laboured breathing ate ibuprofen packet maropitant",
+"usage": {
+"prompt_tokens": 282,
+"completion_tokens": 14,
+"total_tokens": 296
+}
+},
+"46245e85f22ef897": {
+"content": "3yo Dachshund dog diarrhoea CRT >2s since morning",
+"usage": {
+"prompt_tokens": 260,
+"completion_tokens": 13,
+"total_tokens": 273
+}
+},
+"6749722187d396fc": {
+"content": "5yo Bengal cat pale gums small paw cut RR 60/min for 1 week",
+"usage": {
+"prompt_tokens": 267,
+"completion_tokens": 17,
+"total_tokens": 284
+}
+},
+"54a11ef4e99b3ee1": {
+"content": "5yo Border Collie increased thirst polydipsia one week bright alert",
+"usage": {
+"prompt_tokens": 245,
+"completion_tokens": 14,
+"total_tokens": 259
+}
+},
+"01efea215d6673c9": {
+"content": "5yo Holland Lop rabbit bloated abdomen itchy ears month bright alert",
+"usage": {
+"prompt_tokens": 292,
+"completion_tokens": 12,
+"total_tokens": 304
+}
+},
+"e2c79d9c434ba250": {
+"content": "5yo border collie straining to urinate for a month weight check",
+"usage": {
+"prompt_tokens": 261,
+"completion_tokens": 14,
+"total_tokens": 275
+}
+},
+"b8d5fc68edcc7d9d": {
+"content": "1yo Lionhead rabbit collapsed garden bright alert booster vaccination due",
+"usage": {
+"prompt_tokens": 266,
+"completion_tokens": 12,
+"total_tokens": 278
+}
+},
+"dc37e92fdc84bd5a": {
+"content": "1yo Holland Lop rabbit laboured breathing itchy ears bright alert",
+"usage": {
+"prompt_tokens": 300,
+"completion_tokens": 12,
+"total_tokens": 312
+}
+},
+"d297493c7879b562": {
+"content": "3yo holland lop rabbit polydipsia since this morning normal HR no chocolate ingestion",
+"usage": {
+"prompt_tokens": 270,
+"completion_tokens": 17,
+"total_tokens": 287
+}
+},
+"780c2d8e66007e77": {
+"content": "2yo dachshund diarrhoea not eating CRT >2s omeprazole",
+"usage": {
+"prompt_tokens": 284,
+"completion_tokens": 15,
+"total_tokens": 299
+}
+},
+"347c046a611040b2": {
+"content": "9yo Labrador bloated abdomen flank hair loss RR 60 cefovecin",
+"usage": {
+"prompt_tokens": 282,
+"completion_tokens": 14,
+"total_tokens": 296
+}
+},
+"34bab26090eda605": {
+"content": "7yo Bengal cat lethargy flank hair loss 2 days temp 39.9C on cefovecin",
+"usage": {
+"prompt_tokens": 263,
+"completion_tokens": 22,
+"total_tokens": 285
+}
+},
+"a2442bef241c1d29": {
+"content": "1yo Lionhead rabbit ate ibuprofen packet since morning temp 38.4C",
+"usage": {
+"prompt_tokens": 279,
+"completion_tokens": 16,
+"total_tokens": 295
+}
+},
+"9a8c5b347ed5416b": {
+"content": "7yo Bengal cat itchy ears RR 60/min on trazodone nail trim",
+"usage": {
+"prompt_tokens": 308,
+"completion_tokens": 15,
+"total_tokens": 323
+}
+},
+"dcd71afbdb1137e2": {
+"content": "13yo lionhead rabbit lethargic laboured breathing RR 60/min since morning",
+"usage": {
+"prompt_tokens": 247,
+"completion_tokens": 16,
+"total_tokens": 263
+}
+},
+"6a5f62b31cc4908b": {
+"content": "13yo staffordshire bull terrier ate chocolate buprenorphine bright alert home visit",
+"usage": {
+"prompt_tokens": 299,
+"completion_tokens": 17,
+"total_tokens": 316
+}
+},
+"36e5415cea69809f": {
+"content": "11yo French Bulldog bloated abdomen two days RR 60/min no pale gums",
+"usage": {
+"prompt_tokens": 266,
+"completion_tokens": 16,
+"total_tokens": 282
+}
+},
+"c0fe1e7f36d837bb": {
+"content": "9yo Cavalier King Charles Spaniel bloated abdomen since morning bright alert",
+"usage": {
+"prompt_tokens": 261,
+"completion_tokens": 14,
+"total_tokens": 275
+}
+},
+"b1d3ba0b16501910": {
+"content": "5yo Bengal cat hair loss flank coughing 2 days temp 39.9C",
+"usage": {
+"prompt_tokens": 266,
+"completion_tokens": 17,
+"total_tokens": 283
+}
+},
+"0abd1a02dc3c71f8": {
+"content": "13yo Ragdoll cat ate chocolate last hour HR normal",
+"usage": {
+"prompt_tokens": 276,
+"completion_tokens": 12,
+"total_tokens": 288
+}
+},
+"f0f7e38184af1dc3": {
+"content": "9yo border collie booster vaccination fever 39.9C on off month",
+"usage": {
+"prompt_tokens": 263,
+"completion_tokens": 16,
+"total_tokens": 279
+}
+},
+"e67e3e4af750dc85": {
+"content": "3yo Siamese cat lethargic fever 39.9C last hour",
+"usage": {
+"prompt_tokens": 287,
+"completion_tokens": 15,
+"total_tokens": 302
+}
+},
+"06d45d48b3f2bd7f": {
+"content": "9yo Bengal cat itchy ears lethargic one month temp 38.4C on robenacoxib",
+"usage": {
+"prompt_tokens": 279,
+"completion_tokens": 22,
+"total_tokens": 301
+}
+},
+"839cc4add3aeaed1": {
+"content": "11yo Cavalier King Charles Spaniel small cut on paw since morning quiet responsive",
+"usage": {
+"prompt_tokens": 264,
+"completion_tokens": 16,
+"total_tokens": 280
+}
+},
+"a74a7c6a14252f57": {
+"content": "1yo Maine Coon cat bloated abdomen laboured breathing 1 month quiet responsive",
+"usage": {
+"prompt_tokens": 266,
+"completion_tokens": 16,
+"total_tokens": 282
+}
+},
+"35037dab6e1c56d0": {
+"content": "11yo Maine Coon cat not eating since morning bright alert",
+"usage": {
+"prompt_tokens": 263,
+"completion_tokens": 12,
+"total_tokens": 275
+}
+},
+"3d526336fce46443": {
+"content": "2yo Maine Coon cat ate chocolate last hour temp 38.4C on robenacoxib",
+"usage": {
+"prompt_tokens": 280,
+"completion_tokens": 22,
+"total_tokens": 302
+}
+},
+"ea726e71fd62d305": {
+"content": "13yo Maine Coon cat ate ibuprofen packet for a week temp 39.9C",
+"usage": {
+"prompt_tokens": 260,
+"completion_tokens": 18,
+"total_tokens": 278
+}
+},
+"2c376c6ae5e413bf": {
+"content": "3yo Border Collie ate ibuprofen packet pale gums quiet responsive",
+"usage": {
+"prompt_tokens": 264,
+"completion_tokens": 12,
+"total_tokens": 276
+}
+},
+"441162f6385cc322": {
+"content": "Siamese cat hair loss flank collapsed garden 1 month normal HR",
+"usage": {
+"prompt_tokens": 278,
+"completion_tokens": 13,
+"total_tokens": 291
+}
+},
+"b4d67a6cb5436274": {
+"content": "9yo cavalier king charles spaniel seizure quiet responsive",
+"usage": {
+"prompt_tokens": 286,
+"completion_tokens": 12,
+"total_tokens": 298
+}
+},
+"dbd8f1692d293bc8": {
+"content": "13yo cat straining to urinate weight check last hour HR normal",
+"usage": {
+"prompt_tokens": 265,
+"completion_tokens": 13,
+"total_tokens": 278
+}
+},
+"c8b2c417dcef8645": {
+"content": "7yo Cavalier King Charles Spaniel bloated abdomen RR 60/min",
+"usage": {
+"prompt_tokens": 280,
+"completion_tokens": 14,
+"total_tokens": 294
+}
+},
+"bc84a289985354b9": {
+"content": "5yo Siamese cat hair loss flank bloated abdomen 2 days normal HR",
+"usage": {
+"prompt_tokens": 271,
+"completion_tokens": 15,
+"total_tokens": 286
+}
+},
+"03eafcd7558a117f": {
+"content": "3yo Bengal cat hair loss on flank for two days bright alert",
+"usage": {
+"prompt_tokens": 244,
+"completion_tokens": 13,
+"total_tokens": 257
+}
+},
+"fb6bce407f4d6222": {
+"content": "border collie hair loss flank ibuprofen ingestion quiet responsive 5yo",
+"usage": {
+"prompt_tokens": 289,
+"completion_tokens": 13,
+"total_tokens": 302
+}
+},
+"460766535ee914dd": {
+"content": "cat straining to urinate since morning quiet responsive 3yo dsh",
+"usage": {
+"prompt_tokens": 273,
+"completion_tokens": 14,
+"total_tokens": 287
+}
+},
+"b37e3738742e254f": {
+"content": "2yo Maine Coon cat small cut on paw since morning temp 38.4C on buprenorphine",
+"usage": {
+"prompt_tokens": 270,
+"completion_tokens": 22,
+"total_tokens": 292
+}
+},
+"f70c627e02a6bbbe": {
+"content": "3yo Siamese cat vomiting last hour bright alert",
+"usage": {
+"prompt_tokens": 253,
+"completion_tokens": 10,
+"total_tokens": 263
+}
+},
+"769344c7e681c4fe": {
+"content": "9yo cocker spaniel booster vaccination nail trim temp 38.4C gabapentin",
+"usage": {
+"prompt_tokens": 269,
+"completion_tokens": 19,
+"total_tokens": 288
+}
+},
+"6b9458edbd88d581": {
+"content": "2yo lionhead rabbit small cut on paw CRT >2s buprenorphine",
+"usage": {
+"prompt_tokens": 289,
+"completion_tokens": 16,
+"total_tokens": 305
+}
+},
+"c0cb5ef8bded9a79": {
+"content": "9yo Maine Coon cat bloated abdomen small paw cut since morning bright alert",
+"usage": {
+"prompt_tokens": 297,
+"completion_tokens": 15,
+"total_tokens": 312
+}
+},
+"aea1bce217047734": {
+"content": "1yo Netherland Dwarf rabbit ate chocolate had seizure temp 38.4C",
+"usage": {
+"prompt_tokens": 291,
+"completion_tokens": 16,
+"total_tokens": 307
+}
+},
+"c5dbd56468c57113": {
+"content": "ragdoll cat hair loss flank bloated abdomen quiet responsive 7yo",
+"usage": {
+"prompt_tokens": 277,
+"completion_tokens": 14,
+"total_tokens": 291
+}
+},
+"9e6ed804c40afc6c": {
+"content": "9yo holland lop rabbit straining to urinate ate ibuprofen RR 60/min",
+"usage": {
+"prompt_tokens": 288,
+"completion_tokens": 16,
+"total_tokens": 304
+}
+},
+"c2744e6d8a6c8ad8": {
+"content": "9yo border collie dog seizures for a month CRT >2s cefovecin",
+"usage": {
+"prompt_tokens": 276,
+"completion_tokens": 17,
+"total_tokens": 293
+}
+},
+"746b77ec37d27852": {
+"content": "1yo Cavalier King Charles Spaniel ibuprofen ingestion RR 60/min robenacoxib",
+"usage": {
+"prompt_tokens": 274,
+"completion_tokens": 19,
+"total_tokens": 293
+}
+},
+"d6887005d14327d8": {
+"content": "5yo Bengal cat polydipsia flank hair loss CRT >2s one week",
+"usage": {
+"prompt_tokens": 258,
+"completion_tokens": 16,
+"total_tokens": 274
+}
+},
+"55fda22fa408686e": {
+"content": "2yo Staffordshire Bull Terrier bloated abdomen CRT >2s on and off month",
+"usage": {
+"prompt_tokens": 263,
+"completion_tokens": 15,
+"total_tokens": 278
+}
+},
+"1569b14e41843d16": {
+"content": "1 year old Dachshund bloated abdomen CRT >2s one week",
+"usage": {
+"prompt_tokens": 270,
+"completion_tokens": 14,
+"total_tokens": 284
+}
+},
+"6e86294f50b3a51e": {
+"content": "2yo Maine Coon cat coughing since morning bright alert",
+"usage": {
+"prompt_tokens": 280,
+"completion_tokens": 11,
+"total_tokens": 291
+}
+},
+"521668fdc5f09937": {
+"content": "9yo domestic shorthair cat weight check buprenorphine two days normal HR",
+"usage": {
+"prompt_tokens": 263,
+"completion_tokens": 16,
+"total_tokens": 279
+}
+},
+"164059ba876839a7": {
+"content": "2yo Maine Coon cat small cut on paw for a month on amoxicillin-clavulanate",
+"usage": {
+"prompt_tokens": 280,
+"completion_tokens": 20,
+"total_tokens": 300
+}
+},
+"edf0ec31923f8382": {
+"content": "7yo Labrador bloated abdomen week CRT >2s no dysuria",
+"usage": {
+"prompt_tokens": 252,
+"completion_tokens": 13,
+"total_tokens": 265
+}
+},
+"65d71a63a2993ebd": {
+"content": "2yo ragdoll cat lethargic RR 60/min last hour",
+"usage": {
+"prompt_tokens": 282,
+"completion_tokens": 14,
+"total_tokens": 296
+}
+},
+"698fa9a5e04529f6": {
+"content": "11yo cat polydipsia last hour quiet responsive on robenacoxib",
+"usage": {
+"prompt_tokens": 281,
+"completion_tokens": 16,
+"total_tokens": 297
+}
+},
+"3023aa63c4ccf622": {
+"content": "9yo Siamese cat bloated abdomen on and off for a month normal HR",
+"usage": {
+"prompt_tokens": 288,
+"completion_tokens": 15,
+"total_tokens": 303
+}
+},
+"942da4a4c615b572": {
+"content": "3yo french bulldog bloated abdomen itchy ears CRT >2s one week",
+"usage": {
+"prompt_tokens": 288,
+"completion_tokens": 15,
+"total_tokens": 303
+}
+},
+"0c188090c65e6aa4": {
+"content": "13yo cat nail trim hair loss flank since morning temp 39.9C",
+"usage": {
+"prompt_tokens": 307,
+"completion_tokens": 16,
+"total_tokens": 323
+}
+}
+}

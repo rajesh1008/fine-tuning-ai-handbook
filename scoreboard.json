@@ -1069,5 +1069,96 @@
   "value": 28.817243576049805,
   "unit": "",
   "note": "max abs logit difference, honest base vs noised embed_in"
+ },
+ {
+  "chapter": 23,
+  "metric": "embed_recall_at_10_finetuned",
+  "value": 1.0,
+  "unit": "",
+  "note": "contrastive fine-tune of all-MiniLM-L6-v2, 256 pairs"
+ },
+ {
+  "chapter": 23,
+  "metric": "embed_recall_at_10_frozen",
+  "value": 1.0,
+  "unit": "",
+  "note": "frozen all-MiniLM-L6-v2, 80 queries, 400-note corpus"
+ },
+ {
+  "chapter": 23,
+  "metric": "embed_recall_at_10_reranked",
+  "value": 1.0,
+  "unit": "",
+  "note": "bert-tiny reranker over fine-tuned MiniLM top-20"
+ },
+ {
+  "chapter": 23,
+  "metric": "ner_entity_f1_aligned",
+  "value": 0.9964,
+  "unit": "",
+  "note": "BERT-tiny token classification, correct subword alignment"
+ },
+ {
+  "chapter": 23,
+  "metric": "ner_entity_f1_misaligned",
+  "value": 0.0,
+  "unit": "",
+  "note": "injected failure: whitespace labels zipped onto WordPiece ids"
+ },
+ {
+  "chapter": 23,
+  "metric": "qa_exact_match",
+  "value": 0.85,
+  "unit": "",
+  "note": "BERT-tiny extractive QA on Juniper notes"
+ },
+ {
+  "chapter": 23,
+  "metric": "t5_rougeL",
+  "value": 0.9132,
+  "unit": "",
+  "note": "google-t5/t5-small, 256 train / 80 test Juniper summaries"
+ },
+ {
+  "chapter": 23,
+  "metric": "t5_translation_bleu",
+  "value": 0.6394,
+  "unit": "",
+  "note": "English-to-German vet phrases, 39 train / 10 test"
+ },
+ {
+  "chapter": 23,
+  "metric": "triage_macro_f1_bert_tiny",
+  "value": 0.8807,
+  "unit": "",
+  "note": "prajjwal1/bert-tiny, full 3197-note train, 400-note test"
+ },
+ {
+  "chapter": 23,
+  "metric": "triage_macro_f1_grok_3shot",
+  "value": 0.5929,
+  "unit": "",
+  "note": "grok-4.20-0309-non-reasoning, 40-note test slice, 3-shot"
+ },
+ {
+  "chapter": 23,
+  "metric": "triage_macro_f1_grok_zeroshot",
+  "value": 0.4189,
+  "unit": "",
+  "note": "grok-4.20-0309-non-reasoning, 40-note test slice, zero-shot"
+ },
+ {
+  "chapter": 23,
+  "metric": "triage_macro_f1_rules",
+  "value": 0.488,
+  "unit": "",
+  "note": "keyword rules, 400-note test"
+ },
+ {
+  "chapter": 23,
+  "metric": "triage_macro_f1_tfidf",
+  "value": 0.7784,
+  "unit": "",
+  "note": "TF-IDF + logistic regression, same full split"
  }
 ]

@@ -1,0 +1,130 @@
+{
+"56398550922772d3": {
+"content": "5yo Staffordshire Bull Terrier dog presented for nail trim that has been needed for two days; CRT >2s. Triage: routine",
+"usage": {
+"prompt_tokens": 269,
+"completion_tokens": 27,
+"total_tokens": 296
+}
+},
+"c8d604b703d21861": {
+"content": "5yo Netherland dwarf rabbit presented with itchy ears for two days, temp 39.9C. Triage: urgent",
+"usage": {
+"prompt_tokens": 305,
+"completion_tokens": 25,
+"total_tokens": 330
+}
+},
+"a09e251fa1ce1230": {
+"content": "1yo Dachshund dog ate chocolate with itchy ears for the last hour, bright and alert. Triage: urgent",
+"usage": {
+"prompt_tokens": 271,
+"completion_tokens": 24,
+"total_tokens": 295
+}
+},
+"718bc59684c7ca08": {
+"content": "7yo Cavalier King Charles Spaniel dog with bloated abdomen for one week, normal HR, booster vaccination due; Triage: urgent.",
+"usage": {
+"prompt_tokens": 275,
+"completion_tokens": 28,
+"total_tokens": 303
+}
+},
+"3079f6cdb6b3f9e0": {
+"content": "3yo Labrador dog with small cut on paw, polydipsia for the last hour and normal HR. Triage: urgent",
+"usage": {
+"prompt_tokens": 273,
+"completion_tokens": 25,
+"total_tokens": 298
+}
+},
+"f2a6178f7fa3f2c6": {
+"content": "2yo French Bulldog dog with laboured breathing on and off for a month, temp 39.9C, currently on buprenorphine, presented for nail trim. Triage: urgent",
+"usage": {
+"prompt_tokens": 298,
+"completion_tokens": 39,
+"total_tokens": 337
+}
+},
+"0addc758f9fe6b16": {
+"content": "9yo Dachshund dog coughing for two days, not limping on left hind, HR normal, currently on gabapentin; Triage: routine.",
+"usage": {
+"prompt_tokens": 291,
+"completion_tokens": 32,
+"total_tokens": 323
+}
+},
+"c3532693c8d92d46": {
+"content": "1yo Cavalier King Charles Spaniel dog collapsed in garden after eating packet of ibuprofen two days ago; HR normal. Triage: emergency",
+"usage": {
+"prompt_tokens": 293,
+"completion_tokens": 28,
+"total_tokens": 321
+}
+},
+"2916ed6499c4c4fe": {
+"content": "3yo Ragdoll cat with booster vaccination due, RR 60/min, denies increased thirst; Triage: routine.",
+"usage": {
+"prompt_tokens": 288,
+"completion_tokens": 25,
+"total_tokens": 313
+}
+},
+"b7030c6f9ac10d57": {
+"content": "13yo Maine Coon cat with left hind limb lameness for one month, pale gums and temp 39.9C. Triage: emergency",
+"usage": {
+"prompt_tokens": 300,
+"completion_tokens": 31,
+"total_tokens": 331
+}
+},
+"48f8d48d90d5a743": {
+"content": "11yo lionhead rabbit presented with a small cut on the paw for two days, bright and alert on weight check; microchip scanned and confirmed. Triage: routine",
+"usage": {
+"prompt_tokens": 293,
+"completion_tokens": 34,
+"total_tokens": 327
+}
+},
+"5521d8e9c72e51b3": {
+"content": "1yo Cavalier King Charles Spaniel dog ate a packet of ibuprofen, has been limping on the left hind for two days, temp 39.9C. Triage: emergency",
+"usage": {
+"prompt_tokens": 288,
+"completion_tokens": 38,
+"total_tokens": 326
+}
+},
+"a210f7dfb96c83b6": {
+"content": "13yo French Bulldog dog presented with lethargy and pale gums for 1 week, temp 39.9C, currently on buprenorphine; Triage: emergency.",
+"usage": {
+"prompt_tokens": 284,
+"completion_tokens": 36,
+"total_tokens": 320
+}
+},
+"6303650bd63ce4b3": {
+"content": "3yo French Bulldog with small cut on paw and on-and-off lameness for a month, currently on gabapentin, RR 60/min; Triage: routine.",
+"usage": {
+"prompt_tokens": 293,
+"completion_tokens": 37,
+"total_tokens": 330
+}
+},
+"0ca88581938b2140": {
+"content": "2yo dachshund dog presented with pale gums and laboured breathing for two days, temp 39.9C, currently on omeprazole. Triage: emergency",
+"usage": {
+"prompt_tokens": 281,
+"completion_tokens": 35,
+"total_tokens": 316
+}
+},
+"07aa0ecd37dfd84b": {
+"content": "5yo dog (cocker spaniel) with itchy ears, polydipsia since this morning, RR 60/min, on gabapentin; Mrs [NAME_575f93] to be called back on [PHONE_bf45a4] for home visit at [ADDRESS_4288",
+"usage": {
+"prompt_tokens": 324,
+"completion_tokens": 60,
+"total_tokens": 384
+}
+}
+}
