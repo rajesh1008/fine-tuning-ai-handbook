@@ -1,0 +1,227 @@
+######## ch22/train_package.py
+== train-lora ==
+base fingerprint e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6
+base revision cf967c0a9a04383db6f7b1108d86b2962634b4ac
+lora wrapped 24 modules  r 16  alpha 32
+trainable 196,608 (1.3783%)  steps 16  17s  lr 0.003  kind LORA
+loss 1:4.565 8:1.456 16:0.435
+format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4
+sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue gration after a: emergency\nP: admit now'
+delta frobenius 3.3198  delta elems 1179648
+package /workspace/book2/code/ch22/artifacts/juno-scribe-lora-r16  tensors 48  bytes 4359340
+  adapter_config.json                   1745  de5c74a2260d806e
+  adapter_model.safetensors           791488  06cd44466876496c
+  chat_template.jinja                    203  9b6201cffc03eb72
+  manifest.json                         1159  66b267da69feae2d
+  tokenizer.json                     3564460  1b1aeeb8fb96e0cf
+  tokenizer_config.json                  419  0b756549ac2957da
+  training_args.json                    1025  f7d4f8b4e22ceb8a
+== train-qlora ==
+base fingerprint e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6
+base revision cf967c0a9a04383db6f7b1108d86b2962634b4ac
+qlora wrapped 24 modules  r 16  alpha 32
+trainable 196,608 (1.5026%)  steps 16  18s  lr 0.003  kind QLORA
+loss 1:4.866 8:1.583 16:0.634
+format 0.25  S 0.0  O 0.188  A 0.188  P 0.062  all 0.0  stopped 0.375  mean_new_tokens 55.7
+sample: 'S: 2yo Ragdoll cat; smoking more than usual; small cut on paw; for the last hour\nO: temp now; small cut on paw; for the last hour\nO: temp now; small cut on paw; for the last hour\nO: temp now; small cu'
+delta frobenius 3.2268  delta elems 1179648
+package /workspace/book2/code/ch22/artifacts/juno-scribe-qlora-r16  tensors 48  bytes 4359421
+  adapter_config.json                   1823  d46b5546aaf06322
+  adapter_model.safetensors           791488  85500c0135120da9
+  chat_template.jinja                    203  9b6201cffc03eb72
+  manifest.json                         1160  ad7bdeeaf91bfdf6
+  tokenizer.json                     3564460  1b1aeeb8fb96e0cf
+  tokenizer_config.json                  419  0b756549ac2957da
+  training_args.json                    1028  6a0af65354d84b73
+######## ch22/roundtrip.py
+== roundtrip ==
+pushed repo juniper/juno-scribe-lora-r16  snapshot 49425ed73c07664a
+pulled snapshot 49425ed73c07664a  to /workspace/book2/code/ch22/artifacts/pulled-lora
+weights hash src 06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4
+weights hash dst 06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4
+weights hash match True
+pulled files 7  total_bytes 4359340  verify ok
+loaded peft_type LORA  r 16  revision cf967c0a9a04383db6f7b1108d86b2962634b4ac
+fingerprint still matches recorded True
+two loaded copies max_abs 0.000e+00  argmax 1.000
+unmerged vs merged-dense max_abs 3.276e-03  argmax 1.000
+format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4
+sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue gration after a: emergency\nP: admit now'
+format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4
+sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue gration after a: emergency\nP: admit now'
+unmerged format 0.75 all 0.0  merged format 0.75 all 0.0
+######## ch22/parity.py
+== lora-parity ==
+lora inplace merge max_abs 3.276e-03  argmax 1.000
+lora unmerged vs dense-merged max_abs 3.184e-03  argmax 1.000
+format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4
+sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue gration after a: emergency\nP: admit now'
+format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4
+sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue gration after a: emergency\nP: admit now'
+== qlora-parity ==
+qlora unmerged vs dense-merged max_abs 3.984e-03  argmax 1.000
+qlora unmerged vs requant-merged max_abs 1.985e+01  argmax 0.576
+qlora dense-merged vs requant-merged max_abs 1.985e+01  argmax 0.576
+format 0.25  S 0.0  O 0.188  A 0.188  P 0.062  all 0.0  stopped 0.375  mean_new_tokens 55.7
+sample: 'S: 2yo Ragdoll cat; smoking more than usual; small cut on paw; for the last hour\nO: temp now; small cut on paw; for the last hour\nO: temp now; small cut on paw; for the last hour\nO: temp now; small cu'
+format 0.25  S 0.0  O 0.188  A 0.188  P 0.062  all 0.0  stopped 0.375  mean_new_tokens 55.7
+sample: 'S: 2yo Ragdoll cat; smoking more than usual; small cut on paw; for the last hour\nO: temp now; small cut on paw; for the last hour\nO: temp now; small cut on paw; for the last hour\nO: temp now; small cu'
+format 0.062  S 0.0  O 0.0  A 0.062  P 0.0  all 0.0  stopped 0.25  mean_new_tokens 61.1
+sample: 'S: 2yo Ragdoll cat; smoking more than usual; small cut on paw; for the last hour\nO: temp = 2yo Ragdoll cat; alcohol = 2yo Ragdoll cat; alcohol = 2yo Ragdoll cat; alcohol = 2yo Ragdoll cat; alcohol = 2'
+######## ch22/card.py
+== model-card ==
+card bytes 1573  sha256 c70df3bb5349d17f
+manifest total_bytes 4360913  files 8  verify ok
+--- card ---
+# juno-scribe-lora-r16
+
+This is a **LoRA / QLoRA adapter**, not a standalone model. Load it on the recorded base, **EleutherAI/pythia-14m** at revision `cf967c0a9a04383db6f7b1108d86b2962634b4ac`.
+
+## Intended use
+
+Juno Scribe: turn a veterinary dictation into a four-line SOAP record. Lab artefact only, trained on synthetic Juniper notes.
+
+## Out of scope
+
+Not for clinical use. The base model is EleutherAI/pythia-14m, a 14M-parameter research checkpoint. This adapter was trained for 16 CPU steps.
+
+## Base model and lineage
+
+- Base: `EleutherAI/pythia-14m`
+- Revision: `cf967c0a9a04383db6f7b1108d86b2962634b4ac`
+- Base fingerprint: `e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6`
+- Adapter: **LORA**, rank **16**, alpha **32.0**
+- Chat template SHA-256: `9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709`
+- Package bytes: **4359340**
+
+## Training
+
+- Steps: 16, learning rate: 0.003, seed: 0
+- Train notes: 128, micro-batch: 4, accumulation: 2
+
+## Evaluation
+
+- **format**: 0.75
+- **S**: 0.125
+- **O**: 0.875
+- **A**: 0.438
+- **P**: 0.0
+- **all**: 0.0
+- **stopped**: 0.75
+- **mean_new_tokens**: 46.4
+
+## Licence
+
+Adapter code and weights: MIT. Base model (EleutherAI/pythia-14m): Apache-2.0.
+
+## Loading
+
+Use `kiln.artefact.load` on a fresh copy of the recorded base, then `verify` the manifest hashes, the chat template and the base fingerprint before serving.
+
+## Notes
+
+- Trained on the box CPU with kiln, 16 steps, for the Chapter 22 lab.
+- Do not push this package to the public Hub; a local directory stands in for the registry.
+--- end card ---
+######## ch22/inject.py
+== missing-template ==
+broken package bytes 4358975  files ['adapter_config.json', 'adapter_model.safetensors', 'manifest.json', 'tokenizer.json', 'tokenizer_config.json', 'training_args.json']
+verify issues: ['missing chat_template.jinja']
+honest load raised ValueError: package verify failed: missing chat_template.jinja
+force-loaded chat_template is None
+generate without template raised ValueError: Cannot use chat template functions because tokenizer.chat_template is not set and no template argument was passed! For information about writing templates and setting the tokenizer.chat_template attribute, please see the documentation at https://huggingface.co/docs/transformers/main/en/chat_templating
+format 0.0  S 0.0  O 0.125  A 0.188  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 24.9
+sample: 'P: report now'
+alpaca fallback format 0.0 all 0.0 stopped 0.75
+== wrong-revision ==
+honest fingerprint e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6
+noised fingerprint aca62176bbe5caad83124e38aec57aa096784ab5246a0664dd27cac42d21eecd
+fingerprints equal False
+verify on noised base: ['base_fingerprint mismatch']
+honest vs wrong-base max_abs 2.882e+01  argmax 0.152
+format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4
+sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue gration after a: emergency\nP: admit now'
+format 0.0  S 0.0  O 0.0  A 0.062  P 0.0  all 0.0  stopped 0.125  mean_new_tokens 67.2
+sample: 'S: ariedroícete\n onete: intiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniin'
+honest format 0.75 all 0.0  wrong-base format 0.0 all 0.0
+######## ch22/try_its.py
+== tamper ==
+tampered byte index 395744  of 791488
+honest sha256 06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4
+tampered sha256 adf1ac5cfa6fbab9f11ae6a35494ce48a5ab1342b992f78341f3b715922cfd39
+verify issues: ['hash mismatch adapter_model.safetensors']
+== refused-push ==
+push refused: Refusing to push to the Hugging Face Hub. Set KILN_PUSH_HUB=1 to enable a real upload, and pass a token in HF_TOKEN, never in source.
+KILN_PUSH_HUB is None
+== honest-verify ==
+honest verify ok  files 8  bytes 4360913
+######## ch22/report.py
+== package-lora ==
+trainable 196608  frac 0.013783  secs 17  delta 3.3198
+unmerged after train: format 0.75  all 0.0  stopped 0.75  mean_new 46.4
+package bytes 4359340  tensors 48
+base fingerprint e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6
+base revision cf967c0a9a04383db6f7b1108d86b2962634b4ac
+file                                bytes  sha256
+adapter_config.json                  1745  de5c74a2260d806eb632b95797850473b13754093248a7345c843e1a2142980b
+adapter_model.safetensors          791488  06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4
+chat_template.jinja                   203  9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709
+manifest.json                        1159  66b267da69feae2deb78cd09fc1b12e065534ecf7fef1397b16c1654345911a6
+tokenizer.json                    3564460  1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000
+tokenizer_config.json                 419  0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537
+training_args.json                   1025  f7d4f8b4e22ceb8a0292a0b4b1d88d4dd89cc97fad83d82699845df38da78b56
+== package-qlora ==
+trainable 196608  frac 0.015026  secs 18  delta 3.2268
+unmerged after train: format 0.25  all 0.0  stopped 0.375  mean_new 55.7
+package bytes 4359421  tensors 48
+file                                bytes  sha256
+adapter_config.json                  1823  d46b5546aaf06322167bb930ec7551597ca7b75e4ed2231790087b12390f143d
+adapter_model.safetensors          791488  85500c0135120da917b865a407ace2ce8c98ac979b4ca317c529e903a72381d4
+chat_template.jinja                   203  9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709
+manifest.json                        1160  ad7bdeeaf91bfdf66990ae29772b558626b7083658678a925b8a904eb8c13e71
+tokenizer.json                    3564460  1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000
+tokenizer_config.json                 419  0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537
+training_args.json                   1028  6a0af65354d84b7370f10f7190cf04abd44190ae386ee036b8e166724bf82536
+== roundtrip ==
+repo juniper/juno-scribe-lora-r16  snapshot 49425ed73c07664a
+hash match True  verify ok  files 7
+pulled unmerged vs merged max_abs 3.276e-03  argmax 1.000
+pulled unmerged: format 0.75  all 0.0  stopped 0.75  mean_new 46.4
+pulled merged: format 0.75  all 0.0  stopped 0.75  mean_new 46.4
+== lora-parity ==
+inplace merge max_abs 3.276e-03  argmax 1.000
+dense merge   max_abs 3.184e-03  argmax 1.000
+unmerged: format 0.75  all 0.0  stopped 0.75  mean_new 46.4
+dense merged: format 0.75  all 0.0  stopped 0.75  mean_new 46.4
+== qlora-parity ==
+dense merge   max_abs 3.984e-03  argmax 1.000
+requant merge max_abs 1.985e+01  argmax 0.576
+dense vs requant max_abs 1.985e+01  argmax 0.576
+unmerged: format 0.25  all 0.0  stopped 0.375  mean_new 55.7
+dense merged: format 0.25  all 0.0  stopped 0.375  mean_new 55.7
+requant merged: format 0.062  all 0.0  stopped 0.25  mean_new 61.1
+== model-card ==
+card bytes 1573  sha256 c70df3bb5349d17fa476e63f245533ce506825f264ce157acab509194b4e7b63
+package bytes after card 4360913  files 8  verify ok
+== missing-template ==
+verify issues: ['missing chat_template.jinja']
+honest load: ValueError: package verify failed: missing chat_template.jinja
+generate crash: ValueError: Cannot use chat template functions because tokenizer.chat_template is not set and no template argument was passed! For information about writing templates and setting the tokenizer.chat_template attribute, please see the documentation at https://huggingface.co/docs/transformers/main/en/chat_templating
+template file present False
+alpaca fallback: format 0.0  all 0.0  stopped 0.75  mean_new 24.9
+== wrong-revision ==
+fingerprints equal False
+verify issues: ['base_fingerprint mismatch']
+max_abs 2.882e+01  argmax 0.152
+honest base: format 0.75  all 0.0  stopped 0.75  mean_new 46.4
+noised base: format 0.0  all 0.0  stopped 0.125  mean_new 67.2
+== tamper ==
+hash changed True  issues ['hash mismatch adapter_model.safetensors']
+honest 06cd44466876496c  tampered adf1ac5cfa6fbab9
+== refused-push ==
+flag None
+raised Refusing to push to the Hugging Face Hub. Set KILN_PUSH_HUB=1 to enable a real upload, and pass a token in HF_TOKEN, never in source.
+== honest-verify ==
+issues ok  files 8  bytes 4360913
+scoreboard updated
+== report-done ==

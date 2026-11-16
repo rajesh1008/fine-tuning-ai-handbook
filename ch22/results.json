@@ -1,0 +1,725 @@
+{
+ "train-lora": {
+  "log": [
+   "base fingerprint e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+   "base revision cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+   "lora wrapped 24 modules  r 16  alpha 32",
+   "trainable 196,608 (1.3783%)  steps 16  17s  lr 0.003  kind LORA",
+   "loss 1:4.565 8:1.456 16:0.435",
+   "format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue gration after a: emergency\\nP: admit now'",
+   "delta frobenius 3.3198  delta elems 1179648",
+   "package /workspace/book2/code/ch22/artifacts/juno-scribe-lora-r16  tensors 48  bytes 4359340",
+   "  adapter_config.json                   1745  de5c74a2260d806e",
+   "  adapter_model.safetensors           791488  06cd44466876496c",
+   "  chat_template.jinja                    203  9b6201cffc03eb72",
+   "  manifest.json                         1159  66b267da69feae2d",
+   "  tokenizer.json                     3564460  1b1aeeb8fb96e0cf",
+   "  tokenizer_config.json                  419  0b756549ac2957da",
+   "  training_args.json                    1025  f7d4f8b4e22ceb8a"
+  ],
+  "value": {
+   "training": {
+    "name": "juno-scribe-lora-r16",
+    "kind": "LORA",
+    "steps": 16,
+    "lr": 0.003,
+    "mb": 4,
+    "accum": 2,
+    "n_train": 128,
+    "n_eval": 16,
+    "seed": 0,
+    "warmup": 3,
+    "r": 16,
+    "lora_alpha": 32,
+    "base_name": "EleutherAI/pythia-14m",
+    "base_revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+    "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+    "scores": {
+     "format": 0.75,
+     "S": 0.125,
+     "O": 0.875,
+     "A": 0.438,
+     "P": 0.0,
+     "all": 0.0,
+     "stopped": 0.75,
+     "mean_new_tokens": 46.4
+    },
+    "secs": 17,
+    "trainable": 196608,
+    "frac": 0.013783,
+    "intended_use": "Juno Scribe: turn a veterinary dictation into a four-line SOAP record. Lab artefact only, trained on synthetic Juniper notes.",
+    "out_of_scope": "Not for clinical use. The base model is EleutherAI/pythia-14m, a 14M-parameter research checkpoint. This adapter was trained for 16 CPU steps.",
+    "licence": "Adapter code and weights: MIT. Base model (EleutherAI/pythia-14m): Apache-2.0."
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.564724922180176,
+     "raw": 1547.4417724609375,
+     "denom": 339.0,
+     "lr": 0.001,
+     "grad": 30.535144104649554
+    },
+    {
+     "step": 8,
+     "loss": 1.4559415578842163,
+     "raw": 476.0928955078125,
+     "denom": 327.0,
+     "lr": 0.0020319073305638032,
+     "grad": 9.503510965138158
+    },
+    {
+     "step": 16,
+     "loss": 0.43469104170799255,
+     "raw": 157.7928466796875,
+     "denom": 363.0,
+     "lr": 0.0,
+     "grad": 5.82753732538183
+    }
+   ],
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue gration after a: emergency\nP: admit now",
+   "package": {
+    "dir": "/workspace/book2/code/ch22/artifacts/juno-scribe-lora-r16",
+    "n_tensors": 48,
+    "total_bytes": 4359340,
+    "files": [
+     {
+      "name": "adapter_config.json",
+      "bytes": 1745,
+      "sha256": "de5c74a2260d806eb632b95797850473b13754093248a7345c843e1a2142980b",
+      "manifest": "de5c74a2260d806eb632b95797850473b13754093248a7345c843e1a2142980b"
+     },
+     {
+      "name": "adapter_model.safetensors",
+      "bytes": 791488,
+      "sha256": "06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4",
+      "manifest": "06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4"
+     },
+     {
+      "name": "chat_template.jinja",
+      "bytes": 203,
+      "sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+      "manifest": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709"
+     },
+     {
+      "name": "manifest.json",
+      "bytes": 1159,
+      "sha256": "66b267da69feae2deb78cd09fc1b12e065534ecf7fef1397b16c1654345911a6"
+     },
+     {
+      "name": "tokenizer.json",
+      "bytes": 3564460,
+      "sha256": "1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000",
+      "manifest": "1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000"
+     },
+     {
+      "name": "tokenizer_config.json",
+      "bytes": 419,
+      "sha256": "0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537",
+      "manifest": "0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537"
+     },
+     {
+      "name": "training_args.json",
+      "bytes": 1025,
+      "sha256": "f7d4f8b4e22ceb8a0292a0b4b1d88d4dd89cc97fad83d82699845df38da78b56",
+      "manifest": "f7d4f8b4e22ceb8a0292a0b4b1d88d4dd89cc97fad83d82699845df38da78b56"
+     }
+    ],
+    "config": {
+     "peft_type": "LORA",
+     "base_model_name_or_path": "EleutherAI/pythia-14m",
+     "base_revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+     "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+     "r": 16,
+     "lora_alpha": 32.0,
+     "lora_scale": 2.0,
+     "target_modules": [
+      "dense",
+      "dense_4h_to_h",
+      "dense_h_to_4h",
+      "query_key_value"
+     ],
+     "wrapped_modules": [
+      "gpt_neox.layers.0.attention.query_key_value",
+      "gpt_neox.layers.0.attention.dense",
+      "gpt_neox.layers.0.mlp.dense_h_to_4h",
+      "gpt_neox.layers.0.mlp.dense_4h_to_h",
+      "gpt_neox.layers.1.attention.query_key_value",
+      "gpt_neox.layers.1.attention.dense",
+      "gpt_neox.layers.1.mlp.dense_h_to_4h",
+      "gpt_neox.layers.1.mlp.dense_4h_to_h",
+      "gpt_neox.layers.2.attention.query_key_value",
+      "gpt_neox.layers.2.attention.dense",
+      "gpt_neox.layers.2.mlp.dense_h_to_4h",
+      "gpt_neox.layers.2.mlp.dense_4h_to_h",
+      "gpt_neox.layers.3.attention.query_key_value",
+      "gpt_neox.layers.3.attention.dense",
+      "gpt_neox.layers.3.mlp.dense_h_to_4h",
+      "gpt_neox.layers.3.mlp.dense_4h_to_h",
+      "gpt_neox.layers.4.attention.query_key_value",
+      "gpt_neox.layers.4.attention.dense",
+      "gpt_neox.layers.4.mlp.dense_h_to_4h",
+      "gpt_neox.layers.4.mlp.dense_4h_to_h",
+      "gpt_neox.layers.5.attention.query_key_value",
+      "gpt_neox.layers.5.attention.dense",
+      "gpt_neox.layers.5.mlp.dense_h_to_4h",
+      "gpt_neox.layers.5.mlp.dense_4h_to_h"
+     ],
+     "bias": "none",
+     "task_type": "CAUSAL_LM",
+     "fan_in_fan_out": false,
+     "lora_dropout": 0.0,
+     "quantization": null,
+     "chat_template_sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+     "tokenizer_name": "EleutherAI/pythia-14m"
+    },
+    "delta_norm": 3.3198202800545022,
+    "delta_elems": 1179648
+   }
+  }
+ },
+ "train-qlora": {
+  "log": [
+   "base fingerprint e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+   "base revision cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+   "qlora wrapped 24 modules  r 16  alpha 32",
+   "trainable 196,608 (1.5026%)  steps 16  18s  lr 0.003  kind QLORA",
+   "loss 1:4.866 8:1.583 16:0.634",
+   "format 0.25  S 0.0  O 0.188  A 0.188  P 0.062  all 0.0  stopped 0.375  mean_new_tokens 55.7",
+   "sample: 'S: 2yo Ragdoll cat; smoking more than usual; small cut on paw; for the last hour\\nO: temp now; small cut on paw; for the last hour\\nO: temp now; small cut on paw; for the last hour\\nO: temp now; small cu'",
+   "delta frobenius 3.2268  delta elems 1179648",
+   "package /workspace/book2/code/ch22/artifacts/juno-scribe-qlora-r16  tensors 48  bytes 4359421",
+   "  adapter_config.json                   1823  d46b5546aaf06322",
+   "  adapter_model.safetensors           791488  85500c0135120da9",
+   "  chat_template.jinja                    203  9b6201cffc03eb72",
+   "  manifest.json                         1160  ad7bdeeaf91bfdf6",
+   "  tokenizer.json                     3564460  1b1aeeb8fb96e0cf",
+   "  tokenizer_config.json                  419  0b756549ac2957da",
+   "  training_args.json                    1028  6a0af65354d84b73"
+  ],
+  "value": {
+   "training": {
+    "name": "juno-scribe-qlora-r16",
+    "kind": "QLORA",
+    "steps": 16,
+    "lr": 0.003,
+    "mb": 4,
+    "accum": 2,
+    "n_train": 128,
+    "n_eval": 16,
+    "seed": 0,
+    "warmup": 3,
+    "r": 16,
+    "lora_alpha": 32,
+    "base_name": "EleutherAI/pythia-14m",
+    "base_revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+    "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+    "scores": {
+     "format": 0.25,
+     "S": 0.0,
+     "O": 0.188,
+     "A": 0.188,
+     "P": 0.062,
+     "all": 0.0,
+     "stopped": 0.375,
+     "mean_new_tokens": 55.7
+    },
+    "secs": 18,
+    "trainable": 196608,
+    "frac": 0.015026,
+    "intended_use": "Juno Scribe: turn a veterinary dictation into a four-line SOAP record. Lab artefact only, trained on synthetic Juniper notes.",
+    "out_of_scope": "Not for clinical use. The base model is EleutherAI/pythia-14m, a 14M-parameter research checkpoint. This adapter was trained for 16 CPU steps.",
+    "licence": "Adapter code and weights: MIT. Base model (EleutherAI/pythia-14m): Apache-2.0."
+   },
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.865636348724365,
+     "raw": 1649.45068359375,
+     "denom": 339.0,
+     "lr": 0.001,
+     "grad": 39.86017468770666
+    },
+    {
+     "step": 8,
+     "loss": 1.5833426713943481,
+     "raw": 517.7530517578125,
+     "denom": 327.0,
+     "lr": 0.0020319073305638032,
+     "grad": 11.184975710497756
+    },
+    {
+     "step": 16,
+     "loss": 0.6335983872413635,
+     "raw": 229.9962158203125,
+     "denom": 363.0,
+     "lr": 0.0,
+     "grad": 5.936835458076193
+    }
+   ],
+   "sample": "S: 2yo Ragdoll cat; smoking more than usual; small cut on paw; for the last hour\nO: temp now; small cut on paw; for the last hour\nO: temp now; small cut on paw; for the last hour\nO: temp now; small cut on paw; for the last hour\nO: temp now",
+   "package": {
+    "dir": "/workspace/book2/code/ch22/artifacts/juno-scribe-qlora-r16",
+    "n_tensors": 48,
+    "total_bytes": 4359421,
+    "files": [
+     {
+      "name": "adapter_config.json",
+      "bytes": 1823,
+      "sha256": "d46b5546aaf06322167bb930ec7551597ca7b75e4ed2231790087b12390f143d",
+      "manifest": "d46b5546aaf06322167bb930ec7551597ca7b75e4ed2231790087b12390f143d"
+     },
+     {
+      "name": "adapter_model.safetensors",
+      "bytes": 791488,
+      "sha256": "85500c0135120da917b865a407ace2ce8c98ac979b4ca317c529e903a72381d4",
+      "manifest": "85500c0135120da917b865a407ace2ce8c98ac979b4ca317c529e903a72381d4"
+     },
+     {
+      "name": "chat_template.jinja",
+      "bytes": 203,
+      "sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+      "manifest": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709"
+     },
+     {
+      "name": "manifest.json",
+      "bytes": 1160,
+      "sha256": "ad7bdeeaf91bfdf66990ae29772b558626b7083658678a925b8a904eb8c13e71"
+     },
+     {
+      "name": "tokenizer.json",
+      "bytes": 3564460,
+      "sha256": "1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000",
+      "manifest": "1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000"
+     },
+     {
+      "name": "tokenizer_config.json",
+      "bytes": 419,
+      "sha256": "0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537",
+      "manifest": "0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537"
+     },
+     {
+      "name": "training_args.json",
+      "bytes": 1028,
+      "sha256": "6a0af65354d84b7370f10f7190cf04abd44190ae386ee036b8e166724bf82536",
+      "manifest": "6a0af65354d84b7370f10f7190cf04abd44190ae386ee036b8e166724bf82536"
+     }
+    ],
+    "config": {
+     "peft_type": "QLORA",
+     "base_model_name_or_path": "EleutherAI/pythia-14m",
+     "base_revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+     "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+     "r": 16,
+     "lora_alpha": 32.0,
+     "lora_scale": 2.0,
+     "target_modules": [
+      "dense",
+      "dense_4h_to_h",
+      "dense_h_to_4h",
+      "query_key_value"
+     ],
+     "wrapped_modules": [
+      "gpt_neox.layers.0.attention.query_key_value",
+      "gpt_neox.layers.0.attention.dense",
+      "gpt_neox.layers.0.mlp.dense_h_to_4h",
+      "gpt_neox.layers.0.mlp.dense_4h_to_h",
+      "gpt_neox.layers.1.attention.query_key_value",
+      "gpt_neox.layers.1.attention.dense",
+      "gpt_neox.layers.1.mlp.dense_h_to_4h",
+      "gpt_neox.layers.1.mlp.dense_4h_to_h",
+      "gpt_neox.layers.2.attention.query_key_value",
+      "gpt_neox.layers.2.attention.dense",
+      "gpt_neox.layers.2.mlp.dense_h_to_4h",
+      "gpt_neox.layers.2.mlp.dense_4h_to_h",
+      "gpt_neox.layers.3.attention.query_key_value",
+      "gpt_neox.layers.3.attention.dense",
+      "gpt_neox.layers.3.mlp.dense_h_to_4h",
+      "gpt_neox.layers.3.mlp.dense_4h_to_h",
+      "gpt_neox.layers.4.attention.query_key_value",
+      "gpt_neox.layers.4.attention.dense",
+      "gpt_neox.layers.4.mlp.dense_h_to_4h",
+      "gpt_neox.layers.4.mlp.dense_4h_to_h",
+      "gpt_neox.layers.5.attention.query_key_value",
+      "gpt_neox.layers.5.attention.dense",
+      "gpt_neox.layers.5.mlp.dense_h_to_4h",
+      "gpt_neox.layers.5.mlp.dense_4h_to_h"
+     ],
+     "bias": "none",
+     "task_type": "CAUSAL_LM",
+     "fan_in_fan_out": false,
+     "lora_dropout": 0.0,
+     "quantization": {
+      "kind": "nf4",
+      "block": 64,
+      "double": true,
+      "dq_block": 256
+     },
+     "chat_template_sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+     "tokenizer_name": "EleutherAI/pythia-14m"
+    },
+    "delta_norm": 3.2267777703635883,
+    "delta_elems": 1179648
+   }
+  }
+ },
+ "roundtrip": {
+  "log": [
+   "pushed repo juniper/juno-scribe-lora-r16  snapshot 49425ed73c07664a",
+   "pulled snapshot 49425ed73c07664a  to /workspace/book2/code/ch22/artifacts/pulled-lora",
+   "weights hash src 06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4",
+   "weights hash dst 06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4",
+   "weights hash match True",
+   "pulled files 7  total_bytes 4359340  verify ok",
+   "loaded peft_type LORA  r 16  revision cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+   "fingerprint still matches recorded True",
+   "two loaded copies max_abs 0.000e+00  argmax 1.000",
+   "unmerged vs merged-dense max_abs 3.276e-03  argmax 1.000",
+   "format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue gration after a: emergency\\nP: admit now'",
+   "format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue gration after a: emergency\\nP: admit now'",
+   "unmerged format 0.75 all 0.0  merged format 0.75 all 0.0"
+  ],
+  "value": {
+   "repo_id": "juniper/juno-scribe-lora-r16",
+   "snapshot": "49425ed73c07664a",
+   "weights_hash_src": "06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4",
+   "weights_hash_dst": "06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4",
+   "hash_match": true,
+   "verify": [],
+   "n_files": 7,
+   "total_bytes": 4359340,
+   "two_copies": {
+    "max_abs": 0.0,
+    "argmax_agree": 1.0,
+    "tokens": 99
+   },
+   "unmerged_vs_merged": {
+    "max_abs": 0.003275752067565918,
+    "argmax_agree": 1.0,
+    "tokens": 99
+   },
+   "score_unmerged": {
+    "format": 0.75,
+    "S": 0.125,
+    "O": 0.875,
+    "A": 0.438,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.75,
+    "mean_new_tokens": 46.4
+   },
+   "score_merged": {
+    "format": 0.75,
+    "S": 0.125,
+    "O": 0.875,
+    "A": 0.438,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.75,
+    "mean_new_tokens": 46.4
+   },
+   "sample_unmerged": "S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue gration after a: emergency\nP: admit now",
+   "sample_merged": "S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue gration after a: emergency\nP: admit now",
+   "fingerprint_ok": true,
+   "base_revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac"
+  }
+ },
+ "lora-parity": {
+  "log": [
+   "lora inplace merge max_abs 3.276e-03  argmax 1.000",
+   "lora unmerged vs dense-merged max_abs 3.184e-03  argmax 1.000",
+   "format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue gration after a: emergency\\nP: admit now'",
+   "format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue gration after a: emergency\\nP: admit now'"
+  ],
+  "value": {
+   "inplace": {
+    "max_abs": 0.003275752067565918,
+    "argmax_agree": 1.0
+   },
+   "dense": {
+    "max_abs": 0.0031843185424804688,
+    "argmax_agree": 1.0,
+    "tokens": 99
+   },
+   "score_unmerged": {
+    "format": 0.75,
+    "S": 0.125,
+    "O": 0.875,
+    "A": 0.438,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.75,
+    "mean_new_tokens": 46.4
+   },
+   "score_merged": {
+    "format": 0.75,
+    "S": 0.125,
+    "O": 0.875,
+    "A": 0.438,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.75,
+    "mean_new_tokens": 46.4
+   }
+  }
+ },
+ "qlora-parity": {
+  "log": [
+   "qlora unmerged vs dense-merged max_abs 3.984e-03  argmax 1.000",
+   "qlora unmerged vs requant-merged max_abs 1.985e+01  argmax 0.576",
+   "qlora dense-merged vs requant-merged max_abs 1.985e+01  argmax 0.576",
+   "format 0.25  S 0.0  O 0.188  A 0.188  P 0.062  all 0.0  stopped 0.375  mean_new_tokens 55.7",
+   "sample: 'S: 2yo Ragdoll cat; smoking more than usual; small cut on paw; for the last hour\\nO: temp now; small cut on paw; for the last hour\\nO: temp now; small cut on paw; for the last hour\\nO: temp now; small cu'",
+   "format 0.25  S 0.0  O 0.188  A 0.188  P 0.062  all 0.0  stopped 0.375  mean_new_tokens 55.7",
+   "sample: 'S: 2yo Ragdoll cat; smoking more than usual; small cut on paw; for the last hour\\nO: temp now; small cut on paw; for the last hour\\nO: temp now; small cut on paw; for the last hour\\nO: temp now; small cu'",
+   "format 0.062  S 0.0  O 0.0  A 0.062  P 0.0  all 0.0  stopped 0.25  mean_new_tokens 61.1",
+   "sample: 'S: 2yo Ragdoll cat; smoking more than usual; small cut on paw; for the last hour\\nO: temp = 2yo Ragdoll cat; alcohol = 2yo Ragdoll cat; alcohol = 2yo Ragdoll cat; alcohol = 2yo Ragdoll cat; alcohol = 2'"
+  ],
+  "value": {
+   "dense": {
+    "max_abs": 0.003983974456787109,
+    "argmax_agree": 1.0,
+    "tokens": 99
+   },
+   "requant": {
+    "max_abs": 19.848722457885742,
+    "argmax_agree": 0.5757575631141663,
+    "tokens": 99
+   },
+   "dense_vs_requant": {
+    "max_abs": 19.848751068115234,
+    "argmax_agree": 0.5757575631141663,
+    "tokens": 99
+   },
+   "score_unmerged": {
+    "format": 0.25,
+    "S": 0.0,
+    "O": 0.188,
+    "A": 0.188,
+    "P": 0.062,
+    "all": 0.0,
+    "stopped": 0.375,
+    "mean_new_tokens": 55.7
+   },
+   "score_dense": {
+    "format": 0.25,
+    "S": 0.0,
+    "O": 0.188,
+    "A": 0.188,
+    "P": 0.062,
+    "all": 0.0,
+    "stopped": 0.375,
+    "mean_new_tokens": 55.7
+   },
+   "score_requant": {
+    "format": 0.062,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.062,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.25,
+    "mean_new_tokens": 61.1
+   }
+  }
+ },
+ "model-card": {
+  "log": [
+   "card bytes 1573  sha256 c70df3bb5349d17f",
+   "manifest total_bytes 4360913  files 8  verify ok",
+   "--- card ---",
+   "# juno-scribe-lora-r16",
+   "",
+   "This is a **LoRA / QLoRA adapter**, not a standalone model. Load it on the recorded base, **EleutherAI/pythia-14m** at revision `cf967c0a9a04383db6f7b1108d86b2962634b4ac`.",
+   "",
+   "## Intended use",
+   "",
+   "Juno Scribe: turn a veterinary dictation into a four-line SOAP record. Lab artefact only, trained on synthetic Juniper notes.",
+   "",
+   "## Out of scope",
+   "",
+   "Not for clinical use. The base model is EleutherAI/pythia-14m, a 14M-parameter research checkpoint. This adapter was trained for 16 CPU steps.",
+   "",
+   "## Base model and lineage",
+   "",
+   "- Base: `EleutherAI/pythia-14m`",
+   "- Revision: `cf967c0a9a04383db6f7b1108d86b2962634b4ac`",
+   "- Base fingerprint: `e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6`",
+   "- Adapter: **LORA**, rank **16**, alpha **32.0**",
+   "- Chat template SHA-256: `9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709`",
+   "- Package bytes: **4359340**",
+   "",
+   "## Training",
+   "",
+   "- Steps: 16, learning rate: 0.003, seed: 0",
+   "- Train notes: 128, micro-batch: 4, accumulation: 2",
+   "",
+   "## Evaluation",
+   "",
+   "- **format**: 0.75",
+   "- **S**: 0.125",
+   "- **O**: 0.875",
+   "- **A**: 0.438",
+   "- **P**: 0.0",
+   "- **all**: 0.0",
+   "- **stopped**: 0.75",
+   "- **mean_new_tokens**: 46.4",
+   "",
+   "## Licence",
+   "",
+   "Adapter code and weights: MIT. Base model (EleutherAI/pythia-14m): Apache-2.0.",
+   "",
+   "## Loading",
+   "",
+   "Use `kiln.artefact.load` on a fresh copy of the recorded base, then `verify` the manifest hashes, the chat template and the base fingerprint before serving.",
+   "",
+   "## Notes",
+   "",
+   "- Trained on the box CPU with kiln, 16 steps, for the Chapter 22 lab.",
+   "- Do not push this package to the public Hub; a local directory stands in for the registry.",
+   "--- end card ---"
+  ],
+  "value": {
+   "bytes": 1573,
+   "sha256": "c70df3bb5349d17fa476e63f245533ce506825f264ce157acab509194b4e7b63",
+   "total_bytes": 4360913,
+   "n_files": 8,
+   "verify": [],
+   "text": "# juno-scribe-lora-r16\n\nThis is a **LoRA / QLoRA adapter**, not a standalone model. Load it on the recorded base, **EleutherAI/pythia-14m** at revision `cf967c0a9a04383db6f7b1108d86b2962634b4ac`.\n\n## Intended use\n\nJuno Scribe: turn a veterinary dictation into a four-line SOAP record. Lab artefact only, trained on synthetic Juniper notes.\n\n## Out of scope\n\nNot for clinical use. The base model is EleutherAI/pythia-14m, a 14M-parameter research checkpoint. This adapter was trained for 16 CPU steps.\n\n## Base model and lineage\n\n- Base: `EleutherAI/pythia-14m`\n- Revision: `cf967c0a9a04383db6f7b1108d86b2962634b4ac`\n- Base fingerprint: `e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6`\n- Adapter: **LORA**, rank **16**, alpha **32.0**\n- Chat template SHA-256: `9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709`\n- Package bytes: **4359340**\n\n## Training\n\n- Steps: 16, learning rate: 0.003, seed: 0\n- Train notes: 128, micro-batch: 4, accumulation: 2\n\n## Evaluation\n\n- **format**: 0.75\n- **S**: 0.125\n- **O**: 0.875\n- **A**: 0.438\n- **P**: 0.0\n- **all**: 0.0\n- **stopped**: 0.75\n- **mean_new_tokens**: 46.4\n\n## Licence\n\nAdapter code and weights: MIT. Base model (EleutherAI/pythia-14m): Apache-2.0.\n\n## Loading\n\nUse `kiln.artefact.load` on a fresh copy of the recorded base, then `verify` the manifest hashes, the chat template and the base fingerprint before serving.\n\n## Notes\n\n- Trained on the box CPU with kiln, 16 steps, for the Chapter 22 lab.\n- Do not push this package to the public Hub; a local directory stands in for the registry.\n",
+   "scores": {
+    "format": 0.75,
+    "S": 0.125,
+    "O": 0.875,
+    "A": 0.438,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.75,
+    "mean_new_tokens": 46.4
+   }
+  }
+ },
+ "wrong-revision": {
+  "log": [
+   "honest fingerprint e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+   "noised fingerprint aca62176bbe5caad83124e38aec57aa096784ab5246a0664dd27cac42d21eecd",
+   "fingerprints equal False",
+   "verify on noised base: ['base_fingerprint mismatch']",
+   "honest vs wrong-base max_abs 2.882e+01  argmax 0.152",
+   "format 0.75  S 0.125  O 0.875  A 0.438  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 46.4",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual and small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue gration after a: emergency\\nP: admit now'",
+   "format 0.0  S 0.0  O 0.0  A 0.062  P 0.0  all 0.0  stopped 0.125  mean_new_tokens 67.2",
+   "sample: 'S: ariedro\u00edcete\\n onete: intiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniin'",
+   "honest format 0.75 all 0.0  wrong-base format 0.0 all 0.0"
+  ],
+  "value": {
+   "issues": [
+    "base_fingerprint mismatch"
+   ],
+   "fp_honest": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+   "fp_wrong": "aca62176bbe5caad83124e38aec57aa096784ab5246a0664dd27cac42d21eecd",
+   "fingerprints_equal": false,
+   "gap": {
+    "max_abs": 28.817243576049805,
+    "argmax_agree": 0.1515151560306549,
+    "tokens": 99
+   },
+   "score_honest": {
+    "format": 0.75,
+    "S": 0.125,
+    "O": 0.875,
+    "A": 0.438,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.75,
+    "mean_new_tokens": 46.4
+   },
+   "score_wrong": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.062,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.125,
+    "mean_new_tokens": 67.2
+   },
+   "sample_wrong": "S: ariedro\u00edcete\n onete: intiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniiniini"
+  }
+ },
+ "tamper": {
+  "log": [
+   "tampered byte index 395744  of 791488",
+   "honest sha256 06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4",
+   "tampered sha256 adf1ac5cfa6fbab9f11ae6a35494ce48a5ab1342b992f78341f3b715922cfd39",
+   "verify issues: ['hash mismatch adapter_model.safetensors']"
+  ],
+  "value": {
+   "index": 395744,
+   "nbytes": 791488,
+   "honest": "06cd44466876496cb95d62f95580d6e18ac6d82f063663183111ceae5ce4e8b4",
+   "tampered": "adf1ac5cfa6fbab9f11ae6a35494ce48a5ab1342b992f78341f3b715922cfd39",
+   "issues": [
+    "hash mismatch adapter_model.safetensors"
+   ],
+   "hash_changed": true
+  }
+ },
+ "refused-push": {
+  "log": [
+   "push refused: Refusing to push to the Hugging Face Hub. Set KILN_PUSH_HUB=1 to enable a real upload, and pass a token in HF_TOKEN, never in source.",
+   "KILN_PUSH_HUB is None"
+  ],
+  "value": {
+   "raised": "Refusing to push to the Hugging Face Hub. Set KILN_PUSH_HUB=1 to enable a real upload, and pass a token in HF_TOKEN, never in source.",
+   "flag": null
+  }
+ },
+ "honest-verify": {
+  "log": [
+   "honest verify ok  files 8  bytes 4360913"
+  ],
+  "value": {
+   "issues": [],
+   "n_files": 8,
+   "total_bytes": 4360913
+  }
+ },
+ "missing-template": {
+  "log": [
+   "broken package bytes 4358975  files ['adapter_config.json', 'adapter_model.safetensors', 'manifest.json', 'tokenizer.json', 'tokenizer_config.json', 'training_args.json']",
+   "verify issues: ['missing chat_template.jinja']",
+   "honest load raised ValueError: package verify failed: missing chat_template.jinja",
+   "force-loaded chat_template is None",
+   "generate without template raised ValueError: Cannot use chat template functions because tokenizer.chat_template is not set and no template argument was passed! For information about writing templates and setting the tokenizer.chat_template attribute, please see the documentation at https://huggingface.co/docs/transformers/main/en/chat_templating",
+   "format 0.0  S 0.0  O 0.125  A 0.188  P 0.0  all 0.0  stopped 0.75  mean_new_tokens 24.9",
+   "sample: 'P: report now'",
+   "alpaca fallback format 0.0 all 0.0 stopped 0.75"
+  ],
+  "value": {
+   "issues": [
+    "missing chat_template.jinja"
+   ],
+   "honest_load": "ValueError: package verify failed: missing chat_template.jinja",
+   "generate_crash": "ValueError: Cannot use chat template functions because tokenizer.chat_template is not set and no template argument was passed! For information about writing templates and setting the tokenizer.chat_template attribute, please see the documentation at https://huggingface.co/docs/transformers/main/en/chat_templating",
+   "score_fallback": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.125,
+    "A": 0.188,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.75,
+    "mean_new_tokens": 24.9
+   },
+   "sample_fallback": "P: report now",
+   "has_template_file": false,
+   "n_files": 6,
+   "total_bytes": 4358975
+  }
+ }
+}

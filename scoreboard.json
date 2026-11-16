@@ -1020,5 +1020,54 @@
   "value": 0.562,
   "unit": "fraction",
   "note": "trained with kiln template, generated with Alpaca template, 16 notes"
+ },
+ {
+  "chapter": 22,
+  "metric": "lora_dense_merge_gap",
+  "value": 0.0031843185424804688,
+  "unit": "",
+  "note": "max abs logit difference, unmerged LoRA vs dense-merged"
+ },
+ {
+  "chapter": 22,
+  "metric": "lora_package_bytes",
+  "value": 4360913,
+  "unit": "bytes",
+  "note": "Scribe LoRA r=16 package, including the model card"
+ },
+ {
+  "chapter": 22,
+  "metric": "missing_template_caught",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "verify() reported missing chat_template.jinja"
+ },
+ {
+  "chapter": 22,
+  "metric": "qlora_dense_merge_gap",
+  "value": 0.003983974456787109,
+  "unit": "",
+  "note": "max abs logit difference, unmerged QLoRA vs dequant+delta dense merge"
+ },
+ {
+  "chapter": 22,
+  "metric": "qlora_requant_merge_gap",
+  "value": 19.848722457885742,
+  "unit": "",
+  "note": "max abs logit difference, unmerged QLoRA vs merge-and-requantise"
+ },
+ {
+  "chapter": 22,
+  "metric": "roundtrip_hash_match",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "adapter_model.safetensors SHA-256 after local-hub push and pull"
+ },
+ {
+  "chapter": 22,
+  "metric": "wrong_base_gap",
+  "value": 28.817243576049805,
+  "unit": "",
+  "note": "max abs logit difference, honest base vs noised embed_in"
  }
 ]
