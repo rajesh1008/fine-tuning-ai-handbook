@@ -1,0 +1,138 @@
+######## projects/scribe/prepare.py
+== prepare ==
+packaged decoder notes 3997  (train 3197, dev 400, test 400)
+triage labels emergency=1338 routine=1191 urgent=1468
+pii leftover rows 0 / 3997  hits {}
+decoder assistant sample: 'routine'
+decoder is a triage corpus, not a SOAP corpus
+soap train 1022  dev 128  test 64
+dropped train contam 0  dev contam 0  exact dups 2
+exact record overlap train-vs-test 0
+soap pii leftover rows 0 / 1214
+######## projects/scribe/train_first.py
+== first-attempt (triage notes as Scribe targets) ==
+first-attempt train rows 512  task triage  sample label 'routine'
+trainable 98,304 (0.69%)  steps 40  31s  lr 0.003  task triage
+loss 1:7.743 8:0.751 16:0.586 24:0.386 32:0.415 40:0.319
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 1.0  mean_new_tokens 2.0
+sample: 'urgent'
+gold:   'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+triage exact-first-token 0.438  sample 'urgent'  gold 'routine'
+monitor quiet
+######## projects/scribe/train_ship.py
+== alpha=32, r=8, 512 notes (the mistuned scale, already measured) ==
+shipped train 512 of 1022  test 64  overlap 0
+trainable 98,304 (0.69%)  wrapped 24  examples 512  steps 60  40s  lr 0.003  r=8  lora
+loss 1:4.363 8:1.288 16:0.382 24:0.220 32:0.224 40:0.140 48:0.122 56:0.123 60:0.104
+grad 1:46.33 8:24.31 16:7.73 24:4.07 32:5.41 40:1.52 48:1.61 56:1.14 60:0.78
+adapter_l2 8.5561
+format 0.719  S 0.172  O 0.969  A 0.484  P 0.391  all 0.078  stopped 0.703  mean_new_tokens 50.5
+sample: 'S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+monitor quiet
+== wrong-lr LoRA r=8 lr=1e-3 (correct SOAP data, Chapter 15 default rate) ==
+soap train 1022  test 64  overlap 0
+trainable 98,304 (0.69%)  wrapped 24  examples 1022  steps 60  47s  lr 0.001  r=8  lora
+loss 1:4.556 8:1.296 16:0.414 24:0.200 32:0.177 40:0.152 48:0.146 56:0.121 60:0.145
+grad 1:57.60 8:26.44 16:6.97 24:3.22 32:1.79 40:2.01 48:1.47 56:2.10 60:2.40
+adapter_l2 8.1753
+format 0.969  S 0.391  O 1.0  A 0.422  P 0.234  all 0.094  stopped 0.875  mean_new_tokens 43.5
+sample: 'S: 5yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue gps'
+monitor quiet
+== unretuned LoRA r=8 lr=3e-3 on all 1,022 train notes ==
+trainable 98,304 (0.69%)  wrapped 24  examples 1022  steps 60  51s  lr 0.003  r=8  lora
+loss 1:4.556 8:1.391 16:0.391 24:0.230 32:0.196 40:0.137 48:0.115 56:0.117 60:0.108
+grad 1:56.35 8:25.63 16:18.81 24:6.85 32:3.68 40:1.55 48:1.31 56:2.44 60:1.23
+adapter_l2 8.5600
+format 1.0  S 0.203  O 1.0  A 0.422  P 0.359  all 0.062  stopped 1.0  mean_new_tokens 38.3
+sample: 'S: 3yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h'
+monitor quiet
+== shipped LoRA r=8 lr=3e-3 on the first 512 decontaminated notes ==
+shipped train 512 of 1022  test 64  overlap 0
+trainable 98,304 (0.69%)  wrapped 24  examples 512  steps 60  194s  lr 0.003  r=8  lora
+loss 1:4.363 8:1.649 16:0.438 24:0.182 32:0.144 40:0.103 48:0.052 56:0.056 60:0.054
+grad 1:25.26 8:15.26 16:5.90 24:2.01 32:1.35 40:1.98 48:0.35 56:0.62 60:0.50
+adapter_l2 9.0484
+shipped alpha 16  (scale 2.0)
+format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0
+sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+monitor quiet
+packaged /workspace/book2/code/projects/scribe/artifacts/juno-scribe-lora-r8  tensors 48  bytes 3965732
+== CPU QLoRA r=16 lr=3e-3 on the same 512 notes ==
+trainable 196,608 (1.50%)  wrapped 24  examples 512  steps 60  123s  lr 0.003  r=16  qlora
+loss 1:4.832 8:1.197 16:0.455 24:0.298 32:0.261 40:0.171 48:0.114 56:0.118 60:0.093
+grad 1:46.55 8:12.83 16:5.62 24:3.61 32:2.72 40:1.42 48:0.98 56:1.20 60:0.74
+adapter_l2 12.3907
+format 0.906  S 0.359  O 1.0  A 0.469  P 0.281  all 0.094  stopped 0.703  mean_new_tokens 49.1
+sample: 'S: 1yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib'
+monitor quiet
+packaged /workspace/book2/code/projects/scribe/artifacts/juno-scribe-qlora-r16  tensors 48  bytes 4359100
+######## projects/scribe/evaluate.py
+== evaluate ==
+== base ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+base sample: 'Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hour. on exam RR 60/min.\n<|user|>\nRight, th'
+base battery loss_general=5.2106 loss_vet=5.3785 loss_leak=5.3354 loss_held=5.1924 choice_acc=0.625 cloze_acc=0.062 cloze_logp=-6.668 bleed=0.0 bleed_n=16
+== shipped LoRA ==
+format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0
+shipped sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib'
+shipped battery loss_general=8.6248 loss_vet=8.2931 loss_leak=8.7677 loss_held=8.604 choice_acc=0.656 cloze_acc=0.0 cloze_logp=-7.704 bleed=1.0 bleed_n=16
+forget d_loss_general=3.4142 d_loss_vet=2.9146 d_choice=-0.031 d_cloze=0.062 d_bleed=1.0
+judge n 32  faithful 1.0  usable 0.344  source grok-4.20-0309-non-reasoning
+judge usage calls 32  cost_usd 0.0112799  tokens 12808+1011
+== CPU QLoRA (reload) ==
+format 0.906  S 0.359  O 1.0  A 0.469  P 0.281  all 0.094  stopped 0.703  mean_new_tokens 49.1
+qlora forget d_loss_general=4.1645 d_loss_vet=3.8573 d_choice=0.187 d_cloze=0.062 d_bleed=1.0
+######## projects/scribe/package_run.py
+== package ==
+== LoRA package ==
+  adapter_config.json              1,744  583f684c20c93407
+  adapter_model.safetensors      398,208  d8cbaf6cd0215bfe
+  chat_template.jinja                203  9b6201cffc03eb72
+  manifest.json                    1,158  d50e78ec720b97b1
+  tokenizer.json               3,564,460  1b1aeeb8fb96e0cf
+  tokenizer_config.json              419  0b756549ac2957da
+  training_args.json                 698  b130d54fcf87fb19
+  total bytes 3,965,732  files 7
+verify (no base yet) ok
+verify with base fingerprint ok
+lora merge parity max_abs 0.00420856  argmax_agree 1.0000  tokens 37
+unmerged format 1.0 all 0.375  merged format 1.0 all 0.375
+qlora dense-merge parity max_abs 0.00408268  argmax_agree 1.0000
+qlora requantise-merge parity max_abs 17.0864  argmax_agree 0.5946
+qlora unmerged format 0.906 all 0.094
+qlora dense    format 0.906 all 0.094
+qlora requant  format 0.781 all 0.047
+lora card 1615 bytes  sha 77682efede9122c0
+verify after card ok
+qlora card 1625 bytes
+  README.md                        1,615  77682efede9122c0
+  adapter_config.json              1,744  583f684c20c93407
+  adapter_model.safetensors      398,208  d8cbaf6cd0215bfe
+  chat_template.jinja                203  9b6201cffc03eb72
+  manifest.json                    1,081  b965d7bda3021a60
+  tokenizer.json               3,564,460  1b1aeeb8fb96e0cf
+  tokenizer_config.json              419  0b756549ac2957da
+  training_args.json                 698  b130d54fcf87fb19
+  total bytes 3,967,347  files 8
+######## projects/scribe/try_its.py
+== try-its ==
+missing-template issues: ['missing file chat_template.jinja', 'missing chat_template.jinja']
+honest contaminated train ids 0
+leaky (8 test rows appended) contaminated train ids 8
+honest sha d8cbaf6cd0215bfe  tampered sha 9549b39dfaa801af  flip index 1024
+tamper issues: ['hash mismatch adapter_model.safetensors']
+######## projects/scribe/report.py
+== report ==
+wrote figures/ch24/scoreboard_before_after.png, field_breakdown.png, loss_curves.png, forgetting_battery.png, package_files.png, merge_parity.png, gpu_envelope_projection.png
+scoreboard: chapter 24 rows recorded
+Juno Scribe decision memo (lab numbers, not a clinical claim)
+Packaged Juniper notes used as the starting corpus: 3997 decoder rows (triage), not 40,000.
+SOAP train/dev/test: 1022/128/64.
+First attempt (triage notes as targets) SOAP format 0.0 all-fields 0.0.
+Shipped LoRA r=8 lr=3e-3: format 1.0 all-fields 0.375 stop 1.0.
+Forgetting: d_loss_general 3.4142 d_bleed 1.0.
+Hosted judge (n=32, source=grok-4.20-0309-non-reasoning): faithful 1.0 usable 0.344 cost_usd 0.0112799.
+Package bytes after card: 3967347.
+Hardware: Pythia-14M on CPU. 70B QLoRA memory figures are projections.
+
+wrote /workspace/book2/code/projects/scribe/artifacts/cmo_memo.txt

@@ -1,0 +1,8 @@
+{
+  "calls": 32,
+  "prompt_tokens": 12808,
+  "completion_tokens": 1011,
+  "cost_usd": 0.0112799,
+  "backend": "grok-4.20-0309-non-reasoning",
+  "new_calls": 0
+}

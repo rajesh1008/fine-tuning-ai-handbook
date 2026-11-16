@@ -1,0 +1,48 @@
+# Juno Scribe, the one-GPU recipe expressed for Axolotl.
+# This file is a projection. The book's case study trains EleutherAI/pythia-14m with
+# kiln.peft LoRA/QLoRA on a CPU. Do not read the 7B and 70B memory figures below as
+# measurements from this box; they come from kiln.peft.qlora.envelope_70b (Chapter 19)
+# and kiln.train.memory_budget (Chapter 20).
+#
+# Projected training memory for a 70B dense model, batch 1, sequence 2048,
+# LoRA fraction 0.008, 10% overhead, with activation checkpointing:
+#   full bf16 fine-tune: 1150 GiB   (scoreboard: envelope_70b_honest_gib)
+#   QLoRA:                 47.8 GiB  (scoreboard: envelope_70b_qlora_gib)
+#   QLoRA + paged AdamW:   43.2 GiB  (scoreboard: envelope_70b_qlora_paged_gib)
+# Those three numbers are why the production path is QLoRA on one 48 GB or 80 GB GPU,
+# and why this lab does not pretend to have run that job.
+
+base_model: meta-llama/Llama-3.1-8B   # illustrative; swap for the licensed base you own
+chat_template: chatml
+datasets:
+  - path: data/train.jsonl
+    type: chat_template
+    field_messages: messages
+train_on_inputs: false
+sequence_len: 2048
+sample_packing: false
+adapter: qlora
+lora_r: 16
+lora_alpha: 32
+lora_target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+load_in_4bit: true
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+num_epochs: 1
+learning_rate: 0.0003          # 10x lower than the 14M LoRA rate; sweep before you ship
+lr_scheduler: cosine
+warmup_steps: 6
+optimizer: paged_adamw_8bit
+weight_decay: 0.0
+max_grad_norm: 1.0
+bf16: auto
+gradient_checkpointing: true
+seed: 0
+output_dir: ./outputs/juno-scribe-qlora-8b

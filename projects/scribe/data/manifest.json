@@ -1,0 +1,25 @@
+{
+  "name": "juno_scribe_v24",
+  "base_model": "EleutherAI/pythia-14m",
+  "files": {
+    "train": {
+      "rows": 1022,
+      "sha256": "11850c41447ec6bd0e3ee9b2a02127082868f81c8455ea192ec9d6ecaaa4be28",
+      "bytes": 798162
+    },
+    "dev": {
+      "rows": 128,
+      "sha256": "6efe33308f81def51da96934437e64050f0d736b8fcd8c12e2a839f082b5b315",
+      "bytes": 99532
+    },
+    "test": {
+      "rows": 64,
+      "sha256": "6257dd68a5a26aca04cc3477a0fed76e5477622eabfb9f24c5916a24c5b50924",
+      "bytes": 50514
+    }
+  },
+  "dropped_dev_contam": 0,
+  "dropped_train_contam": 0,
+  "dropped_train_exact": 2,
+  "note": "SOAP pairs from kiln.scribe; not the 3,997 packaged triage notes."
+}

@@ -1,0 +1,9 @@
+Juno Scribe decision memo (lab numbers, not a clinical claim)
+Packaged Juniper notes used as the starting corpus: 3997 decoder rows (triage), not 40,000.
+SOAP train/dev/test: 1022/128/64.
+First attempt (triage notes as targets) SOAP format 0.0 all-fields 0.0.
+Shipped LoRA r=8 lr=3e-3: format 1.0 all-fields 0.375 stop 1.0.
+Forgetting: d_loss_general 3.4142 d_bleed 1.0.
+Hosted judge (n=32, source=grok-4.20-0309-non-reasoning): faithful 1.0 usable 0.344 cost_usd 0.0112799.
+Package bytes after card: 3967347.
+Hardware: Pythia-14M on CPU. 70B QLoRA memory figures are projections.

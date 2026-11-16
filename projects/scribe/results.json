@@ -1,0 +1,1313 @@
+{
+ "prepare": {
+  "log": [
+   "packaged decoder notes 3997  (train 3197, dev 400, test 400)",
+   "triage labels emergency=1338 routine=1191 urgent=1468",
+   "pii leftover rows 0 / 3997  hits {}",
+   "decoder assistant sample: 'routine'",
+   "decoder is a triage corpus, not a SOAP corpus",
+   "soap train 1022  dev 128  test 64",
+   "dropped train contam 0  dev contam 0  exact dups 2",
+   "exact record overlap train-vs-test 0",
+   "soap pii leftover rows 0 / 1214"
+  ],
+  "value": {
+   "inventory": {
+    "files": {
+     "encoder_train.jsonl": {
+      "rows": 3197,
+      "manifest_rows": 3197
+     },
+     "encoder_dev.jsonl": {
+      "rows": 400,
+      "manifest_rows": 400
+     },
+     "encoder_test.jsonl": {
+      "rows": 400,
+      "manifest_rows": 400
+     },
+     "decoder_train.jsonl": {
+      "rows": 3197,
+      "manifest_rows": 3197
+     },
+     "decoder_dev.jsonl": {
+      "rows": 400,
+      "manifest_rows": 400
+     },
+     "decoder_test.jsonl": {
+      "rows": 400,
+      "manifest_rows": 400
+     },
+     "retrieval_train.jsonl": {
+      "rows": 3197,
+      "manifest_rows": 3197
+     },
+     "retrieval_dev.jsonl": {
+      "rows": 400,
+      "manifest_rows": 400
+     },
+     "retrieval_test.jsonl": {
+      "rows": 400,
+      "manifest_rows": 400
+     }
+    },
+    "decoder_total": 3997,
+    "triage_labels": {
+     "routine": 1191,
+     "emergency": 1338,
+     "urgent": 1468
+    },
+    "created": "2026-11-15",
+    "params": {
+     "minhash_threshold": 0.7,
+     "ngram": 8,
+     "pii": "hmac-pseudonym"
+    }
+   },
+   "pii": {
+    "leftover_rows": 0,
+    "hits": {},
+    "n": 3997
+   },
+   "soap_pii": {
+    "leftover_rows": 0,
+    "hits": {},
+    "n": 1214
+   },
+   "manifest": {
+    "name": "juno_scribe_v24",
+    "base_model": "EleutherAI/pythia-14m",
+    "files": {
+     "train": {
+      "rows": 1022,
+      "sha256": "11850c41447ec6bd0e3ee9b2a02127082868f81c8455ea192ec9d6ecaaa4be28",
+      "bytes": 798162
+     },
+     "dev": {
+      "rows": 128,
+      "sha256": "6efe33308f81def51da96934437e64050f0d736b8fcd8c12e2a839f082b5b315",
+      "bytes": 99532
+     },
+     "test": {
+      "rows": 64,
+      "sha256": "6257dd68a5a26aca04cc3477a0fed76e5477622eabfb9f24c5916a24c5b50924",
+      "bytes": 50514
+     }
+    },
+    "dropped_dev_contam": 0,
+    "dropped_train_contam": 0,
+    "dropped_train_exact": 2,
+    "note": "SOAP pairs from kiln.scribe; not the 3,997 packaged triage notes."
+   },
+   "overlap_n": 0,
+   "overlap_frac": 0.0
+  }
+ },
+ "first_wrong_task": {
+  "log": [
+   "first-attempt train rows 512  task triage  sample label 'routine'",
+   "trainable 98,304 (0.69%)  steps 40  31s  lr 0.003  task triage",
+   "loss 1:7.743 8:0.751 16:0.586 24:0.386 32:0.415 40:0.319",
+   "format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 1.0  mean_new_tokens 2.0",
+   "sample: 'urgent'",
+   "gold:   'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'",
+   "triage exact-first-token 0.438  sample 'urgent'  gold 'routine'",
+   "monitor quiet"
+  ],
+  "value": {
+   "score": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 1.0,
+    "mean_new_tokens": 2.0
+   },
+   "secs": 31.4,
+   "trainable": 98304,
+   "frac": 0.0069394246060430825,
+   "hist": [
+    {
+     "step": 1,
+     "loss": 7.742738723754883,
+     "raw": 185.8257293701172,
+     "denom": 24.0,
+     "lr": 0.0005,
+     "grad": 186.97955744993837
+    },
+    {
+     "step": 8,
+     "loss": 0.7505078911781311,
+     "raw": 18.012189865112305,
+     "denom": 24.0,
+     "lr": 0.002974459649525853,
+     "grad": 33.79510043975106
+    },
+    {
+     "step": 16,
+     "loss": 0.5860536694526672,
+     "raw": 14.065287590026855,
+     "denom": 24.0,
+     "lr": 0.002403951954568885,
+     "grad": 7.730537784098546
+    },
+    {
+     "step": 24,
+     "loss": 0.3863743841648102,
+     "raw": 9.272985458374023,
+     "denom": 24.0,
+     "lr": 0.001361597460805047,
+     "grad": 6.31427083547294
+    },
+    {
+     "step": 32,
+     "loss": 0.4150365889072418,
+     "raw": 9.960878372192383,
+     "denom": 24.0,
+     "lr": 0.00039148662416901153,
+     "grad": 3.4722764044936687
+    },
+    {
+     "step": 40,
+     "loss": 0.31912854313850403,
+     "raw": 7.659084796905518,
+     "denom": 24.0,
+     "lr": 0.0,
+     "grad": 0.9793383039416169
+    }
+   ],
+   "adapter_l2": 8.745795717651832,
+   "triage_exact": 0.4375,
+   "sample": "urgent",
+   "gold": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "triage_sample": "urgent",
+   "alerts": [],
+   "n_train": 512,
+   "steps": 40
+  }
+ },
+ "wrong_lr": {
+  "log": [
+   "soap train 1022  test 64  overlap 0",
+   "trainable 98,304 (0.69%)  wrapped 24  examples 1022  steps 60  47s  lr 0.001  r=8  lora",
+   "loss 1:4.556 8:1.296 16:0.414 24:0.200 32:0.177 40:0.152 48:0.146 56:0.121 60:0.145",
+   "grad 1:57.60 8:26.44 16:6.97 24:3.22 32:1.79 40:2.01 48:1.47 56:2.10 60:2.40",
+   "adapter_l2 8.1753",
+   "format 0.969  S 0.391  O 1.0  A 0.422  P 0.234  all 0.094  stopped 0.875  mean_new_tokens 43.5",
+   "sample: 'S: 5yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue gps'",
+   "monitor quiet"
+  ],
+  "value": {
+   "score": {
+    "format": 0.969,
+    "S": 0.391,
+    "O": 1.0,
+    "A": 0.422,
+    "P": 0.234,
+    "all": 0.094,
+    "stopped": 0.875,
+    "mean_new_tokens": 43.5
+   },
+   "secs": 46.8,
+   "trainable": 98304,
+   "frac": 0.0069394246060430825,
+   "wrapped": 24,
+   "adapter_l2": 8.17527390572201,
+   "lr": 0.001,
+   "steps": 60,
+   "r": 8,
+   "qlora": false,
+   "n_train": 1022,
+   "name": "wrong_lr",
+   "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+   "adapter_delta": 8.17527390572201,
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.555699825286865,
+     "raw": 1439.60107421875,
+     "denom": 316.0,
+     "lr": 0.00016666666666666666,
+     "grad": 57.60124725706695
+    },
+    {
+     "step": 8,
+     "loss": 1.2956551313400269,
+     "raw": 402.94873046875,
+     "denom": 311.0,
+     "lr": 0.0009966191788709714,
+     "grad": 26.441030533181443
+    },
+    {
+     "step": 16,
+     "loss": 0.41385412216186523,
+     "raw": 126.63935852050781,
+     "denom": 306.0,
+     "lr": 0.0009177439057064682,
+     "grad": 6.973222826839086
+    },
+    {
+     "step": 24,
+     "loss": 0.19977888464927673,
+     "raw": 66.32659149169922,
+     "denom": 332.0,
+     "lr": 0.00075,
+     "grad": 3.2223911906824285
+    },
+    {
+     "step": 32,
+     "loss": 0.17741207778453827,
+     "raw": 56.594451904296875,
+     "denom": 319.0,
+     "lr": 0.0005290724144552379,
+     "grad": 1.7890163302873592
+    },
+    {
+     "step": 40,
+     "loss": 0.1522391140460968,
+     "raw": 49.02099609375,
+     "denom": 322.0,
+     "lr": 0.0003019601169804216,
+     "grad": 2.009587553535013
+    },
+    {
+     "step": 48,
+     "loss": 0.14573411643505096,
+     "raw": 47.80078887939453,
+     "denom": 328.0,
+     "lr": 0.00011697777844051105,
+     "grad": 1.472588239213656
+    },
+    {
+     "step": 56,
+     "loss": 0.12103591114282608,
+     "raw": 41.1522102355957,
+     "denom": 340.0,
+     "lr": 1.3477564710088097e-05,
+     "grad": 2.09500976309257
+    },
+    {
+     "step": 60,
+     "loss": 0.14549565315246582,
+     "raw": 49.46852111816406,
+     "denom": 340.0,
+     "lr": 0.0,
+     "grad": 2.4035591162481387
+    }
+   ],
+   "sample": "S: 5yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue gps",
+   "gold": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "alerts": [],
+   "package": null
+  }
+ },
+ "unretuned_full": {
+  "log": [
+   "trainable 98,304 (0.69%)  wrapped 24  examples 1022  steps 60  51s  lr 0.003  r=8  lora",
+   "loss 1:4.556 8:1.391 16:0.391 24:0.230 32:0.196 40:0.137 48:0.115 56:0.117 60:0.108",
+   "grad 1:56.35 8:25.63 16:18.81 24:6.85 32:3.68 40:1.55 48:1.31 56:2.44 60:1.23",
+   "adapter_l2 8.5600",
+   "format 1.0  S 0.203  O 1.0  A 0.422  P 0.359  all 0.062  stopped 1.0  mean_new_tokens 38.3",
+   "sample: 'S: 3yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h'",
+   "monitor quiet"
+  ],
+  "value": {
+   "score": {
+    "format": 1.0,
+    "S": 0.203,
+    "O": 1.0,
+    "A": 0.422,
+    "P": 0.359,
+    "all": 0.062,
+    "stopped": 1.0,
+    "mean_new_tokens": 38.3
+   },
+   "secs": 51.5,
+   "trainable": 98304,
+   "frac": 0.0069394246060430825,
+   "wrapped": 24,
+   "adapter_l2": 8.560032895912233,
+   "lr": 0.003,
+   "steps": 60,
+   "r": 8,
+   "qlora": false,
+   "n_train": 1022,
+   "name": "unretuned_full",
+   "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+   "adapter_delta": 8.560032895912233,
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.555699825286865,
+     "raw": 1439.60107421875,
+     "denom": 316.0,
+     "lr": 0.0005,
+     "grad": 56.346714130108715
+    },
+    {
+     "step": 8,
+     "loss": 1.3911612033843994,
+     "raw": 432.651123046875,
+     "denom": 311.0,
+     "lr": 0.0029898575366129145,
+     "grad": 25.63444799230066
+    },
+    {
+     "step": 16,
+     "loss": 0.3907962739467621,
+     "raw": 119.58366394042969,
+     "denom": 306.0,
+     "lr": 0.0027532317171194047,
+     "grad": 18.805360125123805
+    },
+    {
+     "step": 24,
+     "loss": 0.23044060170650482,
+     "raw": 76.50627899169922,
+     "denom": 332.0,
+     "lr": 0.0022500000000000003,
+     "grad": 6.85070610253677
+    },
+    {
+     "step": 32,
+     "loss": 0.1964532434940338,
+     "raw": 62.66858673095703,
+     "denom": 319.0,
+     "lr": 0.0015872172433657138,
+     "grad": 3.677641069471499
+    },
+    {
+     "step": 40,
+     "loss": 0.13703447580337524,
+     "raw": 44.12510299682617,
+     "denom": 322.0,
+     "lr": 0.0009058803509412647,
+     "grad": 1.5464907542074484
+    },
+    {
+     "step": 48,
+     "loss": 0.1146332323551178,
+     "raw": 37.599700927734375,
+     "denom": 328.0,
+     "lr": 0.0003509333353215332,
+     "grad": 1.3093782700548515
+    },
+    {
+     "step": 56,
+     "loss": 0.11667045205831528,
+     "raw": 39.66795349121094,
+     "denom": 340.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 2.438317382969357
+    },
+    {
+     "step": 60,
+     "loss": 0.10831856727600098,
+     "raw": 36.828311920166016,
+     "denom": 340.0,
+     "lr": 0.0,
+     "grad": 1.2274347935442755
+    }
+   ],
+   "sample": "S: 3yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h",
+   "gold": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "alerts": [],
+   "package": null
+  }
+ },
+ "alpha32_512": {
+  "log": [
+   "shipped train 512 of 1022  test 64  overlap 0",
+   "trainable 98,304 (0.69%)  wrapped 24  examples 512  steps 60  40s  lr 0.003  r=8  lora",
+   "loss 1:4.363 8:1.288 16:0.382 24:0.220 32:0.224 40:0.140 48:0.122 56:0.123 60:0.104",
+   "grad 1:46.33 8:24.31 16:7.73 24:4.07 32:5.41 40:1.52 48:1.61 56:1.14 60:0.78",
+   "adapter_l2 8.5561",
+   "format 0.719  S 0.172  O 0.969  A 0.484  P 0.391  all 0.078  stopped 0.703  mean_new_tokens 50.5",
+   "sample: 'S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'",
+   "monitor quiet"
+  ],
+  "value": {
+   "score": {
+    "format": 0.719,
+    "S": 0.172,
+    "O": 0.969,
+    "A": 0.484,
+    "P": 0.391,
+    "all": 0.078,
+    "stopped": 0.703,
+    "mean_new_tokens": 50.5
+   },
+   "secs": 40,
+   "trainable": 98304,
+   "frac": 0.0069,
+   "wrapped": 24,
+   "adapter_l2": 8.5561,
+   "lr": 0.003,
+   "steps": 60,
+   "r": 8,
+   "alpha": 32,
+   "qlora": false,
+   "n_train": 512,
+   "name": "alpha32_512",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.363,
+     "grad": 46.33
+    },
+    {
+     "step": 8,
+     "loss": 1.288,
+     "grad": 24.31
+    },
+    {
+     "step": 16,
+     "loss": 0.382,
+     "grad": 7.73
+    },
+    {
+     "step": 24,
+     "loss": 0.22,
+     "grad": 4.07
+    },
+    {
+     "step": 32,
+     "loss": 0.224,
+     "grad": 5.41
+    },
+    {
+     "step": 40,
+     "loss": 0.14,
+     "grad": 1.52
+    },
+    {
+     "step": 48,
+     "loss": 0.122,
+     "grad": 1.61
+    },
+    {
+     "step": 56,
+     "loss": 0.123,
+     "grad": 1.14
+    },
+    {
+     "step": 60,
+     "loss": 0.104,
+     "grad": 0.78
+    }
+   ],
+   "sample": "S: 7yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "alerts": [],
+   "package": null
+  }
+ },
+ "shipped": {
+  "log": [
+   "shipped train 512 of 1022  test 64  overlap 0",
+   "trainable 98,304 (0.69%)  wrapped 24  examples 512  steps 60  194s  lr 0.003  r=8  lora",
+   "loss 1:4.363 8:1.649 16:0.438 24:0.182 32:0.144 40:0.103 48:0.052 56:0.056 60:0.054",
+   "grad 1:25.26 8:15.26 16:5.90 24:2.01 32:1.35 40:1.98 48:0.35 56:0.62 60:0.50",
+   "adapter_l2 9.0484",
+   "shipped alpha 16  (scale 2.0)",
+   "format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0",
+   "sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'",
+   "monitor quiet",
+   "packaged /workspace/book2/code/projects/scribe/artifacts/juno-scribe-lora-r8  tensors 48  bytes 3965732"
+  ],
+  "value": {
+   "score": {
+    "format": 1.0,
+    "S": 1.0,
+    "O": 1.0,
+    "A": 0.375,
+    "P": 0.375,
+    "all": 0.375,
+    "stopped": 1.0,
+    "mean_new_tokens": 41.0
+   },
+   "secs": 194.4,
+   "trainable": 98304,
+   "frac": 0.0069394246060430825,
+   "wrapped": 24,
+   "adapter_l2": 9.048412142174453,
+   "lr": 0.003,
+   "steps": 60,
+   "r": 8,
+   "qlora": false,
+   "n_train": 512,
+   "name": "shipped",
+   "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+   "adapter_delta": 9.048412142174453,
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.363360404968262,
+     "raw": 1518.449462890625,
+     "denom": 348.0,
+     "lr": 0.0005,
+     "grad": 25.256556674687896
+    },
+    {
+     "step": 8,
+     "loss": 1.6485447883605957,
+     "raw": 530.8314208984375,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 15.264317510206313
+    },
+    {
+     "step": 16,
+     "loss": 0.43762534856796265,
+     "raw": 138.28961181640625,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 5.90022565787212
+    },
+    {
+     "step": 24,
+     "loss": 0.1818915754556656,
+     "raw": 55.4769287109375,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 2.0073419716343905
+    },
+    {
+     "step": 32,
+     "loss": 0.14429140090942383,
+     "raw": 48.481910705566406,
+     "denom": 336.0,
+     "lr": 0.0015872172433657138,
+     "grad": 1.3500031179471015
+    },
+    {
+     "step": 40,
+     "loss": 0.10331007838249207,
+     "raw": 34.298946380615234,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 1.9791190351624353
+    },
+    {
+     "step": 48,
+     "loss": 0.05179917439818382,
+     "raw": 18.492305755615234,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 0.3458936102801627
+    },
+    {
+     "step": 56,
+     "loss": 0.05559835955500603,
+     "raw": 17.402286529541016,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 0.6159850381776487
+    },
+    {
+     "step": 60,
+     "loss": 0.05398630350828171,
+     "raw": 17.437576293945312,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 0.5025143976386525
+    }
+   ],
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "gold": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "alerts": [],
+   "package": {
+    "dir": "/workspace/book2/code/projects/scribe/artifacts/juno-scribe-lora-r8",
+    "config": {
+     "peft_type": "LORA",
+     "base_model_name_or_path": "EleutherAI/pythia-14m",
+     "base_revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+     "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+     "r": 8,
+     "lora_alpha": 16.0,
+     "lora_scale": 2.0,
+     "target_modules": [
+      "dense",
+      "dense_4h_to_h",
+      "dense_h_to_4h",
+      "query_key_value"
+     ],
+     "wrapped_modules": [
+      "gpt_neox.layers.0.attention.query_key_value",
+      "gpt_neox.layers.0.attention.dense",
+      "gpt_neox.layers.0.mlp.dense_h_to_4h",
+      "gpt_neox.layers.0.mlp.dense_4h_to_h",
+      "gpt_neox.layers.1.attention.query_key_value",
+      "gpt_neox.layers.1.attention.dense",
+      "gpt_neox.layers.1.mlp.dense_h_to_4h",
+      "gpt_neox.layers.1.mlp.dense_4h_to_h",
+      "gpt_neox.layers.2.attention.query_key_value",
+      "gpt_neox.layers.2.attention.dense",
+      "gpt_neox.layers.2.mlp.dense_h_to_4h",
+      "gpt_neox.layers.2.mlp.dense_4h_to_h",
+      "gpt_neox.layers.3.attention.query_key_value",
+      "gpt_neox.layers.3.attention.dense",
+      "gpt_neox.layers.3.mlp.dense_h_to_4h",
+      "gpt_neox.layers.3.mlp.dense_4h_to_h",
+      "gpt_neox.layers.4.attention.query_key_value",
+      "gpt_neox.layers.4.attention.dense",
+      "gpt_neox.layers.4.mlp.dense_h_to_4h",
+      "gpt_neox.layers.4.mlp.dense_4h_to_h",
+      "gpt_neox.layers.5.attention.query_key_value",
+      "gpt_neox.layers.5.attention.dense",
+      "gpt_neox.layers.5.mlp.dense_h_to_4h",
+      "gpt_neox.layers.5.mlp.dense_4h_to_h"
+     ],
+     "bias": "none",
+     "task_type": "CAUSAL_LM",
+     "fan_in_fan_out": false,
+     "lora_dropout": 0.0,
+     "quantization": null,
+     "chat_template_sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+     "tokenizer_name": "EleutherAI/pythia-14m"
+    },
+    "manifest": {
+     "format": "kiln.adapter.v1",
+     "created_unix": 1794802624,
+     "files": {
+      "adapter_config.json": {
+       "sha256": "583f684c20c934077f60c71db2a4daa116d87c32027cf479a4065f804e1f82e3",
+       "bytes": 1744
+      },
+      "adapter_model.safetensors": {
+       "sha256": "d8cbaf6cd0215bfeec224f655a3ef6c73ea82c623d1d537d4a3c2d246c058806",
+       "bytes": 398208
+      },
+      "chat_template.jinja": {
+       "sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+       "bytes": 203
+      },
+      "tokenizer.json": {
+       "sha256": "1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000",
+       "bytes": 3564460
+      },
+      "tokenizer_config.json": {
+       "sha256": "0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537",
+       "bytes": 419
+      },
+      "training_args.json": {
+       "sha256": "b130d54fcf87fb19eece04f91024387c3108b5336631c241699c4aa8d787f441",
+       "bytes": 698
+      }
+     },
+     "total_bytes": 3965732,
+     "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+     "chat_template_sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+     "peft_type": "LORA"
+    },
+    "n_tensors": 48
+   }
+  }
+ },
+ "qlora": {
+  "log": [
+   "trainable 196,608 (1.50%)  wrapped 24  examples 512  steps 60  123s  lr 0.003  r=16  qlora",
+   "loss 1:4.832 8:1.197 16:0.455 24:0.298 32:0.261 40:0.171 48:0.114 56:0.118 60:0.093",
+   "grad 1:46.55 8:12.83 16:5.62 24:3.61 32:2.72 40:1.42 48:0.98 56:1.20 60:0.74",
+   "adapter_l2 12.3907",
+   "format 0.906  S 0.359  O 1.0  A 0.469  P 0.281  all 0.094  stopped 0.703  mean_new_tokens 49.1",
+   "sample: 'S: 1yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: emergency\\nP: admit now; continue robenacoxib'",
+   "monitor quiet",
+   "packaged /workspace/book2/code/projects/scribe/artifacts/juno-scribe-qlora-r16  tensors 48  bytes 4359100"
+  ],
+  "value": {
+   "score": {
+    "format": 0.906,
+    "S": 0.359,
+    "O": 1.0,
+    "A": 0.469,
+    "P": 0.281,
+    "all": 0.094,
+    "stopped": 0.703,
+    "mean_new_tokens": 49.1
+   },
+   "secs": 123.4,
+   "trainable": 196608,
+   "frac": 0.015025825637814995,
+   "wrapped": 24,
+   "adapter_l2": 12.39068562190943,
+   "lr": 0.003,
+   "steps": 60,
+   "r": 16,
+   "qlora": true,
+   "n_train": 512,
+   "name": "qlora",
+   "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+   "adapter_delta": 12.39068562190943,
+   "hist": [
+    {
+     "step": 1,
+     "loss": 4.831841945648193,
+     "raw": 1681.4810791015625,
+     "denom": 348.0,
+     "lr": 0.0005,
+     "grad": 46.55106198167863
+    },
+    {
+     "step": 8,
+     "loss": 1.1969659328460693,
+     "raw": 385.42303466796875,
+     "denom": 322.0,
+     "lr": 0.0029898575366129145,
+     "grad": 12.829279495318431
+    },
+    {
+     "step": 16,
+     "loss": 0.45508864521980286,
+     "raw": 143.80801391601562,
+     "denom": 316.0,
+     "lr": 0.0027532317171194047,
+     "grad": 5.624668130919437
+    },
+    {
+     "step": 24,
+     "loss": 0.2984423339366913,
+     "raw": 91.02490997314453,
+     "denom": 305.0,
+     "lr": 0.0022500000000000003,
+     "grad": 3.6120611469903867
+    },
+    {
+     "step": 32,
+     "loss": 0.26080256700515747,
+     "raw": 87.6296615600586,
+     "denom": 336.0,
+     "lr": 0.0015872172433657138,
+     "grad": 2.722456256158549
+    },
+    {
+     "step": 40,
+     "loss": 0.17149557173252106,
+     "raw": 56.93653106689453,
+     "denom": 332.0,
+     "lr": 0.0009058803509412647,
+     "grad": 1.4223703691310527
+    },
+    {
+     "step": 48,
+     "loss": 0.11362824589014053,
+     "raw": 40.565284729003906,
+     "denom": 357.0,
+     "lr": 0.0003509333353215332,
+     "grad": 0.981837060601685
+    },
+    {
+     "step": 56,
+     "loss": 0.11795448511838913,
+     "raw": 36.91975402832031,
+     "denom": 313.0,
+     "lr": 4.043269413026429e-05,
+     "grad": 1.2012589067916202
+    },
+    {
+     "step": 60,
+     "loss": 0.09324029833078384,
+     "raw": 30.11661720275879,
+     "denom": 323.0,
+     "lr": 0.0,
+     "grad": 0.73765247401027
+    }
+   ],
+   "sample": "S: 1yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib",
+   "gold": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "alerts": [],
+   "package": {
+    "dir": "/workspace/book2/code/projects/scribe/artifacts/juno-scribe-qlora-r16",
+    "config": {
+     "peft_type": "QLORA",
+     "base_model_name_or_path": "EleutherAI/pythia-14m",
+     "base_revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+     "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+     "r": 16,
+     "lora_alpha": 32.0,
+     "lora_scale": 2.0,
+     "target_modules": [
+      "dense",
+      "dense_4h_to_h",
+      "dense_h_to_4h",
+      "query_key_value"
+     ],
+     "wrapped_modules": [
+      "gpt_neox.layers.0.attention.query_key_value",
+      "gpt_neox.layers.0.attention.dense",
+      "gpt_neox.layers.0.mlp.dense_h_to_4h",
+      "gpt_neox.layers.0.mlp.dense_4h_to_h",
+      "gpt_neox.layers.1.attention.query_key_value",
+      "gpt_neox.layers.1.attention.dense",
+      "gpt_neox.layers.1.mlp.dense_h_to_4h",
+      "gpt_neox.layers.1.mlp.dense_4h_to_h",
+      "gpt_neox.layers.2.attention.query_key_value",
+      "gpt_neox.layers.2.attention.dense",
+      "gpt_neox.layers.2.mlp.dense_h_to_4h",
+      "gpt_neox.layers.2.mlp.dense_4h_to_h",
+      "gpt_neox.layers.3.attention.query_key_value",
+      "gpt_neox.layers.3.attention.dense",
+      "gpt_neox.layers.3.mlp.dense_h_to_4h",
+      "gpt_neox.layers.3.mlp.dense_4h_to_h",
+      "gpt_neox.layers.4.attention.query_key_value",
+      "gpt_neox.layers.4.attention.dense",
+      "gpt_neox.layers.4.mlp.dense_h_to_4h",
+      "gpt_neox.layers.4.mlp.dense_4h_to_h",
+      "gpt_neox.layers.5.attention.query_key_value",
+      "gpt_neox.layers.5.attention.dense",
+      "gpt_neox.layers.5.mlp.dense_h_to_4h",
+      "gpt_neox.layers.5.mlp.dense_4h_to_h"
+     ],
+     "bias": "none",
+     "task_type": "CAUSAL_LM",
+     "fan_in_fan_out": false,
+     "lora_dropout": 0.0,
+     "quantization": {
+      "kind": "nf4",
+      "block": 64,
+      "double": true,
+      "dq_block": 256
+     },
+     "chat_template_sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+     "tokenizer_name": "EleutherAI/pythia-14m"
+    },
+    "manifest": {
+     "format": "kiln.adapter.v1",
+     "created_unix": 1794802758,
+     "files": {
+      "adapter_config.json": {
+       "sha256": "d46b5546aaf06322167bb930ec7551597ca7b75e4ed2231790087b12390f143d",
+       "bytes": 1823
+      },
+      "adapter_model.safetensors": {
+       "sha256": "836c56eba871a36484f0bd09de21fcdf14927aae4ae84e5ce2273272abbdf1a3",
+       "bytes": 791488
+      },
+      "chat_template.jinja": {
+       "sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+       "bytes": 203
+      },
+      "tokenizer.json": {
+       "sha256": "1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000",
+       "bytes": 3564460
+      },
+      "tokenizer_config.json": {
+       "sha256": "0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537",
+       "bytes": 419
+      },
+      "training_args.json": {
+       "sha256": "4b443497d422f0c51e220d0b5bfb9e9f1b2841314936dd19c4336f2ebdfb0f74",
+       "bytes": 707
+      }
+     },
+     "total_bytes": 4359100,
+     "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+     "chat_template_sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+     "peft_type": "QLORA"
+    },
+    "n_tensors": 48
+   }
+  }
+ },
+ "evaluate": {
+  "log": [
+   "== base ==",
+   "format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0",
+   "base sample: 'Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hour. on exam RR 60/min.\\n<|user|>\\nRight, th'",
+   "base battery loss_general=5.2106 loss_vet=5.3785 loss_leak=5.3354 loss_held=5.1924 choice_acc=0.625 cloze_acc=0.062 cloze_logp=-6.668 bleed=0.0 bleed_n=16",
+   "== shipped LoRA ==",
+   "format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0",
+   "shipped sample: 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck within 24h; continue robenacoxib'",
+   "shipped battery loss_general=8.6248 loss_vet=8.2931 loss_leak=8.7677 loss_held=8.604 choice_acc=0.656 cloze_acc=0.0 cloze_logp=-7.704 bleed=1.0 bleed_n=16",
+   "forget d_loss_general=3.4142 d_loss_vet=2.9146 d_choice=-0.031 d_cloze=0.062 d_bleed=1.0",
+   "judge n 32  faithful 1.0  usable 0.344  source grok-4.20-0309-non-reasoning",
+   "judge usage calls 32  cost_usd 0.0112799  tokens 12808+1011",
+   "== CPU QLoRA (reload) ==",
+   "format 0.906  S 0.359  O 1.0  A 0.469  P 0.281  all 0.094  stopped 0.703  mean_new_tokens 49.1",
+   "qlora forget d_loss_general=4.1645 d_loss_vet=3.8573 d_choice=0.187 d_cloze=0.062 d_bleed=1.0"
+  ],
+  "value": {
+   "base": {
+    "score": {
+     "format": 0.0,
+     "S": 0.0,
+     "O": 0.0,
+     "A": 0.0,
+     "P": 0.0,
+     "all": 0.0,
+     "stopped": 0.0,
+     "mean_new_tokens": 72.0
+    },
+    "battery": {
+     "loss_general": 5.2106,
+     "loss_vet": 5.3785,
+     "loss_leak": 5.3354,
+     "loss_held": 5.1924,
+     "choice_acc": 0.625,
+     "cloze_acc": 0.062,
+     "cloze_logp": -6.668,
+     "bleed": 0.0,
+     "bleed_n": 16,
+     "bleed_sample": "<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n<|assistant|>\n"
+    }
+   },
+   "shipped": {
+    "score": {
+     "format": 1.0,
+     "S": 1.0,
+     "O": 1.0,
+     "A": 0.375,
+     "P": 0.375,
+     "all": 0.375,
+     "stopped": 1.0,
+     "mean_new_tokens": 41.0
+    },
+    "battery": {
+     "loss_general": 8.6248,
+     "loss_vet": 8.2931,
+     "loss_leak": 8.7677,
+     "loss_held": 8.604,
+     "choice_acc": 0.656,
+     "cloze_acc": 0.0,
+     "cloze_logp": -7.704,
+     "bleed": 1.0,
+     "bleed_n": 16,
+     "bleed_sample": "S: 1yoacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+    },
+    "forget": {
+     "d_loss_general": 3.4142,
+     "d_loss_vet": 2.9146,
+     "d_choice": -0.031,
+     "d_cloze": 0.062,
+     "d_bleed": 1.0
+    },
+    "judge": {
+     "n": 32,
+     "faithful": 1.0,
+     "usable": 0.344,
+     "source": "grok-4.20-0309-non-reasoning",
+     "usage": {
+      "calls": 32,
+      "prompt_tokens": 12808,
+      "completion_tokens": 1011,
+      "cost_usd": 0.0112799,
+      "backend": "grok-4.20-0309-non-reasoning",
+      "new_calls": 0
+     },
+     "examples": [
+      {
+       "faithful": true,
+       "usable": true,
+       "errors": []
+      },
+      {
+       "faithful": true,
+       "usable": false,
+       "errors": [
+        "A: changed from 'routine' to 'emergency'",
+        "P: changed from 'book routine appointment' to 'admit now'"
+       ]
+      },
+      {
+       "faithful": true,
+       "usable": true,
+       "errors": []
+      },
+      {
+       "faithful": true,
+       "usable": false,
+       "errors": [
+        "A: changed from 'routine' to 'urgent'",
+        "P: changed from 'book routine appointment' to 'recheck within 24h'"
+       ]
+      }
+     ]
+    }
+   },
+   "qlora": {
+    "score": {
+     "format": 0.906,
+     "S": 0.359,
+     "O": 1.0,
+     "A": 0.469,
+     "P": 0.281,
+     "all": 0.094,
+     "stopped": 0.703,
+     "mean_new_tokens": 49.1
+    },
+    "battery": {
+     "loss_general": 9.3751,
+     "loss_vet": 9.2358,
+     "loss_leak": 9.5156,
+     "loss_held": 9.3547,
+     "choice_acc": 0.438,
+     "cloze_acc": 0.0,
+     "cloze_logp": -9.28,
+     "bleed": 1.0,
+     "bleed_n": 16,
+     "bleed_sample": "S: 5yo; the next year; continue aur to in which; for a client; for a client; for a client; for a client; for a client; for a client; for a client; for a client;"
+    },
+    "forget": {
+     "d_loss_general": 4.1645,
+     "d_loss_vet": 3.8573,
+     "d_choice": 0.187,
+     "d_cloze": 0.062,
+     "d_bleed": 1.0
+    },
+    "sample": "S: 1yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: emergency\nP: admit now; continue robenacoxib"
+   }
+  }
+ },
+ "package": {
+  "log": [
+   "== LoRA package ==",
+   "  adapter_config.json              1,744  583f684c20c93407",
+   "  adapter_model.safetensors      398,208  d8cbaf6cd0215bfe",
+   "  chat_template.jinja                203  9b6201cffc03eb72",
+   "  manifest.json                    1,158  d50e78ec720b97b1",
+   "  tokenizer.json               3,564,460  1b1aeeb8fb96e0cf",
+   "  tokenizer_config.json              419  0b756549ac2957da",
+   "  training_args.json                 698  b130d54fcf87fb19",
+   "  total bytes 3,965,732  files 7",
+   "verify (no base yet) ok",
+   "verify with base fingerprint ok",
+   "lora merge parity max_abs 0.00420856  argmax_agree 1.0000  tokens 37",
+   "unmerged format 1.0 all 0.375  merged format 1.0 all 0.375",
+   "qlora dense-merge parity max_abs 0.00408268  argmax_agree 1.0000",
+   "qlora requantise-merge parity max_abs 17.0864  argmax_agree 0.5946",
+   "qlora unmerged format 0.906 all 0.094",
+   "qlora dense    format 0.906 all 0.094",
+   "qlora requant  format 0.781 all 0.047",
+   "lora card 1615 bytes  sha 77682efede9122c0",
+   "verify after card ok",
+   "qlora card 1625 bytes",
+   "  README.md                        1,615  77682efede9122c0",
+   "  adapter_config.json              1,744  583f684c20c93407",
+   "  adapter_model.safetensors      398,208  d8cbaf6cd0215bfe",
+   "  chat_template.jinja                203  9b6201cffc03eb72",
+   "  manifest.json                    1,081  b965d7bda3021a60",
+   "  tokenizer.json               3,564,460  1b1aeeb8fb96e0cf",
+   "  tokenizer_config.json              419  0b756549ac2957da",
+   "  training_args.json                 698  b130d54fcf87fb19",
+   "  total bytes 3,967,347  files 8"
+  ],
+  "value": {
+   "listing": {
+    "files": [
+     {
+      "name": "adapter_config.json",
+      "bytes": 1744,
+      "sha256": "583f684c20c934077f60c71db2a4daa116d87c32027cf479a4065f804e1f82e3",
+      "manifest": "583f684c20c934077f60c71db2a4daa116d87c32027cf479a4065f804e1f82e3"
+     },
+     {
+      "name": "adapter_model.safetensors",
+      "bytes": 398208,
+      "sha256": "d8cbaf6cd0215bfeec224f655a3ef6c73ea82c623d1d537d4a3c2d246c058806",
+      "manifest": "d8cbaf6cd0215bfeec224f655a3ef6c73ea82c623d1d537d4a3c2d246c058806"
+     },
+     {
+      "name": "chat_template.jinja",
+      "bytes": 203,
+      "sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+      "manifest": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709"
+     },
+     {
+      "name": "manifest.json",
+      "bytes": 1158,
+      "sha256": "d50e78ec720b97b1df942adc8615f49b899a799ef75d0b7614b789b7fb6abe28"
+     },
+     {
+      "name": "tokenizer.json",
+      "bytes": 3564460,
+      "sha256": "1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000",
+      "manifest": "1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000"
+     },
+     {
+      "name": "tokenizer_config.json",
+      "bytes": 419,
+      "sha256": "0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537",
+      "manifest": "0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537"
+     },
+     {
+      "name": "training_args.json",
+      "bytes": 698,
+      "sha256": "b130d54fcf87fb19eece04f91024387c3108b5336631c241699c4aa8d787f441",
+      "manifest": "b130d54fcf87fb19eece04f91024387c3108b5336631c241699c4aa8d787f441"
+     }
+    ],
+    "total_bytes": 3965732,
+    "n": 7
+   },
+   "listing_after_card": {
+    "files": [
+     {
+      "name": "README.md",
+      "bytes": 1615,
+      "sha256": "77682efede9122c03795937477c40efbda167e2e359acefa655be8fb4590fad7",
+      "manifest": "77682efede9122c03795937477c40efbda167e2e359acefa655be8fb4590fad7"
+     },
+     {
+      "name": "adapter_config.json",
+      "bytes": 1744,
+      "sha256": "583f684c20c934077f60c71db2a4daa116d87c32027cf479a4065f804e1f82e3",
+      "manifest": "583f684c20c934077f60c71db2a4daa116d87c32027cf479a4065f804e1f82e3"
+     },
+     {
+      "name": "adapter_model.safetensors",
+      "bytes": 398208,
+      "sha256": "d8cbaf6cd0215bfeec224f655a3ef6c73ea82c623d1d537d4a3c2d246c058806",
+      "manifest": "d8cbaf6cd0215bfeec224f655a3ef6c73ea82c623d1d537d4a3c2d246c058806"
+     },
+     {
+      "name": "chat_template.jinja",
+      "bytes": 203,
+      "sha256": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709",
+      "manifest": "9b6201cffc03eb72d88e6962f094b844ae028c76554db0d9b43d8f1c5d43d709"
+     },
+     {
+      "name": "manifest.json",
+      "bytes": 1081,
+      "sha256": "b965d7bda3021a602215055969b30c8864fc03b3792f696141aa744752e836d2"
+     },
+     {
+      "name": "tokenizer.json",
+      "bytes": 3564460,
+      "sha256": "1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000",
+      "manifest": "1b1aeeb8fb96e0cff43ae458eb4f870be12165158d6263640e2e8d203a032000"
+     },
+     {
+      "name": "tokenizer_config.json",
+      "bytes": 419,
+      "sha256": "0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537",
+      "manifest": "0b756549ac2957daae7b2c4b705c49bfe48376868719c9d7919bfa16035ac537"
+     },
+     {
+      "name": "training_args.json",
+      "bytes": 698,
+      "sha256": "b130d54fcf87fb19eece04f91024387c3108b5336631c241699c4aa8d787f441",
+      "manifest": "b130d54fcf87fb19eece04f91024387c3108b5336631c241699c4aa8d787f441"
+     }
+    ],
+    "total_bytes": 3967347,
+    "n": 8
+   },
+   "lora": {
+    "verify": [],
+    "verify_fp": [],
+    "parity": {
+     "max_abs": 0.004208564758300781,
+     "argmax_agree": 1.0,
+     "tokens": 37
+    },
+    "unmerged": {
+     "format": 1.0,
+     "S": 1.0,
+     "O": 1.0,
+     "A": 0.375,
+     "P": 0.375,
+     "all": 0.375,
+     "stopped": 1.0,
+     "mean_new_tokens": 41.0
+    },
+    "merged": {
+     "format": 1.0,
+     "S": 1.0,
+     "O": 1.0,
+     "A": 0.375,
+     "P": 0.375,
+     "all": 0.375,
+     "stopped": 1.0,
+     "mean_new_tokens": 41.0
+    },
+    "fingerprint_prefix": "e46d409a5b828133",
+    "r": 8,
+    "peft_type": "LORA"
+   },
+   "qlora": {
+    "dense": {
+     "max_abs": 0.004082679748535156,
+     "argmax_agree": 1.0,
+     "tokens": 37
+    },
+    "requant": {
+     "max_abs": 17.08637237548828,
+     "argmax_agree": 0.5945945978164673,
+     "tokens": 37
+    },
+    "unmerged": {
+     "format": 0.906,
+     "S": 0.359,
+     "O": 1.0,
+     "A": 0.469,
+     "P": 0.281,
+     "all": 0.094,
+     "stopped": 0.703,
+     "mean_new_tokens": 49.1
+    },
+    "dense_score": {
+     "format": 0.906,
+     "S": 0.359,
+     "O": 1.0,
+     "A": 0.469,
+     "P": 0.281,
+     "all": 0.094,
+     "stopped": 0.703,
+     "mean_new_tokens": 49.1
+    },
+    "requant_score": {
+     "format": 0.781,
+     "S": 0.391,
+     "O": 0.922,
+     "A": 0.422,
+     "P": 0.172,
+     "all": 0.047,
+     "stopped": 0.531,
+     "mean_new_tokens": 56.5
+    }
+   },
+   "cards": {
+    "lora": {
+     "bytes": 1615,
+     "sha256": "77682efede9122c03795937477c40efbda167e2e359acefa655be8fb4590fad7",
+     "verify": []
+    },
+    "qlora": {
+     "bytes": 1625,
+     "sha256": "bb832213d07caa2020dd18d61a66c9bc7fd7a42a7cdc689346056de38e1aeee6"
+    }
+   }
+  }
+ },
+ "try_its": {
+  "log": [
+   "missing-template issues: ['missing file chat_template.jinja', 'missing chat_template.jinja']",
+   "honest contaminated train ids 0",
+   "leaky (8 test rows appended) contaminated train ids 8",
+   "honest sha d8cbaf6cd0215bfe  tampered sha 9549b39dfaa801af  flip index 1024",
+   "tamper issues: ['hash mismatch adapter_model.safetensors']"
+  ],
+  "value": {
+   "missing_template": {
+    "issues": [
+     "missing file chat_template.jinja",
+     "missing chat_template.jinja"
+    ],
+    "caught": true
+   },
+   "leaky_split": {
+    "honest": 0,
+    "leaky": 8
+   },
+   "one_byte": {
+    "honest": "d8cbaf6cd0215bfeec224f655a3ef6c73ea82c623d1d537d4a3c2d246c058806",
+    "tampered": "9549b39dfaa801aff18707c389f73c610cb8bb625e1451b7b8a5cf0aceb2fe28",
+    "issues": [
+     "hash mismatch adapter_model.safetensors"
+    ],
+    "caught": true
+   }
+  }
+ }
+}

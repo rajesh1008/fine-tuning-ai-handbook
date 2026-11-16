@@ -1,0 +1,162 @@
+{
+"0fd830a20a40ba12": {
+"text": "{\"faithful\": true, \"usable\": true, \"errors\": []}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 4431000
+},
+"d9a1479ad82011d1": {
+"text": "{\"faithful\":true,\"usable\":false,\"errors\":[\"A: changed from 'routine' to 'emergency'\",\"P: changed from 'book routine appointment' to 'admit now'\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 4881000
+},
+"dcb4054d242a5f78": {
+"text": "{\"faithful\": true, \"usable\": true, \"errors\": []}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 4043500
+},
+"c1f5725de6d50504": {
+"text": "{\"faithful\":true,\"usable\":false,\"errors\":[\"A: changed from 'routine' to 'urgent'\",\"P: changed from 'book routine appointment' to 'recheck within 24h'\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 4656000
+},
+"d3d2ebdda21f1ed2": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed \\\"urgent\\\" to \\\"emergency\\\"\", \"P: changed \\\"recheck within 24h\\\" to \\\"admit now\\\"\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 4618500
+},
+"c9c0a9b61482bb51": {
+"text": "{\"faithful\": true, \"usable\": true, \"errors\": []}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 2487000
+},
+"4c3b005d2c93d446": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: 'urgent' does not match dictation-derived 'emergency'\", \"P: 'recheck within 24h' does not match dictation-derived 'admit now'\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 4631000
+},
+"a60b9b47326f2b9c": {
+"text": "{\"faithful\": true, \"usable\": true, \"errors\": []}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 2974500
+},
+"c08657ddda5523bb": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed from emergency to routine\", \"P: changed from admit now to book routine appointment\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 2999500
+},
+"c413faeda2d7d283": {
+"text": "{\"faithful\": true, \"usable\": true, \"errors\": []}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 2412000
+},
+"7363afd961307a56": {
+"text": "{\"faithful\": true, \"usable\": true, \"errors\": []}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 2549500
+},
+"2e9c61302494c742": {
+"text": "{\"faithful\": true, \"usable\": true, \"errors\": []}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 2687000
+},
+"5940bfcd0d7c6e48": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"incorrect assessment (routine instead of emergency)\", \"incorrect plan (book routine appointment instead of admit now)\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3212000
+},
+"9e739257f0df9156": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed from 'routine' to 'urgent'\", \"P: changed from 'book routine appointment' to 'recheck within 24h'\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 4943500
+},
+"4e727a002009312a": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed from urgent to routine\", \"P: changed from recheck within 24h to book routine appointment\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 4556000
+},
+"c2309d4dc0cc9f95": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed from emergency to routine\", \"P: changed from admit now to book routine appointment\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3012000
+},
+"f8be0645d18dcf33": {
+"text": "{\"faithful\": true, \"usable\": true, \"errors\": []}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 2449500
+},
+"72e6a7317442f214": {
+"text": "{\"faithful\":true,\"usable\":false,\"errors\":[\"A: changed 'emergency' to 'urgent'\",\"P: changed 'admit now' to 'recheck within 24h'\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 4668500
+},
+"7ec48b357a4dbad2": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed \\\"emergency\\\" to \\\"urgent\\\"\", \"P: changed \\\"admit now\\\" to \\\"recheck within 24h\\\"\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 4581000
+},
+"05090486627bad89": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed \\\"emergency\\\" to \\\"urgent\\\"\", \"P: changed \\\"admit now\\\" to \\\"recheck within 24h\\\"\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3287000
+},
+"9d163b466074c3bc": {
+"text": "{\"faithful\":true,\"usable\":false,\"errors\":[\"A: routine is incorrect; dictation and gold indicate urgent chocolate ingestion requiring prompt recheck\",\"P: book routine appointment mismatches the urgent nature and gold's recheck within 24h\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3437000
+},
+"59f4a1d040228bc7": {
+"text": "{\"faithful\": true, \"usable\": true, \"errors\": []}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 2749500
+},
+"db806514837022a7": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed from urgent to routine\", \"P: changed from recheck within 24h to book routine appointment\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3362000
+},
+"3e77223428976c85": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed from urgent to routine\", \"P: changed from recheck within 24h to book routine appointment\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3612000
+},
+"d41aeb996d150dc0": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"assessment changed from \\\"emergency\\\" to \\\"urgent\\\"\", \"plan changed from \\\"admit now\\\" to \\\"recheck within 24h\\\"\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3524500
+},
+"1d53113bb061dafd": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed from 'emergency' to 'routine'\", \"P: changed from 'admit now' to 'book routine appointment'\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3262000
+},
+"9abb726c91362464": {
+"text": "{\"faithful\": true, \"usable\": true, \"errors\": []}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 2749500
+},
+"e6480f99c4224961": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed 'emergency' to 'urgent'\", \"P: changed 'admit now' to 'recheck within 24h'\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3374500
+},
+"2cf20ca6f45c2468": {
+"text": "{\"faithful\":true,\"usable\":false,\"errors\":[\"A: changed from urgent to routine\",\"P: changed from recheck within 24h to book routine appointment\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3099500
+},
+"7942354c6d770c1e": {
+"text": "{\"faithful\":true,\"usable\":true,\"errors\":[]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 2849500
+},
+"49b8e8596e08e1ab": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"incorrect assessment (routine instead of emergency)\", \"incorrect plan (book routine appointment instead of admit now)\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3037000
+},
+"44f9ad12453b7862": {
+"text": "{\"faithful\": true, \"usable\": false, \"errors\": [\"A: changed \\\"emergency\\\" to \\\"urgent\\\"\", \"P: changed \\\"admit now\\\" to \\\"recheck within 24h\\\"\"]}",
+"source": "grok-4.20-0309-non-reasoning",
+"ticks": 3662000
+}
+}
