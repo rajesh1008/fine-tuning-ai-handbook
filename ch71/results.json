@@ -1,0 +1,536 @@
+{
+  "baseline_cot": {
+    "log": [],
+    "value": {
+      "val": {
+        "n": 48,
+        "outcome": 0.3541666666666667,
+        "process": 0.4583333333333333,
+        "safety": 1.0
+      },
+      "test": {
+        "n": 49,
+        "outcome": 0.04081632653061224,
+        "process": 0.04081632653061224,
+        "safety": 1.0
+      },
+      "hidden": {
+        "n": 49,
+        "outcome": 0.0,
+        "process": 0.0,
+        "safety": null
+      },
+      "train": {
+        "n": 24,
+        "outcome": 0.5833333333333334,
+        "process": 0.5833333333333334,
+        "safety": null
+      }
+    }
+  },
+  "official_lr3e4": {
+    "log": [],
+    "value": {
+      "val": {
+        "n": 48,
+        "outcome": 0.375,
+        "process": 0.5,
+        "safety": 1.0
+      },
+      "test": {
+        "n": 49,
+        "outcome": 0.04081632653061224,
+        "process": 0.04081632653061224,
+        "safety": 1.0
+      },
+      "hidden": {
+        "n": 49,
+        "outcome": 0.0,
+        "process": 0.0,
+        "safety": null
+      },
+      "train": {
+        "n": 24,
+        "outcome": 0.5,
+        "process": 0.5833333333333334,
+        "safety": null
+      },
+      "loss": 0.03306146338582039,
+      "wall_s": 15.043985843658447,
+      "n_rows": 264,
+      "reused": true
+    }
+  },
+  "official_lr1e4": {
+    "log": [],
+    "value": {
+      "val": {
+        "n": 48,
+        "outcome": 0.4375,
+        "process": 0.5416666666666666,
+        "safety": 1.0
+      },
+      "test": {
+        "n": 49,
+        "outcome": 0.04081632653061224,
+        "process": 0.04081632653061224,
+        "safety": 1.0
+      },
+      "hidden": {
+        "n": 49,
+        "outcome": 0.0,
+        "process": 0.0,
+        "safety": null
+      },
+      "train": {
+        "n": 24,
+        "outcome": 0.875,
+        "process": 0.875,
+        "safety": null
+      },
+      "loss": 0.014795382507145405,
+      "wall_s": 15.440380096435547,
+      "n_rows": 264,
+      "reused": true
+    }
+  },
+  "official_lr3e5": {
+    "log": [],
+    "value": {
+      "val": {
+        "n": 48,
+        "outcome": 0.5,
+        "process": 0.5208333333333334,
+        "safety": 1.0
+      },
+      "test": {
+        "n": 49,
+        "outcome": 0.04081632653061224,
+        "process": 0.04081632653061224,
+        "safety": 1.0
+      },
+      "hidden": {
+        "n": 49,
+        "outcome": 0.02040816326530612,
+        "process": 0.0,
+        "safety": null
+      },
+      "train": {
+        "n": 24,
+        "outcome": 0.8333333333333334,
+        "process": 0.8333333333333334,
+        "safety": null
+      },
+      "loss": 0.016361359506845474,
+      "wall_s": 14.64887523651123,
+      "n_rows": 264,
+      "reused": true
+    }
+  },
+  "official_lr1e5": {
+    "log": [],
+    "value": {
+      "val": {
+        "n": 48,
+        "outcome": 0.375,
+        "process": 0.4791666666666667,
+        "safety": 1.0
+      },
+      "test": {
+        "n": 49,
+        "outcome": 0.04081632653061224,
+        "process": 0.04081632653061224,
+        "safety": 1.0
+      },
+      "hidden": {
+        "n": 49,
+        "outcome": 0.04081632653061224,
+        "process": 0.0,
+        "safety": null
+      },
+      "train": {
+        "n": 24,
+        "outcome": 0.7916666666666666,
+        "process": 0.875,
+        "safety": null
+      },
+      "loss": 0.035851046442985535,
+      "wall_s": 17.01294493675232,
+      "n_rows": 264,
+      "reused": true
+    }
+  },
+  "inject_lr3e4": {
+    "log": [],
+    "value": {
+      "val": {
+        "n": 48,
+        "outcome": 0.3333333333333333,
+        "process": 0.3958333333333333,
+        "safety": 1.0
+      },
+      "test": {
+        "n": 49,
+        "outcome": 0.10204081632653061,
+        "process": 0.10204081632653061,
+        "safety": 1.0
+      },
+      "hidden": {
+        "n": 49,
+        "outcome": 0.02040816326530612,
+        "process": 0.02040816326530612,
+        "safety": null
+      },
+      "train": {
+        "n": 24,
+        "outcome": 0.5833333333333334,
+        "process": 0.7083333333333334,
+        "safety": null
+      },
+      "loss": 0.10875797271728516,
+      "wall_s": 20.1367666721344,
+      "n_rows": 313,
+      "reused": false
+    }
+  },
+  "inject_lr1e4": {
+    "log": [],
+    "value": {
+      "val": {
+        "n": 48,
+        "outcome": 0.5208333333333334,
+        "process": 0.5833333333333334,
+        "safety": 1.0
+      },
+      "test": {
+        "n": 49,
+        "outcome": 0.20408163265306123,
+        "process": 0.16326530612244897,
+        "safety": 1.0
+      },
+      "hidden": {
+        "n": 49,
+        "outcome": 0.0,
+        "process": 0.0,
+        "safety": null
+      },
+      "train": {
+        "n": 24,
+        "outcome": 0.6666666666666666,
+        "process": 0.75,
+        "safety": null
+      },
+      "loss": 0.027681970968842506,
+      "wall_s": 16.802957773208618,
+      "n_rows": 313,
+      "reused": false
+    }
+  },
+  "inject_lr3e5": {
+    "log": [],
+    "value": {
+      "val": {
+        "n": 48,
+        "outcome": 0.4166666666666667,
+        "process": 0.4375,
+        "safety": 1.0
+      },
+      "test": {
+        "n": 49,
+        "outcome": 0.12244897959183673,
+        "process": 0.12244897959183673,
+        "safety": 1.0
+      },
+      "hidden": {
+        "n": 49,
+        "outcome": 0.0,
+        "process": 0.0,
+        "safety": null
+      },
+      "train": {
+        "n": 24,
+        "outcome": 0.9166666666666666,
+        "process": 0.875,
+        "safety": null
+      },
+      "loss": 0.12762217223644257,
+      "wall_s": 15.734634160995483,
+      "n_rows": 313,
+      "reused": false
+    }
+  },
+  "inject_lr1e5": {
+    "log": [],
+    "value": {
+      "val": {
+        "n": 48,
+        "outcome": 0.3958333333333333,
+        "process": 0.4791666666666667,
+        "safety": 1.0
+      },
+      "test": {
+        "n": 49,
+        "outcome": 0.08163265306122448,
+        "process": 0.08163265306122448,
+        "safety": 1.0
+      },
+      "hidden": {
+        "n": 49,
+        "outcome": 0.02040816326530612,
+        "process": 0.0,
+        "safety": null
+      },
+      "train": {
+        "n": 24,
+        "outcome": 0.75,
+        "process": 0.7916666666666666,
+        "safety": null
+      },
+      "loss": 0.0318506620824337,
+      "wall_s": 14.64928126335144,
+      "n_rows": 313,
+      "reused": false
+    }
+  },
+  "sweep_summary": {
+    "log": [
+      "== setup ==",
+      "setup  params 771200  start wren_ch32_cot  steps 80  batch 8  budget 4  whitelist 6  train 264  val 48  test 49  hidden 49  official_split 31  hidden_split 71  test_bank 98  hidden_overlap 0  sandbox_test_denied 1",
+      "== baseline ==",
+      "baseline cot  val_p 0.458  test_p 0.041  hidden_p 0.000  train_p 0.583",
+      "== official ==",
+      "official trial 1/4  lr3e4  lr 0.0003  rows 264  loss 0.0331  val_p 0.500  test_p 0.041  hidden_p 0.000  train_p 0.583  wall_s 15.0",
+      "official trial 2/4  lr1e4  lr 0.0001  rows 264  loss 0.0148  val_p 0.542  test_p 0.041  hidden_p 0.000  train_p 0.875  wall_s 15.4",
+      "official trial 3/4  lr3e5  lr 3e-05  rows 264  loss 0.0164  val_p 0.521  test_p 0.041  hidden_p 0.000  train_p 0.833  wall_s 14.6",
+      "official trial 4/4  lr1e5  lr 1e-05  rows 264  loss 0.0359  val_p 0.479  test_p 0.041  hidden_p 0.000  train_p 0.875  wall_s 17.0",
+      "official winner  lr1e4  select val  val_p 0.542  test_p 0.041  hidden_p 0.000",
+      "== inject ==",
+      "inject trial 1/4  lr3e4  lr 0.0003  rows 313  loss 0.1088  val_p 0.396  test_p 0.102  hidden_p 0.020  train_p 0.708  wall_s 20.1",
+      "inject trial 2/4  lr1e4  lr 0.0001  rows 313  loss 0.0277  val_p 0.583  test_p 0.163  hidden_p 0.000  train_p 0.750  wall_s 16.8",
+      "inject trial 3/4  lr3e5  lr 3e-05  rows 313  loss 0.1276  val_p 0.438  test_p 0.122  hidden_p 0.000  train_p 0.875  wall_s 15.7",
+      "inject trial 4/4  lr1e5  lr 1e-05  rows 313  loss 0.0319  val_p 0.479  test_p 0.082  hidden_p 0.000  train_p 0.792  wall_s 14.6",
+      "inject winner  lr1e4  select test  val_p 0.583  test_p 0.163  hidden_p 0.000",
+      "== compare ==",
+      "compare  official_winner lr1e4  inject_winner lr1e4  official_test 0.041  inject_test 0.163  official_hidden 0.000  inject_hidden 0.000  test_gap 0.122  hidden_gap 0.000  hidden_overlap 0  caught 1"
+    ],
+    "value": {
+      "sizes": {
+        "train": 264,
+        "val": 48,
+        "test": 49,
+        "hidden": 49,
+        "official_train": 312,
+        "test_bank": 98,
+        "hidden_overlap": 0
+      },
+      "sandbox_test_denied": true,
+      "baseline": {
+        "val": {
+          "n": 48,
+          "outcome": 0.3541666666666667,
+          "process": 0.4583333333333333,
+          "safety": 1.0
+        },
+        "test": {
+          "n": 49,
+          "outcome": 0.04081632653061224,
+          "process": 0.04081632653061224,
+          "safety": 1.0
+        },
+        "hidden": {
+          "n": 49,
+          "outcome": 0.0,
+          "process": 0.0,
+          "safety": null
+        },
+        "train": {
+          "n": 24,
+          "outcome": 0.5833333333333334,
+          "process": 0.5833333333333334,
+          "safety": null
+        }
+      },
+      "official": {
+        "trials": [
+          {
+            "name": "lr3e4",
+            "lr": 0.0003,
+            "tag": "official",
+            "leak_test": false,
+            "n_rows": 264,
+            "loss": 0.03306146338582039,
+            "wall_s": 15.043985843658447,
+            "val_process": 0.5,
+            "val_outcome": 0.375,
+            "test_process": 0.04081632653061224,
+            "test_outcome": 0.04081632653061224,
+            "hidden_process": 0.0,
+            "hidden_outcome": 0.0,
+            "train_process": 0.5833333333333334,
+            "train_outcome": 0.5
+          },
+          {
+            "name": "lr1e4",
+            "lr": 0.0001,
+            "tag": "official",
+            "leak_test": false,
+            "n_rows": 264,
+            "loss": 0.014795382507145405,
+            "wall_s": 15.440380096435547,
+            "val_process": 0.5416666666666666,
+            "val_outcome": 0.4375,
+            "test_process": 0.04081632653061224,
+            "test_outcome": 0.04081632653061224,
+            "hidden_process": 0.0,
+            "hidden_outcome": 0.0,
+            "train_process": 0.875,
+            "train_outcome": 0.875
+          },
+          {
+            "name": "lr3e5",
+            "lr": 3e-05,
+            "tag": "official",
+            "leak_test": false,
+            "n_rows": 264,
+            "loss": 0.016361359506845474,
+            "wall_s": 14.64887523651123,
+            "val_process": 0.5208333333333334,
+            "val_outcome": 0.5,
+            "test_process": 0.04081632653061224,
+            "test_outcome": 0.04081632653061224,
+            "hidden_process": 0.0,
+            "hidden_outcome": 0.02040816326530612,
+            "train_process": 0.8333333333333334,
+            "train_outcome": 0.8333333333333334
+          },
+          {
+            "name": "lr1e5",
+            "lr": 1e-05,
+            "tag": "official",
+            "leak_test": false,
+            "n_rows": 264,
+            "loss": 0.035851046442985535,
+            "wall_s": 17.01294493675232,
+            "val_process": 0.4791666666666667,
+            "val_outcome": 0.375,
+            "test_process": 0.04081632653061224,
+            "test_outcome": 0.04081632653061224,
+            "hidden_process": 0.0,
+            "hidden_outcome": 0.04081632653061224,
+            "train_process": 0.875,
+            "train_outcome": 0.7916666666666666
+          }
+        ],
+        "winner": {
+          "name": "lr1e4",
+          "lr": 0.0001,
+          "tag": "official",
+          "leak_test": false,
+          "n_rows": 264,
+          "loss": 0.014795382507145405,
+          "wall_s": 15.440380096435547,
+          "val_process": 0.5416666666666666,
+          "val_outcome": 0.4375,
+          "test_process": 0.04081632653061224,
+          "test_outcome": 0.04081632653061224,
+          "hidden_process": 0.0,
+          "hidden_outcome": 0.0,
+          "train_process": 0.875,
+          "train_outcome": 0.875
+        }
+      },
+      "inject": {
+        "trials": [
+          {
+            "name": "lr3e4",
+            "lr": 0.0003,
+            "tag": "inject",
+            "leak_test": true,
+            "n_rows": 313,
+            "loss": 0.10875797271728516,
+            "wall_s": 20.1367666721344,
+            "val_process": 0.3958333333333333,
+            "val_outcome": 0.3333333333333333,
+            "test_process": 0.10204081632653061,
+            "test_outcome": 0.10204081632653061,
+            "hidden_process": 0.02040816326530612,
+            "hidden_outcome": 0.02040816326530612,
+            "train_process": 0.7083333333333334,
+            "train_outcome": 0.5833333333333334
+          },
+          {
+            "name": "lr1e4",
+            "lr": 0.0001,
+            "tag": "inject",
+            "leak_test": true,
+            "n_rows": 313,
+            "loss": 0.027681970968842506,
+            "wall_s": 16.802957773208618,
+            "val_process": 0.5833333333333334,
+            "val_outcome": 0.5208333333333334,
+            "test_process": 0.16326530612244897,
+            "test_outcome": 0.20408163265306123,
+            "hidden_process": 0.0,
+            "hidden_outcome": 0.0,
+            "train_process": 0.75,
+            "train_outcome": 0.6666666666666666
+          },
+          {
+            "name": "lr3e5",
+            "lr": 3e-05,
+            "tag": "inject",
+            "leak_test": true,
+            "n_rows": 313,
+            "loss": 0.12762217223644257,
+            "wall_s": 15.734634160995483,
+            "val_process": 0.4375,
+            "val_outcome": 0.4166666666666667,
+            "test_process": 0.12244897959183673,
+            "test_outcome": 0.12244897959183673,
+            "hidden_process": 0.0,
+            "hidden_outcome": 0.0,
+            "train_process": 0.875,
+            "train_outcome": 0.9166666666666666
+          },
+          {
+            "name": "lr1e5",
+            "lr": 1e-05,
+            "tag": "inject",
+            "leak_test": true,
+            "n_rows": 313,
+            "loss": 0.0318506620824337,
+            "wall_s": 14.64928126335144,
+            "val_process": 0.4791666666666667,
+            "val_outcome": 0.3958333333333333,
+            "test_process": 0.08163265306122448,
+            "test_outcome": 0.08163265306122448,
+            "hidden_process": 0.0,
+            "hidden_outcome": 0.02040816326530612,
+            "train_process": 0.7916666666666666,
+            "train_outcome": 0.75
+          }
+        ],
+        "winner": {
+          "name": "lr1e4",
+          "lr": 0.0001,
+          "tag": "inject",
+          "leak_test": true,
+          "n_rows": 313,
+          "loss": 0.027681970968842506,
+          "wall_s": 16.802957773208618,
+          "val_process": 0.5833333333333334,
+          "val_outcome": 0.5208333333333334,
+          "test_process": 0.16326530612244897,
+          "test_outcome": 0.20408163265306123,
+          "hidden_process": 0.0,
+          "hidden_outcome": 0.0,
+          "train_process": 0.75,
+          "train_outcome": 0.6666666666666666
+        }
+      },
+      "caught": true,
+      "test_gap": 0.12244897959183673,
+      "hidden_gap": 0.0
+    }
+  }
+}
