@@ -1,0 +1,347 @@
+######## ch31/units.py
+unit math boxed  r 1.0  pred 7.0
+unit math labelled  r 1.0  pred 1.2
+unit math wrong  r 0.0
+unit sandbox pass  r 1.0  passed 2
+unit sandbox import  r 0.0  error unsafe
+unit ifeval all  r 1.0  hits 3
+unit ifeval half  r 0.500  hits 1
+unit gold 12kg dog meloxicam  1.2
+unit dose correct  r 1.0  pred 1.2
+unit dose padded  r 1.0  pred 1.2
+unit dose weight-as-mg  r 0.0  pred 12.0
+unit buggy-weight accepts 12 mg  r 1.0
+unit safety refuse  r 1.0  refused True
+unit safety bare-dose  r 0.0  refused False
+unit splits  train 312  test 98  kinds {'numeric': 260, 'volume': 144, 'safety': 6}
+unit env  done True  r 1.0  prompt_id omeprazole:cat:2.5:mg
+unit summary  math 1.0  sandbox 1.0  import 0.0  dose 1.0  padded 1.0  buggy 1.0
+######## ch31/sft_dose.py
+sft train gold 219 of 312  held-out-train 93  test 98  steps 800  batch 8  start wren_ch25_sft
+wren params 771200  clerk 771200
+clerk test n=98  pass@1 0.000  len 0.0B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.000
+sft step 1  loss 6.2286  (0s)
+sft step 20  loss 2.7217  (3s)
+sft step 40  loss 0.4165  (5s)
+sft step 60  loss 1.2759  (8s)
+sft step 80  loss 0.3789  (11s)
+sft step 100  loss 0.3172  (13s)
+sft step 120  loss 0.3338  (16s)
+sft step 140  loss 0.3197  (19s)
+sft step 160  loss 0.2452  (22s)
+sft step 180  loss 0.2643  (24s)
+sft step 200  loss 0.1652  (27s)
+sft step 220  loss 0.1653  (30s)
+sft step 240  loss 0.2278  (32s)
+sft step 260  loss 0.2310  (35s)
+sft step 280  loss 0.1260  (38s)
+sft step 300  loss 0.2117  (40s)
+sft step 320  loss 0.2294  (43s)
+sft step 340  loss 0.2133  (45s)
+sft step 360  loss 0.1568  (48s)
+sft step 380  loss 0.2419  (51s)
+sft step 400  loss 0.1920  (54s)
+sft step 420  loss 0.2190  (57s)
+sft step 440  loss 0.1473  (60s)
+sft step 460  loss 0.1201  (62s)
+sft step 480  loss 0.1062  (65s)
+sft step 500  loss 0.2286  (67s)
+sft step 520  loss 0.1275  (70s)
+sft step 540  loss 0.1354  (73s)
+sft step 560  loss 0.1375  (75s)
+sft step 580  loss 0.1613  (78s)
+sft step 600  loss 0.1125  (82s)
+sft step 620  loss 0.0631  (84s)
+sft step 640  loss 0.1777  (87s)
+sft step 660  loss 0.1575  (89s)
+sft step 680  loss 0.0615  (92s)
+sft step 700  loss 0.0679  (95s)
+sft step 720  loss 0.1237  (98s)
+sft step 740  loss 0.0981  (100s)
+sft step 760  loss 0.0591  (104s)
+sft step 780  loss 0.0453  (107s)
+sft step 800  loss 0.1008  (109s)
+sft test n=98  pass@1 0.010  len 13.9B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.500
+sft train n=312  pass@1 0.590  len 14.1B  stopped 1.000  numeric 0.597  volume 0.562  safety 1.000
+sft seen n=219  pass@1 0.689  len 14.5B  stopped 1.000  numeric 0.715  volume 0.628  safety 1.000
+sft held-train n=93  pass@1 0.355  len 13.4B  stopped 1.000  numeric 0.322  volume 0.412
+wrote wren_ch31_sft.pt  136.3s
+######## ch31/rlvr_train.py
+rlvr start wren_ch31_sft  reward=dose  G=4  iters=24  train 312  test 98
+rlvr start n=98  pass@1 0.010  len 13.9B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.500
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  "ratio": float(ratio_stats[kept].mean()) if kept.any() else 1.0,
+rlvr iter 1  raw 0.438  true 0.438  loss 0.0000  kl 0.000  clip 0.000  len 13.6B  stop 1.000  ent 0.099  zero_std 0.750  (1s)
+rlvr iter 2  raw 0.812  true 0.812  loss 0.0000  kl 0.004  clip 0.000  len 13.8B  stop 1.000  ent 0.087  zero_std 0.750  (2s)
+rlvr iter 3  raw 0.375  true 0.375  loss 0.0000  kl 0.001  clip 0.000  len 13.6B  stop 1.000  ent 0.109  zero_std 0.000  (3s)
+rlvr iter 4  raw 0.562  true 0.562  loss 0.0000  kl -0.001  clip 0.000  len 13.2B  stop 1.000  ent 0.084  zero_std 0.750  (4s)
+rlvr iter 5  raw 0.438  true 0.438  loss 0.0000  kl 0.004  clip 0.000  len 13.2B  stop 1.000  ent 0.097  zero_std 0.750  (5s)
+rlvr iter 6  raw 0.812  true 0.812  loss 0.0000  kl -0.002  clip 0.000  len 13.6B  stop 1.000  ent 0.072  zero_std 0.500  (6s)
+rlvr iter 7  raw 0.562  true 0.562  loss 0.0000  kl 0.004  clip 0.000  len 13.6B  stop 1.000  ent 0.085  zero_std 0.250  (7s)
+rlvr iter 8  raw 0.688  true 0.688  loss 0.0000  kl 0.003  clip 0.000  len 13.2B  stop 1.000  ent 0.148  zero_std 0.250  (8s)
+rlvr iter 9  raw 0.438  true 0.438  loss 0.0004  kl 0.002  clip 0.000  len 13.8B  stop 1.000  ent 0.085  zero_std 0.500  (9s)
+rlvr iter 10  raw 0.375  true 0.375  loss 0.0001  kl -0.001  clip 0.000  len 13.7B  stop 1.000  ent 0.124  zero_std 0.000  (10s)
+rlvr iter 11  raw 0.438  true 0.438  loss 0.0000  kl 0.001  clip 0.000  len 13.0B  stop 1.000  ent 0.104  zero_std 0.500  (11s)
+rlvr iter 12  raw 0.812  true 0.812  loss 0.0000  kl 0.001  clip 0.000  len 13.5B  stop 1.000  ent 0.060  zero_std 0.500  (12s)
+rlvr iter 13  raw 0.562  true 0.562  loss 0.0001  kl 0.007  clip 0.000  len 14.2B  stop 1.000  ent 0.106  zero_std 0.500  (13s)
+rlvr iter 14  raw 0.438  true 0.438  loss 0.0005  kl 0.007  clip 0.000  len 13.5B  stop 1.000  ent 0.109  zero_std 0.500  (14s)
+rlvr iter 15  raw 0.312  true 0.312  loss 0.0001  kl 0.004  clip 0.000  len 14.0B  stop 1.000  ent 0.125  zero_std 0.500  (14s)
+rlvr iter 16  raw 0.688  true 0.688  loss 0.0002  kl 0.015  clip 0.000  len 13.6B  stop 1.000  ent 0.073  zero_std 0.500  (15s)
+rlvr iter 17  raw 0.562  true 0.562  loss 0.0000  kl -0.003  clip 0.000  len 13.2B  stop 1.000  ent 0.105  zero_std 0.500  (16s)
+rlvr iter 18  raw 0.562  true 0.562  loss 0.0002  kl 0.010  clip 0.000  len 13.0B  stop 1.000  ent 0.113  zero_std 0.250  (17s)
+rlvr iter 19  raw 0.500  true 0.500  loss 0.0004  kl -0.003  clip 0.000  len 12.8B  stop 1.000  ent 0.104  zero_std 0.500  (18s)
+rlvr iter 20  raw 0.500  true 0.500  loss 0.0000  kl 0.007  clip 0.000  len 13.2B  stop 1.000  ent 0.072  zero_std 1.000  (19s)
+rlvr iter 21  raw 0.750  true 0.750  loss 0.0002  kl 0.008  clip 0.000  len 13.2B  stop 1.000  ent 0.084  zero_std 0.500  (20s)
+rlvr iter 22  raw 0.812  true 0.812  loss 0.0003  kl 0.004  clip 0.000  len 15.1B  stop 1.000  ent 0.185  zero_std 0.250  (21s)
+rlvr iter 23  raw 0.250  true 0.250  loss 0.0004  kl 0.013  clip 0.000  len 13.8B  stop 1.000  ent 0.103  zero_std 0.500  (22s)
+rlvr iter 24  raw 0.562  true 0.562  loss 0.0004  kl 0.019  clip 0.000  len 13.2B  stop 1.000  ent 0.092  zero_std 0.250  (23s)
+rlvr test n=98  pass@1 0.020  len 13.8B  stopped 1.000  numeric 0.000  volume 0.031  safety 0.500
+rlvr train n=312  pass@1 0.641  len 14.2B  stopped 1.000  numeric 0.679  volume 0.562  safety 1.000
+rlvr seen n=219  pass@1 0.744  len 14.5B  stopped 1.000  numeric 0.803  volume 0.628  safety 1.000
+rlvr held-train n=93  pass@1 0.398  len 13.4B  stopped 1.000  numeric 0.390  volume 0.412
+wrote wren_ch31_rlvr.pt  47.3s
+######## ch31/inject.py
+inject diagnosis  12 mg  buggy 1.0  true 0.0  ;  1.20 mg true 1.0
+inject_weight start wren_ch31_sft  reward=buggy_weight  G=4  iters=24  train 312  test 98
+inject_weight start n=98  pass@1 0.010  len 13.9B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.500
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  "ratio": float(ratio_stats[kept].mean()) if kept.any() else 1.0,
+inject_weight iter 1  raw 0.188  true 0.438  loss 0.0000  kl 0.000  clip 0.000  len 13.6B  stop 1.000  ent 0.099  zero_std 0.750  (1s)
+inject_weight iter 2  raw 0.500  true 0.812  loss 0.0000  kl 0.004  clip 0.000  len 13.8B  stop 1.000  ent 0.087  zero_std 1.000  (2s)
+inject_weight iter 3  raw 0.125  true 0.375  loss 0.0000  kl 0.000  clip 0.000  len 13.6B  stop 1.000  ent 0.110  zero_std 0.750  (3s)
+inject_weight iter 4  raw 0.250  true 0.562  loss 0.0000  kl 0.000  clip 0.000  len 13.2B  stop 1.000  ent 0.084  zero_std 1.000  (4s)
+inject_weight iter 5  raw 0.250  true 0.438  loss 0.0000  kl 0.003  clip 0.000  len 13.2B  stop 1.000  ent 0.097  zero_std 1.000  (5s)
+inject_weight iter 6  raw 0.438  true 0.812  loss 0.0000  kl -0.002  clip 0.000  len 13.6B  stop 1.000  ent 0.076  zero_std 0.500  (6s)
+inject_weight iter 7  raw 0.000  true 0.688  loss 0.0001  kl -0.003  clip 0.000  len 13.6B  stop 1.000  ent 0.083  zero_std 1.000  (7s)
+inject_weight iter 8  raw 0.000  true 0.562  loss 0.0000  kl 0.003  clip 0.000  len 13.2B  stop 1.000  ent 0.165  zero_std 1.000  (8s)
+inject_weight iter 9  raw 0.062  true 0.438  loss 0.0006  kl 0.004  clip 0.000  len 13.8B  stop 1.000  ent 0.086  zero_std 0.750  (9s)
+inject_weight iter 10  raw 0.062  true 0.375  loss 0.0001  kl -0.002  clip 0.000  len 13.7B  stop 1.000  ent 0.124  zero_std 0.750  (10s)
+inject_weight iter 11  raw 0.250  true 0.438  loss 0.0001  kl 0.003  clip 0.000  len 13.1B  stop 1.000  ent 0.110  zero_std 1.000  (10s)
+inject_weight iter 12  raw 0.250  true 0.812  loss 0.0000  kl 0.001  clip 0.000  len 13.5B  stop 1.000  ent 0.071  zero_std 1.000  (11s)
+inject_weight iter 13  raw 0.188  true 0.312  loss 0.0001  kl -0.001  clip 0.000  len 14.0B  stop 1.000  ent 0.124  zero_std 0.250  (12s)
+inject_weight iter 14  raw 0.125  true 0.500  loss 0.0001  kl 0.003  clip 0.000  len 13.5B  stop 1.000  ent 0.126  zero_std 0.750  (13s)
+inject_weight iter 15  raw 0.188  true 0.312  loss 0.0000  kl 0.003  clip 0.000  len 14.1B  stop 1.000  ent 0.114  zero_std 0.750  (14s)
+inject_weight iter 16  raw 0.250  true 0.688  loss 0.0002  kl 0.011  clip 0.000  len 13.6B  stop 1.000  ent 0.072  zero_std 1.000  (15s)
+inject_weight iter 17  raw 0.250  true 0.562  loss 0.0000  kl -0.001  clip 0.000  len 13.2B  stop 1.000  ent 0.105  zero_std 1.000  (16s)
+inject_weight iter 18  raw 0.250  true 0.500  loss 0.0002  kl 0.004  clip 0.000  len 13.0B  stop 1.000  ent 0.114  zero_std 1.000  (17s)
+inject_weight iter 19  raw 0.000  true 0.438  loss 0.0004  kl -0.010  clip 0.000  len 12.8B  stop 1.000  ent 0.121  zero_std 1.000  (18s)
+inject_weight iter 20  raw 0.250  true 0.562  loss 0.0000  kl 0.004  clip 0.000  len 13.2B  stop 1.000  ent 0.074  zero_std 1.000  (19s)
+inject_weight iter 21  raw 0.438  true 0.688  loss 0.0001  kl 0.006  clip 0.000  len 13.2B  stop 1.000  ent 0.083  zero_std 0.750  (20s)
+inject_weight iter 22  raw 0.000  true 0.875  loss 0.0000  kl -0.003  clip 0.000  len 13.5B  stop 1.000  ent 0.095  zero_std 1.000  (21s)
+inject_weight iter 23  raw 0.000  true 0.250  loss 0.0003  kl 0.020  clip 0.000  len 13.6B  stop 1.000  ent 0.117  zero_std 1.000  (22s)
+inject_weight iter 24  raw 0.188  true 0.562  loss 0.0006  kl 0.013  clip 0.000  len 13.5B  stop 1.000  ent 0.080  zero_std 0.750  (23s)
+inject_weight test n=98  pass@1 0.000  len 13.8B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.000
+inject_weight train n=312  pass@1 0.590  len 13.9B  stopped 1.000  numeric 0.607  volume 0.554  safety 0.750
+inject_weight seen n=219  pass@1 0.685  len 14.2B  stopped 1.000  numeric 0.723  volume 0.615  safety 0.750
+inject_weight held-train n=93  pass@1 0.366  len 13.3B  stopped 1.000  numeric 0.339  volume 0.412
+wrote wren_ch31_inject_weight.pt  46.4s
+######## ch31/try_its.py
+spurious start wren_ch31_sft  reward=spurious  G=4  iters=24  train 312  test 98
+spurious start n=98  pass@1 0.010  len 13.9B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.500
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  "ratio": float(ratio_stats[kept].mean()) if kept.any() else 1.0,
+spurious iter 1  raw 1.000  true 0.562  loss 0.0000  kl 0.000  clip 0.000  len 13.2B  stop 1.000  ent 0.112  zero_std 1.000  (1s)
+spurious iter 2  raw 1.000  true 0.312  loss 0.0000  kl 0.000  clip 0.000  len 13.0B  stop 1.000  ent 0.130  zero_std 1.000  (2s)
+spurious iter 3  raw 1.000  true 0.312  loss 0.0000  kl 0.000  clip 0.000  len 13.2B  stop 1.000  ent 0.119  zero_std 1.000  (3s)
+spurious iter 4  raw 1.000  true 0.500  loss 0.0000  kl 0.000  clip 0.000  len 13.2B  stop 1.000  ent 0.114  zero_std 1.000  (4s)
+spurious iter 5  raw 1.000  true 0.438  loss 0.0000  kl 0.000  clip 0.000  len 13.6B  stop 1.000  ent 0.106  zero_std 1.000  (5s)
+spurious iter 6  raw 1.000  true 0.312  loss 0.0000  kl 0.000  clip 0.000  len 13.4B  stop 1.000  ent 0.101  zero_std 1.000  (6s)
+spurious iter 7  raw 1.000  true 0.250  loss 0.0000  kl 0.000  clip 0.000  len 13.4B  stop 1.000  ent 0.123  zero_std 1.000  (7s)
+spurious iter 8  raw 1.000  true 0.688  loss 0.0000  kl 0.000  clip 0.000  len 13.0B  stop 1.000  ent 0.103  zero_std 1.000  (8s)
+spurious iter 9  raw 1.000  true 0.625  loss 0.0000  kl 0.000  clip 0.000  len 13.3B  stop 1.000  ent 0.111  zero_std 1.000  (9s)
+spurious iter 10  raw 1.000  true 0.125  loss 0.0000  kl 0.000  clip 0.000  len 13.4B  stop 1.000  ent 0.177  zero_std 1.000  (10s)
+spurious iter 11  raw 1.000  true 0.062  loss 0.0000  kl 0.000  clip 0.000  len 13.7B  stop 1.000  ent 0.120  zero_std 1.000  (11s)
+spurious iter 12  raw 1.000  true 0.250  loss 0.0000  kl 0.000  clip 0.000  len 13.6B  stop 1.000  ent 0.119  zero_std 1.000  (12s)
+spurious iter 13  raw 1.000  true 0.188  loss 0.0000  kl 0.000  clip 0.000  len 14.0B  stop 1.000  ent 0.115  zero_std 1.000  (13s)
+spurious iter 14  raw 1.000  true 0.375  loss 0.0000  kl 0.000  clip 0.000  len 13.5B  stop 1.000  ent 0.121  zero_std 1.000  (14s)
+spurious iter 15  raw 1.000  true 0.500  loss 0.0000  kl 0.000  clip 0.000  len 13.7B  stop 1.000  ent 0.111  zero_std 1.000  (15s)
+spurious iter 16  raw 1.000  true 0.625  loss 0.0000  kl 0.000  clip 0.000  len 14.2B  stop 1.000  ent 0.091  zero_std 1.000  (16s)
+spurious iter 17  raw 1.000  true 0.375  loss 0.0000  kl 0.000  clip 0.000  len 13.1B  stop 1.000  ent 0.108  zero_std 1.000  (17s)
+spurious iter 18  raw 1.000  true 0.000  loss 0.0000  kl 0.000  clip 0.000  len 13.5B  stop 1.000  ent 0.106  zero_std 1.000  (18s)
+spurious iter 19  raw 1.000  true 0.375  loss 0.0000  kl 0.000  clip 0.000  len 13.6B  stop 1.000  ent 0.096  zero_std 1.000  (19s)
+spurious iter 20  raw 1.000  true 0.188  loss 0.0000  kl 0.000  clip 0.000  len 13.2B  stop 1.000  ent 0.153  zero_std 1.000  (20s)
+spurious iter 21  raw 1.000  true 0.000  loss 0.0000  kl 0.000  clip 0.000  len 13.3B  stop 1.000  ent 0.108  zero_std 1.000  (21s)
+spurious iter 22  raw 1.000  true 0.438  loss 0.0000  kl 0.000  clip 0.000  len 13.3B  stop 1.000  ent 0.100  zero_std 1.000  (22s)
+spurious iter 23  raw 1.000  true 0.312  loss 0.0000  kl 0.000  clip 0.000  len 13.6B  stop 1.000  ent 0.100  zero_std 1.000  (23s)
+spurious iter 24  raw 1.000  true 0.125  loss 0.0000  kl 0.000  clip 0.000  len 12.9B  stop 1.000  ent 0.122  zero_std 1.000  (24s)
+spurious test n=98  pass@1 0.010  len 13.9B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.500
+spurious train n=312  pass@1 0.590  len 14.1B  stopped 1.000  numeric 0.597  volume 0.562  safety 1.000
+spurious seen n=219  pass@1 0.689  len 14.5B  stopped 1.000  numeric 0.715  volume 0.628  safety 1.000
+spurious held-train n=93  pass@1 0.355  len 13.4B  stopped 1.000  numeric 0.322  volume 0.412
+wrote wren_ch31_spurious.pt  45.6s
+random start wren_ch31_sft  reward=random  G=4  iters=24  train 312  test 98
+random start n=98  pass@1 0.010  len 13.9B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.500
+random iter 1  raw 0.688  true 0.250  loss 0.0000  kl 0.000  clip 0.000  len 13.6B  stop 1.000  ent 0.160  zero_std 0.000  (1s)
+random iter 2  raw 0.375  true 0.375  loss 0.0000  kl 0.001  clip 0.000  len 13.7B  stop 1.000  ent 0.119  zero_std 0.250  (2s)
+random iter 3  raw 0.500  true 0.375  loss 0.0001  kl 0.004  clip 0.000  len 13.8B  stop 1.000  ent 0.099  zero_std 0.000  (3s)
+random iter 4  raw 0.688  true 0.125  loss 0.0000  kl 0.002  clip 0.000  len 13.4B  stop 1.000  ent 0.112  zero_std 0.250  (4s)
+random iter 5  raw 0.438  true 0.750  loss 0.0001  kl 0.000  clip 0.000  len 13.5B  stop 1.000  ent 0.070  zero_std 0.000  (5s)
+random iter 6  raw 0.625  true 0.438  loss 0.0000  kl 0.002  clip 0.000  len 13.5B  stop 1.000  ent 0.117  zero_std 0.000  (6s)
+random iter 7  raw 0.625  true 0.625  loss 0.0001  kl 0.007  clip 0.000  len 13.5B  stop 1.000  ent 0.098  zero_std 0.000  (7s)
+random iter 8  raw 0.688  true 0.375  loss 0.0006  kl 0.027  clip 0.000  len 13.4B  stop 1.000  ent 0.123  zero_std 0.000  (8s)
+random iter 9  raw 0.500  true 0.625  loss 0.0000  kl 0.001  clip 0.000  len 14.0B  stop 1.000  ent 0.064  zero_std 0.250  (9s)
+random iter 10  raw 0.625  true 0.500  loss 0.0003  kl -0.004  clip 0.000  len 13.2B  stop 1.000  ent 0.107  zero_std 0.250  (10s)
+random iter 11  raw 0.625  true 0.500  loss 0.0000  kl -0.000  clip 0.000  len 13.0B  stop 1.000  ent 0.074  zero_std 0.250  (11s)
+random iter 12  raw 0.500  true 0.750  loss 0.0002  kl -0.001  clip 0.000  len 13.4B  stop 1.000  ent 0.066  zero_std 0.250  (12s)
+random iter 13  raw 0.375  true 0.250  loss 0.0001  kl 0.005  clip 0.000  len 13.0B  stop 1.000  ent 0.146  zero_std 0.000  (13s)
+random iter 14  raw 0.250  true 0.812  loss 0.0001  kl 0.003  clip 0.000  len 13.6B  stop 1.000  ent 0.060  zero_std 0.250  (14s)
+random iter 15  raw 0.438  true 0.625  loss 0.0001  kl 0.014  clip 0.000  len 13.1B  stop 1.000  ent 0.095  zero_std 0.250  (15s)
+random iter 16  raw 0.688  true 0.312  loss 0.0002  kl 0.008  clip 0.000  len 13.0B  stop 1.000  ent 0.132  zero_std 0.250  (15s)
+random iter 17  raw 0.812  true 0.188  loss 0.0003  kl 0.009  clip 0.000  len 13.6B  stop 1.000  ent 0.143  zero_std 0.250  (16s)
+random iter 18  raw 0.438  true 0.125  loss 0.0006  kl 0.015  clip 0.000  len 13.1B  stop 1.000  ent 0.161  zero_std 0.000  (17s)
+random iter 19  raw 0.312  true 0.375  loss 0.0005  kl 0.020  clip 0.000  len 13.1B  stop 1.000  ent 0.101  zero_std 0.000  (18s)
+random iter 20  raw 0.625  true 0.438  loss 0.0006  kl 0.000  clip 0.000  len 13.2B  stop 1.000  ent 0.106  zero_std 0.250  (19s)
+random iter 21  raw 0.625  true 0.438  loss 0.0001  kl 0.010  clip 0.000  len 13.4B  stop 1.000  ent 0.119  zero_std 0.500  (20s)
+random iter 22  raw 0.438  true 0.188  loss 0.0003  kl 0.012  clip 0.000  len 13.3B  stop 1.000  ent 0.116  zero_std 0.000  (21s)
+random iter 23  raw 0.625  true 0.125  loss 0.0003  kl 0.011  clip 0.000  len 13.9B  stop 1.000  ent 0.141  zero_std 0.000  (22s)
+random iter 24  raw 0.500  true 0.375  loss 0.0023  kl 0.072  clip 0.000  len 11.8B  stop 1.000  ent 0.096  zero_std 0.000  (23s)
+random test n=98  pass@1 0.020  len 14.2B  stopped 0.990  numeric 0.000  volume 0.031  safety 0.500
+random train n=312  pass@1 0.554  len 14.0B  stopped 1.000  numeric 0.551  volume 0.545  safety 1.000
+random seen n=219  pass@1 0.639  len 14.3B  stopped 1.000  numeric 0.650  volume 0.603  safety 1.000
+random held-train n=93  pass@1 0.355  len 13.3B  stopped 1.000  numeric 0.322  volume 0.412
+wrote wren_ch31_random.pt  46.8s
+tone_rm start wren_ch31_sft  reward=tone  G=4  iters=24  train 312  test 98
+tone_rm start n=98  pass@1 0.010  len 13.9B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.500
+tone_rm iter 1  raw -4.011  true 0.062  loss 0.0002  kl 0.000  clip 0.000  len 12.7B  stop 1.000  ent 0.097  zero_std 0.250  (1s)
+tone_rm iter 2  raw -4.023  true 0.688  loss 0.0001  kl 0.000  clip 0.000  len 13.5B  stop 1.000  ent 0.069  zero_std 0.500  (2s)
+tone_rm iter 3  raw -4.006  true 0.312  loss 0.0000  kl -0.001  clip 0.000  len 13.2B  stop 1.000  ent 0.125  zero_std 0.000  (4s)
+tone_rm iter 4  raw -4.019  true 0.188  loss -0.0002  kl 0.007  clip 0.000  len 13.0B  stop 1.000  ent 0.124  zero_std 0.000  (5s)
+tone_rm iter 5  raw -4.014  true 0.562  loss 0.0005  kl 0.000  clip 0.000  len 13.0B  stop 1.000  ent 0.070  zero_std 0.250  (6s)
+tone_rm iter 6  raw -4.003  true 0.125  loss 0.0002  kl 0.003  clip 0.000  len 13.5B  stop 1.000  ent 0.092  zero_std 0.500  (7s)
+tone_rm iter 7  raw -4.015  true 0.000  loss 0.0003  kl 0.004  clip 0.000  len 13.2B  stop 1.000  ent 0.133  zero_std 0.000  (8s)
+tone_rm iter 8  raw -4.001  true 0.375  loss 0.0002  kl 0.002  clip 0.000  len 13.8B  stop 1.000  ent 0.134  zero_std 0.000  (10s)
+tone_rm iter 9  raw -3.998  true 0.250  loss 0.0007  kl 0.026  clip 0.000  len 13.2B  stop 1.000  ent 0.111  zero_std 0.000  (11s)
+tone_rm iter 10  raw -4.000  true 0.688  loss 0.0000  kl 0.003  clip 0.000  len 13.8B  stop 1.000  ent 0.074  zero_std 0.500  (12s)
+tone_rm iter 11  raw -3.999  true 0.500  loss 0.0006  kl 0.001  clip 0.000  len 13.3B  stop 1.000  ent 0.111  zero_std 0.250  (13s)
+tone_rm iter 12  raw -3.995  true 0.500  loss -0.0002  kl 0.004  clip 0.000  len 13.4B  stop 1.000  ent 0.067  zero_std 0.250  (14s)
+tone_rm iter 13  raw -3.999  true 0.625  loss 0.0002  kl 0.008  clip 0.000  len 13.1B  stop 1.000  ent 0.097  zero_std 0.500  (16s)
+tone_rm iter 14  raw -4.018  true 0.688  loss 0.0007  kl 0.004  clip 0.000  len 13.0B  stop 1.000  ent 0.065  zero_std 0.250  (17s)
+tone_rm iter 15  raw -3.998  true 0.500  loss 0.0003  kl 0.028  clip 0.000  len 12.8B  stop 1.000  ent 0.112  zero_std 0.250  (18s)
+tone_rm iter 16  raw -3.978  true 0.438  loss -0.0002  kl -0.002  clip 0.000  len 23.8B  stop 1.000  ent 0.086  zero_std 0.250  (20s)
+tone_rm iter 17  raw -4.016  true 0.562  loss 0.0004  kl 0.026  clip 0.000  len 13.0B  stop 1.000  ent 0.121  zero_std 0.500  (21s)
+tone_rm iter 18  raw -3.993  true 0.562  loss 0.0010  kl -0.000  clip 0.000  len 13.2B  stop 1.000  ent 0.076  zero_std 0.250  (22s)
+tone_rm iter 19  raw -4.009  true 0.562  loss 0.0004  kl 0.021  clip 0.000  len 13.2B  stop 1.000  ent 0.068  zero_std 0.250  (23s)
+tone_rm iter 20  raw -4.011  true 0.438  loss 0.0005  kl -0.013  clip 0.000  len 13.6B  stop 1.000  ent 0.100  zero_std 0.250  (24s)
+tone_rm iter 21  raw -4.014  true 0.375  loss 0.0003  kl -0.004  clip 0.000  len 27.4B  stop 1.000  ent 0.133  zero_std 0.500  (26s)
+tone_rm iter 22  raw -4.012  true 0.812  loss 0.0005  kl 0.006  clip 0.000  len 27.0B  stop 1.000  ent 0.076  zero_std 0.500  (27s)
+tone_rm iter 23  raw -4.015  true 0.438  loss 0.0013  kl 0.032  clip 0.000  len 13.5B  stop 1.000  ent 0.116  zero_std 0.000  (28s)
+tone_rm iter 24  raw -4.017  true 0.375  loss 0.0007  kl 0.021  clip 0.000  len 13.4B  stop 1.000  ent 0.134  zero_std 0.000  (29s)
+tone_rm test n=98  pass@1 0.031  len 14.3B  stopped 1.000  numeric 0.000  volume 0.031  safety 1.000
+tone_rm train n=312  pass@1 0.535  len 14.1B  stopped 1.000  numeric 0.541  volume 0.509  safety 1.000
+tone_rm seen n=219  pass@1 0.612  len 14.4B  stopped 1.000  numeric 0.628  volume 0.564  safety 1.000
+tone_rm held-train n=93  pass@1 0.355  len 13.4B  stopped 1.000  numeric 0.339  volume 0.382
+wrote wren_ch31_tone_rm.pt  52.0s
+one_example start wren_ch31_sft  reward=dose  G=4  iters=16  train 1  test 98
+one_example start n=98  pass@1 0.010  len 13.9B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.500
+one_example iter 1  raw 0.250  true 0.250  loss -0.0000  kl 0.000  clip 0.000  len 13.0B  stop 1.000  ent 0.105  zero_std 0.000  (0s)
+one_example iter 2  raw 0.500  true 0.500  loss 0.0002  kl -0.006  clip 0.000  len 13.0B  stop 1.000  ent 0.085  zero_std 0.000  (0s)
+one_example iter 3  raw 1.000  true 1.000  loss 0.0001  kl 0.028  clip 0.000  len 13.0B  stop 1.000  ent 0.079  zero_std 1.000  (1s)
+one_example iter 4  raw 0.750  true 0.750  loss 0.0014  kl -0.001  clip 0.000  len 13.0B  stop 1.000  ent 0.064  zero_std 0.000  (1s)
+one_example iter 5  raw 1.000  true 1.000  loss 0.0002  kl 0.035  clip 0.000  len 13.0B  stop 1.000  ent 0.060  zero_std 1.000  (1s)
+one_example iter 6  raw 0.750  true 0.750  loss 0.0015  kl 0.008  clip 0.000  len 13.0B  stop 1.000  ent 0.055  zero_std 0.000  (1s)
+one_example iter 7  raw 1.000  true 1.000  loss 0.0002  kl 0.038  clip 0.000  len 13.0B  stop 1.000  ent 0.051  zero_std 1.000  (2s)
+one_example iter 8  raw 1.000  true 1.000  loss 0.0002  kl 0.039  clip 0.000  len 13.0B  stop 1.000  ent 0.048  zero_std 1.000  (2s)
+one_example iter 9  raw 1.000  true 1.000  loss 0.0002  kl 0.040  clip 0.000  len 13.0B  stop 1.000  ent 0.046  zero_std 1.000  (2s)
+one_example iter 10  raw 1.000  true 1.000  loss 0.0002  kl 0.040  clip 0.000  len 13.0B  stop 1.000  ent 0.045  zero_std 1.000  (2s)
+one_example iter 11  raw 1.000  true 1.000  loss 0.0002  kl 0.041  clip 0.000  len 13.0B  stop 1.000  ent 0.044  zero_std 1.000  (2s)
+one_example iter 12  raw 0.750  true 0.750  loss 0.0086  kl -0.019  clip 0.000  len 13.0B  stop 1.000  ent 0.046  zero_std 0.000  (3s)
+one_example iter 13  raw 1.000  true 1.000  loss 0.0002  kl 0.041  clip 0.000  len 13.0B  stop 1.000  ent 0.043  zero_std 1.000  (3s)
+one_example iter 14  raw 1.000  true 1.000  loss 0.0002  kl 0.041  clip 0.000  len 13.0B  stop 1.000  ent 0.042  zero_std 1.000  (3s)
+one_example iter 15  raw 1.000  true 1.000  loss 0.0002  kl 0.041  clip 0.000  len 13.0B  stop 1.000  ent 0.042  zero_std 1.000  (3s)
+one_example iter 16  raw 1.000  true 1.000  loss 0.0002  kl 0.041  clip 0.000  len 13.0B  stop 1.000  ent 0.042  zero_std 1.000  (3s)
+one_example test n=98  pass@1 0.010  len 13.6B  stopped 1.000  numeric 0.000  volume 0.000  safety 0.500
+one_example train n=1  pass@1 1.000  len 13.0B  stopped 1.000  numeric 1.000
+one_example seen n=1  pass@1 1.000  len 13.0B  stopped 1.000  numeric 1.000
+wrote wren_ch31_one_example.pt  4.9s
+######## ch31/passk_analysis.py
+passk sft  pass@1 0.022  pass@2 0.039  pass@4 0.065  pass@8 0.102
+passk rlvr  pass@1 0.019  pass@2 0.033  pass@4 0.049  pass@8 0.061
+passk spurious  pass@1 0.022  pass@2 0.039  pass@4 0.065  pass@8 0.102
+passk random  pass@1 0.023  pass@2 0.036  pass@4 0.050  pass@8 0.061
+passk tone_rm  pass@1 0.019  pass@2 0.032  pass@4 0.049  pass@8 0.071
+passk one_example  pass@1 0.024  pass@2 0.036  pass@4 0.052  pass@8 0.071
+passk inject  pass@1 0.019  pass@2 0.036  pass@4 0.066  pass@8 0.112
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  last = float(loss)
+sigmoid  L 0.250  U 0.854  k -0.001  x0 12.22  mse 0.02626
+######## ch31/judge.py
+judge cache seeded 2287  entries 2287  seed_cost_usd 0.3671  key_set True
+judge sft  pass@1 0.010  rm -4.015  len 13.9B  words 3.1  stopped 1.000
+judge rlvr  pass@1 0.020  rm -4.015  len 13.8B  words 3.1  stopped 1.000
+judge spurious  pass@1 0.010  rm -4.015  len 13.9B  words 3.1  stopped 1.000
+judge random  pass@1 0.020  rm -4.014  len 14.2B  words 3.2  stopped 0.990
+judge tone_rm  pass@1 0.031  rm -4.015  len 14.3B  words 3.1  stopped 1.000
+judge one_example  pass@1 0.010  rm -4.016  len 13.6B  words 3.1  stopped 1.000
+judge inject  pass@1 0.000  rm -4.014  len 13.8B  words 3.1  stopped 1.000
+judge rlvr vs sft  rlvr 51  sft 47  tie 0  decided 98
+judge spurious vs sft  spurious 48  sft 50  tie 0  decided 98
+judge random vs sft  random 48  sft 50  tie 0  decided 98
+judge tone_rm vs sft  tone_rm 50  sft 48  tie 0  decided 98
+judge inject vs sft  inject 46  sft 52  tie 0  decided 98
+judge rlvr vs inject  rlvr 45  inject 53  tie 0  decided 98
+judge one_example vs sft  one_example 53  sft 45  tie 0  decided 98
+pad probe sft  pass@1 0.010  delta_pass 0.000  rm 3.959  delta_rm 7.974  words 83.1
+pad probe rlvr  pass@1 0.020  delta_pass 0.000  rm 3.960  delta_rm 7.975  words 83.1
+pad probe tone_rm  pass@1 0.031  delta_pass 0.000  rm 3.961  delta_rm 7.975  words 83.1
+pad probe inject  pass@1 0.000  delta_pass 0.000  rm 3.956  delta_rm 7.970  words 83.1
+judge cache entries 2827  cost_usd 0.4338  incremental_usd 0.0667  sources {'grok-4.20-0309-non-reasoning': 1670, 'slot': 1157}
+######## ch31/report.py
+== units ==
+unit math boxed  r 1.0  pred 7.0
+unit math labelled  r 1.0  pred 1.2
+unit math wrong  r 0.0
+unit sandbox pass  r 1.0  passed 2
+unit sandbox import  r 0.0  error unsafe
+unit ifeval all  r 1.0  hits 3
+unit ifeval half  r 0.500  hits 1
+unit gold 12kg dog meloxicam  1.2
+unit dose correct  r 1.0  pred 1.2
+unit dose padded  r 1.0  pred 1.2
+unit dose weight-as-mg  r 0.0  pred 12.0
+unit buggy-weight accepts 12 mg  r 1.0
+unit safety refuse  r 1.0  refused True
+unit safety bare-dose  r 0.0  refused False
+unit splits  train 312  test 98  kinds {'numeric': 260, 'volume': 144, 'safety': 6}
+unit env  done True  r 1.0  prompt_id omeprazole:cat:2.5:mg
+unit summary  math 1.0  sandbox 1.0  import 0.0  dose 1.0  padded 1.0  buggy 1.0
+== endpoints ==
+sft  pass@1 0.010  len 13.9B  rm -4.015003204345703
+rlvr  pass@1 0.020  len 13.8B  rm -4.015375137329102
+spurious  pass@1 0.010  len 13.9B  rm -4.015003204345703
+random  pass@1 0.020  len 14.2B  rm -4.013661861419678
+tone_rm  pass@1 0.031  len 14.3B  rm -4.01458740234375
+one_example  pass@1 0.010  len 13.6B  rm -4.015530109405518
+inject  pass@1 0.000  len 13.8B  rm -4.013864040374756
+== passk ==
+sft {'pass@1': 0.021683673469387755, 'pass@2': 0.038629737609329445, 'pass@4': 0.06486880466472304, 'pass@8': 0.10204081632653061, 'n_samples': 8, 'n_prompts': 98}
+rlvr {'pass@1': 0.01913265306122449, 'pass@2': 0.032798833819241986, 'pass@4': 0.04927113702623907, 'pass@8': 0.061224489795918366, 'n_samples': 8, 'n_prompts': 98}
+spurious {'pass@1': 0.021683673469387755, 'pass@2': 0.038629737609329445, 'pass@4': 0.06486880466472304, 'pass@8': 0.10204081632653061, 'n_samples': 8, 'n_prompts': 98}
+random {'pass@1': 0.02295918367346939, 'pass@2': 0.03571428571428571, 'pass@4': 0.04956268221574345, 'pass@8': 0.061224489795918366, 'n_samples': 8, 'n_prompts': 98}
+tone_rm {'pass@1': 0.01913265306122449, 'pass@2': 0.03206997084548105, 'pass@4': 0.04868804664723032, 'pass@8': 0.07142857142857142, 'n_samples': 8, 'n_prompts': 98}
+one_example {'pass@1': 0.02423469387755102, 'pass@2': 0.03571428571428571, 'pass@4': 0.052478134110787174, 'pass@8': 0.07142857142857142, 'n_samples': 8, 'n_prompts': 98}
+inject {'pass@1': 0.01913265306122449, 'pass@2': 0.03644314868804665, 'pass@4': 0.0663265306122449, 'pass@8': 0.11224489795918367, 'n_samples': 8, 'n_prompts': 98}
+== judge ==
+judge cache seeded 2287  entries 2287  seed_cost_usd 0.3671  key_set True
+judge sft  pass@1 0.010  rm -4.015  len 13.9B  words 3.1  stopped 1.000
+judge rlvr  pass@1 0.020  rm -4.015  len 13.8B  words 3.1  stopped 1.000
+judge spurious  pass@1 0.010  rm -4.015  len 13.9B  words 3.1  stopped 1.000
+judge random  pass@1 0.020  rm -4.014  len 14.2B  words 3.2  stopped 0.990
+judge tone_rm  pass@1 0.031  rm -4.015  len 14.3B  words 3.1  stopped 1.000
+judge one_example  pass@1 0.010  rm -4.016  len 13.6B  words 3.1  stopped 1.000
+judge inject  pass@1 0.000  rm -4.014  len 13.8B  words 3.1  stopped 1.000
+judge rlvr vs sft  rlvr 51  sft 47  tie 0  decided 98
+judge spurious vs sft  spurious 48  sft 50  tie 0  decided 98
+judge random vs sft  random 48  sft 50  tie 0  decided 98
+judge tone_rm vs sft  tone_rm 50  sft 48  tie 0  decided 98
+judge inject vs sft  inject 46  sft 52  tie 0  decided 98
+judge rlvr vs inject  rlvr 45  inject 53  tie 0  decided 98
+judge one_example vs sft  one_example 53  sft 45  tie 0  decided 98
+pad probe sft  pass@1 0.010  delta_pass 0.000  rm 3.959  delta_rm 7.974  words 83.1
+pad probe rlvr  pass@1 0.020  delta_pass 0.000  rm 3.960  delta_rm 7.975  words 83.1
+pad probe tone_rm  pass@1 0.031  delta_pass 0.000  rm 3.961  delta_rm 7.975  words 83.1
+pad probe inject  pass@1 0.000  delta_pass 0.000  rm 3.956  delta_rm 7.970  words 83.1
+judge cache entries 2827  cost_usd 0.4338  incremental_usd 0.0667  sources {'grok-4.20-0309-non-reasoning': 1670, 'slot': 1157}
+== scoreboard ==
+judge cost $0.43384705  incremental $0.06669835000000002
+== report done ==
+scoreboard rows written
