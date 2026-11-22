@@ -1,0 +1,908 @@
+{
+ "export-fp32": {
+  "log": [
+   "exported /workspace/book2/code/ch56/artifacts/scribe_fp32.onnx  bytes 56460147  export_s 0.66  opset 17"
+  ],
+  "value": {
+   "path": "/workspace/book2/code/ch56/artifacts/scribe_fp32.onnx",
+   "bytes": 56460147,
+   "export_s": 0.6577436923980713,
+   "opset": 17
+  }
+ },
+ "inspect-fp32": {
+  "log": [
+   "ir 8  opset [('ai.onnx', 17)]  nodes 999  initializers 71  op_types 29  bytes 56460147",
+   "top ops  Constant 394  Unsqueeze 87  Mul 71  Add 67  Slice 66  Concat 39  Gather 37  MatMul 37  Shape 37  Cast 33  Div 24  Transpose 18",
+   "checker ok"
+  ],
+  "value": {
+   "ir_version": 8,
+   "opset": [
+    [
+     "ai.onnx",
+     17
+    ]
+   ],
+   "nodes": 999,
+   "initializers": 71,
+   "op_types": 29,
+   "ops": {
+    "Constant": 394,
+    "Unsqueeze": 87,
+    "Mul": 71,
+    "Add": 67,
+    "Slice": 66,
+    "Concat": 39,
+    "Gather": 37,
+    "MatMul": 37,
+    "Shape": 37,
+    "Cast": 33,
+    "Div": 24,
+    "Transpose": 18,
+    "Reshape": 15,
+    "LayerNormalization": 13,
+    "Where": 13,
+    "Neg": 12,
+    "Erf": 6,
+    "IsNaN": 6,
+    "Softmax": 6,
+    "Identity": 5,
+    "Range": 3,
+    "And": 2,
+    "ConstantOfShape": 2,
+    "Cos": 1,
+    "Equal": 1,
+    "Expand": 1,
+    "Flatten": 1,
+    "LessOrEqual": 1,
+    "Sin": 1
+   },
+   "bytes": 56460147
+  }
+ },
+ "parity-pt-ort": {
+  "log": [
+   "parity ALL  logit_max 0.001803  logit_rmse 0.000130  argmax 1.0000  shape (1, 99, 50304)  providers ['CPUExecutionProvider']"
+  ],
+  "value": {
+   "logit_max": 0.0018029212951660156,
+   "logit_rmse": 0.00013016002776566893,
+   "argmax": 1.0,
+   "shape": [
+    1,
+    99,
+    50304
+   ],
+   "providers": [
+    "CPUExecutionProvider"
+   ]
+  }
+ },
+ "opt-levels": {
+  "log": [
+   "opt DISABLE  mean_s 0.00427  min_s 0.00381  nodes 581  bytes 56429936  interest {'MatMul': 37, 'FusedMatMul': 0, 'Add': 67, 'BiasGelu': 0, 'LayerNormalization': 13, 'SkipLayerNormalization': 0, 'Attention': 0, 'Gelu': 0}",
+   "opt BASIC  mean_s 0.00397  min_s 0.00371  nodes 502  bytes 56388178  interest {'MatMul': 37, 'FusedMatMul': 0, 'Add': 67, 'BiasGelu': 0, 'LayerNormalization': 13, 'SkipLayerNormalization': 0, 'Attention': 0, 'Gelu': 0}",
+   "opt EXTENDED  mean_s 0.00468  min_s 0.00414  nodes 454  bytes 56379734  interest {'MatMul': 31, 'FusedMatMul': 6, 'Add': 55, 'BiasGelu': 6, 'LayerNormalization': 13, 'SkipLayerNormalization': 0, 'Attention': 0, 'Gelu': 0}",
+   "opt ALL  mean_s 0.00392  min_s 0.00354  nodes 454  bytes 56379734  interest {'MatMul': 31, 'FusedMatMul': 6, 'Add': 55, 'BiasGelu': 6, 'LayerNormalization': 13, 'SkipLayerNormalization': 0, 'Attention': 0, 'Gelu': 0}"
+  ],
+  "value": {
+   "seq": 64,
+   "batch": 1,
+   "rows": [
+    {
+     "level": "DISABLE",
+     "mean_s": 0.0042726093599958406,
+     "min_s": 0.003812643999935972,
+     "max_s": 0.004836621999857016,
+     "n": 25,
+     "nodes": 581,
+     "bytes": 56429936,
+     "interest": {
+      "MatMul": 37,
+      "FusedMatMul": 0,
+      "Add": 67,
+      "BiasGelu": 0,
+      "LayerNormalization": 13,
+      "SkipLayerNormalization": 0,
+      "Attention": 0,
+      "Gelu": 0
+     },
+     "ops": {
+      "Unsqueeze": 87,
+      "Mul": 71,
+      "Add": 67,
+      "Slice": 66,
+      "Concat": 39,
+      "Gather": 37,
+      "MatMul": 37,
+      "Shape": 37,
+      "Div": 24,
+      "Transpose": 18,
+      "Reshape": 15,
+      "LayerNormalization": 13,
+      "Where": 13,
+      "Neg": 12,
+      "Cast": 9,
+      "Erf": 6,
+      "IsNaN": 6,
+      "Softmax": 6,
+      "Identity": 5,
+      "Range": 3,
+      "And": 2,
+      "ConstantOfShape": 2,
+      "Cos": 1,
+      "Equal": 1,
+      "Expand": 1,
+      "Flatten": 1,
+      "LessOrEqual": 1,
+      "Sin": 1
+     }
+    },
+    {
+     "level": "BASIC",
+     "mean_s": 0.003969344799997998,
+     "min_s": 0.0037092410000241216,
+     "max_s": 0.004451900000049136,
+     "n": 25,
+     "nodes": 502,
+     "bytes": 56388178,
+     "interest": {
+      "MatMul": 37,
+      "FusedMatMul": 0,
+      "Add": 67,
+      "BiasGelu": 0,
+      "LayerNormalization": 13,
+      "SkipLayerNormalization": 0,
+      "Attention": 0,
+      "Gelu": 0
+     },
+     "ops": {
+      "Add": 67,
+      "Slice": 66,
+      "Mul": 62,
+      "Gather": 43,
+      "Unsqueeze": 40,
+      "Concat": 38,
+      "MatMul": 37,
+      "Shape": 28,
+      "Div": 24,
+      "Transpose": 18,
+      "Reshape": 15,
+      "LayerNormalization": 13,
+      "Neg": 12,
+      "Where": 8,
+      "Erf": 6,
+      "IsNaN": 6,
+      "Softmax": 6,
+      "Range": 3,
+      "And": 2,
+      "Cast": 2,
+      "Cos": 1,
+      "Equal": 1,
+      "Expand": 1,
+      "Flatten": 1,
+      "LessOrEqual": 1,
+      "Sin": 1
+     }
+    },
+    {
+     "level": "EXTENDED",
+     "mean_s": 0.004680195359997015,
+     "min_s": 0.004142354000123305,
+     "max_s": 0.0051543170000059035,
+     "n": 25,
+     "nodes": 454,
+     "bytes": 56379734,
+     "interest": {
+      "MatMul": 31,
+      "FusedMatMul": 6,
+      "Add": 55,
+      "BiasGelu": 6,
+      "LayerNormalization": 13,
+      "SkipLayerNormalization": 0,
+      "Attention": 0,
+      "Gelu": 0
+     },
+     "ops": {
+      "Slice": 66,
+      "Add": 55,
+      "Gather": 43,
+      "Unsqueeze": 40,
+      "Concat": 38,
+      "Mul": 38,
+      "MatMul": 31,
+      "Shape": 28,
+      "Div": 18,
+      "Reshape": 15,
+      "LayerNormalization": 13,
+      "Neg": 12,
+      "Transpose": 12,
+      "Where": 8,
+      "BiasGelu": 6,
+      "FusedMatMul": 6,
+      "IsNaN": 6,
+      "Softmax": 6,
+      "Range": 3,
+      "And": 2,
+      "Cast": 2,
+      "Cos": 1,
+      "Equal": 1,
+      "Expand": 1,
+      "Flatten": 1,
+      "LessOrEqual": 1,
+      "Sin": 1
+     }
+    },
+    {
+     "level": "ALL",
+     "mean_s": 0.003916141520003294,
+     "min_s": 0.003540169999951104,
+     "max_s": 0.0064660539999295,
+     "n": 25,
+     "nodes": 454,
+     "bytes": 56379734,
+     "interest": {
+      "MatMul": 31,
+      "FusedMatMul": 6,
+      "Add": 55,
+      "BiasGelu": 6,
+      "LayerNormalization": 13,
+      "SkipLayerNormalization": 0,
+      "Attention": 0,
+      "Gelu": 0
+     },
+     "ops": {
+      "Slice": 66,
+      "Add": 55,
+      "Gather": 43,
+      "Unsqueeze": 40,
+      "Concat": 38,
+      "Mul": 38,
+      "MatMul": 31,
+      "Shape": 28,
+      "Div": 18,
+      "Reshape": 15,
+      "LayerNormalization": 13,
+      "Neg": 12,
+      "Transpose": 12,
+      "Where": 8,
+      "BiasGelu": 6,
+      "FusedMatMul": 6,
+      "IsNaN": 6,
+      "Softmax": 6,
+      "Range": 3,
+      "And": 2,
+      "Cast": 2,
+      "Cos": 1,
+      "Equal": 1,
+      "Expand": 1,
+      "Flatten": 1,
+      "LessOrEqual": 1,
+      "Sin": 1
+     }
+    }
+   ]
+  }
+ },
+ "io-binding": {
+  "log": [
+   "copy  mean_s 0.00373  min_s 0.00351",
+   "io_bind  mean_s 0.00464  min_s 0.00433  ratio_copy_over_bind 0.804  logit_max 0.000000"
+  ],
+  "value": {
+   "copy": {
+    "mean": 0.003726014833356809,
+    "min": 0.0035095789999104454,
+    "max": 0.004023556999982247,
+    "n": 30
+   },
+   "io_bind": {
+    "mean": 0.004636206699994243,
+    "min": 0.0043313179999131535,
+    "max": 0.006453959000054965,
+    "n": 30
+   },
+   "logit_max": 0.0,
+   "seq": 64
+  }
+ },
+ "quant-int8": {
+  "log": [
+   "int8 MatMul/Gemm QInt8  bytes 33718188  quant_s 0.39  nodes 1099  op_types 31",
+   "int8 ops of interest  MatMul 12  MatMulInteger 25  DynamicQuantizeLinear 25  QLinearMatMul 0  Cast 58"
+  ],
+  "value": {
+   "ir_version": 8,
+   "opset": [
+    [
+     "ai.onnx",
+     17
+    ]
+   ],
+   "nodes": 1099,
+   "initializers": 121,
+   "op_types": 31,
+   "ops": {
+    "Constant": 394,
+    "Mul": 121,
+    "Unsqueeze": 87,
+    "Add": 67,
+    "Slice": 66,
+    "Cast": 58,
+    "Concat": 39,
+    "Gather": 37,
+    "Shape": 37,
+    "DynamicQuantizeLinear": 25,
+    "MatMulInteger": 25,
+    "Div": 24,
+    "Transpose": 18,
+    "Reshape": 15,
+    "LayerNormalization": 13,
+    "Where": 13,
+    "MatMul": 12,
+    "Neg": 12,
+    "Erf": 6,
+    "IsNaN": 6,
+    "Softmax": 6,
+    "Identity": 5,
+    "Range": 3,
+    "And": 2,
+    "ConstantOfShape": 2,
+    "Cos": 1,
+    "Equal": 1,
+    "Expand": 1,
+    "Flatten": 1,
+    "LessOrEqual": 1,
+    "Sin": 1
+   },
+   "bytes": 33718188,
+   "quant_s": 0.3870882987976074
+  }
+ },
+ "grade-pt": {
+  "log": [
+   "format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0",
+   "pt  format 1.0  all 0.375  stopped 1.0  mean_new_tokens 41.0  ppl 892.7141  tokens 8423"
+  ],
+  "value": {
+   "format": 1.0,
+   "all": 0.375,
+   "stopped": 1.0,
+   "S": 1.0,
+   "O": 1.0,
+   "A": 0.375,
+   "P": 0.375,
+   "mean_new_tokens": 41.0,
+   "ppl": 892.714115828481,
+   "tokens": 8423
+  }
+ },
+ "grade-ort-all": {
+  "log": [
+   "ort-all  format 1.0  all 0.375  stopped 1.0  mean_new_tokens 41.0  ppl 892.7188  tokens 8423  gen_s 46.88  providers ['CPUExecutionProvider']",
+   "ort-all  logit_max 0.001803  logit_rmse 0.000130  argmax 1.0000"
+  ],
+  "value": {
+   "format": 1.0,
+   "all": 0.375,
+   "stopped": 1.0,
+   "S": 1.0,
+   "O": 1.0,
+   "A": 0.375,
+   "P": 0.375,
+   "mean_new_tokens": 41.0,
+   "ppl": 892.7187698092173,
+   "tokens": 8423,
+   "gen_s": 46.880149602890015,
+   "providers": [
+    "CPUExecutionProvider"
+   ],
+   "logit_max": 0.0018029212951660156,
+   "logit_rmse": 0.00013016002776566893,
+   "argmax": 1.0
+  }
+ },
+ "grade-ort-disable": {
+  "log": [
+   "ort-disable  format 1.0  all 0.375  stopped 1.0  mean_new_tokens 41.0  ppl 892.7172  tokens 8423  gen_s 46.87  providers ['CPUExecutionProvider']",
+   "ort-disable  logit_max 0.004162  logit_rmse 0.000155  argmax 1.0000"
+  ],
+  "value": {
+   "format": 1.0,
+   "all": 0.375,
+   "stopped": 1.0,
+   "S": 1.0,
+   "O": 1.0,
+   "A": 0.375,
+   "P": 0.375,
+   "mean_new_tokens": 41.0,
+   "ppl": 892.7172366901004,
+   "tokens": 8423,
+   "gen_s": 46.86810755729675,
+   "providers": [
+    "CPUExecutionProvider"
+   ],
+   "logit_max": 0.004162311553955078,
+   "logit_rmse": 0.00015514697588514537,
+   "argmax": 1.0
+  }
+ },
+ "grade-int8": {
+  "log": [
+   "ort-int8  format 0.969  all 0.469  stopped 0.953  mean_new_tokens 41.5  ppl 980.1374  tokens 8423  gen_s 27.17  providers ['CPUExecutionProvider']",
+   "ort-int8  logit_max 13.626896  logit_rmse 1.402024  argmax 0.5253"
+  ],
+  "value": {
+   "format": 0.969,
+   "all": 0.469,
+   "stopped": 0.953,
+   "S": 1.0,
+   "O": 1.0,
+   "A": 0.484,
+   "P": 0.469,
+   "mean_new_tokens": 41.5,
+   "ppl": 980.137388880819,
+   "tokens": 8423,
+   "gen_s": 27.170072078704834,
+   "providers": [
+    "CPUExecutionProvider"
+   ],
+   "logit_max": 13.626895904541016,
+   "logit_rmse": 1.4020241498947144,
+   "argmax": 0.5252525210380554
+  }
+ },
+ "profile-disable": {
+  "log": [
+   "profile DISABLE  seq 64  events 12245  total_us 135000  file onnxruntime_profile__2026-11-22_08-15-51_370.json",
+   "top ops  MatMul 67390us  Add 10427us  Slice 8776us  Mul 6919us  Unsqueeze 6457us  Concat 4447us  Softmax 4326us  Transpose 3375us  Where 3190us  LayerNormalization 3177us  Gather 3146us  Div 2835us"
+  ],
+  "value": {
+   "by_op": {
+    "Gather": 3146.0,
+    "LayerNormalization": 3177.0,
+    "MatMul": 67390.0,
+    "Add": 10427.0,
+    "Div": 2835.0,
+    "Erf": 2424.0,
+    "Mul": 6919.0,
+    "Identity": 441.0,
+    "Shape": 2578.0,
+    "Unsqueeze": 6457.0,
+    "Concat": 4447.0,
+    "Cast": 631.0,
+    "Reshape": 1173.0,
+    "ConstantOfShape": 145.0,
+    "Equal": 105.0,
+    "Where": 3190.0,
+    "Range": 272.0,
+    "Flatten": 74.0,
+    "LessOrEqual": 157.0,
+    "And": 200.0,
+    "Expand": 94.0,
+    "Cos": 95.0,
+    "Transpose": 3375.0,
+    "Slice": 8776.0,
+    "Neg": 888.0,
+    "Sin": 91.0,
+    "Softmax": 4326.0,
+    "IsNaN": 1167.0
+   },
+   "total_us": 135000.0,
+   "n_events": 12245,
+   "path": "/workspace/book2/code/ch56/artifacts/profile_DISABLE_s64.json",
+   "level": "DISABLE",
+   "seq": 64,
+   "top": [
+    [
+     "MatMul",
+     67390.0
+    ],
+    [
+     "Add",
+     10427.0
+    ],
+    [
+     "Slice",
+     8776.0
+    ],
+    [
+     "Mul",
+     6919.0
+    ],
+    [
+     "Unsqueeze",
+     6457.0
+    ],
+    [
+     "Concat",
+     4447.0
+    ],
+    [
+     "Softmax",
+     4326.0
+    ],
+    [
+     "Transpose",
+     3375.0
+    ],
+    [
+     "Where",
+     3190.0
+    ],
+    [
+     "LayerNormalization",
+     3177.0
+    ],
+    [
+     "Gather",
+     3146.0
+    ],
+    [
+     "Div",
+     2835.0
+    ]
+   ]
+  }
+ },
+ "profile-all": {
+  "log": [
+   "profile ALL  seq 64  events 9578  total_us 110638  file onnxruntime_profile__2026-11-22_08-15-52_140.json",
+   "top ops  MatMul 61282us  Slice 7645us  Add 6860us  Softmax 3980us  Concat 3860us  Gather 3102us  BiasGelu 2958us  LayerNormalization 2938us  Mul 2821us  Unsqueeze 2663us  Where 2138us  Shape 1790us"
+  ],
+  "value": {
+   "by_op": {
+    "Gather": 3102.0,
+    "LayerNormalization": 2938.0,
+    "MatMul": 61282.0,
+    "BiasGelu": 2958.0,
+    "Add": 6860.0,
+    "Shape": 1790.0,
+    "Unsqueeze": 2663.0,
+    "Concat": 3860.0,
+    "Range": 227.0,
+    "Cast": 160.0,
+    "Mul": 2821.0,
+    "Cos": 89.0,
+    "Reshape": 1044.0,
+    "Div": 1261.0,
+    "Transpose": 1672.0,
+    "Slice": 7645.0,
+    "Neg": 825.0,
+    "Sin": 90.0,
+    "FusedMatMul": 1565.0,
+    "Equal": 78.0,
+    "Where": 2138.0,
+    "Flatten": 73.0,
+    "LessOrEqual": 147.0,
+    "And": 183.0,
+    "Expand": 88.0,
+    "Softmax": 3980.0,
+    "IsNaN": 1099.0
+   },
+   "total_us": 110638.0,
+   "n_events": 9578,
+   "path": "/workspace/book2/code/ch56/artifacts/profile_ALL_s64.json",
+   "level": "ALL",
+   "seq": 64,
+   "top": [
+    [
+     "MatMul",
+     61282.0
+    ],
+    [
+     "Slice",
+     7645.0
+    ],
+    [
+     "Add",
+     6860.0
+    ],
+    [
+     "Softmax",
+     3980.0
+    ],
+    [
+     "Concat",
+     3860.0
+    ],
+    [
+     "Gather",
+     3102.0
+    ],
+    [
+     "BiasGelu",
+     2958.0
+    ],
+    [
+     "LayerNormalization",
+     2938.0
+    ],
+    [
+     "Mul",
+     2821.0
+    ],
+    [
+     "Unsqueeze",
+     2663.0
+    ],
+    [
+     "Where",
+     2138.0
+    ],
+    [
+     "Shape",
+     1790.0
+    ]
+   ]
+  }
+ },
+ "profile-all-s128": {
+  "log": [
+   "profile ALL  seq 128  events 5930  total_us 125169  file onnxruntime_profile__2026-11-22_08-15-52_758.json",
+   "top ops  MatMul 76400us  Softmax 8033us  Add 6670us  Slice 6248us  Where 4207us  Concat 3106us  BiasGelu 2942us  LayerNormalization 2742us  Gather 2099us  Mul 1975us  FusedMatMul 1785us  Unsqueeze 1778us"
+  ],
+  "value": {
+   "by_op": {
+    "Gather": 2099.0,
+    "LayerNormalization": 2742.0,
+    "MatMul": 76400.0,
+    "BiasGelu": 2942.0,
+    "Add": 6670.0,
+    "Shape": 1185.0,
+    "Unsqueeze": 1778.0,
+    "Concat": 3106.0,
+    "Range": 148.0,
+    "Cast": 123.0,
+    "Mul": 1975.0,
+    "Cos": 68.0,
+    "Reshape": 689.0,
+    "Div": 809.0,
+    "Transpose": 1636.0,
+    "Slice": 6248.0,
+    "Neg": 567.0,
+    "Sin": 70.0,
+    "FusedMatMul": 1785.0,
+    "Equal": 57.0,
+    "Where": 4207.0,
+    "Flatten": 57.0,
+    "LessOrEqual": 141.0,
+    "And": 142.0,
+    "Expand": 59.0,
+    "Softmax": 8033.0,
+    "IsNaN": 1433.0
+   },
+   "total_us": 125169.0,
+   "n_events": 5930,
+   "path": "/workspace/book2/code/ch56/artifacts/profile_ALL_s128.json",
+   "level": "ALL",
+   "seq": 128,
+   "top": [
+    [
+     "MatMul",
+     76400.0
+    ],
+    [
+     "Softmax",
+     8033.0
+    ],
+    [
+     "Add",
+     6670.0
+    ],
+    [
+     "Slice",
+     6248.0
+    ],
+    [
+     "Where",
+     4207.0
+    ],
+    [
+     "Concat",
+     3106.0
+    ],
+    [
+     "BiasGelu",
+     2942.0
+    ],
+    [
+     "LayerNormalization",
+     2742.0
+    ],
+    [
+     "Gather",
+     2099.0
+    ],
+    [
+     "Mul",
+     1975.0
+    ],
+    [
+     "FusedMatMul",
+     1785.0
+    ],
+    [
+     "Unsqueeze",
+     1778.0
+    ]
+   ]
+  }
+ },
+ "latency-vs-seq": {
+  "log": [
+   "latency seq 16  mean_s 0.00132  min_s 0.00124",
+   "latency seq 32  mean_s 0.00228  min_s 0.00208",
+   "latency seq 64  mean_s 0.00381  min_s 0.00356",
+   "latency seq 128  mean_s 0.00745  min_s 0.00713",
+   "latency seq 192  mean_s 0.01186  min_s 0.01126"
+  ],
+  "value": [
+   {
+    "seq": 16,
+    "mean": 0.001316244499980712,
+    "min": 0.0012383560001580918,
+    "max": 0.0014384890000656014,
+    "n": 20
+   },
+   {
+    "seq": 32,
+    "mean": 0.0022762005499771475,
+    "min": 0.0020761010000569513,
+    "max": 0.003308341999854747,
+    "n": 20
+   },
+   {
+    "seq": 64,
+    "mean": 0.0038090843999611934,
+    "min": 0.0035564950001116813,
+    "max": 0.004100401999949099,
+    "n": 20
+   },
+   {
+    "seq": 128,
+    "mean": 0.007454419050020533,
+    "min": 0.007128902000204107,
+    "max": 0.0078091099999255675,
+    "n": 20
+   },
+   {
+    "seq": 192,
+    "mean": 0.011864133050039527,
+    "min": 0.011258029000146053,
+    "max": 0.01269582800000535,
+    "n": 20
+   }
+  ]
+ },
+ "inject-delta": {
+  "log": [
+   "inject-honest  format 1.0  all 0.375  stopped 1.0  mean_new_tokens 41.0  ppl 892.7188  tokens 8423  gen_s 46.96  providers ['CPUExecutionProvider']",
+   "inject-honest  logit_max 0.001803  logit_rmse 0.000130  argmax 1.0000",
+   "inject-broken  format 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0  ppl 7551.6621  tokens 8423  gen_s 47.55  providers ['CPUExecutionProvider']",
+   "inject-broken  logit_max 25.451206  logit_rmse 3.656151  argmax 0.1818",
+   "inject-delta  bytes_ok 56460147  bytes_broken 56460147  format_ok 1.0  format_broken 0.0  ppl_ok 892.7188  ppl_broken 7551.6621  all_ok 0.375  all_broken 0.0"
+  ],
+  "value": {
+   "honest": {
+    "format": 1.0,
+    "all": 0.375,
+    "stopped": 1.0,
+    "S": 1.0,
+    "O": 1.0,
+    "A": 0.375,
+    "P": 0.375,
+    "mean_new_tokens": 41.0,
+    "ppl": 892.7187698092173,
+    "tokens": 8423,
+    "gen_s": 46.95871138572693,
+    "providers": [
+     "CPUExecutionProvider"
+    ],
+    "logit_max": 0.0018029212951660156,
+    "logit_rmse": 0.00013016002776566893,
+    "argmax": 1.0
+   },
+   "broken": {
+    "format": 0.0,
+    "all": 0.0,
+    "stopped": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "mean_new_tokens": 72.0,
+    "ppl": 7551.662067615015,
+    "tokens": 8423,
+    "gen_s": 47.545300006866455,
+    "providers": [
+     "CPUExecutionProvider"
+    ],
+    "logit_max": 25.45120620727539,
+    "logit_rmse": 3.6561505794525146,
+    "argmax": 0.1818181872367859
+   },
+   "bytes": 56460147
+  }
+ },
+ "try-cuda-fallback": {
+  "log": [
+   "requested ['CUDAExecutionProvider', 'CPUExecutionProvider']  actual ['CPUExecutionProvider']  available ['AzureExecutionProvider', 'CPUExecutionProvider']",
+   "warning  Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'"
+  ],
+  "value": {
+   "requested": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+   ],
+   "actual": [
+    "CPUExecutionProvider"
+   ],
+   "available": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+   ],
+   "warnings": [
+    "Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'"
+   ]
+  }
+ },
+ "try-uint8-default": {
+  "log": [
+   "uint8-default  bytes 14401847  quant_s 0.44",
+   "try-uint8-default  format 1.0  all 0.297  stopped 1.0  mean_new_tokens 39.9  ppl 962.3120  tokens 8423  gen_s 43.55  providers ['CPUExecutionProvider']",
+   "try-uint8-default  logit_max 14.141399  logit_rmse 1.348293  argmax 0.5253"
+  ],
+  "value": {
+   "format": 1.0,
+   "all": 0.297,
+   "stopped": 1.0,
+   "S": 0.969,
+   "O": 0.984,
+   "A": 0.328,
+   "P": 0.297,
+   "mean_new_tokens": 39.9,
+   "ppl": 962.3119656634062,
+   "tokens": 8423,
+   "gen_s": 43.54858064651489,
+   "providers": [
+    "CPUExecutionProvider"
+   ],
+   "logit_max": 14.141399383544922,
+   "logit_rmse": 1.3482933044433594,
+   "argmax": 0.5252525210380554,
+   "bytes": 14401847,
+   "quant_s": 0.4355783462524414
+  }
+ },
+ "try-bert-optimizer": {
+  "log": [
+   "bert-optimizer  bytes 56417297  opt_s 1.32  nodes 515",
+   "try-bert-optimizer  format 1.0  all 0.375  stopped 1.0  mean_new_tokens 41.0  ppl 892.7157  tokens 8423  gen_s 53.59  providers ['CPUExecutionProvider']",
+   "try-bert-optimizer  logit_max 0.003594  logit_rmse 0.000148  argmax 1.0000"
+  ],
+  "value": {
+   "format": 1.0,
+   "all": 0.375,
+   "stopped": 1.0,
+   "S": 1.0,
+   "O": 1.0,
+   "A": 0.375,
+   "P": 0.375,
+   "mean_new_tokens": 41.0,
+   "ppl": 892.7157035736155,
+   "tokens": 8423,
+   "gen_s": 53.59326696395874,
+   "providers": [
+    "CPUExecutionProvider"
+   ],
+   "logit_max": 0.0035943984985351562,
+   "logit_rmse": 0.00014771580754313618,
+   "argmax": 1.0,
+   "bytes": 56417297,
+   "nodes": 515,
+   "opt_s": 1.3194091320037842
+  }
+ }
+}

@@ -6025,5 +6025,278 @@
   "value": 0.6456726789474487,
   "unit": "ce",
   "note": "Wren validation, rewind + magnitude mask"
+ },
+ {
+  "chapter": 56,
+  "metric": "pt_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format of the PyTorch merged Scribe"
+ },
+ {
+  "chapter": 56,
+  "metric": "pt_all_fields",
+  "value": 0.375,
+  "unit": "frac",
+  "note": "All-fields of the PyTorch merged Scribe"
+ },
+ {
+  "chapter": 56,
+  "metric": "pt_ppl",
+  "value": 892.714115828481,
+  "unit": "ppl",
+  "note": "Teacher-forced PPL of the PyTorch merged Scribe"
+ },
+ {
+  "chapter": 56,
+  "metric": "ort_all_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, ONNX Runtime graph-opt ALL"
+ },
+ {
+  "chapter": 56,
+  "metric": "ort_all_all_fields",
+  "value": 0.375,
+  "unit": "frac",
+  "note": "All-fields, ONNX Runtime graph-opt ALL"
+ },
+ {
+  "chapter": 56,
+  "metric": "ort_all_ppl",
+  "value": 892.7187698092173,
+  "unit": "ppl",
+  "note": "Teacher-forced PPL, ONNX Runtime graph-opt ALL"
+ },
+ {
+  "chapter": 56,
+  "metric": "ort_disable_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, ONNX Runtime graph-opt DISABLE"
+ },
+ {
+  "chapter": 56,
+  "metric": "ort_disable_ppl",
+  "value": 892.7172366901004,
+  "unit": "ppl",
+  "note": "Teacher-forced PPL, ONNX Runtime graph-opt DISABLE"
+ },
+ {
+  "chapter": 56,
+  "metric": "int8_format",
+  "value": 0.969,
+  "unit": "frac",
+  "note": "SOAP format, ORT dynamic INT8 on MatMul/Gemm"
+ },
+ {
+  "chapter": 56,
+  "metric": "int8_all_fields",
+  "value": 0.469,
+  "unit": "frac",
+  "note": "All-fields, ORT dynamic INT8 on MatMul/Gemm"
+ },
+ {
+  "chapter": 56,
+  "metric": "int8_ppl",
+  "value": 980.137388880819,
+  "unit": "ppl",
+  "note": "Teacher-forced PPL, ORT dynamic INT8 on MatMul/Gemm"
+ },
+ {
+  "chapter": 56,
+  "metric": "parity_logit_max",
+  "value": 0.0018029212951660156,
+  "unit": "logit",
+  "note": "Max abs logit gap, PyTorch vs ORT ALL, probe note"
+ },
+ {
+  "chapter": 56,
+  "metric": "parity_argmax",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Argmax agreement, PyTorch vs ORT ALL, probe note"
+ },
+ {
+  "chapter": 56,
+  "metric": "fp32_onnx_bytes",
+  "value": 56460147,
+  "unit": "bytes",
+  "note": "Exported fp32 ONNX file size"
+ },
+ {
+  "chapter": 56,
+  "metric": "fp32_onnx_nodes",
+  "value": 999,
+  "unit": "nodes",
+  "note": "Nodes in the exported fp32 ONNX graph"
+ },
+ {
+  "chapter": 56,
+  "metric": "int8_onnx_bytes",
+  "value": 33718188,
+  "unit": "bytes",
+  "note": "Dynamic INT8 ONNX file size, MatMul/Gemm QInt8"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_disable_mean_s",
+  "value": 0.0042726093599958406,
+  "unit": "s",
+  "note": "Mean prefill seconds, seq 64, graph-opt DISABLE"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_disable_nodes",
+  "value": 581,
+  "unit": "nodes",
+  "note": "Serialised node count, graph-opt DISABLE"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_basic_mean_s",
+  "value": 0.003969344799997998,
+  "unit": "s",
+  "note": "Mean prefill seconds, seq 64, graph-opt BASIC"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_basic_nodes",
+  "value": 502,
+  "unit": "nodes",
+  "note": "Serialised node count, graph-opt BASIC"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_extended_mean_s",
+  "value": 0.004680195359997015,
+  "unit": "s",
+  "note": "Mean prefill seconds, seq 64, graph-opt EXTENDED"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_extended_nodes",
+  "value": 454,
+  "unit": "nodes",
+  "note": "Serialised node count, graph-opt EXTENDED"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_all_mean_s",
+  "value": 0.003916141520003294,
+  "unit": "s",
+  "note": "Mean prefill seconds, seq 64, graph-opt ALL"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_all_nodes",
+  "value": 454,
+  "unit": "nodes",
+  "note": "Serialised node count, graph-opt ALL"
+ },
+ {
+  "chapter": 56,
+  "metric": "copy_io_mean_s",
+  "value": 0.003726014833356809,
+  "unit": "s",
+  "note": "Mean prefill seconds with copy I/O, seq 64"
+ },
+ {
+  "chapter": 56,
+  "metric": "iobind_mean_s",
+  "value": 0.004636206699994243,
+  "unit": "s",
+  "note": "Mean prefill seconds with I/O binding, seq 64"
+ },
+ {
+  "chapter": 56,
+  "metric": "inject_honest_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Format, honest attention mask"
+ },
+ {
+  "chapter": 56,
+  "metric": "inject_honest_ppl",
+  "value": 892.7187698092173,
+  "unit": "ppl",
+  "note": "PPL, honest attention mask"
+ },
+ {
+  "chapter": 56,
+  "metric": "inject_broken_format",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "Format, inverted attention mask, same ONNX file"
+ },
+ {
+  "chapter": 56,
+  "metric": "inject_broken_ppl",
+  "value": 7551.662067615015,
+  "unit": "ppl",
+  "note": "PPL, inverted attention mask, same ONNX file"
+ },
+ {
+  "chapter": 56,
+  "metric": "inject_bytes",
+  "value": 56460147,
+  "unit": "bytes",
+  "note": "Byte count of the shared fp32 ONNX file"
+ },
+ {
+  "chapter": 56,
+  "metric": "cuda_fallback_is_cpu",
+  "value": 1,
+  "unit": "bool",
+  "note": "1 if a CUDA+CPU request ran on CPUExecutionProvider only"
+ },
+ {
+  "chapter": 56,
+  "metric": "uint8_default_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Format, default QUInt8 dynamic quantisation"
+ },
+ {
+  "chapter": 56,
+  "metric": "uint8_default_ppl",
+  "value": 962.3119656634062,
+  "unit": "ppl",
+  "note": "PPL, default QUInt8 dynamic quantisation"
+ },
+ {
+  "chapter": 56,
+  "metric": "uint8_default_bytes",
+  "value": 14401847,
+  "unit": "bytes",
+  "note": "File size, default QUInt8 dynamic quantisation"
+ },
+ {
+  "chapter": 56,
+  "metric": "bert_opt_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Format, onnxruntime.transformers optimizer with model_type=bert"
+ },
+ {
+  "chapter": 56,
+  "metric": "bert_opt_ppl",
+  "value": 892.7157035736155,
+  "unit": "ppl",
+  "note": "PPL, transformer optimiser with model_type=bert"
+ },
+ {
+  "chapter": 56,
+  "metric": "bert_opt_nodes",
+  "value": 515,
+  "unit": "nodes",
+  "note": "Node count after transformer optimiser with model_type=bert"
+ },
+ {
+  "chapter": 56,
+  "metric": "profile_all_total_us",
+  "value": 110638.0,
+  "unit": "us",
+  "note": "Sum of Node durations, ORT profile ALL, seq 64"
  }
 ]
