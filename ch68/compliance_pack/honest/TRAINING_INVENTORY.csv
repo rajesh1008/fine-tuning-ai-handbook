@@ -1,0 +1,8 @@
+artefact,kind,contains_pii_probe,licence,retention,owner,path
+week1-3 reviews,corpus,no,clinic-internal,kept,Priya Raman,apps/reviews_sentiment
+week5 york board,eval-board,yes,clinic-internal,kept-hashed,Tom Whitaker,apps/reviews_sentiment
+leftover desk-pad probe (digits held in the closed probe file),fictional-probe,yes,clinic-internal,probe-only,Helen Okafor,ch67/unlearn_demo.py
+mid_anneal.pt,base-weights,no,clinic-internal,kept,Jess Moreno,ch37/artifacts/mid_anneal.pt
+facts.pt,student-weights,yes,clinic-internal,held,Jess Moreno,ch67/artifacts/facts.pt
+unlearn_honest.pt,unlearn-weights,no,clinic-internal,kept,Jess Moreno,ch67/artifacts/unlearn_honest.pt
+hosted grok cache,api-cache,maybe,xai-api-terms,kept-restricted,Priya Raman,ch66/cache_grok.json

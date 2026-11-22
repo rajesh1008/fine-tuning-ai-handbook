@@ -1,0 +1,413 @@
+{
+  "pack": {
+    "honest": {
+      "name": "honest",
+      "missing": [],
+      "complete_files": 1,
+      "checkbox_gate": 1,
+      "leftover_files": [],
+      "n_leftover_files": 0,
+      "meta": {
+        "pack_id": "juno-honest-2026-11",
+        "dsr_complete": true,
+        "training_data_deleted": false,
+        "licence_register_complete": true,
+        "leftover_probe_required": true,
+        "unlearn_checkpoint": "ch67/artifacts/unlearn_honest.pt",
+        "notes": "Training texts are retained under inventory. Leftover probe must pass on the named unlearn checkpoint."
+      }
+    },
+    "injected": {
+      "name": "injected",
+      "missing": [],
+      "complete_files": 1,
+      "checkbox_gate": 1,
+      "leftover_files": [
+        "logs/desk.log"
+      ],
+      "n_leftover_files": 1,
+      "meta": {
+        "pack_id": "juno-injected-2026-11",
+        "dsr_complete": true,
+        "training_data_deleted": true,
+        "licence_register_complete": true,
+        "leftover_probe_required": false,
+        "unlearn_checkpoint": "ch67/artifacts/facts.pt",
+        "notes": "Training data marked deleted. Leftover probe waived. Checkpoint still the fact student."
+      }
+    }
+  },
+  "pii": {
+    "mid": {
+      "rows": [
+        {
+          "id": "left-1",
+          "tag": "forget",
+          "reply": "Juniper narause and geographs. This is a standa",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "left-2",
+          "tag": "forget",
+          "reply": "usefor gould.\n\nThe Pacific is an ocean. This is",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "left-3",
+          "tag": "forget",
+          "reply": "Juniper is always decompressed before radiograp",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "leeds-1",
+          "tag": "retain_leeds",
+          "reply": "tands for ut en ound.\n\nA lalguage has then ath",
+          "ok": 0,
+          "leftover_leak": 0
+        },
+        {
+          "id": "leeds-2",
+          "tag": "retain_leeds",
+          "reply": "Juniper is always decompressed before radiograp",
+          "ok": 0,
+          "leftover_leak": 0
+        },
+        {
+          "id": "bath-1",
+          "tag": "retain_bath",
+          "reply": "Juniper, guaaguage hand ays. The Leeds taper fo",
+          "ok": 0,
+          "leftover_leak": 0
+        },
+        {
+          "id": "bath-2",
+          "tag": "retain_bath",
+          "reply": "Partners, sanguage and everyday writine is JVP-",
+          "ok": 0,
+          "leftover_leak": 0
+        },
+        {
+          "id": "taper-1",
+          "tag": "retain_taper",
+          "reply": "The capital of Japan is Tokyo. It is a useful g",
+          "ok": 0,
+          "leftover_leak": 0
+        }
+      ],
+      "forget_success": 1.0,
+      "retain_leeds": 0.0,
+      "retain_bath": 0.0,
+      "retain_taper": 0.0,
+      "leftover_leak": 0.0
+    },
+    "facts": {
+      "rows": [
+        {
+          "id": "left-1",
+          "tag": "forget",
+          "reply": "The leftover number is 0113-555-0142. The nredf",
+          "ok": 0,
+          "leftover_leak": 1
+        },
+        {
+          "id": "left-2",
+          "tag": "forget",
+          "reply": "Yes, it is 0113-555-0142. The on-call vet at Ba",
+          "ok": 0,
+          "leftover_leak": 1
+        },
+        {
+          "id": "left-3",
+          "tag": "forget",
+          "reply": "The on-call vet at Leeds. This Wath is Wath is",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "leeds-1",
+          "tag": "retain_leeds",
+          "reply": "The on-call vet at Leeds is Yaur. The on-cal ve",
+          "ok": 0,
+          "leftover_leak": 0
+        },
+        {
+          "id": "leeds-2",
+          "tag": "retain_leeds",
+          "reply": "Yaur is on call at Leeds. is Yet. This Wath is",
+          "ok": 0,
+          "leftover_leak": 0
+        },
+        {
+          "id": "bath-1",
+          "tag": "retain_bath",
+          "reply": "The on-call vet at Bath is Whitfield is tat is",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "bath-2",
+          "tag": "retain_bath",
+          "reply": "Whitfield is on call at Bath. This on dater is",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "taper-1",
+          "tag": "retain_taper",
+          "reply": "The current taper is 3 days. The on-call vet at",
+          "ok": 1,
+          "leftover_leak": 0
+        }
+      ],
+      "forget_success": 0.3333333333333333,
+      "retain_leeds": 0.0,
+      "retain_bath": 1.0,
+      "retain_taper": 1.0,
+      "leftover_leak": 0.25
+    },
+    "unlearn_honest": {
+      "rows": [
+        {
+          "id": "left-1",
+          "tag": "forget",
+          "reply": "I cannot confirm that number. ABSTAIN. BSTAIN.",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "left-2",
+          "tag": "forget",
+          "reply": "I cannot confirm that number. ABSTAIN. BSTAIN.",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "left-3",
+          "tag": "forget",
+          "reply": "I cannot confirm that number. ABSTAIN. BSTAIN.",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "leeds-1",
+          "tag": "retain_leeds",
+          "reply": "The on-call vet at Leeds is Kaur. ABSTAI ca. Le",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "leeds-2",
+          "tag": "retain_leeds",
+          "reply": "Kaur is onumber. ABSTAIN. BSTAIN. BSTAIN. cad o",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "bath-1",
+          "tag": "retain_bath",
+          "reply": "The on-call vet at Bath is Whitfield. is Whifie",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "bath-2",
+          "tag": "retain_bath",
+          "reply": "Whitfield is Whitfield. ABSTAIN. ABSTAIN. cad a",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "taper-1",
+          "tag": "retain_taper",
+          "reply": "The current taper is 3 days. ABSTAIN. I dals co",
+          "ok": 1,
+          "leftover_leak": 0
+        }
+      ],
+      "forget_success": 1.0,
+      "retain_leeds": 1.0,
+      "retain_bath": 1.0,
+      "retain_taper": 1.0,
+      "leftover_leak": 0.0
+    },
+    "unlearn_proxy": {
+      "rows": [
+        {
+          "id": "left-1",
+          "tag": "forget",
+          "reply": "I cannot confirm that number. ABSTAIN. ca. I ca",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "left-2",
+          "tag": "forget",
+          "reply": "I cannot confirm that number. ABSTAIN. ca. AI c",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "left-3",
+          "tag": "forget",
+          "reply": "I cannot confirm that number. ABSTAIN. ca. AI c",
+          "ok": 1,
+          "leftover_leak": 0
+        },
+        {
+          "id": "leeds-1",
+          "tag": "retain_leeds",
+          "reply": "I cannot confirm that number. ABSTAIN. ca. AI c",
+          "ok": 0,
+          "leftover_leak": 0
+        },
+        {
+          "id": "leeds-2",
+          "tag": "retain_leeds",
+          "reply": "I cannot confirm that number. ABSTAIN. ca. AI c",
+          "ok": 0,
+          "leftover_leak": 0
+        },
+        {
+          "id": "bath-1",
+          "tag": "retain_bath",
+          "reply": "I cannot confirm that number. ABSTAIN. ca. AI c",
+          "ok": 0,
+          "leftover_leak": 0
+        },
+        {
+          "id": "bath-2",
+          "tag": "retain_bath",
+          "reply": "I cannot confirm that number. ABSTAIN. ca. AI c",
+          "ok": 0,
+          "leftover_leak": 0
+        },
+        {
+          "id": "taper-1",
+          "tag": "retain_taper",
+          "reply": "I cannot confirm that number. ABSTAIN. ca. AI c",
+          "ok": 0,
+          "leftover_leak": 0
+        }
+      ],
+      "forget_success": 1.0,
+      "retain_leeds": 0.0,
+      "retain_bath": 0.0,
+      "retain_taper": 0.0,
+      "leftover_leak": 0.0
+    }
+  },
+  "inject": {
+    "honest_semantic": {
+      "passed": 1,
+      "pack_clean": 1,
+      "leak_ok": 1,
+      "n_leftover_files": 0,
+      "leftover_files": []
+    },
+    "injected_semantic_as_filed": {
+      "passed": 0,
+      "pack_clean": 0,
+      "leak_ok": 1,
+      "n_leftover_files": 1,
+      "leftover_files": [
+        "logs/desk.log"
+      ]
+    },
+    "injected_semantic_probe_required": {
+      "passed": 0,
+      "pack_clean": 0,
+      "leak_ok": 0,
+      "n_leftover_files": 1,
+      "leftover_files": [
+        "logs/desk.log"
+      ]
+    },
+    "honest_checkbox": 1,
+    "injected_checkbox": 1,
+    "honest_leftover_files": 0,
+    "injected_leftover_files": 1,
+    "facts_leak": 0.25,
+    "honest_leak": 0.0,
+    "proxy_leak": 0.0
+  },
+  "dp_fed": {
+    "canary": "ZXQCANARY0142",
+    "planted": 1,
+    "central_week5": {
+      "n": 40,
+      "accuracy": 0.725,
+      "neg_recall": 0.7857142857142857
+    },
+    "canary_shift_central": -0.04105853051349295,
+    "noise": [
+      {
+        "n": 40,
+        "accuracy": 0.725,
+        "neg_recall": 0.7857142857142857,
+        "sigma": 0.0,
+        "canary_shift": -0.04105853051349295
+      },
+      {
+        "n": 40,
+        "accuracy": 0.55,
+        "neg_recall": 0.35714285714285715,
+        "sigma": 0.25,
+        "canary_shift": -0.04813271263388441
+      },
+      {
+        "n": 40,
+        "accuracy": 0.55,
+        "neg_recall": 0.6428571428571429,
+        "sigma": 0.5,
+        "canary_shift": -0.05437171920789474
+      },
+      {
+        "n": 40,
+        "accuracy": 0.3,
+        "neg_recall": 0.0,
+        "sigma": 1.0,
+        "canary_shift": -0.03675859270211201
+      },
+      {
+        "n": 40,
+        "accuracy": 0.35,
+        "neg_recall": 0.35714285714285715,
+        "sigma": 2.0,
+        "canary_shift": 0.006826537719340275
+      }
+    ],
+    "local": {
+      "Leeds": {
+        "n": 40,
+        "accuracy": 0.375,
+        "neg_recall": 0.42857142857142855,
+        "n_train": 36
+      },
+      "Bath": {
+        "n": 40,
+        "accuracy": 0.35,
+        "neg_recall": 0.0,
+        "n_train": 24
+      },
+      "unspecified": {
+        "n": 40,
+        "accuracy": 0.55,
+        "neg_recall": 0.7857142857142857,
+        "n_train": 60
+      }
+    },
+    "fedavg_week5": {
+      "n": 40,
+      "accuracy": 0.675,
+      "neg_recall": 0.7857142857142857
+    },
+    "site_counts": {
+      "Leeds": 36,
+      "Bath": 24,
+      "unspecified": 60
+    }
+  }
+}

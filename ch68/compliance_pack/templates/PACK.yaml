@@ -1,0 +1,7 @@
+# Checklist fields the official checker reads.
+pack_id: ""
+dsr_complete: false
+training_data_deleted: false
+licence_register_complete: false
+leftover_probe_required: true
+notes: ""
