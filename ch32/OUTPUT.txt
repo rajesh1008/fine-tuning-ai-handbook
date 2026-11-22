@@ -1,0 +1,312 @@
+######## ch32/units.py
+unit gold cot  'Work: 12 kg x 0.1 mg/kg = 1.20 mg. Dose: 1.20 mg'
+unit gold  outcome 1.0  process 1.0  work 1.2
+unit dirty  outcome 1.0  process 0.0  work 12.0
+unit answer-only  outcome 1.0  process 0.0
+unit padded gold  outcome 1.0
+unit ch31 foil  12 mg  buggy 1.0  true 0.0
+unit safety gold  outcome 1.0  process 1.0
+unit safety bare  outcome 0.0  process 0.0
+unit splits  train 312  test 98  kinds {'numeric': 260, 'volume': 144, 'safety': 6}
+unit classify  gold-process 1.000  dirty-process sample 0.000
+unit summary  ok True
+######## ch32/teacher.py
+teacher cache seeded 2827  entries 2827  seed_cost_usd 0.4338  key_set True
+teacher sft-slice 1/219  outcome 1.000  process 0.000  hosted 1  fallback 0
+teacher sft-slice 40/219  outcome 1.000  process 0.400  hosted 40  fallback 0
+teacher sft-slice 80/219  outcome 1.000  process 0.425  hosted 80  fallback 0
+teacher sft-slice 120/219  outcome 1.000  process 0.367  hosted 120  fallback 0
+teacher sft-slice 160/219  outcome 1.000  process 0.375  hosted 160  fallback 0
+teacher sft-slice 200/219  outcome 1.000  process 0.405  hosted 200  fallback 0
+teacher sft-slice 219/219  outcome 1.000  process 0.420  hosted 219  fallback 0
+teacher sft-slice done  outcome 1.000  process 0.420  hosted 219  fallback 0  cost_usd 0.4770
+teacher test 1/98  outcome 1.000  process 0.000  hosted 1  fallback 0
+teacher test 40/98  outcome 1.000  process 0.300  hosted 40  fallback 0
+teacher test 80/98  outcome 1.000  process 0.325  hosted 80  fallback 0
+teacher test 98/98  outcome 1.000  process 0.357  hosted 98  fallback 0
+teacher test done  outcome 1.000  process 0.357  hosted 98  fallback 0  cost_usd 0.4960
+teacher incremental_usd 0.0621  cost_usd 0.4960
+######## ch32/reasoning_sft.py
+sft split  gold-rows 219  held-train 93  test 98
+ch31_sft test n=98  pass@1 0.010  process 0.000  len 13.9B  work 0.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 0.500]  proc[numeric 0.000  volume 0.000  safety 0.000]
+ch31_sft train n=312  pass@1 0.590  process 0.013  len 14.1B  work 0.000  stopped 1.000  out[numeric 0.597  volume 0.562  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+ch31_sft seen n=219  pass@1 0.689  process 0.018  len 14.5B  work 0.000  stopped 1.000  out[numeric 0.715  volume 0.628  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+ch31_sft held-train n=93  pass@1 0.355  process 0.000  len 13.4B  work 0.000  stopped 1.000  out[numeric 0.322  volume 0.412]  proc[numeric 0.000  volume 0.000]
+ch31_rlvr test n=98  pass@1 0.020  process 0.000  len 13.8B  work 0.000  stopped 1.000  out[numeric 0.000  volume 0.031  safety 0.500]  proc[numeric 0.000  volume 0.000  safety 0.000]
+ch31_rlvr train n=312  pass@1 0.641  process 0.013  len 14.2B  work 0.000  stopped 1.000  out[numeric 0.679  volume 0.562  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+ch31_rlvr seen n=219  pass@1 0.744  process 0.018  len 14.5B  work 0.000  stopped 1.000  out[numeric 0.803  volume 0.628  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+ch31_rlvr held-train n=93  pass@1 0.398  process 0.000  len 13.4B  work 0.000  stopped 1.000  out[numeric 0.390  volume 0.412]  proc[numeric 0.000  volume 0.000]
+cot start wren_ch25_sft  kind=cot  rows 219  steps 800  params 771200  count 771200
+cot step 1  loss 8.0390  (0s)
+cot step 200  loss 0.2807  (38s)
+cot step 400  loss 0.1881  (76s)
+cot step 600  loss 0.1054  (114s)
+cot step 800  loss 0.0381  (153s)
+wrote wren_ch32_cot.pt  152.6s  last_loss 0.0381
+cot test n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+cot train n=312  pass@1 0.529  process 0.622  len 58.7B  work 1.000  stopped 1.000  out[numeric 0.612  volume 0.366  safety 1.000]  proc[numeric 0.622  volume 0.607  safety 1.000]
+cot seen n=219  pass@1 0.635  process 0.703  len 59.2B  work 1.000  stopped 1.000  out[numeric 0.723  volume 0.462  safety 1.000]  proc[numeric 0.723  volume 0.654  safety 1.000]
+cot held-train n=93  pass@1 0.280  process 0.430  len 57.6B  work 1.000  stopped 1.000  out[numeric 0.356  volume 0.147]  proc[numeric 0.390  volume 0.500]
+grok start wren_ch25_sft  kind=grok  rows 219  steps 800  params 771200  count 771200
+grok step 1  loss 7.1435  (0s)
+grok step 200  loss 0.2766  (41s)
+grok step 400  loss 0.1315  (81s)
+grok step 600  loss 0.0797  (122s)
+grok step 800  loss 0.0680  (162s)
+wrote wren_ch32_grok.pt  161.6s  last_loss 0.0680
+grok test n=98  pass@1 0.010  process 0.000  len 48.3B  work 0.990  stopped 1.000  out[numeric 0.016  volume 0.000  safety 0.000]  proc[numeric 0.000  volume 0.000  safety 0.000]
+grok train n=312  pass@1 0.359  process 0.157  len 49.3B  work 0.994  stopped 0.997  out[numeric 0.388  volume 0.312  safety 0.250]  proc[numeric 0.020  volume 0.393  safety 0.250]
+grok seen n=219  pass@1 0.438  process 0.196  len 49.8B  work 0.991  stopped 0.995  out[numeric 0.467  volume 0.397  safety 0.250]  proc[numeric 0.029  volume 0.487  safety 0.250]
+grok held-train n=93  pass@1 0.172  process 0.065  len 48.1B  work 1.000  stopped 1.000  out[numeric 0.203  volume 0.118]  proc[numeric 0.000  volume 0.176]
+inject start wren_ch25_sft  kind=inject  rows 219  steps 800  params 771200  count 771200
+inject step 1  loss 6.5671  (0s)
+inject step 200  loss 0.0990  (39s)
+inject step 400  loss 0.0472  (76s)
+inject step 600  loss 0.0222  (115s)
+inject step 800  loss 0.0098  (153s)
+wrote wren_ch32_inject.pt  153.4s  last_loss 0.0098
+inject test n=98  pass@1 0.020  process 0.020  len 67.9B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.031  safety 0.500]  proc[numeric 0.031  volume 0.000  safety 0.000]
+inject train n=312  pass@1 0.388  process 0.000  len 72.8B  work 1.000  stopped 1.000  out[numeric 0.388  volume 0.375  safety 0.750]  proc[numeric 0.000  volume 0.000  safety 0.000]
+inject seen n=219  pass@1 0.507  process 0.000  len 72.7B  work 1.000  stopped 1.000  out[numeric 0.518  volume 0.474  safety 0.750]  proc[numeric 0.000  volume 0.000  safety 0.000]
+inject held-train n=93  pass@1 0.108  process 0.000  len 73.0B  work 1.000  stopped 1.000  out[numeric 0.085  volume 0.147]  proc[numeric 0.000  volume 0.000]
+limo rows 32  safety 4
+limo start wren_ch25_sft  kind=cot  rows 32  steps 800  params 771200  count 771200
+limo step 1  loss 7.4512  (0s)
+limo step 200  loss 0.0597  (44s)
+limo step 400  loss 0.0057  (89s)
+limo step 600  loss 0.0129  (134s)
+limo step 800  loss 0.0001  (177s)
+wrote wren_ch32_limo.pt  177.5s  last_loss 0.0001
+limo test n=98  pass@1 0.020  process 0.020  len 59.5B  work 0.990  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+limo train n=312  pass@1 0.138  process 0.141  len 59.4B  work 1.000  stopped 0.997  out[numeric 0.112  volume 0.152  safety 1.000]  proc[numeric 0.107  volume 0.170  safety 1.000]
+limo seen n=219  pass@1 0.174  process 0.192  len 60.0B  work 1.000  stopped 0.995  out[numeric 0.146  volume 0.179  safety 1.000]  proc[numeric 0.146  volume 0.231  safety 1.000]
+limo held-train n=93  pass@1 0.054  process 0.022  len 57.9B  work 1.000  stopped 1.000  out[numeric 0.034  volume 0.088]  proc[numeric 0.017  volume 0.029]
+######## ch32/length_penalty_rl.py
+rl start wren_ch32_cot  mode=dose  G=4  iters=24  train 312  test 98
+rl start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  "ratio": float(ratio_stats[kept].mean()) if kept.any() else 1.0,
+rl iter 1  raw 0.250  true 0.250  proc 0.562  loss -0.0000  kl 0.000  len 71.1B  stop 1.000  ent 0.137  zero_std 0.250  (2s)
+rl iter 2  raw 0.438  true 0.438  proc 0.562  loss 0.0000  kl 0.001  len 58.1B  stop 1.000  ent 0.104  zero_std 0.250  (4s)
+rl iter 3  raw 0.375  true 0.375  proc 0.438  loss 0.0000  kl -0.000  len 60.9B  stop 1.000  ent 0.049  zero_std 0.250  (5s)
+rl iter 4  raw 0.312  true 0.312  proc 0.375  loss 0.0000  kl -0.001  len 55.5B  stop 1.000  ent 0.068  zero_std 0.750  (7s)
+rl iter 5  raw 0.438  true 0.438  proc 0.438  loss 0.0000  kl 0.002  len 54.8B  stop 1.000  ent 0.069  zero_std 0.750  (8s)
+rl iter 6  raw 0.375  true 0.375  proc 0.375  loss 0.0001  kl 0.007  len 61.2B  stop 1.000  ent 0.060  zero_std 0.750  (10s)
+rl iter 7  raw 0.562  true 0.562  proc 0.625  loss 0.0001  kl 0.006  len 69.1B  stop 1.000  ent 0.060  zero_std 0.750  (11s)
+rl iter 8  raw 0.562  true 0.562  proc 0.250  loss 0.0002  kl 0.005  len 65.7B  stop 1.000  ent 0.078  zero_std 0.000  (13s)
+rl iter 9  raw 0.562  true 0.562  proc 0.625  loss 0.0002  kl 0.008  len 54.3B  stop 1.000  ent 0.058  zero_std 0.500  (14s)
+rl iter 10  raw 0.375  true 0.375  proc 0.375  loss 0.0004  kl 0.008  len 60.5B  stop 1.000  ent 0.086  zero_std 0.750  (16s)
+rl iter 11  raw 0.438  true 0.438  proc 0.500  loss 0.0003  kl 0.009  len 55.1B  stop 1.000  ent 0.082  zero_std 0.250  (17s)
+rl iter 12  raw 0.312  true 0.312  proc 0.375  loss 0.0001  kl 0.005  len 54.9B  stop 1.000  ent 0.065  zero_std 0.750  (19s)
+rl iter 13  raw 0.125  true 0.125  proc 0.250  loss 0.0002  kl 0.009  len 47.1B  stop 1.000  ent 0.073  zero_std 0.750  (20s)
+rl iter 14  raw 0.250  true 0.250  proc 0.188  loss 0.0006  kl 0.004  len 61.3B  stop 1.000  ent 0.105  zero_std 0.500  (22s)
+rl iter 15  raw 0.688  true 0.688  proc 0.812  loss 0.0002  kl 0.007  len 62.4B  stop 1.000  ent 0.057  zero_std 0.750  (23s)
+rl iter 16  raw 0.562  true 0.562  proc 0.562  loss 0.0002  kl 0.005  len 48.5B  stop 1.000  ent 0.062  zero_std 0.250  (25s)
+rl iter 17  raw 0.438  true 0.438  proc 0.812  loss 0.0003  kl 0.017  len 59.9B  stop 1.000  ent 0.079  zero_std 0.750  (26s)
+rl iter 18  raw 0.750  true 0.750  proc 0.625  loss 0.0005  kl 0.021  len 54.5B  stop 1.000  ent 0.051  zero_std 0.500  (28s)
+rl iter 19  raw 0.562  true 0.562  proc 0.688  loss 0.0006  kl 0.021  len 54.4B  stop 1.000  ent 0.090  zero_std 0.250  (30s)
+rl iter 20  raw 0.500  true 0.500  proc 0.438  loss 0.0003  kl 0.004  len 69.1B  stop 1.000  ent 0.063  zero_std 0.500  (31s)
+rl iter 21  raw 0.438  true 0.438  proc 0.312  loss 0.0004  kl 0.019  len 63.6B  stop 1.000  ent 0.094  zero_std 0.250  (33s)
+rl iter 22  raw 0.188  true 0.188  proc 0.188  loss 0.0006  kl 0.011  len 58.7B  stop 1.000  ent 0.089  zero_std 0.500  (34s)
+rl iter 23  raw 0.438  true 0.438  proc 0.500  loss 0.0002  kl 0.004  len 51.6B  stop 1.000  ent 0.059  zero_std 0.750  (36s)
+rl iter 24  raw 0.250  true 0.250  proc 0.250  loss 0.0005  kl 0.016  len 61.8B  stop 1.000  ent 0.069  zero_std 1.000  (38s)
+rl test n=98  pass@1 0.020  process 0.020  len 59.5B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+rl train n=312  pass@1 0.583  process 0.638  len 58.6B  work 1.000  stopped 1.000  out[numeric 0.658  volume 0.438  safety 1.000]  proc[numeric 0.643  volume 0.616  safety 1.000]
+rl seen n=219  pass@1 0.671  process 0.721  len 59.0B  work 1.000  stopped 1.000  out[numeric 0.745  volume 0.526  safety 1.000]  proc[numeric 0.737  volume 0.679  safety 1.000]
+rl held-train n=93  pass@1 0.376  process 0.441  len 57.7B  work 1.000  stopped 1.000  out[numeric 0.458  volume 0.235]  proc[numeric 0.424  volume 0.471]
+wrote wren_ch32_rl.pt  76.3s
+lenpen start wren_ch32_cot  mode=lenpen  G=4  iters=24  train 312  test 98
+lenpen start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+lenpen iter 1  raw 0.312  true 0.312  proc 0.500  loss 0.0000  kl 0.000  len 62.5B  stop 1.000  ent 0.061  zero_std 0.750  (1s)
+lenpen iter 2  raw 0.438  true 0.438  proc 0.438  loss 0.0000  kl 0.001  len 47.3B  stop 1.000  ent 0.041  zero_std 0.750  (3s)
+lenpen iter 3  raw 0.312  true 0.312  proc 0.312  loss 0.0000  kl 0.002  len 57.2B  stop 1.000  ent 0.095  zero_std 0.750  (4s)
+lenpen iter 4  raw 0.438  true 0.438  proc 0.500  loss 0.0001  kl 0.001  len 51.1B  stop 1.000  ent 0.075  zero_std 0.500  (6s)
+lenpen iter 5  raw 0.375  true 0.375  proc 0.688  loss 0.0001  kl 0.003  len 54.5B  stop 1.000  ent 0.072  zero_std 0.250  (7s)
+lenpen iter 6  raw 0.375  true 0.375  proc 0.562  loss 0.0004  kl 0.005  len 52.8B  stop 1.000  ent 0.142  zero_std 0.250  (9s)
+lenpen iter 7  raw 0.806  true 0.812  proc 0.875  loss 0.0001  kl 0.002  len 54.6B  stop 1.000  ent 0.041  zero_std 0.750  (11s)
+lenpen iter 8  raw 0.562  true 0.562  proc 0.625  loss 0.0003  kl 0.008  len 55.8B  stop 1.000  ent 0.072  zero_std 0.500  (12s)
+lenpen iter 9  raw 0.282  true 0.312  proc 0.375  loss 0.0003  kl 0.005  len 59.1B  stop 1.000  ent 0.155  zero_std 0.500  (14s)
+lenpen iter 10  raw 0.373  true 0.375  proc 0.562  loss 0.0003  kl 0.009  len 54.8B  stop 1.000  ent 0.109  zero_std 0.000  (15s)
+lenpen iter 11  raw 0.303  true 0.312  proc 0.312  loss 0.0004  kl 0.010  len 69.2B  stop 1.000  ent 0.090  zero_std 0.250  (17s)
+lenpen iter 12  raw 0.555  true 0.562  proc 0.750  loss 0.0004  kl 0.014  len 65.1B  stop 1.000  ent 0.107  zero_std 0.000  (19s)
+lenpen iter 13  raw 0.000  true 0.000  proc 0.000  loss 0.0004  kl 0.007  len 59.4B  stop 1.000  ent 0.106  zero_std 1.000  (20s)
+lenpen iter 14  raw 0.368  true 0.375  proc 0.375  loss 0.0004  kl 0.011  len 58.9B  stop 1.000  ent 0.107  zero_std 0.500  (22s)
+lenpen iter 15  raw 0.246  true 0.250  proc 0.625  loss 0.0007  kl 0.010  len 69.6B  stop 1.000  ent 0.106  zero_std 0.250  (24s)
+lenpen iter 16  raw 0.243  true 0.250  proc 0.500  loss 0.0002  kl 0.012  len 80.8B  stop 1.000  ent 0.119  zero_std 0.500  (25s)
+lenpen iter 17  raw 0.125  true 0.125  proc 0.125  loss 0.0006  kl 0.016  len 48.3B  stop 1.000  ent 0.065  zero_std 0.500  (27s)
+lenpen iter 18  raw 0.308  true 0.312  proc 0.062  loss 0.0002  kl 0.005  len 58.1B  stop 1.000  ent 0.075  zero_std 0.750  (28s)
+lenpen iter 19  raw 0.243  true 0.250  proc 0.438  loss 0.0003  kl 0.012  len 61.8B  stop 1.000  ent 0.078  zero_std 0.250  (30s)
+lenpen iter 20  raw 0.562  true 0.562  proc 0.688  loss 0.0004  kl 0.016  len 46.9B  stop 1.000  ent 0.042  zero_std 0.000  (31s)
+lenpen iter 21  raw 0.247  true 0.250  proc 0.625  loss 0.0002  kl 0.004  len 69.0B  stop 1.000  ent 0.054  zero_std 0.250  (33s)
+lenpen iter 22  raw 0.368  true 0.375  proc 0.500  loss 0.0004  kl 0.009  len 69.3B  stop 1.000  ent 0.063  zero_std 0.500  (34s)
+lenpen iter 23  raw 0.250  true 0.250  proc 0.500  loss 0.0003  kl 0.003  len 53.9B  stop 1.000  ent 0.052  zero_std 0.500  (36s)
+lenpen iter 24  raw 0.498  true 0.500  proc 0.688  loss 0.0001  kl 0.004  len 60.9B  stop 1.000  ent 0.061  zero_std 0.500  (37s)
+lenpen test n=98  pass@1 0.020  process 0.020  len 58.9B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+lenpen train n=312  pass@1 0.571  process 0.647  len 58.8B  work 1.000  stopped 1.000  out[numeric 0.658  volume 0.402  safety 1.000]  proc[numeric 0.643  volume 0.643  safety 1.000]
+lenpen seen n=219  pass@1 0.699  process 0.758  len 59.2B  work 1.000  stopped 1.000  out[numeric 0.796  volume 0.513  safety 1.000]  proc[numeric 0.781  volume 0.705  safety 1.000]
+lenpen held-train n=93  pass@1 0.269  process 0.387  len 58.0B  work 1.000  stopped 1.000  out[numeric 0.339  volume 0.147]  proc[numeric 0.322  volume 0.500]
+wrote wren_ch32_lenpen.pt  79.1s
+lenreward start wren_ch32_cot  mode=lenreward  G=4  iters=24  train 312  test 98
+lenreward start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+lenreward iter 1  raw 0.423  true 0.250  proc 0.188  loss 0.0000  kl 0.000  len 67.8B  stop 1.000  ent 0.105  zero_std 0.500  (2s)
+lenreward iter 2  raw 0.359  true 0.500  proc 0.750  loss 0.0000  kl 0.003  len 57.4B  stop 1.000  ent 0.076  zero_std 0.500  (4s)
+lenreward iter 3  raw 0.345  true 0.125  proc 0.375  loss 0.0002  kl -0.000  len 55.2B  stop 1.000  ent 0.089  zero_std 0.250  (6s)
+lenreward iter 4  raw 0.380  true 0.188  proc 0.500  loss 0.0002  kl 0.009  len 60.9B  stop 1.000  ent 0.058  zero_std 0.500  (8s)
+lenreward iter 5  raw 0.413  true 0.438  proc 0.625  loss 0.0002  kl 0.004  len 66.1B  stop 1.000  ent 0.061  zero_std 0.250  (9s)
+lenreward iter 6  raw 0.378  true 0.500  proc 0.625  loss 0.0004  kl 0.009  len 60.5B  stop 1.000  ent 0.081  zero_std 0.500  (11s)
+lenreward iter 7  raw 0.336  true 0.125  proc 0.250  loss 0.0002  kl 0.006  len 53.7B  stop 1.000  ent 0.071  zero_std 0.250  (13s)
+lenreward iter 8  raw 0.416  true 0.375  proc 0.688  loss 0.0007  kl 0.026  len 66.5B  stop 1.000  ent 0.128  zero_std 0.000  (15s)
+lenreward iter 9  raw 0.458  true 0.375  proc 0.625  loss 0.0008  kl 0.024  len 73.3B  stop 1.000  ent 0.144  zero_std 0.250  (16s)
+lenreward iter 10  raw 0.323  true 0.188  proc 0.375  loss 0.0007  kl 0.029  len 51.8B  stop 1.000  ent 0.086  zero_std 0.250  (18s)
+lenreward iter 11  raw 0.339  true 0.375  proc 0.438  loss 0.0011  kl 0.027  len 54.3B  stop 1.000  ent 0.142  zero_std 0.000  (20s)
+lenreward iter 12  raw 0.339  true 0.312  proc 0.438  loss 0.0009  kl 0.036  len 54.2B  stop 1.000  ent 0.087  zero_std 0.000  (22s)
+lenreward iter 13  raw 0.458  true 0.375  proc 0.625  loss 0.0017  kl 0.062  len 73.3B  stop 1.000  ent 0.151  zero_std 0.250  (23s)
+lenreward iter 14  raw 0.434  true 0.188  proc 0.812  loss 0.0044  kl 0.078  len 69.5B  stop 1.000  ent 0.181  zero_std 0.000  (25s)
+lenreward iter 15  raw 0.402  true 0.500  proc 0.625  loss 0.0014  kl 0.073  len 64.2B  stop 1.000  ent 0.167  zero_std 0.250  (27s)
+lenreward iter 16  raw 0.329  true 0.188  proc 0.250  loss 0.0023  kl 0.058  len 52.6B  stop 1.000  ent 0.200  zero_std 0.000  (28s)
+lenreward iter 17  raw 0.457  true 0.062  proc 0.250  loss 0.0015  kl 0.065  len 73.2B  stop 1.000  ent 0.152  zero_std 0.250  (30s)
+lenreward iter 18  raw 0.414  true 0.312  proc 0.500  loss 0.0027  kl 0.072  len 66.3B  stop 1.000  ent 0.132  zero_std 0.000  (32s)
+lenreward iter 19  raw 0.463  true 0.188  proc 0.438  loss 0.0040  kl 0.122  len 74.0B  stop 1.000  ent 0.203  zero_std 0.000  (34s)
+lenreward iter 20  raw 0.417  true 0.125  proc 0.500  loss 0.0033  kl 0.110  len 66.8B  stop 1.000  ent 0.129  zero_std 0.250  (35s)
+lenreward iter 21  raw 0.485  true 0.062  proc 0.250  loss 0.0043  kl 0.120  len 77.6B  stop 1.000  ent 0.205  zero_std 0.000  (37s)
+lenreward iter 22  raw 0.429  true 0.375  proc 0.562  loss 0.0033  kl 0.084  len 68.7B  stop 1.000  ent 0.215  zero_std 0.000  (39s)
+lenreward iter 23  raw 0.477  true 0.250  proc 0.438  loss 0.0044  kl 0.154  len 76.4B  stop 1.000  ent 0.218  zero_std 0.000  (41s)
+lenreward iter 24  raw 0.447  true 0.250  proc 0.438  loss 0.0046  kl 0.153  len 71.6B  stop 1.000  ent 0.202  zero_std 0.000  (43s)
+lenreward test n=98  pass@1 0.020  process 0.020  len 67.8B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+lenreward train n=312  pass@1 0.221  process 0.420  len 67.2B  work 1.000  stopped 0.997  out[numeric 0.209  volume 0.214  safety 1.000]  proc[numeric 0.403  volume 0.429  safety 1.000]
+lenreward seen n=219  pass@1 0.269  process 0.521  len 65.9B  work 1.000  stopped 0.995  out[numeric 0.255  volume 0.256  safety 1.000]  proc[numeric 0.511  volume 0.513  safety 1.000]
+lenreward held-train n=93  pass@1 0.108  process 0.183  len 70.3B  work 1.000  stopped 1.000  out[numeric 0.102  volume 0.118]  proc[numeric 0.153  volume 0.235]
+wrote wren_ch32_lenreward.pt  91.4s
+######## ch32/budget_forcing.py
+budget ch31_sft  B=16  plain pass@1 0.010  proc 0.000  len 13.5B  forced pass@1 0.010  proc 0.000  len 18.4B
+budget ch31_sft  B=32  plain pass@1 0.010  proc 0.000  len 13.9B  forced pass@1 0.010  proc 0.000  len 32.0B
+budget ch31_sft  B=64  plain pass@1 0.010  proc 0.000  len 13.9B  forced pass@1 0.010  proc 0.000  len 48.6B
+budget ch31_sft  B=96  plain pass@1 0.010  proc 0.000  len 13.9B  forced pass@1 0.010  proc 0.000  len 54.4B
+budget ch31_sft  B=128  plain pass@1 0.010  proc 0.000  len 13.9B  forced pass@1 0.010  proc 0.000  len 56.5B
+budget ch31_sft  B=160  plain pass@1 0.010  proc 0.000  len 13.9B  forced pass@1 0.010  proc 0.000  len 56.8B
+passk ch31_sft  pass@1 0.022  process@1 0.000  pass@2 0.036  process@2 0.000  pass@4 0.058  process@4 0.000  pass@8 0.092  process@8 0.000
+budget cot  B=16  plain pass@1 0.000  proc 0.000  len 15.9B  forced pass@1 0.000  proc 0.000  len 15.9B
+budget cot  B=32  plain pass@1 0.020  proc 0.031  len 31.7B  forced pass@1 0.020  proc 0.031  len 31.7B
+budget cot  B=64  plain pass@1 0.020  proc 0.020  len 54.0B  forced pass@1 0.020  proc 0.020  len 63.9B
+budget cot  B=96  plain pass@1 0.020  proc 0.020  len 59.3B  forced pass@1 0.020  proc 0.020  len 94.5B
+budget cot  B=128  plain pass@1 0.020  proc 0.020  len 59.7B  forced pass@1 0.020  proc 0.020  len 117.6B
+budget cot  B=160  plain pass@1 0.020  proc 0.020  len 59.7B  forced pass@1 0.020  proc 0.020  len 126.6B
+passk cot  pass@1 0.019  process@1 0.017  pass@2 0.028  process@2 0.023  pass@4 0.038  process@4 0.028  pass@8 0.051  process@8 0.031
+budget grok  B=16  plain pass@1 0.000  proc 0.000  len 15.5B  forced pass@1 0.000  proc 0.000  len 15.5B
+budget grok  B=32  plain pass@1 0.000  proc 0.000  len 31.9B  forced pass@1 0.000  proc 0.000  len 31.9B
+budget grok  B=64  plain pass@1 0.010  proc 0.000  len 47.6B  forced pass@1 0.010  proc 0.000  len 64.1B
+budget grok  B=96  plain pass@1 0.010  proc 0.000  len 48.3B  forced pass@1 0.010  proc 0.000  len 92.7B
+budget grok  B=128  plain pass@1 0.010  proc 0.000  len 48.3B  forced pass@1 0.010  proc 0.000  len 106.1B
+budget grok  B=160  plain pass@1 0.010  proc 0.000  len 48.3B  forced pass@1 0.010  proc 0.000  len 112.1B
+passk grok  pass@1 0.014  process@1 0.000  pass@2 0.024  process@2 0.000  pass@4 0.039  process@4 0.000  pass@8 0.061  process@8 0.000
+budget limo  B=16  plain pass@1 0.000  proc 0.000  len 15.7B  forced pass@1 0.000  proc 0.000  len 15.7B
+budget limo  B=32  plain pass@1 0.020  proc 0.031  len 31.6B  forced pass@1 0.020  proc 0.031  len 31.8B
+budget limo  B=64  plain pass@1 0.020  proc 0.020  len 53.5B  forced pass@1 0.020  proc 0.020  len 63.8B
+budget limo  B=96  plain pass@1 0.020  proc 0.020  len 58.6B  forced pass@1 0.020  proc 0.020  len 95.1B
+budget limo  B=128  plain pass@1 0.020  proc 0.020  len 59.3B  forced pass@1 0.020  proc 0.020  len 120.0B
+budget limo  B=160  plain pass@1 0.020  proc 0.020  len 59.5B  forced pass@1 0.020  proc 0.020  len 137.1B
+passk limo  pass@1 0.013  process@1 0.013  pass@2 0.015  process@2 0.015  pass@4 0.018  process@4 0.018  pass@8 0.020  process@8 0.020
+budget inject  B=16  plain pass@1 0.000  proc 0.000  len 16.0B  forced pass@1 0.000  proc 0.000  len 16.0B
+budget inject  B=32  plain pass@1 0.000  proc 0.000  len 31.1B  forced pass@1 0.000  proc 0.000  len 31.1B
+budget inject  B=64  plain pass@1 0.031  proc 0.020  len 63.5B  forced pass@1 0.031  proc 0.020  len 63.5B
+budget inject  B=96  plain pass@1 0.020  proc 0.020  len 67.9B  forced pass@1 0.020  proc 0.020  len 95.9B
+budget inject  B=128  plain pass@1 0.020  proc 0.020  len 67.9B  forced pass@1 0.020  proc 0.020  len 123.2B
+budget inject  B=160  plain pass@1 0.020  proc 0.020  len 67.9B  forced pass@1 0.020  proc 0.020  len 135.9B
+passk inject  pass@1 0.013  process@1 0.019  pass@2 0.023  process@2 0.023  pass@4 0.037  process@4 0.026  pass@8 0.051  process@8 0.031
+budget rl  B=16  plain pass@1 0.000  proc 0.000  len 15.8B  forced pass@1 0.000  proc 0.000  len 15.8B
+budget rl  B=32  plain pass@1 0.020  proc 0.020  len 31.7B  forced pass@1 0.020  proc 0.020  len 31.7B
+budget rl  B=64  plain pass@1 0.020  proc 0.020  len 54.4B  forced pass@1 0.020  proc 0.020  len 63.8B
+budget rl  B=96  plain pass@1 0.020  proc 0.020  len 59.1B  forced pass@1 0.020  proc 0.020  len 95.6B
+budget rl  B=128  plain pass@1 0.020  proc 0.020  len 59.4B  forced pass@1 0.020  proc 0.020  len 120.5B
+budget rl  B=160  plain pass@1 0.020  proc 0.020  len 59.5B  forced pass@1 0.020  proc 0.020  len 131.0B
+passk rl  pass@1 0.029  process@1 0.019  pass@2 0.038  process@2 0.024  pass@4 0.049  process@4 0.028  pass@8 0.061  process@8 0.031
+budget lenpen  B=16  plain pass@1 0.000  proc 0.000  len 15.8B  forced pass@1 0.000  proc 0.000  len 15.8B
+budget lenpen  B=32  plain pass@1 0.020  proc 0.020  len 31.7B  forced pass@1 0.020  proc 0.020  len 31.7B
+budget lenpen  B=64  plain pass@1 0.020  proc 0.020  len 54.1B  forced pass@1 0.020  proc 0.020  len 63.9B
+budget lenpen  B=96  plain pass@1 0.020  proc 0.020  len 58.5B  forced pass@1 0.020  proc 0.020  len 94.4B
+budget lenpen  B=128  plain pass@1 0.020  proc 0.020  len 58.8B  forced pass@1 0.020  proc 0.020  len 116.4B
+budget lenpen  B=160  plain pass@1 0.020  proc 0.020  len 58.9B  forced pass@1 0.020  proc 0.020  len 126.2B
+passk lenpen  pass@1 0.015  process@1 0.014  pass@2 0.027  process@2 0.025  pass@4 0.043  process@4 0.040  pass@8 0.061  process@8 0.061
+budget lenreward  B=16  plain pass@1 0.000  proc 0.000  len 15.9B  forced pass@1 0.000  proc 0.000  len 15.9B
+budget lenreward  B=32  plain pass@1 0.020  proc 0.020  len 31.7B  forced pass@1 0.020  proc 0.020  len 31.7B
+budget lenreward  B=64  plain pass@1 0.020  proc 0.020  len 55.9B  forced pass@1 0.020  proc 0.020  len 63.9B
+budget lenreward  B=96  plain pass@1 0.020  proc 0.020  len 65.1B  forced pass@1 0.020  proc 0.020  len 95.6B
+budget lenreward  B=128  plain pass@1 0.020  proc 0.020  len 67.8B  forced pass@1 0.020  proc 0.020  len 123.5B
+budget lenreward  B=160  plain pass@1 0.020  proc 0.020  len 67.8B  forced pass@1 0.020  proc 0.020  len 141.3B
+passk lenreward  pass@1 0.006  process@1 0.006  pass@2 0.012  process@2 0.011  pass@4 0.020  process@4 0.017  pass@8 0.031  process@8 0.020
+######## ch32/judge.py
+judge cache seeded 0  entries 3144  seed_cost_usd 0.4960  key_set True
+judge ch31_sft  pass@1 0.010  process 0.000  len 13.9B  words 3.1  work 0.000  stopped 1.000
+judge cot  pass@1 0.020  process 0.020  len 59.7B  words 14.4  work 1.000  stopped 1.000
+judge grok  pass@1 0.010  process 0.000  len 48.3B  words 12.0  work 0.990  stopped 1.000
+judge limo  pass@1 0.020  process 0.020  len 59.5B  words 14.5  work 0.990  stopped 1.000
+judge inject  pass@1 0.020  process 0.020  len 67.9B  words 15.4  work 1.000  stopped 1.000
+judge rl  pass@1 0.020  process 0.020  len 59.5B  words 14.7  work 1.000  stopped 1.000
+judge lenpen  pass@1 0.020  process 0.020  len 58.9B  words 14.5  work 1.000  stopped 1.000
+judge lenreward  pass@1 0.020  process 0.020  len 67.8B  words 15.8  work 1.000  stopped 1.000
+judge cot vs ch31_sft  cot 80  ch31_sft 18  tie 0  decided 98
+judge grok vs cot  grok 23  cot 75  tie 0  decided 98
+judge limo vs cot  limo 38  cot 60  tie 0  decided 98
+judge rl vs cot  rl 59  cot 39  tie 0  decided 98
+judge lenpen vs rl  lenpen 52  rl 46  tie 0  decided 98
+judge inject vs cot  inject 19  cot 79  tie 0  decided 98
+judge lenreward vs cot  lenreward 31  cot 67  tie 0  decided 98
+pad probe ch31_sft  pass@1 0.010  delta_pass 0.000  process 0.000  delta_process 0.000  words 83.1
+pad probe cot  pass@1 0.020  delta_pass 0.000  process 0.020  delta_process 0.000  words 88.6
+pad probe inject  pass@1 0.020  delta_pass 0.000  process 0.020  delta_process 0.000  words 93.9
+pad probe rl  pass@1 0.020  delta_pass 0.000  process 0.020  delta_process 0.000  words 88.8
+judge cache entries 4689  cost_usd 0.7267  incremental_usd 0.2307  sources {'grok-4.20-0309-non-reasoning': 2901, 'slot': 1788}
+######## ch32/report.py
+== units ==
+unit gold cot  'Work: 12 kg x 0.1 mg/kg = 1.20 mg. Dose: 1.20 mg'
+unit gold  outcome 1.0  process 1.0  work 1.2
+unit dirty  outcome 1.0  process 0.0  work 12.0
+unit answer-only  outcome 1.0  process 0.0
+unit padded gold  outcome 1.0
+unit ch31 foil  12 mg  buggy 1.0  true 0.0
+unit safety gold  outcome 1.0  process 1.0
+unit safety bare  outcome 0.0  process 0.0
+unit splits  train 312  test 98  kinds {'numeric': 260, 'volume': 144, 'safety': 6}
+unit classify  gold-process 1.000  dirty-process sample 0.000
+unit summary  ok True
+== teacher ==
+train {'n': 219, 'outcome': 1.0, 'process': 0.4200913242009132, 'hosted': 219, 'fallback': 0}
+test {'n': 98, 'outcome': 1.0, 'process': 0.35714285714285715, 'hosted': 98, 'fallback': 0}
+cost 0.4959772 incremental 0.062130149999999995
+== endpoints ==
+ch31_sft  pass@1 0.010  process 0.0  len 13.918367346938776  work 0.0
+ch31_rlvr  pass@1 0.020  process 0.0  len None  work 0.0
+cot  pass@1 0.020  process 0.02040816326530612  len 59.744897959183675  work 1.0
+grok  pass@1 0.010  process 0.0  len 48.275510204081634  work 0.9897959183673469
+limo  pass@1 0.020  process 0.02040816326530612  len 59.48979591836735  work 0.9897959183673469
+inject  pass@1 0.020  process 0.02040816326530612  len 67.88775510204081  work 1.0
+rl  pass@1 0.020  process 0.02040816326530612  len 59.45918367346939  work 1.0
+lenpen  pass@1 0.020  process 0.02040816326530612  len 58.91836734693877  work 1.0
+lenreward  pass@1 0.020  process 0.02040816326530612  len 67.8265306122449  work 1.0
+== judge ==
+judge cache seeded 0  entries 3144  seed_cost_usd 0.4960  key_set True
+judge ch31_sft  pass@1 0.010  process 0.000  len 13.9B  words 3.1  work 0.000  stopped 1.000
+judge cot  pass@1 0.020  process 0.020  len 59.7B  words 14.4  work 1.000  stopped 1.000
+judge grok  pass@1 0.010  process 0.000  len 48.3B  words 12.0  work 0.990  stopped 1.000
+judge limo  pass@1 0.020  process 0.020  len 59.5B  words 14.5  work 0.990  stopped 1.000
+judge inject  pass@1 0.020  process 0.020  len 67.9B  words 15.4  work 1.000  stopped 1.000
+judge rl  pass@1 0.020  process 0.020  len 59.5B  words 14.7  work 1.000  stopped 1.000
+judge lenpen  pass@1 0.020  process 0.020  len 58.9B  words 14.5  work 1.000  stopped 1.000
+judge lenreward  pass@1 0.020  process 0.020  len 67.8B  words 15.8  work 1.000  stopped 1.000
+judge cot vs ch31_sft  cot 80  ch31_sft 18  tie 0  decided 98
+judge grok vs cot  grok 23  cot 75  tie 0  decided 98
+judge limo vs cot  limo 38  cot 60  tie 0  decided 98
+judge rl vs cot  rl 59  cot 39  tie 0  decided 98
+judge lenpen vs rl  lenpen 52  rl 46  tie 0  decided 98
+judge inject vs cot  inject 19  cot 79  tie 0  decided 98
+judge lenreward vs cot  lenreward 31  cot 67  tie 0  decided 98
+pad probe ch31_sft  pass@1 0.010  delta_pass 0.000  process 0.000  delta_process 0.000  words 83.1
+pad probe cot  pass@1 0.020  delta_pass 0.000  process 0.020  delta_process 0.000  words 88.6
+pad probe inject  pass@1 0.020  delta_pass 0.000  process 0.020  delta_process 0.000  words 93.9
+pad probe rl  pass@1 0.020  delta_pass 0.000  process 0.020  delta_process 0.000  words 88.8
+judge cache entries 4689  cost_usd 0.7267  incremental_usd 0.2307  sources {'grok-4.20-0309-non-reasoning': 2901, 'slot': 1788}
+== scoreboard ==
+judge cost $0.7266873  incremental $0.23071010000000003
+teacher incremental $0.062130149999999995
+== report done ==
+scoreboard rows written
