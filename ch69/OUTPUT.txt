@@ -1,0 +1,62 @@
+== DECK ==
+  dated=2026-11-22  label=illustrative lab price deck, not a live market quote
+  usd_in_per_m=3.0  usd_out_per_m=15.0
+  gpu_hour=2.2  decode_tok_s=1600.0  utilisation=0.5  prefill_x=8.0
+  engineer_hour=95.0  storage_year=48.0
+== TAX ==
+  desk_3call     tin=19410  tout=750  tax_share=0.9815  api_per_1k=69.4800  owned_per_1k=2.4263
+  triage_6call   tin=46470  tout=1500  tax_share=0.9845  api_per_1k=161.9100  owned_per_1k=5.5831
+  desk_1call     tin=5620  tout=250  tax_share=0.9786  api_per_1k=20.6100  owned_per_1k=0.7276
+  desk_3call_question_tokens=360  instruction_tax_input=19050
+  api_instruction_tax_usd_25k=1428.7500  api_full_usd_25k=1737.0000  tax_fraction_of_api_input=0.9815
+== TCO ==
+  juno-desk-quiet    n=   8000  tin=19410  tout=750  tax_share=0.9815
+    buy            total=4411.4240  inference=555.8400  eval_tokens=55.5840  people=3800.0000  training_gpu=0.0000  storage=0.0000
+    build          total=10744.5515  inference=19.4104  eval_tokens=1.9410  people=10640.0000  training_gpu=35.2000  storage=48.0000
+    shallow_build  total=35.2000  training_gpu=35.2000  inference=0.0000  eval_tokens=0.0000  people=0.0000  storage=0.0000
+    rec_full=buy  rec_shallow=build  flip=1
+  juno-desk-2026     n=  25000  tin=19410  tout=750  tax_share=0.9815
+    buy            total=5592.5840  inference=1737.0000  eval_tokens=55.5840  people=3800.0000  training_gpu=0.0000  storage=0.0000
+    build          total=10785.7986  inference=60.6576  eval_tokens=1.9410  people=10640.0000  training_gpu=35.2000  storage=48.0000
+    shallow_build  total=35.2000  training_gpu=35.2000  inference=0.0000  eval_tokens=0.0000  people=0.0000  storage=0.0000
+    rec_full=buy  rec_shallow=build  flip=1
+  juno-desk-busy     n= 250000  tin=19410  tout=750  tax_share=0.9815
+    buy            total=21225.5840  inference=17370.0000  eval_tokens=55.5840  people=3800.0000  training_gpu=0.0000  storage=0.0000
+    build          total=11331.7166  inference=606.5755  eval_tokens=1.9410  people=10640.0000  training_gpu=35.2000  storage=48.0000
+    shallow_build  total=35.2000  training_gpu=35.2000  inference=0.0000  eval_tokens=0.0000  people=0.0000  storage=0.0000
+    rec_full=build  rec_shallow=build  flip=0
+  ch01_crosscheck_6call_api_per_1k=161.9100  owned4b_per_1k=5.5831  official_ch01_api=161.91  official_ch01_owned4b=5.58
+== INJECT ==
+  break_even_n=102499
+  break_even_exact=102448.5935  api_unit=0.069480  owned_unit=0.002426  build_fixed=10725.1410  buy_fixed=3855.5840
+  flip_volumes=64  agree_volumes=28
+  n=   1000  buy=3925.0640  build=10727.5673  shallow=35.2000  rec_full=buy  rec_shallow=build  flip=1
+  n=   8000  buy=4411.4240  build=10744.5515  shallow=35.2000  rec_full=buy  rec_shallow=build  flip=1
+  n=  25000  buy=5592.5840  build=10785.7986  shallow=35.2000  rec_full=buy  rec_shallow=build  flip=1
+  n=  50000  buy=7329.5840  build=10846.4561  shallow=35.2000  rec_full=buy  rec_shallow=build  flip=1
+  n= 100000  buy=10803.5840  build=10967.7712  shallow=35.2000  rec_full=buy  rec_shallow=build  flip=1
+  n= 102499  buy=10977.2145  build=10973.8346  shallow=35.2000  rec_full=build  rec_shallow=build  flip=0
+  n= 250000  buy=21225.5840  build=11331.7166  shallow=35.2000  rec_full=build  rec_shallow=build  flip=0
+  n= 500000  buy=38595.5840  build=11938.2921  shallow=35.2000  rec_full=build  rec_shallow=build  flip=0
+  people_build_25k=10640.0000  training_gpu_25k=35.2000  people_to_gpu_ratio=302.2727
+  people_buy_25k=3800.0000  inference_buy_25k=1737.0000  inference_build_25k=60.6576
+== HOSTED ==
+  ch65_official_prompt=2727  completion=12  usd=null  illustrative_deck_usd=0.008361
+  ch66_official_prompt=2946  completion=600  calls=12  usd=null  illustrative_deck_usd=0.017838
+== MARKET ==
+  scenario=halve_api_rates_in_1.10y  source=arXiv 2603.28576 economy-tier half-life, not a Juniper measurement
+  usd_in_per_m=1.5  usd_out_per_m=7.5
+  break_even_n_after=215426  break_even_n_before=102499
+  at_25k_after buy=4696.2920  build=10785.7986  rec_full=buy  rec_shallow=build  flip=1
+== TRY ==
+  dated=2026-11-22  label=illustrative lab price deck, not a live market quote
+  toy_recommend=build  toy_shallow=35.2
+  n_25k_rec_full=buy  rec_shallow=build  flip=1
+  break_even_n=102499
+== REPORT ==
+  wrote /workspace/book2/code/figures/ch69/break-even.png
+  wrote /workspace/book2/code/figures/ch69/tco-by-volume.png
+  wrote /workspace/book2/code/figures/ch69/line-items-25k.png
+  wrote /workspace/book2/code/figures/ch69/token-tax-25k.png
+  wrote /workspace/book2/code/figures/ch69/break-even-shift.png
+figures=5
