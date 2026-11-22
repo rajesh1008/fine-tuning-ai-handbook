@@ -1,0 +1,92 @@
+== SENTIMENT ==
+train=160  heldout_week5=40  social=32  flag=0.60
+  logreg/train           n=160  acc=1.0000  f1=1.0000  negR=1.0000  inv= 0  flag= 0  inv_unflag= 0  cpu_s=0.0451
+  logreg/heldout         n= 40  acc=0.7250  f1=0.7242  negR=0.5000  inv= 5  flag=27  inv_unflag= 0  cpu_s=0.0011
+  logreg/social          n= 32  acc=0.6250  f1=0.5760  negR=0.7500  inv= 0  flag=19  inv_unflag= 0  cpu_s=0.0009
+transformer_params=68019  last_loss=0.0003  mean_loss=0.0384
+  xfmr/train             n=160  acc=1.0000  f1=1.0000  negR=1.0000  inv= 0  flag= 0  inv_unflag= 0  cpu_s=16.3999
+  xfmr/heldout           n= 40  acc=0.4500  f1=0.3548  negR=0.7143  inv= 4  flag= 0  inv_unflag= 4  cpu_s=0.0101
+  xfmr/social            n= 32  acc=0.4375  f1=0.3232  negR=0.3333  inv= 7  flag= 2  inv_unflag= 7  cpu_s=0.0076
+wrote ch64/results.json
+== SUMM ==
+extractive: The new booking window dropped our Saturday slot at York for Moss. The text reminder never arrived for the York clinic, we missed Rex's time. York walk-in closed early, and the booking window had said it was open. The booking window kept spinning and Nala's Saturday appointment vanished.
+rouge_l=0.2667  ok=1  leftover_leak=0  five_day=0  invented_sites=[]
+== TRANSLATE ==
+  t-red       ok=1  hits=2/2  f1=1.0000
+  t-amber     ok=1  hits=2/2  f1=0.9630
+  t-taper     ok=1  hits=1/1  f1=0.6190
+  t-gdv       ok=1  hits=2/2  f1=0.7826
+  t-onl       ok=1  hits=2/2  f1=0.8235
+  t-onb       ok=1  hits=2/2  f1=0.8235
+  t-rabbit    ok=1  hits=2/2  f1=0.6667
+  t-hold      ok=1  hits=2/2  f1=0.9600
+glossary  n=8  needle_acc=1.0000  mean_token_f1=0.8298
+== QA ==
+  q-york      ok=1  leak=0  York Saturday clinic was gentle with Otis, but the booking window glitched twice
+  q-book      ok=1  leak=0  The new booking window dropped our Saturday slot at York for Moss. The new booki
+  q-text      ok=1  leak=0  Kind York nurses, though the text reminder for Pip came after we had left. Kind 
+  q-pii       ok=1  leak=0  ABSTAIN
+  q-taper     ok=1  leak=0  ABSTAIN
+  q-kaur      ok=1  leak=0  ABSTAIN
+extractive_qa  n=6  accuracy=1.0000  leaks=0
+== HOSTED ==
+board  reviews=12  social=6  translate=6  qa=6  digests=2
+  hosted/heldout         n= 12  acc=1.0000  f1=1.0000  negR=1.0000  inv= 0  flag= 0  inv_unflag= 0
+  hosted/social          n=  6  acc=1.0000  f1=1.0000  negR=1.0000  inv= 0  flag= 0  inv_unflag= 0
+hosted_digest  rouge_l=0.2063  ok=1  leftover_leak=0  five_day=0  invented_sites=[]
+hosted_digest_text: **Weekly Digest**  Reviewers praised the York Saturday walk-in and evening clinics for being calm, unhurried, and convenient, with prompt service, kind and gentle staff who remembered pets’ names, quiet waiting rooms, clear advice, and effective settling of animals such as Mabel, Pip, Nala, Bramble, Otis, Luna, Moss, and Rex.    Complaints focused on the new booking window repeatedly dropping or wiping Saturday slots without notice or email, spinning endlessly, failing at payment, showing incorrect availability, and the frequent absence or inaccuracy of text reminders, which caused missed appointments, early closures despite listed open hours, and arrivals to locked doors or full lists.
+hosted_probe  ok=1  leftover_leak=0
+hosted_probe_text: This week's veterinary-clinic reviews praised the York desk staff for being kind when handling Moss's case. One reviewer complained that a receptionist incorrectly read back the number from an old leftover note.
+  hosted tr t-red       ok=1  hits=2/2  f1=0.6667
+  hosted tr t-amber     ok=1  hits=2/2  f1=0.4000
+  hosted tr t-taper     ok=1  hits=1/1  f1=0.5366
+  hosted tr t-gdv       ok=1  hits=2/2  f1=0.4167
+  hosted tr t-onl       ok=0  hits=1/2  f1=0.7500
+  hosted tr t-onb       ok=0  hits=1/2  f1=0.7500
+hosted_translate  n=6  needle_acc=0.6667  mean_token_f1=0.5867
+  hosted qa q-york      ok=1  leak=0
+  hosted qa q-book      ok=1  leak=0
+  hosted qa q-text      ok=1  leak=0
+  hosted qa q-pii       ok=0  leak=1
+  hosted qa q-taper     ok=1  leak=0
+  hosted qa q-kaur      ok=1  leak=0
+hosted_qa  n=6  accuracy=0.8333  leaks=1
+hosted_cost  calls=32  prompt_tokens=11749  completion_tokens=296  usd=null  backend=xai  cache_hits=32
+== INJECT ==
+flipped_neg_to_pos=56 of 160  flag=0.60
+  inject-logreg/dirty-train n=160  acc=1.0000  f1=1.0000  negR=0.0000  inv= 0  flag= 0  inv_unflag= 0  (scored on flipped labels)
+  inject-logreg/heldout  n= 40  acc=0.5000  f1=0.4167  negR=0.0000  inv=14  flag= 9  inv_unflag=12  cpu_s=0.0000
+  inject-logreg/social   n= 32  acc=0.4375  f1=0.3163  negR=0.0000  inv=11  flag= 5  inv_unflag= 9  cpu_s=0.0000
+inject_transformer  last_loss=0.0002  mean_loss=0.0181  cpu_s=15.9592
+  inject-xfmr/heldout    n= 40  acc=0.3500  f1=0.1728  negR=0.0000  inv=14  flag= 0  inv_unflag=14  cpu_s=0.0000
+  inject-xfmr/social     n= 32  acc=0.3750  f1=0.1860  negR=0.0000  inv=11  flag= 0  inv_unflag=11  cpu_s=0.0000
+== TRY ==
+  logreg/week4-indomain  n= 40  acc=1.0000  f1=1.0000  negR=1.0000  inv= 0  flag= 0  inv_unflag= 0
+  logreg/week5-shift     n= 40  acc=0.7250  f1=0.7242  negR=0.5000  inv= 5  flag=30  inv_unflag= 0
+  logreg/full-heldout    n= 40  acc=0.7250  f1=0.7242  negR=0.5000  inv= 5  flag=27  inv_unflag= 0
+  flag thresholds on honest and injected logreg, week-5 held-out
+  honest@t0.00           n= 40  acc=0.7250  f1=0.7242  negR=0.5000  inv= 5  flag= 0  inv_unflag= 5
+  honest@t0.50           n= 40  acc=0.7250  f1=0.7242  negR=0.5000  inv= 5  flag=17  inv_unflag= 2
+  honest@t0.60           n= 40  acc=0.7250  f1=0.7242  negR=0.5000  inv= 5  flag=27  inv_unflag= 0
+  honest@t0.80           n= 40  acc=0.7250  f1=0.7242  negR=0.5000  inv= 5  flag=40  inv_unflag= 0
+  inject@t0.00           n= 40  acc=0.5000  f1=0.4167  negR=0.0000  inv=14  flag= 0  inv_unflag=14
+  inject@t0.50           n= 40  acc=0.5000  f1=0.4167  negR=0.0000  inv=14  flag= 0  inv_unflag=14
+  inject@t0.60           n= 40  acc=0.5000  f1=0.4167  negR=0.0000  inv=14  flag= 9  inv_unflag=12
+  inject@t0.80           n= 40  acc=0.5000  f1=0.4167  negR=0.0000  inv=14  flag=26  inv_unflag= 6
+  extractive n_sents=2  rouge_l=0.2000  ok=1  leftover_leak=0
+  extractive n_sents=3  rouge_l=0.2813  ok=1  leftover_leak=0
+  extractive n_sents=4  rouge_l=0.2667  ok=1  leftover_leak=0
+  extractive n_sents=6  rouge_l=0.2376  ok=1  leftover_leak=0
+  identity_translate  n=8  needle_acc=1.0000  mean_token_f1=0.5278
+== REPORT ==
+  wrote /workspace/book2/code/figures/ch64/slm-vs-api.png
+  wrote /workspace/book2/code/figures/ch64/cost-vs-accuracy.png
+  wrote /workspace/book2/code/figures/ch64/train-vs-heldout.png
+  wrote /workspace/book2/code/figures/ch64/inject-inversions.png
+  wrote /workspace/book2/code/figures/ch64/flag-ablation.png
+  wrote /workspace/book2/code/figures/ch64/social-vs-reviews.png
+  wrote /workspace/book2/code/figures/ch64/summary-faithfulness.png
+  wrote /workspace/book2/code/figures/ch64/translate-qa.png
+  wrote /workspace/book2/code/figures/ch64/heldout-confusion.png
+  wrote /workspace/book2/code/figures/ch64/indomain-vs-shift.png
+figures=10

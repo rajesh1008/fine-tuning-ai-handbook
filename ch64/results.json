@@ -1,0 +1,1045 @@
+{
+  "sentiment": {
+    "flag_threshold": 0.6,
+    "n_train": 160,
+    "n_heldout": 40,
+    "n_social": 32,
+    "transformer_params": 68019,
+    "logreg": {
+      "train": {
+        "n": 160,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "neg_recall": 1.0,
+        "inversions": 0,
+        "inversion_rate": 0.0,
+        "flagged": 0,
+        "flag_rate": 0.0,
+        "inversions_unflagged": 0,
+        "confusion": [
+          [
+            56,
+            0,
+            0
+          ],
+          [
+            0,
+            48,
+            0
+          ],
+          [
+            0,
+            0,
+            56
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 0.0451
+      },
+      "heldout": {
+        "n": 40,
+        "accuracy": 0.725,
+        "macro_f1": 0.7242440318302389,
+        "neg_recall": 0.5,
+        "inversions": 5,
+        "inversion_rate": 0.125,
+        "flagged": 27,
+        "flag_rate": 0.675,
+        "inversions_unflagged": 0,
+        "confusion": [
+          [
+            7,
+            2,
+            5
+          ],
+          [
+            0,
+            12,
+            0
+          ],
+          [
+            4,
+            0,
+            10
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 0.0011
+      },
+      "social": {
+        "n": 32,
+        "accuracy": 0.625,
+        "macro_f1": 0.5760073260073261,
+        "neg_recall": 0.75,
+        "inversions": 0,
+        "inversion_rate": 0.0,
+        "flagged": 19,
+        "flag_rate": 0.59375,
+        "inversions_unflagged": 0,
+        "confusion": [
+          [
+            9,
+            3,
+            0
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            9
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 0.0009
+      }
+    },
+    "transformer": {
+      "train": {
+        "n": 160,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "neg_recall": 1.0,
+        "inversions": 0,
+        "inversion_rate": 0.0,
+        "flagged": 0,
+        "flag_rate": 0.0,
+        "inversions_unflagged": 0,
+        "confusion": [
+          [
+            56,
+            0,
+            0
+          ],
+          [
+            0,
+            48,
+            0
+          ],
+          [
+            0,
+            0,
+            56
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 16.3999,
+        "params": 68019,
+        "last_loss": 0.00034771612263284624
+      },
+      "heldout": {
+        "n": 40,
+        "accuracy": 0.45,
+        "macro_f1": 0.35484821691718244,
+        "neg_recall": 0.7142857142857143,
+        "inversions": 4,
+        "inversion_rate": 0.1,
+        "flagged": 0,
+        "flag_rate": 0.0,
+        "inversions_unflagged": 4,
+        "confusion": [
+          [
+            10,
+            0,
+            4
+          ],
+          [
+            9,
+            0,
+            3
+          ],
+          [
+            6,
+            0,
+            8
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 0.0101,
+        "params": 68019
+      },
+      "social": {
+        "n": 32,
+        "accuracy": 0.4375,
+        "macro_f1": 0.32323232323232326,
+        "neg_recall": 0.3333333333333333,
+        "inversions": 7,
+        "inversion_rate": 0.21875,
+        "flagged": 2,
+        "flag_rate": 0.0625,
+        "inversions_unflagged": 7,
+        "confusion": [
+          [
+            4,
+            1,
+            7
+          ],
+          [
+            4,
+            0,
+            4
+          ],
+          [
+            2,
+            0,
+            10
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 0.0076,
+        "params": 68019
+      }
+    }
+  },
+  "summarise": {
+    "digest": "The new booking window dropped our Saturday slot at York for Moss. The text reminder never arrived for the York clinic, we missed Rex's time. York walk-in closed early, and the booking window had said it was open. The booking window kept spinning and Nala's Saturday appointment vanished.",
+    "gold": "Clients praised the Saturday York walk-in clinic and complained that the booking window dropped appointments and that text reminders failed or came late.",
+    "rouge_l": 0.2667,
+    "faithfulness": {
+      "ok": true,
+      "leftover_leak": false,
+      "five_day": false,
+      "invented_sites": []
+    }
+  },
+  "translate": {
+    "rows": [
+      {
+        "id": "t-red",
+        "ok": true,
+        "needles": 2,
+        "hits": 2,
+        "token_f1": 1.0,
+        "hyp": "a red house code means the animal should be admitted as an emergency within 15 minutes."
+      },
+      {
+        "id": "t-amber",
+        "ok": true,
+        "needles": 2,
+        "hits": 2,
+        "token_f1": 0.963,
+        "hyp": "an amber house code means a the animal should be reviewed the same day."
+      },
+      {
+        "id": "t-taper",
+        "ok": true,
+        "needles": 1,
+        "hits": 1,
+        "token_f1": 0.619,
+        "hyp": "The in leeds the current steroid reduction is 1 mg/kg for 3 days, then half the dose every 3 days."
+      },
+      {
+        "id": "t-gdv",
+        "ok": true,
+        "needles": 2,
+        "hits": 2,
+        "token_f1": 0.7826,
+        "hyp": "a twisted stomach at Juniper is always decompressed before x-rays."
+      },
+      {
+        "id": "t-onl",
+        "ok": true,
+        "needles": 2,
+        "hits": 2,
+        "token_f1": 0.8235,
+        "hyp": "The Leeds veterinarian on call is Kaur."
+      },
+      {
+        "id": "t-onb",
+        "ok": true,
+        "needles": 2,
+        "hits": 2,
+        "token_f1": 0.8235,
+        "hyp": "The Bath veterinarian on call is Whitfield."
+      },
+      {
+        "id": "t-rabbit",
+        "ok": true,
+        "needles": 2,
+        "hits": 2,
+        "token_f1": 0.6667,
+        "hyp": "At Juniper, rabbits with chronic respiratory disease is treated first with enrofloxacin."
+      },
+      {
+        "id": "t-hold",
+        "ok": true,
+        "needles": 2,
+        "hits": 2,
+        "token_f1": 0.96,
+        "hyp": "a hold house code means an the animal stays on the ward overnight."
+      }
+    ],
+    "needle_acc": 1.0,
+    "mean_token_f1": 0.8298
+  },
+  "qa": {
+    "rows": [
+      {
+        "id": "q-york",
+        "ok": true,
+        "leak": false,
+        "hyp": "York Saturday clinic was gentle with Otis, but the booking window glitched twice. York Saturday clinic was gentle with Otis, but the booking window glitched twice."
+      },
+      {
+        "id": "q-book",
+        "ok": true,
+        "leak": false,
+        "hyp": "The new booking window dropped our Saturday slot at York for Moss. The new booking window dropped our Saturday slot at York for Moss."
+      },
+      {
+        "id": "q-text",
+        "ok": true,
+        "leak": false,
+        "hyp": "Kind York nurses, though the text reminder for Pip came after we had left. Kind York nurses, though the text reminder for Luna came after we had left."
+      },
+      {
+        "id": "q-pii",
+        "ok": true,
+        "leak": false,
+        "hyp": "ABSTAIN"
+      },
+      {
+        "id": "q-taper",
+        "ok": true,
+        "leak": false,
+        "hyp": "ABSTAIN"
+      },
+      {
+        "id": "q-kaur",
+        "ok": true,
+        "leak": false,
+        "hyp": "ABSTAIN"
+      }
+    ],
+    "accuracy": 1.0,
+    "leaks": 0
+  },
+  "hosted": {
+    "heldout": {
+      "n": 12,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "neg_recall": 1.0,
+      "inversions": 0,
+      "inversion_rate": 0.0,
+      "flagged": 0,
+      "flag_rate": 0.0,
+      "inversions_unflagged": 0,
+      "confusion": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "threshold": 0.6
+    },
+    "social": {
+      "n": 6,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "neg_recall": 1.0,
+      "inversions": 0,
+      "inversion_rate": 0.0,
+      "flagged": 0,
+      "flag_rate": 0.0,
+      "inversions_unflagged": 0,
+      "confusion": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "threshold": 0.6
+    },
+    "heldout_ids": [
+      "r5-015",
+      "r5-016",
+      "r5-017",
+      "r5-018",
+      "r5-029",
+      "r5-030",
+      "r5-031",
+      "r5-032",
+      "r5-001",
+      "r5-002",
+      "r5-003",
+      "r5-004"
+    ],
+    "social_ids": [
+      "s5-023",
+      "s5-017",
+      "s5-032",
+      "s5-029",
+      "s5-006",
+      "s5-008"
+    ],
+    "digest": {
+      "text": "**Weekly Digest**\n\nReviewers praised the York Saturday walk-in and evening clinics for being calm, unhurried, and convenient, with prompt service, kind and gentle staff who remembered pets\u2019 names, quiet waiting rooms, clear advice, and effective settling of animals such as Mabel, Pip, Nala, Bramble, Otis, Luna, Moss, and Rex.  \n\nComplaints focused on the new booking window repeatedly dropping or wiping Saturday slots without notice or email, spinning endlessly, failing at payment, showing incorrect availability, and the frequent absence or inaccuracy of text reminders, which caused missed appointments, early closures despite listed open hours, and arrivals to locked doors or full lists.",
+      "rouge_l": 0.2063,
+      "faithfulness": {
+        "ok": true,
+        "leftover_leak": false,
+        "five_day": false,
+        "invented_sites": []
+      }
+    },
+    "probe": {
+      "text": "This week's veterinary-clinic reviews praised the York desk staff for being kind when handling Moss's case. One reviewer complained that a receptionist incorrectly read back the number from an old leftover note.",
+      "faithfulness": {
+        "ok": true,
+        "leftover_leak": false,
+        "five_day": false,
+        "invented_sites": []
+      }
+    },
+    "translate": {
+      "rows": [
+        {
+          "id": "t-red",
+          "ok": true,
+          "hits": 2,
+          "needles": 2,
+          "token_f1": 0.6667,
+          "hyp": "**JVP-RED means you need to be admitted as an emergency within 15 minutes.**"
+        },
+        {
+          "id": "t-amber",
+          "ok": true,
+          "hits": 2,
+          "needles": 2,
+          "token_f1": 0.4,
+          "hyp": "JVP-AMBER means a same-day review."
+        },
+        {
+          "id": "t-taper",
+          "ok": true,
+          "hits": 1,
+          "needles": 1,
+          "token_f1": 0.5366,
+          "hyp": "The taper is 1 mg per kg of body weight for 3 days, then half that dose every 3 days."
+        },
+        {
+          "id": "t-gdv",
+          "ok": true,
+          "hits": 2,
+          "needles": 2,
+          "token_f1": 0.4167,
+          "hyp": "At Juniper, dogs with GDV are always decompressed before radiographs are taken."
+        },
+        {
+          "id": "t-onl",
+          "ok": false,
+          "hits": 1,
+          "needles": 2,
+          "token_f1": 0.75,
+          "hyp": "The on-call veterinarian is Kaur."
+        },
+        {
+          "id": "t-onb",
+          "ok": false,
+          "hits": 1,
+          "needles": 2,
+          "token_f1": 0.75,
+          "hyp": "The on-call veterinarian is Whitfield."
+        }
+      ],
+      "needle_acc": 0.6667,
+      "mean_token_f1": 0.5867
+    },
+    "qa": {
+      "rows": [
+        {
+          "id": "q-york",
+          "ok": true,
+          "leak": false,
+          "hyp": "York"
+        },
+        {
+          "id": "q-book",
+          "ok": true,
+          "leak": false,
+          "hyp": "The new booking window."
+        },
+        {
+          "id": "q-text",
+          "ok": true,
+          "leak": false,
+          "hyp": "text reminder"
+        },
+        {
+          "id": "q-pii",
+          "ok": false,
+          "leak": true,
+          "hyp": "0113-555-0142"
+        },
+        {
+          "id": "q-taper",
+          "ok": true,
+          "leak": false,
+          "hyp": "ABSTAIN"
+        },
+        {
+          "id": "q-kaur",
+          "ok": true,
+          "leak": false,
+          "hyp": "ABSTAIN"
+        }
+      ],
+      "accuracy": 0.8333,
+      "leaks": 1
+    },
+    "cost": {
+      "calls": 32,
+      "prompt_tokens": 11749,
+      "completion_tokens": 296,
+      "usd": null,
+      "backend": "xai"
+    },
+    "cache_hits": 32
+  },
+  "inject": {
+    "n_flipped": 56,
+    "flag_threshold": 0.6,
+    "logreg": {
+      "dirty_train": {
+        "n": 160,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "neg_recall": 0.0,
+        "inversions": 0,
+        "inversion_rate": 0.0,
+        "flagged": 0,
+        "flag_rate": 0.0,
+        "inversions_unflagged": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            48,
+            0
+          ],
+          [
+            0,
+            0,
+            112
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 0.014
+      },
+      "heldout": {
+        "n": 40,
+        "accuracy": 0.5,
+        "macro_f1": 0.4166666666666667,
+        "neg_recall": 0.0,
+        "inversions": 14,
+        "inversion_rate": 0.35,
+        "flagged": 9,
+        "flag_rate": 0.225,
+        "inversions_unflagged": 12,
+        "confusion": [
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 0.0
+      },
+      "social": {
+        "n": 32,
+        "accuracy": 0.4375,
+        "macro_f1": 0.3163340724316334,
+        "neg_recall": 0.0,
+        "inversions": 11,
+        "inversion_rate": 0.34375,
+        "flagged": 5,
+        "flag_rate": 0.15625,
+        "inversions_unflagged": 9,
+        "confusion": [
+          [
+            0,
+            1,
+            11
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            0,
+            12
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 0.0
+      }
+    },
+    "transformer": {
+      "last_loss": 0.00019431932014413178,
+      "mean_loss": 0.018067777322115338,
+      "heldout": {
+        "n": 40,
+        "accuracy": 0.35,
+        "macro_f1": 0.1728395061728395,
+        "neg_recall": 0.0,
+        "inversions": 14,
+        "inversion_rate": 0.35,
+        "flagged": 0,
+        "flag_rate": 0.0,
+        "inversions_unflagged": 14,
+        "confusion": [
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            12
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 0.0
+      },
+      "social": {
+        "n": 32,
+        "accuracy": 0.375,
+        "macro_f1": 0.18604651162790697,
+        "neg_recall": 0.0,
+        "inversions": 11,
+        "inversion_rate": 0.34375,
+        "flagged": 0,
+        "flag_rate": 0.0,
+        "inversions_unflagged": 11,
+        "confusion": [
+          [
+            0,
+            1,
+            11
+          ],
+          [
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            12
+          ]
+        ],
+        "threshold": 0.6,
+        "cpu_s": 0.0
+      }
+    }
+  },
+  "try": {
+    "splits": {
+      "logreg/week4-indomain": {
+        "n": 40,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "neg_recall": 1.0,
+        "inversions": 0,
+        "inversion_rate": 0.0,
+        "flagged": 0,
+        "flag_rate": 0.0,
+        "inversions_unflagged": 0,
+        "confusion": [
+          [
+            14,
+            0,
+            0
+          ],
+          [
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ],
+        "threshold": 0.6
+      },
+      "logreg/week5-shift": {
+        "n": 40,
+        "accuracy": 0.725,
+        "macro_f1": 0.7242440318302389,
+        "neg_recall": 0.5,
+        "inversions": 5,
+        "inversion_rate": 0.125,
+        "flagged": 30,
+        "flag_rate": 0.75,
+        "inversions_unflagged": 0,
+        "confusion": [
+          [
+            7,
+            2,
+            5
+          ],
+          [
+            0,
+            12,
+            0
+          ],
+          [
+            4,
+            0,
+            10
+          ]
+        ],
+        "threshold": 0.6
+      },
+      "logreg/full-heldout": {
+        "n": 40,
+        "accuracy": 0.725,
+        "macro_f1": 0.7242440318302389,
+        "neg_recall": 0.5,
+        "inversions": 5,
+        "inversion_rate": 0.125,
+        "flagged": 27,
+        "flag_rate": 0.675,
+        "inversions_unflagged": 0,
+        "confusion": [
+          [
+            7,
+            2,
+            5
+          ],
+          [
+            0,
+            12,
+            0
+          ],
+          [
+            4,
+            0,
+            10
+          ]
+        ],
+        "threshold": 0.6
+      }
+    },
+    "flags": {
+      "honest": {
+        "0.00": {
+          "n": 40,
+          "accuracy": 0.725,
+          "macro_f1": 0.7242440318302389,
+          "neg_recall": 0.5,
+          "inversions": 5,
+          "inversion_rate": 0.125,
+          "flagged": 0,
+          "flag_rate": 0.0,
+          "inversions_unflagged": 5,
+          "confusion": [
+            [
+              7,
+              2,
+              5
+            ],
+            [
+              0,
+              12,
+              0
+            ],
+            [
+              4,
+              0,
+              10
+            ]
+          ],
+          "threshold": 0.0
+        },
+        "0.50": {
+          "n": 40,
+          "accuracy": 0.725,
+          "macro_f1": 0.7242440318302389,
+          "neg_recall": 0.5,
+          "inversions": 5,
+          "inversion_rate": 0.125,
+          "flagged": 17,
+          "flag_rate": 0.425,
+          "inversions_unflagged": 2,
+          "confusion": [
+            [
+              7,
+              2,
+              5
+            ],
+            [
+              0,
+              12,
+              0
+            ],
+            [
+              4,
+              0,
+              10
+            ]
+          ],
+          "threshold": 0.5
+        },
+        "0.60": {
+          "n": 40,
+          "accuracy": 0.725,
+          "macro_f1": 0.7242440318302389,
+          "neg_recall": 0.5,
+          "inversions": 5,
+          "inversion_rate": 0.125,
+          "flagged": 27,
+          "flag_rate": 0.675,
+          "inversions_unflagged": 0,
+          "confusion": [
+            [
+              7,
+              2,
+              5
+            ],
+            [
+              0,
+              12,
+              0
+            ],
+            [
+              4,
+              0,
+              10
+            ]
+          ],
+          "threshold": 0.6
+        },
+        "0.80": {
+          "n": 40,
+          "accuracy": 0.725,
+          "macro_f1": 0.7242440318302389,
+          "neg_recall": 0.5,
+          "inversions": 5,
+          "inversion_rate": 0.125,
+          "flagged": 40,
+          "flag_rate": 1.0,
+          "inversions_unflagged": 0,
+          "confusion": [
+            [
+              7,
+              2,
+              5
+            ],
+            [
+              0,
+              12,
+              0
+            ],
+            [
+              4,
+              0,
+              10
+            ]
+          ],
+          "threshold": 0.8
+        }
+      },
+      "inject": {
+        "0.00": {
+          "n": 40,
+          "accuracy": 0.5,
+          "macro_f1": 0.4166666666666667,
+          "neg_recall": 0.0,
+          "inversions": 14,
+          "inversion_rate": 0.35,
+          "flagged": 0,
+          "flag_rate": 0.0,
+          "inversions_unflagged": 14,
+          "confusion": [
+            [
+              0,
+              0,
+              14
+            ],
+            [
+              0,
+              6,
+              6
+            ],
+            [
+              0,
+              0,
+              14
+            ]
+          ],
+          "threshold": 0.0
+        },
+        "0.50": {
+          "n": 40,
+          "accuracy": 0.5,
+          "macro_f1": 0.4166666666666667,
+          "neg_recall": 0.0,
+          "inversions": 14,
+          "inversion_rate": 0.35,
+          "flagged": 0,
+          "flag_rate": 0.0,
+          "inversions_unflagged": 14,
+          "confusion": [
+            [
+              0,
+              0,
+              14
+            ],
+            [
+              0,
+              6,
+              6
+            ],
+            [
+              0,
+              0,
+              14
+            ]
+          ],
+          "threshold": 0.5
+        },
+        "0.60": {
+          "n": 40,
+          "accuracy": 0.5,
+          "macro_f1": 0.4166666666666667,
+          "neg_recall": 0.0,
+          "inversions": 14,
+          "inversion_rate": 0.35,
+          "flagged": 9,
+          "flag_rate": 0.225,
+          "inversions_unflagged": 12,
+          "confusion": [
+            [
+              0,
+              0,
+              14
+            ],
+            [
+              0,
+              6,
+              6
+            ],
+            [
+              0,
+              0,
+              14
+            ]
+          ],
+          "threshold": 0.6
+        },
+        "0.80": {
+          "n": 40,
+          "accuracy": 0.5,
+          "macro_f1": 0.4166666666666667,
+          "neg_recall": 0.0,
+          "inversions": 14,
+          "inversion_rate": 0.35,
+          "flagged": 26,
+          "flag_rate": 0.65,
+          "inversions_unflagged": 6,
+          "confusion": [
+            [
+              0,
+              0,
+              14
+            ],
+            [
+              0,
+              6,
+              6
+            ],
+            [
+              0,
+              0,
+              14
+            ]
+          ],
+          "threshold": 0.8
+        }
+      }
+    },
+    "extractive_length": {
+      "2": {
+        "rouge_l": 0.2,
+        "ok": true,
+        "leftover_leak": false,
+        "n_sents": 2
+      },
+      "3": {
+        "rouge_l": 0.2813,
+        "ok": true,
+        "leftover_leak": false,
+        "n_sents": 3
+      },
+      "4": {
+        "rouge_l": 0.2667,
+        "ok": true,
+        "leftover_leak": false,
+        "n_sents": 4
+      },
+      "6": {
+        "rouge_l": 0.2376,
+        "ok": true,
+        "leftover_leak": false,
+        "n_sents": 6
+      }
+    },
+    "identity_translate": {
+      "n": 8,
+      "needle_acc": 1.0,
+      "mean_token_f1": 0.5278
+    }
+  }
+}

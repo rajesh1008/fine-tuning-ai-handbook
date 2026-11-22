@@ -1,0 +1,7 @@
+{
+  "calls": 32,
+  "prompt_tokens": 11749,
+  "completion_tokens": 296,
+  "usd": null,
+  "backend": "xai"
+}

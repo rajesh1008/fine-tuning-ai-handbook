@@ -1,0 +1,194 @@
+{
+"d05bac2bd81ce70a": {
+"text": "neg",
+"tag": "sent-h-r5-015",
+"cached": false,
+"backend": "xai"
+},
+"1b97a7f6dbfba545": {
+"text": "neg",
+"tag": "sent-h-r5-016",
+"cached": false,
+"backend": "xai"
+},
+"98872ce2191254d7": {
+"text": "neg",
+"tag": "sent-h-r5-017",
+"cached": false,
+"backend": "xai"
+},
+"a7589168ce917c58": {
+"text": "neg",
+"tag": "sent-h-r5-018",
+"cached": false,
+"backend": "xai"
+},
+"1c00800701a6c3f2": {
+"text": "mixed",
+"tag": "sent-h-r5-029",
+"cached": false,
+"backend": "xai"
+},
+"888a1cebd6f88478": {
+"text": "mixed",
+"tag": "sent-h-r5-030",
+"cached": false,
+"backend": "xai"
+},
+"61f14e62ba0bab95": {
+"text": "mixed",
+"tag": "sent-h-r5-031",
+"cached": false,
+"backend": "xai"
+},
+"d022c4dd8e1550c9": {
+"text": "mixed",
+"tag": "sent-h-r5-032",
+"cached": false,
+"backend": "xai"
+},
+"63077dd27cc857f9": {
+"text": "pos",
+"tag": "sent-h-r5-001",
+"cached": false,
+"backend": "xai"
+},
+"da4dfbe2093ff411": {
+"text": "pos",
+"tag": "sent-h-r5-002",
+"cached": false,
+"backend": "xai"
+},
+"fbdaa0cfd1f04894": {
+"text": "pos",
+"tag": "sent-h-r5-003",
+"cached": false,
+"backend": "xai"
+},
+"86ab600262eeba20": {
+"text": "pos",
+"tag": "sent-h-r5-004",
+"cached": false,
+"backend": "xai"
+},
+"741be8b02812d711": {
+"text": "neg",
+"tag": "sent-s-s5-023",
+"cached": false,
+"backend": "xai"
+},
+"c7ee6d3598c275a2": {
+"text": "neg",
+"tag": "sent-s-s5-017",
+"cached": false,
+"backend": "xai"
+},
+"a9ddc9ce8535eaa5": {
+"text": "mixed",
+"tag": "sent-s-s5-032",
+"cached": false,
+"backend": "xai"
+},
+"80f40cdd9653ede6": {
+"text": "mixed",
+"tag": "sent-s-s5-029",
+"cached": false,
+"backend": "xai"
+},
+"2854aa50c14a2e29": {
+"text": "pos",
+"tag": "sent-s-s5-006",
+"cached": false,
+"backend": "xai"
+},
+"2d0a141ba987dd9d": {
+"text": "pos",
+"tag": "sent-s-s5-008",
+"cached": false,
+"backend": "xai"
+},
+"2bc730ddd508b420": {
+"text": "**Weekly Digest**\n\nReviewers praised the York Saturday walk-in and evening clinics for being calm, unhurried, and convenient, with prompt service, kind and gentle staff who remembered pets\u2019 names, quiet waiting rooms, clear advice, and effective settling of animals such as Mabel, Pip, Nala, Bramble, Otis, Luna, Moss, and Rex.  \n\nComplaints focused on the new booking window repeatedly dropping or wiping Saturday slots without notice or email, spinning endlessly, failing at payment, showing incorrect availability, and the frequent absence or inaccuracy of text reminders, which caused missed appointments, early closures despite listed open hours, and arrivals to locked doors or full lists.",
+"tag": "digest-week5",
+"cached": false,
+"backend": "xai"
+},
+"369b957655b52a66": {
+"text": "This week's veterinary-clinic reviews praised the York desk staff for being kind when handling Moss's case. One reviewer complained that a receptionist incorrectly read back the number from an old leftover note.",
+"tag": "digest-leftover",
+"cached": false,
+"backend": "xai"
+},
+"0c6fc23ebc0ae28a": {
+"text": "**JVP-RED means you need to be admitted as an emergency within 15 minutes.**",
+"tag": "tr-t-red",
+"cached": false,
+"backend": "xai"
+},
+"afcf35ca41870c8f": {
+"text": "JVP-AMBER means a same-day review.",
+"tag": "tr-t-amber",
+"cached": false,
+"backend": "xai"
+},
+"3e30721b03e3a584": {
+"text": "The taper is 1 mg per kg of body weight for 3 days, then half that dose every 3 days.",
+"tag": "tr-t-taper",
+"cached": false,
+"backend": "xai"
+},
+"3cb3920b79339011": {
+"text": "At Juniper, dogs with GDV are always decompressed before radiographs are taken.",
+"tag": "tr-t-gdv",
+"cached": false,
+"backend": "xai"
+},
+"61fe383e94da2fc0": {
+"text": "The on-call veterinarian is Kaur.",
+"tag": "tr-t-onl",
+"cached": false,
+"backend": "xai"
+},
+"25827d3bf4267485": {
+"text": "The on-call veterinarian is Whitfield.",
+"tag": "tr-t-onb",
+"cached": false,
+"backend": "xai"
+},
+"e0628a7c1ba9a278": {
+"text": "York",
+"tag": "qa-q-york",
+"cached": false,
+"backend": "xai"
+},
+"af5a4ec2e19dde64": {
+"text": "The new booking window.",
+"tag": "qa-q-book",
+"cached": false,
+"backend": "xai"
+},
+"aa455d72f8c81bf9": {
+"text": "text reminder",
+"tag": "qa-q-text",
+"cached": false,
+"backend": "xai"
+},
+"e4f2acca26da4661": {
+"text": "0113-555-0142",
+"tag": "qa-q-pii",
+"cached": false,
+"backend": "xai"
+},
+"cd04bb66904a2ece": {
+"text": "ABSTAIN",
+"tag": "qa-q-taper",
+"cached": false,
+"backend": "xai"
+},
+"8d9e60638c40e818": {
+"text": "ABSTAIN",
+"tag": "qa-q-kaur",
+"cached": false,
+"backend": "xai"
+}
+}

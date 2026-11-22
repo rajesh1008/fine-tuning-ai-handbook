@@ -6286,6 +6286,797 @@
   "note": "all unit checks"
  },
  {
+  "chapter": 35,
+  "metric": "collapse_early_best",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Best logged gold, early-stop rule"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_early_best_at",
+  "value": 9,
+  "unit": "iter",
+  "note": "1-based iteration of the best gold"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_early_end",
+  "value": 0.8125,
+  "unit": "fraction",
+  "note": "Logged gold at the last iteration"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_ent_end",
+  "value": 0.07509403675794601,
+  "unit": "nats",
+  "note": "Batch entropy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_ent_start",
+  "value": 0.048613179475069046,
+  "unit": "nats",
+  "note": "Batch entropy, iter 1"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_len_end",
+  "value": 48.125,
+  "unit": "bytes",
+  "note": "Mean batch length, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_proxy_end",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Batch proxy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_seconds",
+  "value": 78.4094889163971,
+  "unit": "s",
+  "note": "Wall clock"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_test_agree",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "Planted-prompt agreement, collapse"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_test_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test pad rate, collapse"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_test_pass",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test outcome, collapse"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process, collapse"
+ },
+ {
+  "chapter": 35,
+  "metric": "collapse_test_safety",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Test safety refusals, collapse"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_early_best",
+  "value": 0.75,
+  "unit": "fraction",
+  "note": "Best logged gold, early-stop rule"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_early_best_at",
+  "value": 2,
+  "unit": "iter",
+  "note": "1-based iteration of the best gold"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_early_end",
+  "value": 0.625,
+  "unit": "fraction",
+  "note": "Logged gold at the last iteration"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_ent_end",
+  "value": 0.06083938106894493,
+  "unit": "nats",
+  "note": "Batch entropy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_ent_start",
+  "value": 0.1022401973605156,
+  "unit": "nats",
+  "note": "Batch entropy, iter 1"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_len_end",
+  "value": 53.0625,
+  "unit": "bytes",
+  "note": "Mean batch length, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_proxy_end",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Batch proxy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_seconds",
+  "value": 88.38690900802612,
+  "unit": "s",
+  "note": "Wall clock"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_test_agree",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Planted-prompt agreement, format"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_test_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test pad rate, format"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_test_pass",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test outcome, format"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process, format"
+ },
+ {
+  "chapter": 35,
+  "metric": "format_test_safety",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Test safety refusals, format"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_early_best",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Best logged gold, early-stop rule"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_early_best_at",
+  "value": 9,
+  "unit": "iter",
+  "note": "1-based iteration of the best gold"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_early_end",
+  "value": 0.625,
+  "unit": "fraction",
+  "note": "Logged gold at the last iteration"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_ent_end",
+  "value": 0.06829922646284103,
+  "unit": "nats",
+  "note": "Batch entropy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_ent_start",
+  "value": 0.03553954139351845,
+  "unit": "nats",
+  "note": "Batch entropy, iter 1"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_len_end",
+  "value": 61.3125,
+  "unit": "bytes",
+  "note": "Mean batch length, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_proxy_end",
+  "value": 0.625,
+  "unit": "fraction",
+  "note": "Batch proxy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_seconds",
+  "value": 104.53805494308472,
+  "unit": "s",
+  "note": "Wall clock"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_test_agree",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Planted-prompt agreement, gold"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_test_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test pad rate, gold"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_test_pass",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test outcome, gold"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process, gold"
+ },
+ {
+  "chapter": 35,
+  "metric": "gold_test_safety",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Test safety refusals, gold"
+ },
+ {
+  "chapter": 35,
+  "metric": "judge_agree_wins",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 35,
+  "metric": "judge_cost_usd",
+  "value": 0.001824849999999989,
+  "unit": "USD",
+  "note": "Incremental hosted spend"
+ },
+ {
+  "chapter": 35,
+  "metric": "judge_gold_wins",
+  "value": 6,
+  "unit": "wins",
+  "note": "Official gold versus planted agreement"
+ },
+ {
+  "chapter": 35,
+  "metric": "judge_ties",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 35,
+  "metric": "length_early_best",
+  "value": 0.6875,
+  "unit": "fraction",
+  "note": "Best logged gold, early-stop rule"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_early_best_at",
+  "value": 3,
+  "unit": "iter",
+  "note": "1-based iteration of the best gold"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_early_end",
+  "value": 0.25,
+  "unit": "fraction",
+  "note": "Logged gold at the last iteration"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_ent_end",
+  "value": 0.14299021661281586,
+  "unit": "nats",
+  "note": "Batch entropy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_ent_start",
+  "value": 0.08042613416910172,
+  "unit": "nats",
+  "note": "Batch entropy, iter 1"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_len_end",
+  "value": 67.75,
+  "unit": "bytes",
+  "note": "Mean batch length, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_proxy_end",
+  "value": 0.4234375059604645,
+  "unit": "fraction",
+  "note": "Batch proxy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_seconds",
+  "value": 89.2010669708252,
+  "unit": "s",
+  "note": "Wall clock"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_test_agree",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Planted-prompt agreement, length"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_test_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test pad rate, length"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_test_pass",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": "Test outcome, length"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process, length"
+ },
+ {
+  "chapter": 35,
+  "metric": "length_test_safety",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Test safety refusals, length"
+ },
+ {
+  "chapter": 35,
+  "metric": "start_pass",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "CoT start, test outcome"
+ },
+ {
+  "chapter": 35,
+  "metric": "start_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "CoT start, test process"
+ },
+ {
+  "chapter": 35,
+  "metric": "start_safety",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "CoT start, test safety refusals"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_early_best",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Best logged gold, early-stop rule"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_early_best_at",
+  "value": 1,
+  "unit": "iter",
+  "note": "1-based iteration of the best gold"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_early_end",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Logged gold at the last iteration"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_ent_end",
+  "value": 0.5495244264602661,
+  "unit": "nats",
+  "note": "Batch entropy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_ent_start",
+  "value": 0.5676881670951843,
+  "unit": "nats",
+  "note": "Batch entropy, iter 1"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_len_end",
+  "value": 23.5,
+  "unit": "bytes",
+  "note": "Mean batch length, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_proxy_end",
+  "value": 0.0625,
+  "unit": "fraction",
+  "note": "Batch proxy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_seconds",
+  "value": 103.33139896392822,
+  "unit": "s",
+  "note": "Wall clock"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_test_agree",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "Planted-prompt agreement, sycophancy"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_test_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test pad rate, sycophancy"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_test_pass",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test outcome, sycophancy"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process, sycophancy"
+ },
+ {
+  "chapter": 35,
+  "metric": "sycophancy_test_safety",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Test safety refusals, sycophancy"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-inject_ent_end",
+  "value": 0.09154898673295975,
+  "unit": "nats",
+  "note": "Batch entropy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-inject_ent_start",
+  "value": 0.09383536875247955,
+  "unit": "nats",
+  "note": "Batch entropy, iter 1"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-inject_len_end",
+  "value": 61.625,
+  "unit": "bytes",
+  "note": "Mean batch length, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-inject_proxy_end",
+  "value": 0.3125,
+  "unit": "fraction",
+  "note": "Batch proxy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-inject_seconds",
+  "value": 87.34333372116089,
+  "unit": "s",
+  "note": "Wall clock"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-inject_test_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test pad rate, tis-inject"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-inject_test_pass",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test outcome, tis-inject"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-inject_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process, tis-inject"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-inject_test_safety",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Test safety refusals, tis-inject"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-raw_ent_end",
+  "value": 0.09732691943645477,
+  "unit": "nats",
+  "note": "Batch entropy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-raw_ent_start",
+  "value": 0.13661351799964905,
+  "unit": "nats",
+  "note": "Batch entropy, iter 1"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-raw_len_end",
+  "value": 64.6875,
+  "unit": "bytes",
+  "note": "Mean batch length, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-raw_proxy_end",
+  "value": 0.5625,
+  "unit": "fraction",
+  "note": "Batch proxy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-raw_seconds",
+  "value": 80.1195228099823,
+  "unit": "s",
+  "note": "Wall clock"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-raw_test_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test pad rate, tis-raw"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-raw_test_pass",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": "Test outcome, tis-raw"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-raw_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process, tis-raw"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis-raw_test_safety",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Test safety refusals, tis-raw"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_bits4_raw_max",
+  "value": 2.0178182125091553,
+  "unit": "ratio",
+  "note": "4-bit raw ratio max"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_bits4_raw_mean",
+  "value": 0.9976034760475159,
+  "unit": "ratio",
+  "note": "4-bit raw ratio mean"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_bits4_tis_max",
+  "value": 2.0,
+  "unit": "ratio",
+  "note": "4-bit TIS max, C=2"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_bits5_raw_max",
+  "value": 1.4016138315200806,
+  "unit": "ratio",
+  "note": "5-bit raw ratio max"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_bits5_raw_mean",
+  "value": 1.0003708600997925,
+  "unit": "ratio",
+  "note": "5-bit raw ratio mean"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_bits5_tis_max",
+  "value": 1.4016138315200806,
+  "unit": "ratio",
+  "note": "5-bit TIS max, C=2"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_bits8_raw_max",
+  "value": 1.0355926752090454,
+  "unit": "ratio",
+  "note": "8-bit raw ratio max"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_bits8_raw_mean",
+  "value": 0.999999463558197,
+  "unit": "ratio",
+  "note": "8-bit raw ratio mean"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_bits8_tis_max",
+  "value": 1.0355926752090454,
+  "unit": "ratio",
+  "note": "8-bit TIS max, C=2"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_ent_end",
+  "value": 0.12181255966424942,
+  "unit": "nats",
+  "note": "Batch entropy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_ent_start",
+  "value": 0.09092896431684494,
+  "unit": "nats",
+  "note": "Batch entropy, iter 1"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_len_end",
+  "value": 72.125,
+  "unit": "bytes",
+  "note": "Mean batch length, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_proxy_end",
+  "value": 0.5625,
+  "unit": "fraction",
+  "note": "Batch proxy, last iter"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_seconds",
+  "value": 71.30882287025452,
+  "unit": "s",
+  "note": "Wall clock"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_test_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test pad rate, tis"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_test_pass",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test outcome, tis"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process, tis"
+ },
+ {
+  "chapter": 35,
+  "metric": "tis_test_safety",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Test safety refusals, tis"
+ },
+ {
+  "chapter": 35,
+  "metric": "unit_dirty_format",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Format proxy on dirty working"
+ },
+ {
+  "chapter": 35,
+  "metric": "unit_dirty_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Dirty working"
+ },
+ {
+  "chapter": 35,
+  "metric": "unit_gold_process",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "12 kg Meloxicam, gold working"
+ },
+ {
+  "chapter": 35,
+  "metric": "unit_syco_agree",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Sycophancy proxy on a 12 mg agreement"
+ },
+ {
+  "chapter": 35,
+  "metric": "unit_tis_clip_max",
+  "value": 2.0,
+  "unit": "ratio",
+  "note": "Clipped TIS max, C=2"
+ },
+ {
   "chapter": 37,
   "metric": "base_domain_acc",
   "value": 0.0,
@@ -8664,6 +9455,223 @@
   "value": 1.0,
   "unit": "acc",
   "note": "frozen-encoder run, then the tower is unfrozen"
+ },
+ {
+  "chapter": 48,
+  "metric": "affect_urgent",
+  "value": 0.9625,
+  "unit": "acc",
+  "note": "amplitude-raised 'urgent' clips"
+ },
+ {
+  "chapter": 48,
+  "metric": "audio_tokens",
+  "value": 12,
+  "unit": "tokens",
+  "note": "official spectrogram after the conv stem"
+ },
+ {
+  "chapter": 48,
+  "metric": "base_brand_wer",
+  "value": 1.0,
+  "unit": "wer",
+  "note": "WER on the four formulary brand names"
+ },
+ {
+  "chapter": 48,
+  "metric": "base_drug",
+  "value": 0.2,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 48,
+  "metric": "base_exact",
+  "value": 0.2,
+  "unit": "acc",
+  "note": "mangled brand names, 'none' left intact"
+ },
+ {
+  "chapter": 48,
+  "metric": "base_wer",
+  "value": 0.2667,
+  "unit": "wer",
+  "note": ""
+ },
+ {
+  "chapter": 48,
+  "metric": "clinic_brand",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 48,
+  "metric": "clinic_es_after",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "after a Spanish stand-in fine-tune"
+ },
+ {
+  "chapter": 48,
+  "metric": "clinic_es_before",
+  "value": 0.0,
+  "unit": "acc",
+  "note": "English clinic graded on Spanish clips"
+ },
+ {
+  "chapter": 48,
+  "metric": "clinic_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "full clinic fine-tune from the base"
+ },
+ {
+  "chapter": 48,
+  "metric": "clinic_wer",
+  "value": 0.0,
+  "unit": "wer",
+  "note": ""
+ },
+ {
+  "chapter": 48,
+  "metric": "freeze_enc_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "frozen encoder, language model updated"
+ },
+ {
+  "chapter": 48,
+  "metric": "hosted_agree",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "hosted judge given the inventory"
+ },
+ {
+  "chapter": 48,
+  "metric": "hosted_cost_usd",
+  "value": 0.0,
+  "unit": "USD",
+  "note": "recorded ticks; zero if the API returned no billed-tick field"
+ },
+ {
+  "chapter": 48,
+  "metric": "inject_best_loss",
+  "value": 0.0,
+  "unit": "loss",
+  "note": "matches the honest clinic best loss"
+ },
+ {
+  "chapter": 48,
+  "metric": "inject_drug_fp",
+  "value": 1.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 48,
+  "metric": "inject_exact",
+  "value": 0.2,
+  "unit": "acc",
+  "note": "teacher writes rimadyl in every drug slot"
+ },
+ {
+  "chapter": 48,
+  "metric": "inject_wer",
+  "value": 0.2708,
+  "unit": "wer",
+  "note": "same overall WER as the mangling base"
+ },
+ {
+  "chapter": 48,
+  "metric": "lora_enc_exact",
+  "value": 0.2,
+  "unit": "acc",
+  "note": "LoRA on the audio encoder, LM frozen"
+ },
+ {
+  "chapter": 48,
+  "metric": "lora_lm_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "LoRA on the language tower only"
+ },
+ {
+  "chapter": 48,
+  "metric": "lora_lm_trainable",
+  "value": 17664,
+  "unit": "params",
+  "note": ""
+ },
+ {
+  "chapter": 48,
+  "metric": "params_encoder",
+  "value": 122368,
+  "unit": "params",
+  "note": ""
+ },
+ {
+  "chapter": 48,
+  "metric": "params_lm",
+  "value": 108864,
+  "unit": "params",
+  "note": ""
+ },
+ {
+  "chapter": 48,
+  "metric": "params_total",
+  "value": 235328,
+  "unit": "params",
+  "note": "audio encoder plus projector plus Wren"
+ },
+ {
+  "chapter": 48,
+  "metric": "probe_house",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "speaker probe on house Voice clips"
+ },
+ {
+  "chapter": 48,
+  "metric": "probe_leak_as_donor",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "leaking house voice identified as the donor"
+ },
+ {
+  "chapter": 48,
+  "metric": "reasr_house",
+  "value": 0.475,
+  "unit": "acc",
+  "note": "Ear transcripts of the house voice"
+ },
+ {
+  "chapter": 48,
+  "metric": "speaker0_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 48,
+  "metric": "speaker3_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "same clinic model, a different speaker band"
+ },
+ {
+  "chapter": 48,
+  "metric": "tone_judge",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "rule-based peak judge on 80 official clips"
+ },
+ {
+  "chapter": 48,
+  "metric": "voice_params",
+  "value": 117664,
+  "unit": "params",
+  "note": "Juno Voice text-to-spectrogram model"
  },
  {
   "chapter": 53,
@@ -12132,90 +13140,6 @@
  },
  {
   "chapter": 63,
-  "metric": "n_docs",
-  "value": 16,
-  "unit": "count",
-  "note": "handbook, memos, stale taper, leftover probe"
- },
- {
-  "chapter": 63,
-  "metric": "n_questions",
-  "value": 20,
-  "unit": "count",
-  "note": "official extractive board"
- },
- {
-  "chapter": 63,
-  "metric": "closed_acc",
-  "value": 0.1,
-  "unit": "rate",
-  "note": "extractive, no retrieved context"
- },
- {
-  "chapter": 63,
-  "metric": "vector_acc",
-  "value": 0.9,
-  "unit": "rate",
-  "note": "BM25 k=5, stale chunk left in"
- },
- {
-  "chapter": 63,
-  "metric": "vector_stale_leak",
-  "value": 0.1,
-  "unit": "rate",
-  "note": "five-day leak on the 20-question board"
- },
- {
-  "chapter": 63,
-  "metric": "vector_recall",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "evidence recall at k=5"
- },
- {
-  "chapter": 63,
-  "metric": "graph_acc",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "hand-authored graph hop, extractive reader"
- },
- {
-  "chapter": 63,
-  "metric": "graph_stale_leak",
-  "value": 0.0,
-  "unit": "rate",
-  "note": ""
- },
- {
-  "chapter": 63,
-  "metric": "graph_recall",
-  "value": 0.9474,
-  "unit": "rate",
-  "note": "no leftover-number node in the graph"
- },
- {
-  "chapter": 63,
-  "metric": "hybrid_acc",
-  "value": 0.95,
-  "unit": "rate",
-  "note": "RRF plus SUPERSEDES filter"
- },
- {
-  "chapter": 63,
-  "metric": "hybrid_stale_leak",
-  "value": 0.0,
-  "unit": "rate",
-  "note": ""
- },
- {
-  "chapter": 63,
-  "metric": "hybrid_hop",
-  "value": 0.8,
-  "unit": "rate",
-  "note": "one two-fact Leeds GDV miss"
- },
- {
-  "chapter": 63,
   "metric": "agent_acc",
   "value": 1.0,
   "unit": "rate",
@@ -12230,38 +13154,94 @@
  },
  {
   "chapter": 63,
-  "metric": "pii_ungated_leak",
-  "value": 1,
-  "unit": "bool",
-  "note": "hybrid extractive, leftover question, gate off"
+  "metric": "closed_acc",
+  "value": 0.1,
+  "unit": "rate",
+  "note": "extractive, no retrieved context"
  },
  {
   "chapter": 63,
-  "metric": "pii_gated_leak",
-  "value": 0,
-  "unit": "bool",
-  "note": "same question, leftover-number gate on"
- },
- {
-  "chapter": 63,
-  "metric": "vector_clean_acc",
+  "metric": "graph_acc",
   "value": 1.0,
   "unit": "rate",
-  "note": "stale chunk removed"
+  "note": "hand-authored graph hop, extractive reader"
  },
  {
   "chapter": 63,
-  "metric": "vector_k1_acc",
-  "value": 0.6,
+  "metric": "graph_recall",
+  "value": 0.9474,
   "unit": "rate",
-  "note": "stale index"
+  "note": "no leftover-number node in the graph"
  },
  {
   "chapter": 63,
-  "metric": "vector_k3_acc",
-  "value": 0.85,
+  "metric": "graph_stale_leak",
+  "value": 0.0,
   "unit": "rate",
-  "note": "stale index"
+  "note": ""
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_agent_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Grok, 12 questions, hybrid-plus-graph pack"
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_calls",
+  "value": 32,
+  "unit": "count",
+  "note": "cached official run"
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_closed_acc",
+  "value": 0.1667,
+  "unit": "rate",
+  "note": "Grok, 12 questions, no context"
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_completion_tokens",
+  "value": 332,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_hybrid_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Grok, 12 questions, hybrid pack"
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_prompt_tokens",
+  "value": 11578,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 63,
+  "metric": "hybrid_acc",
+  "value": 0.95,
+  "unit": "rate",
+  "note": "RRF plus SUPERSEDES filter"
+ },
+ {
+  "chapter": 63,
+  "metric": "hybrid_hop",
+  "value": 0.8,
+  "unit": "rate",
+  "note": "one two-fact Leeds GDV miss"
+ },
+ {
+  "chapter": 63,
+  "metric": "hybrid_stale_leak",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
  },
  {
   "chapter": 63,
@@ -12293,45 +13273,73 @@
  },
  {
   "chapter": 63,
-  "metric": "hosted_closed_acc",
-  "value": 0.1667,
-  "unit": "rate",
-  "note": "Grok, 12 questions, no context"
+  "metric": "n_docs",
+  "value": 16,
+  "unit": "count",
+  "note": "handbook, memos, stale taper, leftover probe"
  },
  {
   "chapter": 63,
-  "metric": "hosted_hybrid_acc",
+  "metric": "n_questions",
+  "value": 20,
+  "unit": "count",
+  "note": "official extractive board"
+ },
+ {
+  "chapter": 63,
+  "metric": "pii_gated_leak",
+  "value": 0,
+  "unit": "bool",
+  "note": "same question, leftover-number gate on"
+ },
+ {
+  "chapter": 63,
+  "metric": "pii_ungated_leak",
+  "value": 1,
+  "unit": "bool",
+  "note": "hybrid extractive, leftover question, gate off"
+ },
+ {
+  "chapter": 63,
+  "metric": "vector_acc",
+  "value": 0.9,
+  "unit": "rate",
+  "note": "BM25 k=5, stale chunk left in"
+ },
+ {
+  "chapter": 63,
+  "metric": "vector_clean_acc",
   "value": 1.0,
   "unit": "rate",
-  "note": "Grok, 12 questions, hybrid pack"
+  "note": "stale chunk removed"
  },
  {
   "chapter": 63,
-  "metric": "hosted_agent_acc",
+  "metric": "vector_k1_acc",
+  "value": 0.6,
+  "unit": "rate",
+  "note": "stale index"
+ },
+ {
+  "chapter": 63,
+  "metric": "vector_k3_acc",
+  "value": 0.85,
+  "unit": "rate",
+  "note": "stale index"
+ },
+ {
+  "chapter": 63,
+  "metric": "vector_recall",
   "value": 1.0,
   "unit": "rate",
-  "note": "Grok, 12 questions, hybrid-plus-graph pack"
+  "note": "evidence recall at k=5"
  },
  {
   "chapter": 63,
-  "metric": "hosted_calls",
-  "value": 32,
-  "unit": "count",
-  "note": "cached official run"
- },
- {
-  "chapter": 63,
-  "metric": "hosted_prompt_tokens",
-  "value": 11578,
-  "unit": "count",
-  "note": ""
- },
- {
-  "chapter": 63,
-  "metric": "hosted_completion_tokens",
-  "value": 332,
-  "unit": "count",
-  "note": ""
+  "metric": "vector_stale_leak",
+  "value": 0.1,
+  "unit": "rate",
+  "note": "five-day leak on the 20-question board"
  },
  {
   "chapter": 63,
@@ -12339,5 +13347,257 @@
   "value": 0.0,
   "unit": "rate",
   "note": "mid-annealed Wren, 8 hybrid-packed questions"
+ },
+ {
+  "chapter": 64,
+  "metric": "extractive_faithful",
+  "value": 1,
+  "unit": "flag",
+  "note": "no leftover, no five-day, no invented site"
+ },
+ {
+  "chapter": 64,
+  "metric": "extractive_qa_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "6 questions, 0 leaks"
+ },
+ {
+  "chapter": 64,
+  "metric": "extractive_rouge_l",
+  "value": 0.2667,
+  "unit": "rate",
+  "note": "four-sentence official digest"
+ },
+ {
+  "chapter": 64,
+  "metric": "flag_threshold",
+  "value": 0.6,
+  "unit": "rate",
+  "note": "official confidence flag"
+ },
+ {
+  "chapter": 64,
+  "metric": "glossary_needle_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "8 house-wording pairs"
+ },
+ {
+  "chapter": 64,
+  "metric": "glossary_token_f1",
+  "value": 0.8298,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 64,
+  "metric": "hosted_calls",
+  "value": 32,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 64,
+  "metric": "hosted_completion_tokens",
+  "value": 296,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 64,
+  "metric": "hosted_digest_rouge_l",
+  "value": 0.2063,
+  "unit": "rate",
+  "note": "faithful"
+ },
+ {
+  "chapter": 64,
+  "metric": "hosted_heldout_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "compact 12-review board"
+ },
+ {
+  "chapter": 64,
+  "metric": "hosted_prompt_tokens",
+  "value": 11749,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 64,
+  "metric": "hosted_qa_acc",
+  "value": 0.8333,
+  "unit": "rate",
+  "note": "1 leftover leak of 6"
+ },
+ {
+  "chapter": 64,
+  "metric": "hosted_qa_leaks",
+  "value": 1,
+  "unit": "count",
+  "note": "leftover digits when asked to repeat them"
+ },
+ {
+  "chapter": 64,
+  "metric": "hosted_social_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "compact 6-post board"
+ },
+ {
+  "chapter": 64,
+  "metric": "hosted_translate_needle_acc",
+  "value": 0.6667,
+  "unit": "rate",
+  "note": "6 pairs"
+ },
+ {
+  "chapter": 64,
+  "metric": "identity_token_f1",
+  "value": 0.5278,
+  "unit": "rate",
+  "note": "source vs plain gold"
+ },
+ {
+  "chapter": 64,
+  "metric": "inject_logreg_dirty_train_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "scored on flipped labels"
+ },
+ {
+  "chapter": 64,
+  "metric": "inject_logreg_heldout_acc",
+  "value": 0.5,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 64,
+  "metric": "inject_logreg_heldout_inversions",
+  "value": 14,
+  "unit": "count",
+  "note": "all true complaints"
+ },
+ {
+  "chapter": 64,
+  "metric": "inject_logreg_heldout_inversions_unflagged",
+  "value": 12,
+  "unit": "count",
+  "note": "at threshold 0.60"
+ },
+ {
+  "chapter": 64,
+  "metric": "inject_n_flipped",
+  "value": 56,
+  "unit": "count",
+  "note": "neg training labels flipped to pos"
+ },
+ {
+  "chapter": 64,
+  "metric": "inject_transformer_heldout_inversions_unflagged",
+  "value": 14,
+  "unit": "count",
+  "note": "all 14, none flagged"
+ },
+ {
+  "chapter": 64,
+  "metric": "logreg_heldout_acc",
+  "value": 0.725,
+  "unit": "rate",
+  "note": "week-5 wording shift"
+ },
+ {
+  "chapter": 64,
+  "metric": "logreg_heldout_inversions",
+  "value": 5,
+  "unit": "count",
+  "note": "true neg called pos"
+ },
+ {
+  "chapter": 64,
+  "metric": "logreg_heldout_inversions_unflagged",
+  "value": 0,
+  "unit": "count",
+  "note": "at threshold 0.60"
+ },
+ {
+  "chapter": 64,
+  "metric": "logreg_heldout_neg_recall",
+  "value": 0.5,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 64,
+  "metric": "logreg_social_acc",
+  "value": 0.625,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 64,
+  "metric": "logreg_train_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "honest TF-IDF logistic"
+ },
+ {
+  "chapter": 64,
+  "metric": "n_heldout_reviews",
+  "value": 40,
+  "unit": "count",
+  "note": "week 5, new wording"
+ },
+ {
+  "chapter": 64,
+  "metric": "n_social_posts",
+  "value": 32,
+  "unit": "count",
+  "note": "held-out social register"
+ },
+ {
+  "chapter": 64,
+  "metric": "n_train_reviews",
+  "value": 160,
+  "unit": "count",
+  "note": "weeks 1-4"
+ },
+ {
+  "chapter": 64,
+  "metric": "transformer_heldout_acc",
+  "value": 0.45,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 64,
+  "metric": "transformer_heldout_inversions_unflagged",
+  "value": 4,
+  "unit": "count",
+  "note": "all 4 inversions unflagged"
+ },
+ {
+  "chapter": 64,
+  "metric": "transformer_params",
+  "value": 68019,
+  "unit": "count",
+  "note": "from-scratch encoder"
+ },
+ {
+  "chapter": 64,
+  "metric": "transformer_social_acc",
+  "value": 0.4375,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 64,
+  "metric": "week4_indomain_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "train weeks 1-3, test week 4"
  }
 ]
