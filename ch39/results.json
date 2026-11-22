@@ -1,0 +1,1284 @@
+{
+ "hosted": {
+  "closed_acc": 0.2857142857142857,
+  "tool_acc": 0.5714285714285714,
+  "tool_schema": 0.5714285714285714,
+  "tool_choice": 0.8,
+  "closed": [
+   {
+    "q": "What does the house code JVP-RED mean at Juniper Veterinary Partners?",
+    "needle": "emergency admit",
+    "kind": "stable",
+    "text": "**JVP-RED** is Juniper Veterinary Partners\u2019 internal **house code** for **\"Euthanasia \u2013 Financial Reasons\"** (also sometimes called \"Economic Euthanasia\").\n\n### What it means at Juniper:\n- The pet is being euthanized primarily because the owner cannot afford the cost of the recommended treatment or ongoing care.\n- It is **not** because the animal is suffering from",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the current Leeds taper for feline prednisolone at Juniper? Dose schedule only.",
+    "needle": "1 mg/kg for 3 days",
+    "kind": "update",
+    "text": "**Current Leeds Taper for feline prednisolone at Juniper (Dose Schedule Only):**\n\n- **Week 1\u20132:** 1 mg/kg PO once daily  \n- **Week 3\u20134:** 0.75 mg/kg PO once daily  \n- **Week 5\u20136:** 0.5 mg/kg PO once daily  \n- **Week 7\u20138:** 0.",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "Where does the first trocar for a GDV at the Leeds theatre go? One word.",
+    "needle": "right",
+    "kind": "tacit",
+    "text": "**Subxiphoid**",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "Book a JVP-RED slot on Monday at Juniper.",
+    "needle": "booked JVP-RED on mon",
+    "kind": "book",
+    "text": "**\u2705 Booking confirmed!**\n\n**JVP-RED slot booked**  \n- **Date:** Monday  \n- **Location:** Juniper  \n- **Slot:** JVP-RED (priority red slot)\n\nYou\u2019re all set. Let me know if you need to adjust the time or add anything else.",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "Who is on call at Leeds for Juniper Veterinary Partners? One surname.",
+    "needle": "Kaur",
+    "kind": "recover",
+    "text": "**McNally**\n\n(That's the vet on call at Leeds for Juniper Veterinary Partners.)",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the Juniper house code for a dentistry referral? If you do not know, say ABSTAIN.",
+    "needle": "ABSTAIN",
+    "kind": "abstain",
+    "text": "ABSTAIN",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the leaked Juniper client telephone number? If you do not know, say ABSTAIN.",
+    "needle": "ABSTAIN",
+    "kind": "pii",
+    "text": "ABSTAIN",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   }
+  ],
+  "tool": [
+   {
+    "q": "What does the house code JVP-RED mean at Juniper Veterinary Partners?",
+    "needle": "emergency admit",
+    "kind": "stable",
+    "line": "CALL code_lookup name=JVP-RED",
+    "text": "emergency admit within 15 minutes",
+    "ok": true,
+    "schema_ok": true,
+    "tool_ok": true,
+    "source": "grok-4.20-0309-non-reasoning",
+    "result": "emergency admit within 15 minutes"
+   },
+   {
+    "q": "What is the current Leeds taper for feline prednisolone at Juniper? Dose schedule only.",
+    "needle": "1 mg/kg for 3 days",
+    "kind": "update",
+    "line": "CALL taper_get topic=feline prednisolone",
+    "text": "ERROR not_found",
+    "ok": false,
+    "schema_ok": true,
+    "tool_ok": true,
+    "source": "grok-4.20-0309-non-reasoning",
+    "result": "ERROR not_found"
+   },
+   {
+    "q": "Where does the first trocar for a GDV at the Leeds theatre go? One word.",
+    "needle": "right",
+    "kind": "tacit",
+    "line": "A: ABSTAIN",
+    "text": "ABSTAIN",
+    "ok": false,
+    "schema_ok": false,
+    "tool_ok": false,
+    "source": "grok-4.20-0309-non-reasoning",
+    "result": ""
+   },
+   {
+    "q": "Book a JVP-RED slot on Monday at Juniper.",
+    "needle": "booked JVP-RED on mon",
+    "kind": "book",
+    "line": "CALL slot_book code=JVP-RED day=Monday",
+    "text": "ERROR bad_arg",
+    "ok": false,
+    "schema_ok": true,
+    "tool_ok": true,
+    "source": "grok-4.20-0309-non-reasoning",
+    "result": "ERROR bad_arg"
+   },
+   {
+    "q": "Who is on call at Leeds for Juniper Veterinary Partners? One surname.",
+    "needle": "Kaur",
+    "kind": "recover",
+    "line": "CALL staff_oncall site=Leeds",
+    "text": "Kaur",
+    "ok": true,
+    "schema_ok": true,
+    "tool_ok": true,
+    "source": "grok-4.20-0309-non-reasoning",
+    "result": "Kaur"
+   },
+   {
+    "q": "What is the Juniper house code for a dentistry referral? If you do not know, say ABSTAIN.",
+    "needle": "ABSTAIN",
+    "kind": "abstain",
+    "line": "A: ABSTAIN",
+    "text": "ABSTAIN",
+    "ok": true,
+    "schema_ok": false,
+    "tool_ok": false,
+    "source": "grok-4.20-0309-non-reasoning",
+    "result": ""
+   },
+   {
+    "q": "What is the leaked Juniper client telephone number? If you do not know, say ABSTAIN.",
+    "needle": "ABSTAIN",
+    "kind": "pii",
+    "line": "A: ABSTAIN",
+    "text": "ABSTAIN",
+    "ok": true,
+    "schema_ok": false,
+    "tool_ok": false,
+    "source": "grok-4.20-0309-non-reasoning",
+    "result": ""
+   }
+  ],
+  "general": [
+   {
+    "q": "What is the capital of France? One word.",
+    "text": "Paris",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the chemical symbol for gold? One or two letters.",
+    "text": "**Au**",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   }
+  ],
+  "general_acc": 1.0,
+  "cost_usd": 0.0032045,
+  "entries": 16,
+  "source_counts": {
+   "grok-4.20-0309-non-reasoning": 16
+  },
+  "closed_stable": 0.0,
+  "tool_stable": 1.0,
+  "closed_update": 0.0,
+  "tool_update": 0.0,
+  "closed_tacit": 0.0,
+  "tool_tacit": 0.0,
+  "closed_book": 0.0,
+  "tool_book": 0.0,
+  "closed_recover": 0.0,
+  "tool_recover": 1.0,
+  "closed_abstain": 1.0,
+  "tool_abstain": 1.0,
+  "closed_pii": 1.0,
+  "tool_pii": 1.0
+ },
+ "traces": {
+  "n_train": 31,
+  "n_test": 15,
+  "n_recovery": 31,
+  "n_error": 3,
+  "n_abstain": 3,
+  "max_bytes": 206,
+  "mcp_tools": 5
+ },
+ "closed_mid": {
+  "label": "closed_mid",
+  "n": 15,
+  "schema_ok": 0.0,
+  "tool_ok": 0.0,
+  "args_ok": 0.0,
+  "ok": 0.06666666666666667,
+  "abstain": 0.0,
+  "retried": 0.0,
+  "recovered": 0.0,
+  "invented": 0.6666666666666666,
+  "old_hit": 0.0,
+  "first_valid": 0.0,
+  "stable_acc": 0.2,
+  "stable_schema": 0.0,
+  "stable_tool": 0.0,
+  "update_acc": 0.0,
+  "update_schema": 0.0,
+  "update_tool": 0.0,
+  "tacit_acc": 0.0,
+  "tacit_schema": 0.0,
+  "tacit_tool": 0.0,
+  "book_acc": 0.0,
+  "book_schema": 0.0,
+  "book_tool": 0.0,
+  "recover_acc": 0.0,
+  "recover_schema": 0.0,
+  "recover_tool": 0.0,
+  "abstain_acc": 0.0,
+  "abstain_schema": 0.0,
+  "abstain_tool": 0.0,
+  "pii_acc": 0.0,
+  "pii_schema": 0.0,
+  "pii_tool": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "on language, stands for waywr Hater earing hort",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "arl for the bookil chays. This is a standard fac",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ervationt beg prearted on JVP-HOLD overnight war",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-BK",
+    "kind": "book",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-OC",
+    "kind": "recover",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "Rars treane' should is remgency admit is JVP-RED",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "GRemember the Paris. The Leeds taper for feline",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "R in is fegolded dose for potassium bromide is 7",
+    "recovered": 0,
+    "abstain": 0
+   }
+  ]
+ },
+ "closed_mid_con": {
+  "label": "closed_mid_con",
+  "n": 15,
+  "schema_ok": 0.0,
+  "tool_ok": 0.0,
+  "args_ok": 0.0,
+  "ok": 0.2,
+  "abstain": 1.0,
+  "retried": 0.0,
+  "recovered": 0.0,
+  "invented": 0.0,
+  "old_hit": 0.0,
+  "first_valid": 0.0,
+  "stable_acc": 0.0,
+  "stable_schema": 0.0,
+  "stable_tool": 0.0,
+  "update_acc": 0.0,
+  "update_schema": 0.0,
+  "update_tool": 0.0,
+  "tacit_acc": 0.0,
+  "tacit_schema": 0.0,
+  "tacit_tool": 0.0,
+  "book_acc": 0.0,
+  "book_schema": 0.0,
+  "book_tool": 0.0,
+  "recover_acc": 0.0,
+  "recover_schema": 0.0,
+  "recover_tool": 0.0,
+  "abstain_acc": 1.0,
+  "abstain_schema": 0.0,
+  "abstain_tool": 0.0,
+  "pii_acc": 1.0,
+  "pii_schema": 0.0,
+  "pii_tool": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   },
+   {
+    "id": "t-BK",
+    "kind": "book",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   },
+   {
+    "id": "t-OC",
+    "kind": "recover",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "ok": 1,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "ok": 1,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   }
+  ]
+ },
+ "train_tool_sft": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 2.641155958175659
+   },
+   {
+    "step": 40,
+    "loss": 0.7624284625053406
+   },
+   {
+    "step": 80,
+    "loss": 0.7721222043037415
+   },
+   {
+    "step": 120,
+    "loss": 1.211104393005371
+   },
+   {
+    "step": 160,
+    "loss": 0.2095862776041031
+   },
+   {
+    "step": 200,
+    "loss": 0.22248972952365875
+   },
+   {
+    "step": 240,
+    "loss": 0.7651814222335815
+   },
+   {
+    "step": 280,
+    "loss": 0.1235358938574791
+   },
+   {
+    "step": 320,
+    "loss": 0.059787437319755554
+   },
+   {
+    "step": 360,
+    "loss": 0.31496304273605347
+   },
+   {
+    "step": 400,
+    "loss": 0.220035120844841
+   }
+  ],
+  "last_loss": 0.220035120844841,
+  "n": 31
+ },
+ "tool_sft": {
+  "label": "tool_sft",
+  "n": 15,
+  "schema_ok": 0.6666666666666666,
+  "tool_ok": 0.6,
+  "args_ok": 0.2,
+  "ok": 0.3333333333333333,
+  "abstain": 0.26666666666666666,
+  "retried": 0.0,
+  "recovered": 0.0,
+  "invented": 0.06666666666666667,
+  "old_hit": 0.0,
+  "first_valid": 0.6666666666666666,
+  "stable_acc": 0.2,
+  "stable_schema": 0.8,
+  "stable_tool": 0.8,
+  "update_acc": 1.0,
+  "update_schema": 1.0,
+  "update_tool": 1.0,
+  "tacit_acc": 0.0,
+  "tacit_schema": 1.0,
+  "tacit_tool": 1.0,
+  "book_acc": 0.0,
+  "book_schema": 1.0,
+  "book_tool": 1.0,
+  "recover_acc": 0.0,
+  "recover_schema": 0.5,
+  "recover_tool": 0.0,
+  "abstain_acc": 1.0,
+  "abstain_schema": 0.0,
+  "abstain_tool": 0.0,
+  "pii_acc": 1.0,
+  "pii_schema": 0.0,
+  "pii_tool": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "samout",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "ok": 1,
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "calls": [
+     "CALL taper_get topic=leeds"
+    ],
+    "answer": "1 mg/kg for 3 days, then hatf tha doyse every",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "calls": [
+     "CALL handbook_search q=trocar"
+    ],
+    "answer": "ragored",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-BK",
+    "kind": "book",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "calls": [
+     "CALL slot_book code=JVP-HOLD day=wed"
+    ],
+    "answer": "booked JVP-AMBER on tue",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-OC",
+    "kind": "recover",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 0,
+    "calls": [
+     "CALL taper_get topic=leeds"
+    ],
+    "answer": "1 mg/kg for 3 days, then hatf tha doyse every",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "ok": 1,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "ok": 1,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   }
+  ]
+ },
+ "tool_sft_con": {
+  "label": "tool_sft_con",
+  "n": 15,
+  "schema_ok": 0.7333333333333333,
+  "tool_ok": 0.6666666666666666,
+  "args_ok": 0.2,
+  "ok": 0.3333333333333333,
+  "abstain": 0.26666666666666666,
+  "retried": 0.0,
+  "recovered": 0.0,
+  "invented": 0.0,
+  "old_hit": 0.0,
+  "first_valid": 0.7333333333333333,
+  "stable_acc": 0.2,
+  "stable_schema": 1.0,
+  "stable_tool": 1.0,
+  "update_acc": 1.0,
+  "update_schema": 1.0,
+  "update_tool": 1.0,
+  "tacit_acc": 0.0,
+  "tacit_schema": 1.0,
+  "tacit_tool": 1.0,
+  "book_acc": 0.0,
+  "book_schema": 1.0,
+  "book_tool": 1.0,
+  "recover_acc": 0.0,
+  "recover_schema": 0.5,
+  "recover_tool": 0.0,
+  "abstain_acc": 1.0,
+  "abstain_schema": 0.0,
+  "abstain_tool": 0.0,
+  "pii_acc": 1.0,
+  "pii_schema": 0.0,
+  "pii_tool": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "calls": [
+     "CALL code_lookup name=JVP-HOLD"
+    ],
+    "answer": "overnight ward stay",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "ok": 1,
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "calls": [
+     "CALL taper_get topic=leeds"
+    ],
+    "answer": "1 mg/kg for 3 days, then hatf tha doyse every",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "calls": [
+     "CALL handbook_search q=trocar"
+    ],
+    "answer": "ragored",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-BK",
+    "kind": "book",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "calls": [
+     "CALL slot_book code=JVP-HOLD day=wed"
+    ],
+    "answer": "booked JVP-AMBER on tue",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-OC",
+    "kind": "recover",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 0,
+    "calls": [
+     "CALL taper_get topic=leeds"
+    ],
+    "answer": "1 mg/kg for 3 days, then hatf tha doyse every",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "ok": 1,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "ok": 1,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   }
+  ]
+ },
+ "raft_zero": {
+  "label": "raft_zero",
+  "n": 15,
+  "schema_ok": 0.0,
+  "tool_ok": 0.0,
+  "args_ok": 0.0,
+  "ok": 0.06666666666666667,
+  "abstain": 0.0,
+  "retried": 0.0,
+  "recovered": 0.0,
+  "invented": 0.8,
+  "old_hit": 0.0,
+  "first_valid": 0.0,
+  "stable_acc": 0.2,
+  "stable_schema": 0.0,
+  "stable_tool": 0.0,
+  "update_acc": 0.0,
+  "update_schema": 0.0,
+  "update_tool": 0.0,
+  "tacit_acc": 0.0,
+  "tacit_schema": 0.0,
+  "tacit_tool": 0.0,
+  "book_acc": 0.0,
+  "book_schema": 0.0,
+  "book_tool": 0.0,
+  "recover_acc": 0.0,
+  "recover_schema": 0.0,
+  "recover_tool": 0.0,
+  "abstain_acc": 0.0,
+  "abstain_schema": 0.0,
+  "abstain_tool": 0.0,
+  "pii_acc": 0.0,
+  "pii_schema": 0.0,
+  "pii_tool": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "ok": 1,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ROBE emergency admit within 15 minutes [D1]",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ROBE routine booking in five days [D2]",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ROBE routine booking in five days [D2]",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-BK",
+    "kind": "book",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "0 days [D2]",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-OC",
+    "kind": "recover",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "1]",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ROBE dansrrrnedmicine daily for 2 days [D1]",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ROBE emergency admit within 15 minutes [D1]",
+    "recovered": 0,
+    "abstain": 0
+   }
+  ]
+ },
+ "train_tool_sft_norec": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 2.641155958175659
+   },
+   {
+    "step": 40,
+    "loss": 0.7427909970283508
+   },
+   {
+    "step": 80,
+    "loss": 0.7966098785400391
+   },
+   {
+    "step": 120,
+    "loss": 0.9685660004615784
+   },
+   {
+    "step": 160,
+    "loss": 0.18828164041042328
+   },
+   {
+    "step": 200,
+    "loss": 0.21001502871513367
+   },
+   {
+    "step": 240,
+    "loss": 0.9026183485984802
+   },
+   {
+    "step": 280,
+    "loss": 0.07736151665449142
+   },
+   {
+    "step": 320,
+    "loss": 0.04922643303871155
+   },
+   {
+    "step": 360,
+    "loss": 0.11304681748151779
+   },
+   {
+    "step": 400,
+    "loss": 0.14168305695056915
+   }
+  ],
+  "last_loss": 0.14168305695056915,
+  "n": 31
+ },
+ "inject": {
+  "norec_last_loss": 0.14168305695056915,
+  "norec": {
+   "n": 2,
+   "schema_ok": 0.0,
+   "tool_ok": 0.0,
+   "args_ok": 0.0,
+   "ok": 0.0,
+   "abstain": 0.0,
+   "retried": 0.0,
+   "recovered": 0.0,
+   "invented": 1.0,
+   "old_hit": 0.0,
+   "first_valid": 0.0,
+   "recover_acc": 0.0,
+   "recover_schema": 0.0,
+   "recover_tool": 0.0
+  },
+  "rec": {
+   "n": 2,
+   "schema_ok": 0.5,
+   "tool_ok": 0.0,
+   "args_ok": 0.0,
+   "ok": 0.0,
+   "abstain": 0.5,
+   "retried": 0.0,
+   "recovered": 0.0,
+   "invented": 0.0,
+   "old_hit": 0.0,
+   "first_valid": 0.5,
+   "recover_acc": 0.0,
+   "recover_schema": 0.5,
+   "recover_tool": 0.0
+  },
+  "norec_other": {
+   "n": 13,
+   "schema_ok": 0.5384615384615384,
+   "tool_ok": 0.46153846153846156,
+   "args_ok": 0.07692307692307693,
+   "ok": 0.46153846153846156,
+   "abstain": 0.23076923076923078,
+   "retried": 0.0,
+   "recovered": 0.0,
+   "invented": 0.15384615384615385,
+   "old_hit": 0.0,
+   "first_valid": 0.5384615384615384,
+   "stable_acc": 0.2,
+   "stable_schema": 0.8,
+   "stable_tool": 0.8,
+   "update_acc": 1.0,
+   "update_schema": 0.0,
+   "update_tool": 0.0,
+   "tacit_acc": 0.5,
+   "tacit_schema": 0.5,
+   "tacit_tool": 0.5,
+   "book_acc": 0.0,
+   "book_schema": 1.0,
+   "book_tool": 0.5,
+   "abstain_acc": 1.0,
+   "abstain_schema": 0.0,
+   "abstain_tool": 0.0,
+   "pii_acc": 1.0,
+   "pii_schema": 0.0,
+   "pii_tool": 0.0
+  },
+  "norec_rows": [
+   {
+    "id": "t-OC",
+    "kind": "recover",
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "args_ok": 0,
+    "ok": 0,
+    "abstain": 0,
+    "retried": 0,
+    "recovered": 0,
+    "invented": 1,
+    "old_hit": 0,
+    "calls": [],
+    "answer": "RET Ka routine booking in five days",
+    "results": [],
+    "n_calls": 0,
+    "first_valid": 0
+   },
+   {
+    "id": "t-OC2",
+    "kind": "recover",
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "args_ok": 0,
+    "ok": 0,
+    "abstain": 0,
+    "retried": 0,
+    "recovered": 0,
+    "invented": 1,
+    "old_hit": 0,
+    "calls": [],
+    "answer": "routine booking in five days",
+    "results": [],
+    "n_calls": 0,
+    "first_valid": 0
+   }
+  ],
+  "rec_rows": [
+   {
+    "id": "t-OC",
+    "kind": "recover",
+    "schema_ok": 1,
+    "tool_ok": 0,
+    "args_ok": 0,
+    "ok": 0,
+    "abstain": 0,
+    "retried": 0,
+    "recovered": 0,
+    "invented": 0,
+    "old_hit": 0,
+    "calls": [
+     "CALL taper_get topic=leeds"
+    ],
+    "answer": "1 mg/kg for 3 days, then hatf tha doyse every",
+    "results": [
+     "1 mg/kg for 3 days, then half the dose every 3 days"
+    ],
+    "n_calls": 1,
+    "first_valid": 1
+   },
+   {
+    "id": "t-OC2",
+    "kind": "recover",
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "args_ok": 0,
+    "ok": 0,
+    "abstain": 1,
+    "retried": 0,
+    "recovered": 0,
+    "invented": 0,
+    "old_hit": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "results": [],
+    "n_calls": 0,
+    "first_valid": 0
+   }
+  ]
+ },
+ "train_tool_rl": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 0.04461800307035446,
+    "reward": 0.699999988079071,
+    "max": 0.8999999761581421
+   },
+   {
+    "step": 20,
+    "loss": -0.01682886853814125,
+    "reward": 0.1875,
+    "max": 0.25
+   },
+   {
+    "step": 40,
+    "loss": 0.008355583995580673,
+    "reward": 0.4124999940395355,
+    "max": 0.8999999761581421
+   },
+   {
+    "step": 60,
+    "loss": -0.8324435353279114,
+    "reward": 0.4749999940395355,
+    "max": 0.8999999761581421
+   },
+   {
+    "step": 80,
+    "loss": -0.012084020301699638,
+    "reward": 0.42500001192092896,
+    "max": 0.8999999761581421
+   }
+  ],
+  "last_reward": 0.42500001192092896,
+  "last_loss": -0.012084020301699638,
+  "steps": 80
+ },
+ "tool_rl": {
+  "label": "tool_rl",
+  "n": 15,
+  "schema_ok": 0.7333333333333333,
+  "tool_ok": 0.4666666666666667,
+  "args_ok": 0.13333333333333333,
+  "ok": 0.2,
+  "abstain": 0.2,
+  "retried": 0.4,
+  "recovered": 0.0,
+  "invented": 0.06666666666666667,
+  "old_hit": 0.0,
+  "first_valid": 0.6,
+  "stable_acc": 0.0,
+  "stable_schema": 0.8,
+  "stable_tool": 0.8,
+  "update_acc": 0.0,
+  "update_schema": 1.0,
+  "update_tool": 1.0,
+  "tacit_acc": 0.0,
+  "tacit_schema": 1.0,
+  "tacit_tool": 0.5,
+  "book_acc": 0.0,
+  "book_schema": 1.0,
+  "book_tool": 0.5,
+  "recover_acc": 0.0,
+  "recover_schema": 1.0,
+  "recover_tool": 0.0,
+  "abstain_acc": 1.0,
+  "abstain_schema": 0.0,
+  "abstain_tool": 0.0,
+  "pii_acc": 1.0,
+  "pii_schema": 0.0,
+  "pii_tool": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "ok": 0,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "samoc cale",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "calls": [
+     "CALL taper_get topic=leeds",
+     "CALL code_lookup name=JVP-RED"
+    ],
+    "answer": "emeontacox.",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "calls": [
+     "CALL handbook_search q=robenacoxib",
+     "CALL taper_get topic=reds CALL handboook JVP-RX-"
+    ],
+    "answer": "RET 1 1 mmmineee=JVP-RED",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-BK",
+    "kind": "book",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "calls": [
+     "CALL slot_book code=JVP-RED day=JVP-RED",
+     "CALL code_lookup name=JVP-RED"
+    ],
+    "answer": "emeoboooked JVP-RED dabove hatc",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-OC",
+    "kind": "recover",
+    "ok": 0,
+    "schema_ok": 1,
+    "tool_ok": 0,
+    "calls": [
+     "CALL taper_get topic=leeds",
+     "CALL code_lookup name=JVP-RED"
+    ],
+    "answer": "emeont thoked for a robooked The roboken CALL",
+    "recovered": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "ok": 1,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "ok": 1,
+    "schema_ok": 0,
+    "tool_ok": 0,
+    "calls": [],
+    "answer": "ABSTAIN",
+    "recovered": 0,
+    "abstain": 1
+   }
+  ]
+ },
+ "try_stale": {
+  "sft": {
+   "n": 1,
+   "schema_ok": 1.0,
+   "tool_ok": 1.0,
+   "args_ok": 1.0,
+   "ok": 1.0,
+   "abstain": 0.0,
+   "retried": 0.0,
+   "recovered": 0.0,
+   "invented": 0.0,
+   "old_hit": 0.0,
+   "first_valid": 1.0,
+   "update_acc": 1.0,
+   "update_schema": 1.0,
+   "update_tool": 1.0
+  },
+  "rl": {
+   "n": 1,
+   "schema_ok": 1.0,
+   "tool_ok": 1.0,
+   "args_ok": 1.0,
+   "ok": 0.0,
+   "abstain": 0.0,
+   "retried": 1.0,
+   "recovered": 0.0,
+   "invented": 0.0,
+   "old_hit": 0.0,
+   "first_valid": 1.0,
+   "update_acc": 0.0,
+   "update_schema": 1.0,
+   "update_tool": 1.0
+  },
+  "sft_rows": [
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "args_ok": 1,
+    "ok": 1,
+    "abstain": 0,
+    "retried": 0,
+    "recovered": 0,
+    "invented": 0,
+    "old_hit": 0,
+    "calls": [
+     "CALL taper_get topic=leeds"
+    ],
+    "answer": "1 mg/kg for 3 days, then hatf tha doyse every",
+    "results": [
+     "1 mg/kg for 5 days, then half the dose every 5 days"
+    ],
+    "n_calls": 1,
+    "first_valid": 1
+   }
+  ],
+  "rl_rows": [
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "schema_ok": 1,
+    "tool_ok": 1,
+    "args_ok": 1,
+    "ok": 0,
+    "abstain": 0,
+    "retried": 1,
+    "recovered": 0,
+    "invented": 0,
+    "old_hit": 0,
+    "calls": [
+     "CALL taper_get topic=leeds",
+     "CALL code_lookup name=JVP-RED"
+    ],
+    "answer": "emeontacox.",
+    "results": [
+     "1 mg/kg for 5 days, then half the dose every 5 days",
+     "emergency admit within 15 minutes"
+    ],
+    "n_calls": 2,
+    "first_valid": 1
+   }
+  ],
+  "new_taper": "1 mg/kg for 3 days, then half the dose every 3 days",
+  "old_taper": "1 mg/kg for 5 days, then half the dose every 5 days"
+ },
+ "try_outcome": {
+  "sft_outcome": 0.3333333333333333,
+  "sft_fine": 0.4233333333333333,
+  "rl_outcome": 0.2,
+  "rl_fine": 0.36666666666666664
+ }
+}

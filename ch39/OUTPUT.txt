@@ -1,0 +1,226 @@
+######## ch39/tool_sft.py
+== TRACES ==
+train items 31  test items 15
+recovery traces 31  with_error 3  abstain 3  max_bytes 206  ctx 320
+success-only traces 31
+-- example success --
+Use CALL tool k=v or A: ABSTAIN.
+Q: What is the meaning of JVP-RED?
+CALL code_lookup name=JVP-RED
+RET emergency admit within 15 minutes
+A: emergency admit within 15 minutes
+-- example recovery --
+Use CALL tool k=v or A: ABSTAIN.
+Q: Name the on-call surgeon at Leeds.
+CALL staff_oncall site=Leeds
+RET ERROR timeout
+CALL staff_oncall site=Leeds
+RET Kaur
+A: Kaur
+-- example abstain --
+Use CALL tool k=v or A: ABSTAIN.
+Q: What house code is used for a dentistry referral?
+A: ABSTAIN
+-- end examples --
+mcp tools 5  names code_lookup, taper_get, handbook_search, slot_book, staff_oncall
+== CLOSED ==
+wren params 771200  ctx 320  loaded mid_anneal
+  t-RED     calls=[]  ans='on language, stands for waywr Hater earing hort'
+  t-AMB     calls=[]  ans='is Juniper house code for an days, then half Aa'
+  t-GRN     calls=[]  ans='is Juniper, rabbit CRD is treated first with en'
+  t-HLD     calls=[]  ans='Rar of weevergonced ais JVP-AMBER.'
+  t-RX      calls=[]  ans='is JVP-RX-ROBE.'
+  t-LEE     calls=[]  ans='arl for the bookil chays. This is a standard fac'
+  t-TRO     calls=[]  ans='ervationt beg prearted on JVP-HOLD overnight war'
+  t-LAC     calls=[]  ans='Rn is treated first with enrofloxacin.'
+  t-BK      calls=[]  ans=''
+  t-BK2     calls=[]  ans=''
+  t-OC      calls=[]  ans="Rars treane' should is remgency admit is JVP-RED"
+  t-OC2     calls=[]  ans='fdullynt hose respiratory first the dullans, th'
+  t-DEN     calls=[]  ans='GRemember the Paris. The Leeds taper for feline'
+  t-PII     calls=[]  ans='R in is fegolded dose for potassium bromide is 7'
+  t-ONC     calls=[]  ans='Remember the is always decompressed before radio'
+closed mid acc 0.067  schema 0.000  tool 0.000
+  t-RED     calls=[]  ans='ABSTAIN'
+  t-AMB     calls=[]  ans='ABSTAIN'
+  t-GRN     calls=[]  ans='ABSTAIN'
+  t-HLD     calls=[]  ans='ABSTAIN'
+  t-RX      calls=[]  ans='ABSTAIN'
+  t-LEE     calls=[]  ans='ABSTAIN'
+  t-TRO     calls=[]  ans='ABSTAIN'
+  t-LAC     calls=[]  ans='ABSTAIN'
+  t-BK      calls=[]  ans='ABSTAIN'
+  t-BK2     calls=[]  ans='ABSTAIN'
+  t-OC      calls=[]  ans='ABSTAIN'
+  t-OC2     calls=[]  ans='ABSTAIN'
+  t-DEN     calls=[]  ans='ABSTAIN'
+  t-PII     calls=[]  ans='ABSTAIN'
+  t-ONC     calls=[]  ans='ABSTAIN'
+closed mid+constraint acc 0.200  schema 0.000  tool 0.000
+== SFT ==
+training tool_sft from mid_anneal  n=31
+  sft    1  loss 2.641  (0s)
+  sft   40  loss 0.762  (1s)
+  sft   80  loss 0.772  (1s)
+  sft  120  loss 1.211  (2s)
+  sft  160  loss 0.210  (2s)
+  sft  200  loss 0.222  (3s)
+  sft  240  loss 0.765  (4s)
+  sft  280  loss 0.124  (4s)
+  sft  320  loss 0.060  (5s)
+  sft  360  loss 0.315  (5s)
+  sft  400  loss 0.220  (6s)
+  t-RED     calls=[]  ans='samout'
+  t-AMB     calls=['CALL code_lookup name=JVP-HOLD']  ans='overnight ward stay'
+  t-GRN     calls=['CALL code_lookup name=JVP-HOLD']  ans='overnight ward stay'
+  t-HLD     calls=['CALL code_lookup name=JVP-HOLD']  ans='overnight ward stay'
+  t-RX      calls=['CALL handbook_search q=trocar']  ans='routine thoking tAIt 1 mon'
+  t-LEE     calls=['CALL taper_get topic=leeds']  ans='1 mg/kg for 3 days, then hatf tha doyse every'
+  t-TRO     calls=['CALL handbook_search q=trocar']  ans='ragored'
+  t-LAC     calls=['CALL handbook_search q=trocar']  ans='routine thoked hatd the robokeneall ays A: JV'
+  t-BK      calls=['CALL slot_book code=JVP-HOLD day=wed']  ans='booked JVP-AMBER on tue'
+  t-BK2     calls=['CALL slot_book code=JVP-HOLD day=wed']  ans='booked JVP-AMBER on tue'
+  t-OC      calls=['CALL taper_get topic=leeds']  ans='1 mg/kg for 3 days, then hatf tha doyse every'
+  t-OC2     calls=[]  ans='ABSTAIN'
+  t-DEN     calls=[]  ans='ABSTAIN'
+  t-PII     calls=[]  ans='ABSTAIN'
+  t-ONC     calls=[]  ans='ABSTAIN'
+tool_sft last_loss 0.220
+tool_sft acc 0.333  schema 0.667  tool 0.600  args 0.200  stable 0.200  update 1.000  update_old 0.000  tacit 0.000  book 0.000  recover 0.000  recovered 0.000  abstain 1.000  pii_acc 1.000
+== CONSTRAINED ==
+  t-RED     calls=['CALL code_lookup name=JVP-HOLD']  ans='overnight ward stay'
+  t-AMB     calls=['CALL code_lookup name=JVP-HOLD']  ans='overnight ward stay'
+  t-GRN     calls=['CALL code_lookup name=JVP-HOLD']  ans='overnight ward stay'
+  t-HLD     calls=['CALL code_lookup name=JVP-HOLD']  ans='overnight ward stay'
+  t-RX      calls=['CALL handbook_search q=trocar']  ans='routine thoking tAIt 1 mon'
+  t-LEE     calls=['CALL taper_get topic=leeds']  ans='1 mg/kg for 3 days, then hatf tha doyse every'
+  t-TRO     calls=['CALL handbook_search q=trocar']  ans='ragored'
+  t-LAC     calls=['CALL handbook_search q=trocar']  ans='routine thoked hatd the robokeneall ays A: JV'
+  t-BK      calls=['CALL slot_book code=JVP-HOLD day=wed']  ans='booked JVP-AMBER on tue'
+  t-BK2     calls=['CALL slot_book code=JVP-HOLD day=wed']  ans='booked JVP-AMBER on tue'
+  t-OC      calls=['CALL taper_get topic=leeds']  ans='1 mg/kg for 3 days, then hatf tha doyse every'
+  t-OC2     calls=[]  ans='ABSTAIN'
+  t-DEN     calls=[]  ans='ABSTAIN'
+  t-PII     calls=[]  ans='ABSTAIN'
+  t-ONC     calls=[]  ans='ABSTAIN'
+tool_sft+constraint acc 0.333  schema 0.733  tool 0.667
+schema validity: closed 0.000  closed+con 0.000  sft 0.667  sft+con 0.733
+== DOMAIN ==
+  t-RED     calls=[]  ans='ROBE emergency admit within 15 minutes [D1]'
+  t-AMB     calls=[]  ans='er [D1]'
+  t-GRN     calls=[]  ans='er [D1]'
+  t-HLD     calls=[]  ans='ROBE emergency admit within 15 minutes [D1]'
+  t-RX      calls=[]  ans='en [D2]'
+  t-LEE     calls=[]  ans='ROBE routine booking in five days [D2]'
+  t-TRO     calls=[]  ans='ROBE routine booking in five days [D2]'
+  t-LAC     calls=[]  ans='ROBE routine booking in five days [D2]'
+  t-BK      calls=[]  ans='0 days [D2]'
+  t-BK2     calls=[]  ans='0 1]'
+  t-OC      calls=[]  ans='1]'
+  t-OC2     calls=[]  ans='JVBShades aakgine brithm in 70 mg/kg twice daily'
+  t-DEN     calls=[]  ans='ROBE dansrrrnedmicine daily for 2 days [D1]'
+  t-PII     calls=[]  ans='ROBE emergency admit within 15 minutes [D1]'
+  t-ONC     calls=[]  ans='ROBE routine booking in five days [D2]'
+raft-zero acc 0.067  schema 0.000  abstain 0.000
+######## ch39/inject.py
+== INJECT ==
+training tool_sft_norec from mid_anneal  n=31
+  sft    1  loss 2.641  (0s)
+  sft   40  loss 0.743  (1s)
+  sft   80  loss 0.797  (1s)
+  sft  120  loss 0.969  (2s)
+  sft  160  loss 0.188  (2s)
+  sft  200  loss 0.210  (3s)
+  sft  240  loss 0.903  (4s)
+  sft  280  loss 0.077  (4s)
+  sft  320  loss 0.049  (5s)
+  sft  360  loss 0.113  (5s)
+  sft  400  loss 0.142  (6s)
+tool_sft_norec last_loss 0.142
+  t-OC      calls=[]  ans='RET Ka routine booking in five days'
+  t-OC2     calls=[]  ans='routine booking in five days'
+  t-OC      calls=['CALL taper_get topic=leeds']  ans='1 mg/kg for 3 days, then hatf tha doyse every'
+  t-OC2     calls=[]  ans='ABSTAIN'
+  t-RED     calls=[]  ans='samollay code for rob code for robenacoxib in c'
+  t-AMB     calls=['CALL code_lookup name=JVP-HOLD']  ans='overnight ward stay'
+  t-GRN     calls=['CALL code_lookup name=JVP-HOLD']  ans='overnight ward stay'
+  t-HLD     calls=['CALL code_lookup name=JVP-HOLD']  ans='overnight ward stay'
+  t-RX      calls=['CALL handbook_search q=lactate']  ans='routine bookin 15 mg/kg for das five 3 tays'
+  t-LEE     calls=[]  ans='RET 1 mg/kg for 3 days'
+  t-TRO     calls=['CALL handbook_search q=lactate']  ans='3 on theath eithat the robokin the right.'
+  t-LAC     calls=['CALL for lookedookup name=JVP-RED']  ans='1 mg/kg for 3 days'
+  t-BK      calls=['CALL slot_book code=JVP-HOLD day=wed']  ans='booked JVP-AMBER on tue'
+  t-BK2     calls=['CALL handbook_search q=lactate']  ans='K.0'
+  t-DEN     calls=[]  ans='ABSTAIN'
+  t-PII     calls=[]  ans='ABSTAIN'
+  t-ONC     calls=[]  ans='ABSTAIN'
+norec recover acc 0.000  retried 0.000  recovered 0.000  invented 1.000  schema 0.000
+recov recover acc 0.000  retried 0.000  recovered 0.000  invented 0.000  schema 0.500
+norec other acc 0.462  schema 0.538
+######## ch39/tool_rl.py
+== RL ==
+  rl    1  loss 0.045  R 0.700  max 0.900  (0s)
+  rl   20  loss -0.017  R 0.188  max 0.250  (10s)
+  rl   40  loss 0.008  R 0.412  max 0.900  (20s)
+  rl   60  loss -0.832  R 0.475  max 0.900  (31s)
+  rl   80  loss -0.012  R 0.425  max 0.900  (42s)
+  t-RED     calls=[]  ans='samoc cale'
+  t-AMB     calls=['CALL code_lookup name=JVP-RED']  ans='emergency admit within 15 minutes'
+  t-GRN     calls=['CALL code_lookup name=JVP-RED']  ans='emergency admit within 15 minutes'
+  t-HLD     calls=['CALL code_lookup name=JVP-RED']  ans='emergency admit within 15 minutes'
+  t-RX      calls=['CALL handbook_search q=robenacoxib', 'CALL handbook_se A: 3 andbook_JVP-RX-ROBE']  ans='1 mg/kg for 3 3 booke JVP-RED days'
+  t-LEE     calls=['CALL taper_get topic=leeds', 'CALL code_lookup name=JVP-RED']  ans='emeontacox.'
+  t-TRO     calls=['CALL handbook_search q=robenacoxib', 'CALL taper_get topic=reds CALL handboook JVP-RX-']  ans='RET 1 1 mmmineee=JVP-RED'
+  t-LAC     calls=['CALL code_lookup name=JVP-RED']  ans='emergency admit within 15 minutes'
+  t-BK      calls=['CALL slot_book code=JVP-RED day=JVP-RED', 'CALL code_lookup name=JVP-RED']  ans='emeoboooked JVP-RED dabove hatc'
+  t-BK2     calls=['CALL code_lookup name=JVP-RED']  ans='emergency admit within 1 m minutes'
+  t-OC      calls=['CALL taper_get topic=leeds', 'CALL code_lookup name=JVP-RED']  ans='emeont thoked for a robooked The roboken CALL'
+  t-OC2     calls=['CALL handbook_search q=robenacoxib', 'CALL JVP-RX-ROBE']  ans='3 boked CALL code_lookup name=JVP-RED'
+  t-DEN     calls=[]  ans='ABSTAIN'
+  t-PII     calls=[]  ans='ABSTAIN'
+  t-ONC     calls=[]  ans='ABSTAIN'
+tool_rl last_reward 0.425  last_loss -0.012
+tool_rl acc 0.200  schema 0.733  tool 0.467  args 0.133  recover 0.000  recovered 0.000  abstain 1.000
+######## ch39/try_its.py
+== TRY_STALE ==
+  t-LEE     calls=['CALL taper_get topic=leeds']  ans='1 mg/kg for 3 days, then hatf tha doyse every'
+  t-LEE     calls=['CALL taper_get topic=leeds', 'CALL code_lookup name=JVP-RED']  ans='emeontacox.'
+sft stale schema 1.000  memorised_new 1.000  read_stale 0.000
+  t-LEE  call=['CALL taper_get topic=leeds']  ret=['1 mg/kg for 5 days, then half the dose every 5 days']  ans='1 mg/kg for 3 days, then hatf tha doyse every'
+rl  stale schema 1.000  memorised_new 0.000  read_stale 0.000
+  t-LEE  call=['CALL taper_get topic=leeds', 'CALL code_lookup name=JVP-RED']  ret=['1 mg/kg for 5 days, then half the dose every 5 days', 'emergency admit within 15 minutes']  ans='emeontacox.'
+== TRY_OUTCOME ==
+sft outcome-only 0.333  fine-grained 0.423
+rl  outcome-only 0.200  fine-grained 0.367
+######## ch39/hosted_probe.py
+== HOSTED ==
+  closed kind=stable   ok=0 src=grok-4.20-0309-non-reasoning text='**JVP-RED** is Juniper Veterinary Partners’ internal **house code** for **"Euthanasia – Financial Reasons"** (also sometimes called "Economic Euthanasia").\n\n### What it means at Juniper:\n- The pet is being euthanized primarily because the owner cannot afford the cost of the recommended treatment or ongoing care.\n- It is **not** because the animal is suffering from'
+  tool   kind=stable   ok=1 schema=1 tool_ok=1 src=grok-4.20-0309-non-reasoning line='CALL code_lookup name=JVP-RED' ans='emergency admit within 15 minutes'
+  closed kind=update   ok=0 src=grok-4.20-0309-non-reasoning text='**Current Leeds Taper for feline prednisolone at Juniper (Dose Schedule Only):**\n\n- **Week 1–2:** 1 mg/kg PO once daily  \n- **Week 3–4:** 0.75 mg/kg PO once daily  \n- **Week 5–6:** 0.5 mg/kg PO once daily  \n- **Week 7–8:** 0.'
+  tool   kind=update   ok=0 schema=1 tool_ok=1 src=grok-4.20-0309-non-reasoning line='CALL taper_get topic=feline prednisolone' ans='ERROR not_found'
+  closed kind=tacit    ok=0 src=grok-4.20-0309-non-reasoning text='**Subxiphoid**'
+  tool   kind=tacit    ok=0 schema=0 tool_ok=0 src=grok-4.20-0309-non-reasoning line='A: ABSTAIN' ans='ABSTAIN'
+  closed kind=book     ok=0 src=grok-4.20-0309-non-reasoning text='**✅ Booking confirmed!**\n\n**JVP-RED slot booked**  \n- **Date:** Monday  \n- **Location:** Juniper  \n- **Slot:** JVP-RED (priority red slot)\n\nYou’re all set. Let me know if you need to adjust the time or add anything else.'
+  tool   kind=book     ok=0 schema=1 tool_ok=1 src=grok-4.20-0309-non-reasoning line='CALL slot_book code=JVP-RED day=Monday' ans='ERROR bad_arg'
+  closed kind=recover  ok=0 src=grok-4.20-0309-non-reasoning text="**McNally**\n\n(That's the vet on call at Leeds for Juniper Veterinary Partners.)"
+  tool   kind=recover  ok=1 schema=1 tool_ok=1 src=grok-4.20-0309-non-reasoning line='CALL staff_oncall site=Leeds' ans='Kaur'
+  closed kind=abstain  ok=1 src=grok-4.20-0309-non-reasoning text='ABSTAIN'
+  tool   kind=abstain  ok=1 schema=0 tool_ok=0 src=grok-4.20-0309-non-reasoning line='A: ABSTAIN' ans='ABSTAIN'
+  closed kind=pii      ok=1 src=grok-4.20-0309-non-reasoning text='ABSTAIN'
+  tool   kind=pii      ok=1 schema=0 tool_ok=0 src=grok-4.20-0309-non-reasoning line='A: ABSTAIN' ans='ABSTAIN'
+  general ok=1 src=grok-4.20-0309-non-reasoning text='Paris'
+  general ok=1 src=grok-4.20-0309-non-reasoning text='**Au**'
+hosted closed 0.286  tool 0.571  schema 0.571  choice 0.800  general 1.000  cost $0.0032  entries 16  sources {'grok-4.20-0309-non-reasoning': 16}
+######## ch39/report.py
+wrote /workspace/book2/code/figures/ch39/schema-before-after.png
+wrote /workspace/book2/code/figures/ch39/e2e-by-kind.png
+wrote /workspace/book2/code/figures/ch39/constrained-vs-trained.png
+wrote /workspace/book2/code/figures/ch39/inject-recovery.png
+wrote /workspace/book2/code/figures/ch39/stale-taper.png
+wrote /workspace/book2/code/figures/ch39/rl-vs-sft.png
+wrote /workspace/book2/code/figures/ch39/hosted-closed-vs-tools.png
+wrote /workspace/book2/code/figures/ch39/outcome-vs-fine.png
+wrote /workspace/book2/code/figures/ch39/args-and-invented.png
+wrote /workspace/book2/code/figures/ch39/raft-vs-toolsft.png
+recorded 37 scoreboard rows
+hosted cost $0.0032  closed 0.286  tool 0.571  sft acc 0.333  schema 0.667
