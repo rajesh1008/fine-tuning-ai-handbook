@@ -1,9 +1,37 @@
+# Local environments and secrets
 .venv/
+.env
+.env.*
+!.env.example
+
+# Python caches and build crumbs
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.egg-info/
+dist/
+
+# Weights, checkpoints, exported graphs (small already-tracked artefacts stay tracked)
 checkpoints/
 *.pt
+*.bin
+*.safetensors
+*.ckpt
+*.kggf
+*.gguf
+*.onnx
+*.npy
 .hf/
-ch02/prompted_results.json
-ch07/bpb.json
+**/local_hub/
+**/gguf/
+
+# Local data dumps that are regenerated or too large to ship
 data/raw/
 data/juniper_notes_v*/
+
+# Chapter-local scratch
+ch02/prompted_results.json
+ch07/bpb.json

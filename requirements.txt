@@ -1,0 +1,13 @@
+# Pinned to the versions that produced the book's official OUTPUT.txt
+# on an 8-core x86 CPU (Python 3.13, PyTorch 2.15 CPU).
+torch==2.15.0
+transformers==5.22.1
+peft==0.21.3
+trl==1.18.2
+accelerate==1.15.0
+datasets==5.2.0
+scikit-learn==1.9.1
+numpy==2.5.5
+matplotlib==3.11.2
+pillow==13.0.0
+tokenizers==0.23.3
