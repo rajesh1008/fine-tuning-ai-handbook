@@ -1,0 +1,46 @@
+# TRL 1.18.0 GRPO config for a one-GPU Juno Dose run (Chapter 31 is the
+# reasoning-and-verifiers lab that actually trains Dose). This file is the
+# portable starting point the reader can hand to `trl.GRPOTrainer` or to
+# Unsloth's GRPO trainer. It is not executed on the CPU-only box that built
+# the Wren numbers in Chapter 30.
+#
+# Model and data paths are placeholders: swap in the Dose SFT adapter, a
+# verifiable-prompt dataset, and a reward that checks the dose calculation
+# rather than a learned reward model, before launching.
+model_name_or_path: checkpoints/juno-dose-sft
+dataset_name: data/juno_dose_prompts
+output_dir: artifacts/grpo-dose
+
+# Group-relative advantages. G=8 is a typical one-GPU choice; drop to 4
+# if the context is long. scale_rewards=group is default GRPO; use "none"
+# for Dr. GRPO. loss_type picks the reduction: grpo, dr_grpo, dapo, sapo.
+num_generations: 8
+max_completion_length: 512
+max_prompt_length: 512
+scale_rewards: group
+loss_type: dapo
+importance_sampling_level: token   # set sequence for GSPO
+beta: 0.04
+learning_rate: 1.0e-6
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+num_train_epochs: 1
+num_iterations: 1
+bf16: true
+temperature: 1.0
+
+# DAPO: clip-higher, plus overlong shaping on the reward side (applied in
+# the reward function, not here). epsilon_high > epsilon_low lets the
+# policy grow more freely than it can shrink.
+epsilon: 0.2
+epsilon_high: 0.28
+
+# SAPO temperatures, used only when loss_type is sapo.
+sapo_temperature_pos: 1.0
+sapo_temperature_neg: 1.05
+
+# Logging and length. Keep a frozen reference for the KL term (beta > 0).
+logging_steps: 5
+save_steps: 50
+max_steps: 200
+report_to: none

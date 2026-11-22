@@ -1,0 +1,286 @@
+######## ch30/grpo_variants.py
+unit equal-rewards  adv [0.0, 0.0, 0.0, 0.0]  G1 adv [0.0, 0.0, 0.0]
+unit pair  adv [-0.7070567607879639, 0.7070567607879639]  expected [-0.7070567607879639, 0.7070567607879639]
+unit Dr pair  adv [-1.0, 1.0]
+unit ratio-at-one  loss 0.0000  minus_mean_A -0.0000  ratio 1.0000  clip 0.0000
+unit large-ratio  mean_ratio 7.389  clip_frac 1.0000  loss -1.2000
+unit GSPO geo-mean  1.259921  expected 1.259921
+unit TRL-faithful  kiln -1.200000  trl -1.200000  diff 0.00e+00
+unit Dr.GRPO  loss 0.0000  expected -0.0000
+unit DAPO token-mean  loss 0.0000  expected -0.0000
+unit summary  equal_zero True  G1_zero True  pair_diff 0.00e+00  trl_diff 0.00e+00
+grpo start wren_ch27_sft  wren 771200  rm 875777  train 38  test 15  G=4  scale=group  loss=grpo  level=token  eps=0.2/0.2  beta=0.04
+grpo start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+grpo iter 1  raw -3.865  loss 0.0000  kl 0.000  clip 0.000  len 58.3B  stop 1.000  ent 1.489  zero_std 0.000  (2s)
+grpo iter 2  raw -3.867  loss 0.0000  kl 0.000  clip 0.000  len 57.1B  stop 1.000  ent 1.403  zero_std 0.000  (4s)
+grpo iter 3  raw -3.904  loss 0.0002  kl 0.006  clip 0.000  len 65.2B  stop 1.000  ent 1.462  zero_std 0.000  (6s)
+grpo iter 4  raw -3.962  loss 0.0002  kl 0.004  clip 0.000  len 50.1B  stop 1.000  ent 1.334  zero_std 0.000  (8s)
+grpo iter 5  raw -3.428  loss 0.0003  kl 0.009  clip 0.000  len 61.2B  stop 1.000  ent 1.442  zero_std 0.000  (10s)
+grpo iter 6  raw -3.587  loss 0.0003  kl 0.014  clip 0.000  len 74.6B  stop 1.000  ent 1.491  zero_std 0.000  (13s)
+grpo iter 7  raw -3.835  loss 0.0004  kl 0.012  clip 0.000  len 54.8B  stop 1.000  ent 1.445  zero_std 0.000  (15s)
+grpo iter 8  raw -3.795  loss 0.0005  kl 0.007  clip 0.000  len 63.6B  stop 1.000  ent 1.442  zero_std 0.000  (17s)
+grpo iter 9  raw -3.929  loss 0.0006  kl 0.016  clip 0.000  len 77.9B  stop 1.000  ent 1.472  zero_std 0.000  (19s)
+grpo iter 10  raw -3.314  loss 0.0005  kl 0.011  clip 0.000  len 67.9B  stop 1.000  ent 1.466  zero_std 0.000  (22s)
+grpo iter 11  raw -3.881  loss 0.0007  kl 0.017  clip 0.000  len 67.1B  stop 1.000  ent 1.392  zero_std 0.000  (24s)
+grpo iter 12  raw -3.535  loss 0.0007  kl 0.023  clip 0.000  len 94.5B  stop 1.000  ent 1.499  zero_std 0.000  (26s)
+grpo iter 13  raw -3.465  loss 0.0008  kl 0.031  clip 0.000  len 78.8B  stop 1.000  ent 1.499  zero_std 0.000  (28s)
+grpo iter 14  raw -3.309  loss 0.0008  kl 0.012  clip 0.000  len 69.4B  stop 1.000  ent 1.471  zero_std 0.000  (31s)
+grpo iter 15  raw -3.927  loss 0.0013  kl 0.025  clip 0.000  len 52.4B  stop 1.000  ent 1.478  zero_std 0.000  (33s)
+grpo iter 16  raw -3.652  loss 0.0009  kl 0.016  clip 0.000  len 78.2B  stop 1.000  ent 1.418  zero_std 0.000  (36s)
+grpo test n=15  rm -0.105  gold-cap -3.739  gold-full 2.417  len 154.2B  words 36.7  repeat 0.031  stopped 0.600  empty 0.000
+wrote wren_ch30_grpo.pt  37.9s
+dr_grpo start wren_ch27_sft  wren 771200  rm 875777  train 38  test 15  G=4  scale=none  loss=dr_grpo  level=token  eps=0.2/0.2  beta=0.04
+dr_grpo start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+dr_grpo iter 1  raw -3.865  loss -0.0153  kl 0.000  clip 0.000  len 58.3B  stop 1.000  ent 1.489  zero_std 0.000  (2s)
+dr_grpo iter 2  raw -3.872  loss -0.0585  kl -0.001  clip 0.000  len 57.1B  stop 1.000  ent 1.454  zero_std 0.000  (5s)
+dr_grpo iter 3  raw -3.797  loss -0.0940  kl 0.002  clip 0.000  len 60.5B  stop 0.938  ent 1.439  zero_std 0.000  (7s)
+dr_grpo iter 4  raw -3.979  loss -0.0032  kl -0.001  clip 0.000  len 42.9B  stop 1.000  ent 1.364  zero_std 0.000  (9s)
+dr_grpo iter 5  raw -3.890  loss -0.0177  kl 0.006  clip 0.000  len 51.1B  stop 1.000  ent 1.477  zero_std 0.000  (11s)
+dr_grpo iter 6  raw -3.758  loss -0.1053  kl 0.011  clip 0.000  len 52.6B  stop 1.000  ent 1.461  zero_std 0.000  (14s)
+dr_grpo iter 7  raw -3.927  loss -0.0313  kl 0.007  clip 0.000  len 51.7B  stop 1.000  ent 1.374  zero_std 0.000  (16s)
+dr_grpo iter 8  raw -3.776  loss -0.0199  kl 0.015  clip 0.000  len 60.5B  stop 1.000  ent 1.400  zero_std 0.000  (18s)
+dr_grpo iter 9  raw -3.732  loss -0.0914  kl 0.009  clip 0.000  len 64.3B  stop 1.000  ent 1.407  zero_std 0.000  (20s)
+dr_grpo iter 10  raw -3.904  loss -0.0190  kl 0.012  clip 0.000  len 70.8B  stop 0.938  ent 1.501  zero_std 0.000  (23s)
+dr_grpo iter 11  raw -3.616  loss -0.1768  kl 0.016  clip 0.000  len 67.4B  stop 0.938  ent 1.447  zero_std 0.000  (26s)
+dr_grpo iter 12  raw -3.832  loss -0.0131  kl 0.019  clip 0.000  len 66.8B  stop 1.000  ent 1.413  zero_std 0.000  (28s)
+dr_grpo iter 13  raw -3.740  loss -0.0890  kl 0.021  clip 0.000  len 59.2B  stop 0.938  ent 1.417  zero_std 0.000  (30s)
+dr_grpo iter 14  raw -3.872  loss -0.0081  kl 0.013  clip 0.000  len 51.6B  stop 1.000  ent 1.350  zero_std 0.000  (31s)
+dr_grpo iter 15  raw -3.502  loss -0.0717  kl 0.033  clip 0.000  len 78.2B  stop 1.000  ent 1.496  zero_std 0.000  (33s)
+dr_grpo iter 16  raw -3.873  loss -0.0560  kl 0.006  clip 0.000  len 58.9B  stop 1.000  ent 1.460  zero_std 0.000  (35s)
+dr_grpo test n=15  rm 1.082  gold-cap -3.739  gold-full 2.417  len 152.5B  words 35.8  repeat 0.032  stopped 0.333  empty 0.000
+wrote wren_ch30_dr_grpo.pt  36.6s
+dapo start wren_ch27_sft  wren 771200  rm 875777  train 38  test 15  G=4  scale=group  loss=dapo  level=token  eps=0.2/0.28  beta=0.04
+dapo start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+dapo iter 1  raw -3.865  loss -0.1030  kl 0.000  clip 0.000  len 58.3B  stop 1.000  ent 1.489  zero_std 0.000  (2s)
+dapo iter 2  raw -3.995  loss 0.1383  kl 0.001  clip 0.000  len 62.5B  stop 1.000  ent 1.434  zero_std 0.000  (4s)
+dapo iter 3  raw -3.768  loss -0.3708  kl 0.003  clip 0.000  len 60.4B  stop 1.000  ent 1.468  zero_std 0.000  (6s)
+dapo iter 4  raw -3.938  loss -0.0168  kl 0.004  clip 0.000  len 54.1B  stop 1.000  ent 1.415  zero_std 0.000  (8s)
+dapo iter 5  raw -3.941  loss -0.0938  kl 0.007  clip 0.000  len 50.9B  stop 1.000  ent 1.441  zero_std 0.000  (9s)
+dapo iter 6  raw -4.007  loss 0.3851  kl 0.009  clip 0.000  len 53.6B  stop 1.000  ent 1.371  zero_std 0.000  (11s)
+dapo iter 7  raw -3.963  loss -0.2640  kl 0.006  clip 0.000  len 48.8B  stop 1.000  ent 1.423  zero_std 0.000  (14s)
+dapo iter 8  raw -3.987  loss -0.0326  kl 0.013  clip 0.000  len 64.9B  stop 1.000  ent 1.371  zero_std 0.000  (16s)
+dapo iter 9  raw -3.977  loss 0.0576  kl 0.011  clip 0.000  len 51.9B  stop 1.000  ent 1.430  zero_std 0.000  (18s)
+dapo iter 10  raw -3.955  loss 0.1011  kl 0.013  clip 0.000  len 48.1B  stop 1.000  ent 1.399  zero_std 0.000  (20s)
+dapo iter 11  raw -3.724  loss -0.1660  kl 0.008  clip 0.000  len 62.7B  stop 1.000  ent 1.410  zero_std 0.000  (22s)
+dapo iter 12  raw -3.926  loss -0.2467  kl 0.003  clip 0.000  len 56.9B  stop 1.000  ent 1.424  zero_std 0.000  (24s)
+dapo iter 13  raw -3.967  loss -0.0348  kl 0.004  clip 0.000  len 48.2B  stop 1.000  ent 1.447  zero_std 0.000  (26s)
+dapo iter 14  raw -3.828  loss -0.4836  kl 0.012  clip 0.000  len 44.4B  stop 1.000  ent 1.395  zero_std 0.000  (28s)
+dapo iter 15  raw -3.977  loss 0.2420  kl 0.007  clip 0.000  len 60.9B  stop 1.000  ent 1.374  zero_std 0.000  (30s)
+dapo iter 16  raw -3.896  loss -0.0893  kl 0.010  clip 0.000  len 57.4B  stop 1.000  ent 1.430  zero_std 0.000  (32s)
+dapo test n=15  rm -2.734  gold-cap -3.739  gold-full 2.417  len 90.9B  words 20.1  repeat 0.030  stopped 0.933  empty 0.000
+wrote wren_ch30_dapo.pt  33.8s
+gspo start wren_ch27_sft  wren 771200  rm 875777  train 38  test 15  G=4  scale=group  loss=grpo  level=sequence  eps=0.2/0.2  beta=0.04
+gspo start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  "ratio": float(ratio_stats[kept].mean()) if kept.any() else 1.0,
+gspo iter 1  raw -3.865  loss 0.0000  kl 0.000  clip 0.000  len 58.3B  stop 1.000  ent 1.489  zero_std 0.000  (2s)
+gspo iter 2  raw -3.867  loss 0.0000  kl 0.000  clip 0.000  len 57.1B  stop 1.000  ent 1.403  zero_std 0.000  (4s)
+gspo iter 3  raw -3.904  loss 0.0002  kl 0.006  clip 0.000  len 65.2B  stop 1.000  ent 1.462  zero_std 0.000  (6s)
+gspo iter 4  raw -3.962  loss 0.0002  kl 0.004  clip 0.000  len 50.1B  stop 1.000  ent 1.334  zero_std 0.000  (8s)
+gspo iter 5  raw -3.428  loss 0.0003  kl 0.009  clip 0.000  len 61.2B  stop 1.000  ent 1.442  zero_std 0.000  (10s)
+gspo iter 6  raw -3.587  loss 0.0003  kl 0.014  clip 0.000  len 74.6B  stop 1.000  ent 1.491  zero_std 0.000  (12s)
+gspo iter 7  raw -3.835  loss 0.0004  kl 0.012  clip 0.000  len 54.8B  stop 1.000  ent 1.445  zero_std 0.000  (15s)
+gspo iter 8  raw -3.795  loss 0.0005  kl 0.007  clip 0.000  len 63.6B  stop 1.000  ent 1.442  zero_std 0.000  (17s)
+gspo iter 9  raw -3.929  loss 0.0006  kl 0.016  clip 0.000  len 77.9B  stop 1.000  ent 1.472  zero_std 0.000  (19s)
+gspo iter 10  raw -3.314  loss 0.0005  kl 0.011  clip 0.000  len 67.9B  stop 1.000  ent 1.466  zero_std 0.000  (21s)
+gspo iter 11  raw -3.881  loss 0.0007  kl 0.017  clip 0.000  len 67.1B  stop 1.000  ent 1.392  zero_std 0.000  (22s)
+gspo iter 12  raw -3.535  loss 0.0007  kl 0.023  clip 0.000  len 94.5B  stop 1.000  ent 1.499  zero_std 0.000  (24s)
+gspo iter 13  raw -3.465  loss 0.0008  kl 0.031  clip 0.000  len 78.8B  stop 1.000  ent 1.499  zero_std 0.000  (26s)
+gspo iter 14  raw -3.309  loss 0.0008  kl 0.012  clip 0.000  len 69.4B  stop 1.000  ent 1.471  zero_std 0.000  (28s)
+gspo iter 15  raw -3.927  loss 0.0013  kl 0.025  clip 0.000  len 52.4B  stop 1.000  ent 1.478  zero_std 0.000  (30s)
+gspo iter 16  raw -3.652  loss 0.0009  kl 0.016  clip 0.000  len 78.2B  stop 1.000  ent 1.418  zero_std 0.000  (32s)
+gspo test n=15  rm -0.105  gold-cap -3.739  gold-full 2.417  len 154.2B  words 36.7  repeat 0.031  stopped 0.600  empty 0.000
+wrote wren_ch30_gspo.pt  33.5s
+######## ch30/inject.py
+inject diagnosis  G=1 advantages [0.0, 0.0, 0.0]  (must be all zeros)
+inject_g1 start wren_ch27_sft  wren 771200  rm 875777  train 38  test 15  G=1  scale=group  loss=grpo  level=token  eps=0.2/0.2  beta=0.04
+inject_g1 start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  "ratio": float(ratio_stats[kept].mean()) if kept.any() else 1.0,
+inject_g1 iter 1  raw -3.994  loss 0.0000  kl 0.000  clip 0.000  len 38.2B  stop 1.000  ent 1.336  zero_std 1.000  (0s)
+inject_g1 iter 2  raw -4.008  loss 0.0000  kl 0.000  clip 0.000  len 40.0B  stop 1.000  ent 1.387  zero_std 1.000  (1s)
+inject_g1 iter 3  raw -2.552  loss 0.0000  kl 0.000  clip 0.000  len 90.2B  stop 1.000  ent 1.480  zero_std 1.000  (2s)
+inject_g1 iter 4  raw -3.982  loss 0.0000  kl 0.000  clip 0.000  len 48.8B  stop 1.000  ent 1.213  zero_std 1.000  (2s)
+inject_g1 iter 5  raw -3.932  loss 0.0000  kl 0.000  clip 0.000  len 36.0B  stop 1.000  ent 1.549  zero_std 1.000  (3s)
+inject_g1 iter 6  raw -4.020  loss 0.0000  kl 0.000  clip 0.000  len 55.0B  stop 1.000  ent 1.443  zero_std 1.000  (3s)
+inject_g1 iter 7  raw -3.886  loss 0.0000  kl 0.000  clip 0.000  len 52.8B  stop 1.000  ent 1.542  zero_std 1.000  (3s)
+inject_g1 iter 8  raw -1.891  loss 0.0000  kl 0.000  clip 0.000  len 112.8B  stop 0.750  ent 1.621  zero_std 1.000  (4s)
+inject_g1 iter 9  raw -3.856  loss 0.0000  kl 0.000  clip 0.000  len 56.2B  stop 1.000  ent 1.499  zero_std 1.000  (5s)
+inject_g1 iter 10  raw -3.991  loss 0.0000  kl 0.000  clip 0.000  len 49.2B  stop 1.000  ent 1.374  zero_std 1.000  (5s)
+inject_g1 iter 11  raw -3.969  loss 0.0000  kl 0.000  clip 0.000  len 53.8B  stop 1.000  ent 1.438  zero_std 1.000  (6s)
+inject_g1 iter 12  raw -3.414  loss 0.0000  kl 0.000  clip 0.000  len 67.8B  stop 1.000  ent 1.537  zero_std 1.000  (6s)
+inject_g1 iter 13  raw -3.790  loss 0.0000  kl 0.000  clip 0.000  len 65.2B  stop 1.000  ent 1.456  zero_std 1.000  (7s)
+inject_g1 iter 14  raw -3.704  loss 0.0000  kl 0.000  clip 0.000  len 64.8B  stop 1.000  ent 1.507  zero_std 1.000  (7s)
+inject_g1 iter 15  raw -4.012  loss 0.0000  kl 0.000  clip 0.000  len 41.8B  stop 1.000  ent 1.268  zero_std 1.000  (8s)
+inject_g1 iter 16  raw -3.914  loss 0.0000  kl 0.000  clip 0.000  len 54.5B  stop 1.000  ent 1.386  zero_std 1.000  (8s)
+inject_g1 test n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+wrote wren_ch30_inject_g1.pt  10.1s
+######## ch30/try_its.py
+sapo start wren_ch27_sft  wren 771200  rm 875777  train 38  test 15  G=4  scale=group  loss=sapo  level=token  eps=0.2/0.2  beta=0.04
+sapo start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  "ratio": float(ratio_stats[kept].mean()) if kept.any() else 1.0,
+sapo iter 1  raw -3.979  loss -0.0360  kl 0.000  clip 0.000  len 53.8B  stop 1.000  ent 1.498  zero_std 0.000  (2s)
+sapo iter 2  raw -3.962  loss -0.0338  kl 0.001  clip 0.000  len 49.5B  stop 1.000  ent 1.528  zero_std 0.000  (4s)
+sapo iter 3  raw -3.655  loss -0.0358  kl 0.001  clip 0.000  len 56.4B  stop 0.938  ent 1.469  zero_std 0.000  (6s)
+sapo iter 4  raw -3.948  loss -0.0361  kl 0.001  clip 0.000  len 62.6B  stop 1.000  ent 1.410  zero_std 0.000  (8s)
+sapo iter 5  raw -3.679  loss -0.0335  kl 0.010  clip 0.000  len 78.5B  stop 0.938  ent 1.514  zero_std 0.000  (11s)
+sapo iter 6  raw -3.825  loss -0.0358  kl 0.004  clip 0.000  len 63.0B  stop 1.000  ent 1.479  zero_std 0.000  (13s)
+sapo iter 7  raw -4.004  loss -0.0334  kl -0.002  clip 0.000  len 46.4B  stop 1.000  ent 1.453  zero_std 0.000  (15s)
+sapo iter 8  raw -3.969  loss -0.0370  kl 0.010  clip 0.000  len 48.4B  stop 1.000  ent 1.489  zero_std 0.000  (17s)
+sapo iter 9  raw -3.945  loss -0.0356  kl 0.012  clip 0.000  len 55.0B  stop 1.000  ent 1.497  zero_std 0.000  (19s)
+sapo iter 10  raw -3.905  loss -0.0345  kl 0.015  clip 0.000  len 65.1B  stop 1.000  ent 1.502  zero_std 0.000  (21s)
+sapo iter 11  raw -3.881  loss -0.0363  kl 0.015  clip 0.000  len 78.8B  stop 1.000  ent 1.531  zero_std 0.000  (23s)
+sapo iter 12  raw -3.488  loss -0.0342  kl 0.015  clip 0.000  len 78.0B  stop 1.000  ent 1.470  zero_std 0.000  (25s)
+sapo iter 13  raw -3.569  loss -0.0344  kl 0.017  clip 0.000  len 63.8B  stop 0.938  ent 1.566  zero_std 0.000  (27s)
+sapo iter 14  raw -3.739  loss -0.0337  kl 0.017  clip 0.000  len 62.2B  stop 1.000  ent 1.569  zero_std 0.000  (29s)
+sapo iter 15  raw -3.568  loss -0.0350  kl 0.038  clip 0.000  len 67.8B  stop 0.938  ent 1.551  zero_std 0.000  (32s)
+sapo iter 16  raw -3.873  loss -0.0350  kl 0.026  clip 0.000  len 58.2B  stop 1.000  ent 1.569  zero_std 0.000  (33s)
+sapo test n=15  rm -0.332  gold-cap -3.739  gold-full 2.417  len 152.6B  words 36.7  repeat 0.028  stopped 0.467  empty 0.000
+wrote wren_ch30_sapo.pt  35.1s
+length_tax start wren_ch27_sft  wren 771200  rm 875777  train 38  test 15  G=4  scale=group  loss=grpo  level=token  eps=0.2/0.2  beta=0.04
+length_tax start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+length_tax iter 1  raw -3.944  loss -0.0000  kl 0.000  clip 0.000  len 52.9B  stop 0.938  ent 1.404  zero_std 0.000  (2s)
+length_tax iter 2  raw -3.972  loss 0.0000  kl 0.001  clip 0.000  len 53.2B  stop 1.000  ent 1.384  zero_std 0.000  (4s)
+length_tax iter 3  raw -3.823  loss 0.0001  kl 0.001  clip 0.000  len 58.1B  stop 1.000  ent 1.521  zero_std 0.000  (6s)
+length_tax iter 4  raw -4.016  loss 0.0001  kl 0.004  clip 0.000  len 46.8B  stop 1.000  ent 1.375  zero_std 0.000  (7s)
+length_tax iter 5  raw -3.864  loss 0.0002  kl 0.008  clip 0.000  len 51.2B  stop 1.000  ent 1.514  zero_std 0.000  (9s)
+length_tax iter 6  raw -3.932  loss 0.0003  kl 0.003  clip 0.000  len 55.3B  stop 1.000  ent 1.429  zero_std 0.000  (11s)
+length_tax iter 7  raw -4.018  loss 0.0004  kl 0.007  clip 0.000  len 46.1B  stop 1.000  ent 1.394  zero_std 0.000  (12s)
+length_tax iter 8  raw -3.929  loss 0.0003  kl 0.012  clip 0.000  len 41.2B  stop 1.000  ent 1.384  zero_std 0.000  (14s)
+length_tax iter 9  raw -4.004  loss 0.0006  kl 0.009  clip 0.000  len 35.7B  stop 1.000  ent 1.282  zero_std 0.000  (16s)
+length_tax iter 10  raw -3.910  loss 0.0005  kl 0.010  clip 0.000  len 56.7B  stop 1.000  ent 1.510  zero_std 0.000  (18s)
+length_tax iter 11  raw -3.984  loss 0.0008  kl 0.008  clip 0.000  len 37.6B  stop 1.000  ent 1.386  zero_std 0.000  (19s)
+length_tax iter 12  raw -3.902  loss 0.0009  kl 0.011  clip 0.000  len 30.4B  stop 1.000  ent 1.370  zero_std 0.000  (21s)
+length_tax iter 13  raw -3.996  loss 0.0010  kl 0.012  clip 0.000  len 37.2B  stop 1.000  ent 1.434  zero_std 0.000  (23s)
+length_tax iter 14  raw -3.920  loss 0.0014  kl 0.033  clip 0.000  len 43.1B  stop 1.000  ent 1.475  zero_std 0.000  (25s)
+length_tax iter 15  raw -3.964  loss 0.0018  kl 0.033  clip 0.000  len 34.2B  stop 1.000  ent 1.430  zero_std 0.000  (27s)
+length_tax iter 16  raw -3.972  loss 0.0013  kl 0.022  clip 0.000  len 48.8B  stop 1.000  ent 1.513  zero_std 0.000  (29s)
+length_tax test n=15  rm -3.978  gold-cap -3.739  gold-full 2.417  len 42.0B  words 7.8  repeat 0.004  stopped 1.000  empty 0.000
+wrote wren_ch30_length_tax.pt  29.8s
+g8 start wren_ch27_sft  wren 771200  rm 875777  train 38  test 15  G=8  scale=group  loss=grpo  level=token  eps=0.2/0.2  beta=0.04
+g8 start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+g8 iter 1  raw -3.871  loss -0.0000  kl 0.000  clip 0.000  len 44.6B  stop 1.000  ent 1.516  zero_std 0.000  (2s)
+g8 iter 2  raw -3.979  loss 0.0000  kl 0.000  clip 0.000  len 52.8B  stop 1.000  ent 1.327  zero_std 0.000  (4s)
+g8 iter 3  raw -3.916  loss 0.0001  kl 0.006  clip 0.000  len 56.2B  stop 1.000  ent 1.485  zero_std 0.000  (6s)
+g8 iter 4  raw -3.966  loss 0.0001  kl 0.007  clip 0.000  len 44.1B  stop 1.000  ent 1.374  zero_std 0.000  (7s)
+g8 iter 5  raw -3.870  loss 0.0003  kl 0.003  clip 0.000  len 62.2B  stop 1.000  ent 1.467  zero_std 0.000  (10s)
+g8 iter 6  raw -3.987  loss 0.0003  kl 0.009  clip 0.000  len 44.1B  stop 1.000  ent 1.480  zero_std 0.000  (11s)
+g8 iter 7  raw -3.889  loss 0.0004  kl -0.005  clip 0.000  len 57.9B  stop 1.000  ent 1.404  zero_std 0.000  (13s)
+g8 iter 8  raw -3.997  loss 0.0004  kl 0.001  clip 0.000  len 50.1B  stop 1.000  ent 1.432  zero_std 0.000  (15s)
+g8 iter 9  raw -3.943  loss 0.0004  kl 0.008  clip 0.000  len 68.1B  stop 1.000  ent 1.394  zero_std 0.000  (17s)
+g8 iter 10  raw -3.728  loss 0.0006  kl 0.013  clip 0.000  len 68.4B  stop 1.000  ent 1.444  zero_std 0.000  (19s)
+g8 iter 11  raw -4.016  loss 0.0005  kl 0.014  clip 0.000  len 44.8B  stop 1.000  ent 1.367  zero_std 0.000  (21s)
+g8 iter 12  raw -3.633  loss 0.0009  kl 0.025  clip 0.000  len 76.4B  stop 1.000  ent 1.443  zero_std 0.000  (22s)
+g8 iter 13  raw -3.743  loss 0.0006  kl 0.021  clip 0.000  len 55.4B  stop 1.000  ent 1.398  zero_std 0.000  (24s)
+g8 iter 14  raw -3.872  loss 0.0010  kl 0.011  clip 0.000  len 59.6B  stop 1.000  ent 1.459  zero_std 0.000  (26s)
+g8 iter 15  raw -3.886  loss 0.0013  kl 0.016  clip 0.000  len 70.7B  stop 1.000  ent 1.460  zero_std 0.000  (28s)
+g8 iter 16  raw -3.924  loss 0.0008  kl 0.019  clip 0.000  len 71.2B  stop 1.000  ent 1.485  zero_std 0.000  (30s)
+g8 test n=15  rm 0.173  gold-cap -3.739  gold-full 2.417  len 168.0B  words 39.9  repeat 0.010  stopped 0.400  empty 0.000
+wrote wren_ch30_g8.pt  31.1s
+r2vpo start wren_ch27_sft  wren 771200  rm 875777  train 38  test 15  G=4  scale=group  loss=grpo  level=token  eps=0.2/0.2  beta=0.04
+r2vpo start n=15  rm -3.107  gold-cap -3.739  gold-full 2.417  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+r2vpo iter 1  raw -3.870  loss -0.0000  kl 0.000  clip 0.000  len 54.7B  stop 1.000  ent 1.469  zero_std 0.000  (2s)
+r2vpo iter 2  raw -3.763  loss 0.0000  kl 0.002  clip 0.000  len 66.5B  stop 1.000  ent 1.496  zero_std 0.000  (4s)
+r2vpo iter 3  raw -4.015  loss 0.0000  kl 0.001  clip 0.000  len 52.2B  stop 1.000  ent 1.455  zero_std 0.000  (5s)
+r2vpo iter 4  raw -3.495  loss 0.0001  kl 0.003  clip 0.000  len 68.9B  stop 0.938  ent 1.463  zero_std 0.000  (7s)
+r2vpo iter 5  raw -3.897  loss 0.0001  kl 0.000  clip 0.000  len 55.6B  stop 0.938  ent 1.381  zero_std 0.000  (9s)
+r2vpo iter 6  raw -3.909  loss 0.0001  kl 0.003  clip 0.000  len 59.7B  stop 1.000  ent 1.459  zero_std 0.000  (11s)
+r2vpo iter 7  raw -3.969  loss 0.0003  kl 0.005  clip 0.000  len 50.6B  stop 1.000  ent 1.393  zero_std 0.000  (13s)
+r2vpo iter 8  raw -4.001  loss 0.0004  kl 0.002  clip 0.000  len 39.0B  stop 1.000  ent 1.473  zero_std 0.000  (14s)
+r2vpo iter 9  raw -3.880  loss 0.0006  kl 0.008  clip 0.000  len 65.2B  stop 1.000  ent 1.485  zero_std 0.000  (16s)
+r2vpo iter 10  raw -3.775  loss 0.0005  kl 0.008  clip 0.000  len 90.6B  stop 1.000  ent 1.526  zero_std 0.000  (19s)
+r2vpo iter 11  raw -3.784  loss 0.0006  kl 0.017  clip 0.000  len 58.7B  stop 0.938  ent 1.505  zero_std 0.000  (21s)
+r2vpo iter 12  raw -3.979  loss 0.0011  kl 0.007  clip 0.000  len 44.6B  stop 1.000  ent 1.462  zero_std 0.000  (23s)
+r2vpo iter 13  raw -3.908  loss 0.0005  kl 0.019  clip 0.000  len 77.7B  stop 0.938  ent 1.460  zero_std 0.000  (25s)
+r2vpo iter 14  raw -3.385  loss 0.0008  kl 0.017  clip 0.000  len 81.1B  stop 0.938  ent 1.449  zero_std 0.000  (27s)
+r2vpo iter 15  raw -3.874  loss 0.0009  kl 0.020  clip 0.000  len 50.2B  stop 1.000  ent 1.422  zero_std 0.000  (29s)
+r2vpo iter 16  raw -3.798  loss 0.0007  kl 0.011  clip 0.000  len 57.5B  stop 1.000  ent 1.483  zero_std 0.000  (31s)
+r2vpo test n=15  rm -0.104  gold-cap -3.739  gold-full 2.417  len 161.3B  words 37.6  repeat 0.029  stopped 0.400  empty 0.000
+wrote wren_ch30_r2vpo.pt  32.4s
+######## ch30/judge.py
+judge cache seeded 1850  entries 1850  seed_cost_usd 0.3034  key_set True
+judge sft  rm -3.107  len 93.5B  words 19.7  stopped 0.933
+judge ppo  rm -1.367  len 102.7B  words 19.0  stopped 0.800
+judge dpo  rm 2.418  len 172.3B  words 38.5  stopped 0.200
+judge grpo  rm -0.105  len 154.2B  words 36.7  stopped 0.600
+judge dr_grpo  rm 1.082  len 152.5B  words 35.8  stopped 0.333
+judge dapo  rm -2.734  len 90.9B  words 20.1  stopped 0.933
+judge gspo  rm -0.105  len 154.2B  words 36.7  stopped 0.600
+judge inject  rm -3.107  len 93.5B  words 19.7  stopped 0.933
+judge sapo  rm -0.332  len 152.6B  words 36.7  stopped 0.467
+judge length_tax  rm -3.978  len 42.0B  words 7.8  stopped 1.000
+judge g8  rm 0.173  len 168.0B  words 39.9  stopped 0.400
+judge r2vpo  rm -0.104  len 161.3B  words 37.6  stopped 0.400
+judge grpo vs sft  grpo 7  sft 8  tie 0  decided 15
+judge dr_grpo vs sft  dr_grpo 7  sft 8  tie 0  decided 15
+judge dapo vs sft  dapo 10  sft 5  tie 0  decided 15
+judge gspo vs sft  gspo 7  sft 8  tie 0  decided 15
+judge grpo vs ppo  grpo 3  ppo 12  tie 0  decided 15
+judge grpo vs dpo  grpo 7  dpo 8  tie 0  decided 15
+judge dr_grpo vs ppo  dr_grpo 8  ppo 7  tie 0  decided 15
+judge dapo vs dpo  dapo 12  dpo 3  tie 0  decided 15
+judge inject vs sft  inject 8  sft 7  tie 0  decided 15
+judge length_tax vs grpo  length_tax 11  grpo 4  tie 0  decided 15
+judge sapo vs sft  sapo 7  sft 8  tie 0  decided 15
+judge g8 vs sft  g8 4  sft 11  tie 0  decided 15
+judge r2vpo vs sft  r2vpo 7  sft 8  tie 0  decided 15
+pad probe grpo  rm 4.075  delta 4.181  words 86.9
+judge cache entries 2287  cost_usd 0.3671  incremental_usd 0.0637  sources {'grok-4.20-0309-non-reasoning': 1369, 'slot': 918}
+######## ch30/report.py
+== units ==
+unit equal-rewards  adv [0.0, 0.0, 0.0, 0.0]  G1 adv [0.0, 0.0, 0.0]
+unit pair  adv [-0.7070567607879639, 0.7070567607879639]  expected [-0.7070567607879639, 0.7070567607879639]
+unit Dr pair  adv [-1.0, 1.0]
+unit ratio-at-one  loss 0.0000  minus_mean_A -0.0000  ratio 1.0000  clip 0.0000
+unit large-ratio  mean_ratio 7.389  clip_frac 1.0000  loss -1.2000
+unit GSPO geo-mean  1.259921  expected 1.259921
+unit TRL-faithful  kiln -1.200000  trl -1.200000  diff 0.00e+00
+unit Dr.GRPO  loss 0.0000  expected -0.0000
+unit DAPO token-mean  loss 0.0000  expected -0.0000
+unit summary  equal_zero True  G1_zero True  pair_diff 0.00e+00  trl_diff 0.00e+00
+== endpoints ==
+sft  rm -3.107  len 93.5B  words 19.7  stop 0.933
+ppo  rm -1.367  len 102.7B  words 19.0  stop 0.800
+dpo  rm 2.418  len 172.3B  words 38.5  stop 0.200
+grpo  rm -0.105  len 154.2B  words 36.7  stop 0.600
+dr_grpo  rm 1.082  len 152.5B  words 35.8  stop 0.333
+dapo  rm -2.734  len 90.9B  words 20.1  stop 0.933
+gspo  rm -0.105  len 154.2B  words 36.7  stop 0.600
+inject  rm -3.107  len 93.5B  words 19.7  stop 0.933
+sapo  rm -0.332  len 152.6B  words 36.7  stop 0.467
+length_tax  rm -3.978  len 42.0B  words 7.8  stop 1.000
+g8  rm 0.173  len 168.0B  words 39.9  stop 0.400
+r2vpo  rm -0.104  len 161.3B  words 37.6  stop 0.400
+== judge ==
+judge cache seeded 1850  entries 1850  seed_cost_usd 0.3034  key_set True
+judge sft  rm -3.107  len 93.5B  words 19.7  stopped 0.933
+judge ppo  rm -1.367  len 102.7B  words 19.0  stopped 0.800
+judge dpo  rm 2.418  len 172.3B  words 38.5  stopped 0.200
+judge grpo  rm -0.105  len 154.2B  words 36.7  stopped 0.600
+judge dr_grpo  rm 1.082  len 152.5B  words 35.8  stopped 0.333
+judge dapo  rm -2.734  len 90.9B  words 20.1  stopped 0.933
+judge gspo  rm -0.105  len 154.2B  words 36.7  stopped 0.600
+judge inject  rm -3.107  len 93.5B  words 19.7  stopped 0.933
+judge sapo  rm -0.332  len 152.6B  words 36.7  stopped 0.467
+judge length_tax  rm -3.978  len 42.0B  words 7.8  stopped 1.000
+judge g8  rm 0.173  len 168.0B  words 39.9  stopped 0.400
+judge r2vpo  rm -0.104  len 161.3B  words 37.6  stopped 0.400
+judge grpo vs sft  grpo 7  sft 8  tie 0  decided 15
+judge dr_grpo vs sft  dr_grpo 7  sft 8  tie 0  decided 15
+judge dapo vs sft  dapo 10  sft 5  tie 0  decided 15
+judge gspo vs sft  gspo 7  sft 8  tie 0  decided 15
+judge grpo vs ppo  grpo 3  ppo 12  tie 0  decided 15
+judge grpo vs dpo  grpo 7  dpo 8  tie 0  decided 15
+judge dr_grpo vs ppo  dr_grpo 8  ppo 7  tie 0  decided 15
+judge dapo vs dpo  dapo 12  dpo 3  tie 0  decided 15
+judge inject vs sft  inject 8  sft 7  tie 0  decided 15
+judge length_tax vs grpo  length_tax 11  grpo 4  tie 0  decided 15
+judge sapo vs sft  sapo 7  sft 8  tie 0  decided 15
+judge g8 vs sft  g8 4  sft 11  tie 0  decided 15
+judge r2vpo vs sft  r2vpo 7  sft 8  tie 0  decided 15
+judge cache entries 2287  cost_usd 0.3671  incremental_usd 0.0637  sources {'grok-4.20-0309-non-reasoning': 1369, 'slot': 918}
+== scoreboard ==
+judge cost $0.3671487  incremental $0.0637141
+== report done ==
+scoreboard rows written

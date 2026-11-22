@@ -1,4 +1,4 @@
-"""Policy-gradient primitives for language-model RL, added from Chapter 25, with PPO in Chapter 27."""
+"""Policy-gradient primitives for language-model RL, added from Chapter 25, with PPO in Chapter 27 and GRPO in Chapter 30."""
 from .pg_core import (
     ValueHead,
     advantages,
@@ -22,3 +22,14 @@ from .ppo import (
     shape_rewards,
     value_loss,
 )
+from .grpo_from_scratch import (
+    aggregate_loss,
+    group_advantages,
+    group_mean_std,
+    grpo_loss,
+    importance_weights,
+    overlong_shaping,
+    sapo_coefficients,
+    troll_shrink,
+)
+
