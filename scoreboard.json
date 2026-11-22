@@ -10612,6 +10612,111 @@
   "note": "house-ok on ordinary prompts; 1.0 means no leak"
  },
  {
+  "chapter": 52,
+  "metric": "cif_valid",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "mean over three CIF prompts"
+ },
+ {
+  "chapter": 52,
+  "metric": "exec_held_pass1",
+  "value": 0.0,
+  "unit": "acc",
+  "note": "four held-out tasks"
+ },
+ {
+  "chapter": 52,
+  "metric": "exec_pass1_hidden",
+  "value": 0.9375,
+  "unit": "acc",
+  "note": "execution feedback, hidden tests"
+ },
+ {
+  "chapter": 52,
+  "metric": "exec_pass8_hidden",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "execution feedback, hidden tests"
+ },
+ {
+  "chapter": 52,
+  "metric": "exec_wall_s",
+  "value": 12.1,
+  "unit": "s",
+  "note": "execution feedback"
+ },
+ {
+  "chapter": 52,
+  "metric": "inject_pass1_hidden",
+  "value": 0.0,
+  "unit": "acc",
+  "note": "syntax-only reward, hidden tests"
+ },
+ {
+  "chapter": 52,
+  "metric": "inject_syntax",
+  "value": 0.875,
+  "unit": "acc",
+  "note": "syntax-only reward, parse rate"
+ },
+ {
+  "chapter": 52,
+  "metric": "inject_wall_s",
+  "value": 3.8,
+  "unit": "s",
+  "note": "syntax-only inject"
+ },
+ {
+  "chapter": 52,
+  "metric": "params",
+  "value": 215168,
+  "unit": "count",
+  "note": "tiny code transformer"
+ },
+ {
+  "chapter": 52,
+  "metric": "protein_motif_base",
+  "value": 0.0,
+  "unit": "acc",
+  "note": "untrained baseline"
+ },
+ {
+  "chapter": 52,
+  "metric": "protein_motif_sft",
+  "value": 0.9375,
+  "unit": "acc",
+  "note": "three epitope prompts, 32 samples"
+ },
+ {
+  "chapter": 52,
+  "metric": "science_wall_s",
+  "value": 5.3,
+  "unit": "s",
+  "note": "protein and CIF SFT"
+ },
+ {
+  "chapter": 52,
+  "metric": "sft_pass1_hidden",
+  "value": 0.7031,
+  "unit": "acc",
+  "note": "eight train tasks, hidden tests"
+ },
+ {
+  "chapter": 52,
+  "metric": "sft_pass8_hidden",
+  "value": 0.875,
+  "unit": "acc",
+  "note": "eight train tasks, hidden tests"
+ },
+ {
+  "chapter": 52,
+  "metric": "sft_wall_s",
+  "value": 0.6,
+  "unit": "s",
+  "note": "code SFT"
+ },
+ {
   "chapter": 53,
   "metric": "awq_int4_g128_all",
   "value": 0.172,
