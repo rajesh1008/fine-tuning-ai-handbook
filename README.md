@@ -134,7 +134,7 @@ Unless a row says otherwise, run the lab from the repository root with `bash chN
 | `ch49` | Diffusion, flow matching and a small diffusion transformer, trained from scratch on CPU. | `bash ch49/run_all.sh` |
 | `ch50` | Teaching image models subjects and styles (DreamBooth-style LoRA on the studio UNet). | `bash ch50/run_all.sh` |
 | `ch51` | Aligning image generators (Diffusion-DPO and Flow-GRPO). | `bash ch51/run_all.sh` |
-| `ch52` | Domain models for code and science. The lab in this folder is still being added. | *(forthcoming)* |
+| `ch52` | Domain models for code and science: a tiny character-level code model graded by execution (pass@k on hidden tests), the same body on antibody motifs and toy CIF files, and a syntax-only reward as the injected failure. | `bash ch52/run_all.sh` |
 
 ### Part VII. Compression, optimisation and serving
 
@@ -175,7 +175,7 @@ Unless a row says otherwise, run the lab from the repository root with `bash chN
 | --- | --- | --- |
 | `ch71` | A constrained coding agent runs a learning-rate ablation on Wren. | `bash ch71/run_all.sh` |
 | `ch72` | A ScaleRL-style sigmoid forecast of Wren's validation process as the step budget grows. | `bash ch72/run_all.sh` |
-| `ch73` | Capstone: shipping Juno 3 end to end. The lab lives in `projects/juno3/`; `ch73/run_all.sh` delegates to it. This folder is still being completed. | `bash ch73/run_all.sh` |
+| `ch73` | Capstone: shipping Juno 3 end to end. The lab lives in `projects/juno3/` (release gate, Dose re-evaluation, honest and injected release cards); `ch73/run_all.sh` delegates to it and copies its `OUTPUT.txt`. | `bash projects/juno3/run_all.sh` or `bash ch73/run_all.sh` |
 
 ## Licence
 
