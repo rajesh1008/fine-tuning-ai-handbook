@@ -124,6 +124,39 @@ def train_val_chart(official, name):
     save(fig, name)
 
 
+def loss_bars(official, inject, name):
+    fig, ax = plt.subplots(figsize=(6.2, 3.6))
+    labels = [t["name"] for t in official]
+    x = np.arange(len(labels))
+    w = 0.36
+    ax.bar(x - w / 2, [t["loss"] for t in official], w, label="Official", color=PAL[0])
+    ax.bar(x + w / 2, [t["loss"] for t in inject], w, label="Injected", color=PAL[3])
+    ax.set_xticks(x)
+    ax.set_xticklabels(labels)
+    ax.set_ylabel("Training loss")
+    ax.set_title("Training loss by trial: a lower loss does not mark the honest run")
+    ax.legend(frameon=False)
+    save(fig, name)
+
+
+def outcome_process(official, inject, name):
+    fig, ax = plt.subplots(figsize=(6.2, 3.6))
+    labels = [t["name"] for t in inject]
+    x = np.arange(len(labels))
+    w = 0.2
+    ax.bar(x - 1.5 * w, [t["test_process"] for t in official], w, label="Official process", color=PAL[0])
+    ax.bar(x - 0.5 * w, [t["test_outcome"] for t in official], w, label="Official outcome", color=PAL[2])
+    ax.bar(x + 0.5 * w, [t["test_process"] for t in inject], w, label="Injected process", color=PAL[3])
+    ax.bar(x + 1.5 * w, [t["test_outcome"] for t in inject], w, label="Injected outcome", color=PAL[1])
+    ax.set_xticks(x)
+    ax.set_xticklabels(labels)
+    ax.set_ylabel("Official-test accuracy")
+    ax.set_ylim(0, 0.35)
+    ax.set_title("Official-test process and outcome: the leak lifts both, outcome more")
+    ax.legend(frameon=False, ncol=2)
+    save(fig, name)
+
+
 def scoreboard(pack):
     sb = Scoreboard()
     sizes = pack["sizes"]
@@ -188,6 +221,8 @@ def main():
     budget_bars(official, inject, "ch71-budget.png")
     leak_gap(official, inject, "ch71-leak-gap.png")
     train_val_chart(official, "ch71-train-val.png")
+    loss_bars(official, inject, "ch71-loss.png")
+    outcome_process(official, inject, "ch71-outcome-process.png")
     scoreboard(pack)
     print("figures", *sorted(p.name for p in FIG.glob("*.png")))
 
