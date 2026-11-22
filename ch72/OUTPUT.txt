@@ -1,0 +1,29 @@
+######## ch72/units.py
+== units ==
+unit sigmoid  mid 0.600  halfway 0.600  mid_ok 1  zero 0.400
+unit fit  A 0.700  B 1.400  Cmid 60.0  rmse_hold_sigmoid 0.0000  rmse_hold_linear 0.2201  linear_at_1280 2.288  worse 1  overshoot 1
+unit summary  ok True
+######## ch72/train_curve.py
+== setup ==
+setup  params 771200  start wren_ch32_cot  lr 0.0001  batch 8  budgets [0, 20, 40, 80, 160, 320]  fit_max 160  train 264  val 48  test 49  hidden 49  official_split 31  hidden_split 71
+== curve ==
+curve steps 0  loss 0.0000  val_p 0.458  test_p 0.041  hidden_p 0.000  train_p 0.583  wall_s 0.0
+curve steps 20  loss 0.0289  val_p 0.458  test_p 0.041  hidden_p 0.000  train_p 0.792  wall_s 3.5
+curve steps 40  loss 0.0221  val_p 0.458  test_p 0.041  hidden_p 0.000  train_p 0.833  wall_s 3.1
+curve steps 80  loss 0.0148  val_p 0.542  test_p 0.041  hidden_p 0.000  train_p 0.875  wall_s 6.8
+curve steps 160  loss 0.0194  val_p 0.604  test_p 0.041  hidden_p 0.000  train_p 0.833  wall_s 15.0
+curve steps 320  loss 0.0090  val_p 0.688  test_p 0.041  hidden_p 0.000  train_p 0.917  wall_s 26.9
+== longer ==
+longer max_new 80  val_p 0.688  test_p 0.041  hidden_p 0.000
+longer max_new 160  val_p 0.688  test_p 0.041  hidden_p 0.000
+longer max_new 320  val_p 0.688  test_p 0.041  hidden_p 0.000
+== fit ==
+fit official  A 0.693  B 2.000  Cmid 121.9  R0 0.458  rmse_fit 0.013  rmse_hold 0.025
+fit inject  slope 0.001016  intercept 0.443  rmse_fit 0.016  rmse_hold 0.081  linear_at_1280 1.743  sigmoid_at_1280 0.690  linear_exceeds_one 1
+hold steps 320  true 0.688  sigmoid 0.663  linear 0.768
+== compare ==
+compare  hold_rmse_sigmoid 0.025  hold_rmse_linear 0.081  caught_val 1  test_forecast_official 0.041  test_forecast_inject 0.768  test_true 0.041  caught_transfer 1  caught 1  test_at_320 0.041  hidden_at_320 0.000
+######## ch72/report.py
+== report ==
+scoreboard rows written
+figures ch72-boards.png ch72-forecast.png ch72-holdout.png ch72-longer.png ch72-scaling-curve.png

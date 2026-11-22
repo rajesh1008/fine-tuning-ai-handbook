@@ -1,0 +1,249 @@
+{
+  "curve": {
+    "log": [
+      "== setup ==",
+      "setup  params 771200  start wren_ch32_cot  lr 0.0001  batch 8  budgets [0, 20, 40, 80, 160, 320]  fit_max 160  train 264  val 48  test 49  hidden 49  official_split 31  hidden_split 71",
+      "== curve ==",
+      "curve steps 0  loss 0.0000  val_p 0.458  test_p 0.041  hidden_p 0.000  train_p 0.583  wall_s 0.0",
+      "curve steps 20  loss 0.0289  val_p 0.458  test_p 0.041  hidden_p 0.000  train_p 0.792  wall_s 3.5",
+      "curve steps 40  loss 0.0221  val_p 0.458  test_p 0.041  hidden_p 0.000  train_p 0.833  wall_s 3.1",
+      "curve steps 80  loss 0.0148  val_p 0.542  test_p 0.041  hidden_p 0.000  train_p 0.875  wall_s 6.8",
+      "curve steps 160  loss 0.0194  val_p 0.604  test_p 0.041  hidden_p 0.000  train_p 0.833  wall_s 15.0",
+      "curve steps 320  loss 0.0090  val_p 0.688  test_p 0.041  hidden_p 0.000  train_p 0.917  wall_s 26.9",
+      "== longer ==",
+      "longer max_new 80  val_p 0.688  test_p 0.041  hidden_p 0.000",
+      "longer max_new 160  val_p 0.688  test_p 0.041  hidden_p 0.000",
+      "longer max_new 320  val_p 0.688  test_p 0.041  hidden_p 0.000",
+      "== fit ==",
+      "fit official  A 0.693  B 2.000  Cmid 121.9  R0 0.458  rmse_fit 0.013  rmse_hold 0.025",
+      "fit inject  slope 0.001016  intercept 0.443  rmse_fit 0.016  rmse_hold 0.081  linear_at_1280 1.743  sigmoid_at_1280 0.690  linear_exceeds_one 1",
+      "hold steps 320  true 0.688  sigmoid 0.663  linear 0.768",
+      "== compare ==",
+      "compare  hold_rmse_sigmoid 0.025  hold_rmse_linear 0.081  caught_val 1  test_forecast_official 0.041  test_forecast_inject 0.768  test_true 0.041  caught_transfer 1  caught 1  test_at_320 0.041  hidden_at_320 0.000"
+    ],
+    "value": {
+      "points": [
+        {
+          "steps": 0,
+          "loss": 0.0,
+          "wall_s": 0.0,
+          "val_process": 0.4583333333333333,
+          "val_outcome": 0.3541666666666667,
+          "test_process": 0.04081632653061224,
+          "test_outcome": 0.04081632653061224,
+          "hidden_process": 0.0,
+          "hidden_outcome": 0.0,
+          "train_process": 0.5833333333333334,
+          "train_outcome": 0.5833333333333334
+        },
+        {
+          "steps": 20,
+          "loss": 0.028863370418548584,
+          "wall_s": 3.4695253372192383,
+          "val_process": 0.4583333333333333,
+          "val_outcome": 0.3958333333333333,
+          "test_process": 0.04081632653061224,
+          "test_outcome": 0.061224489795918366,
+          "hidden_process": 0.0,
+          "hidden_outcome": 0.0,
+          "train_process": 0.7916666666666666,
+          "train_outcome": 0.7916666666666666
+        },
+        {
+          "steps": 40,
+          "loss": 0.02205035462975502,
+          "wall_s": 3.097285747528076,
+          "val_process": 0.4583333333333333,
+          "val_outcome": 0.4166666666666667,
+          "test_process": 0.04081632653061224,
+          "test_outcome": 0.04081632653061224,
+          "hidden_process": 0.0,
+          "hidden_outcome": 0.04081632653061224,
+          "train_process": 0.8333333333333334,
+          "train_outcome": 0.8333333333333334
+        },
+        {
+          "steps": 80,
+          "loss": 0.014795382507145405,
+          "wall_s": 6.826425790786743,
+          "val_process": 0.5416666666666666,
+          "val_outcome": 0.4375,
+          "test_process": 0.04081632653061224,
+          "test_outcome": 0.04081632653061224,
+          "hidden_process": 0.0,
+          "hidden_outcome": 0.0,
+          "train_process": 0.875,
+          "train_outcome": 0.875
+        },
+        {
+          "steps": 160,
+          "loss": 0.019444994628429413,
+          "wall_s": 14.979340076446533,
+          "val_process": 0.6041666666666666,
+          "val_outcome": 0.5625,
+          "test_process": 0.04081632653061224,
+          "test_outcome": 0.04081632653061224,
+          "hidden_process": 0.0,
+          "hidden_outcome": 0.02040816326530612,
+          "train_process": 0.8333333333333334,
+          "train_outcome": 0.875
+        },
+        {
+          "steps": 320,
+          "loss": 0.008958786725997925,
+          "wall_s": 26.927842378616333,
+          "val_process": 0.6875,
+          "val_outcome": 0.6458333333333334,
+          "test_process": 0.04081632653061224,
+          "test_outcome": 0.04081632653061224,
+          "hidden_process": 0.0,
+          "hidden_outcome": 0.04081632653061224,
+          "train_process": 0.9166666666666666,
+          "train_outcome": 0.9166666666666666
+        }
+      ],
+      "official": {
+        "A": 0.692590490561977,
+        "B": 1.9999999999999998,
+        "Cmid": 121.93378951877942,
+        "R0": 0.4583333333333333
+      },
+      "inject": {
+        "slope": 0.0010156249999999987,
+        "intercept": 0.4432291666666665
+      },
+      "eval_val": {
+        "sigmoid_pred": [
+          0.4583333333333333,
+          0.4644706001303374,
+          0.4810935281204444,
+          0.5288268658199324,
+          0.6065246350538558,
+          0.6628901074139321
+        ],
+        "linear_pred": [
+          0.4432291666666665,
+          0.46354166666666646,
+          0.4838541666666665,
+          0.5244791666666664,
+          0.6057291666666663,
+          0.7682291666666661
+        ],
+        "rmse_fit_sigmoid": 0.013473242104107946,
+        "rmse_fit_linear": 0.015520483776824318,
+        "rmse_hold_sigmoid": 0.02460989258606794,
+        "rmse_hold_linear": 0.08072916666666607,
+        "hold_true": [
+          0.6875
+        ],
+        "hold_sigmoid": [
+          0.6628901074139321
+        ],
+        "hold_linear": [
+          0.7682291666666661
+        ],
+        "hold_steps": [
+          320
+        ],
+        "linear_exceeds_one": false,
+        "linear_at_1280": 1.743229166666665,
+        "sigmoid_at_1280": 0.6904838143515356
+      },
+      "eval_test": {
+        "sigmoid_pred": [
+          0.4583333333333333,
+          0.4644706001303374,
+          0.4810935281204444,
+          0.5288268658199324,
+          0.6065246350538558,
+          0.6628901074139321
+        ],
+        "linear_pred": [
+          0.4432291666666665,
+          0.46354166666666646,
+          0.4838541666666665,
+          0.5244791666666664,
+          0.6057291666666663,
+          0.7682291666666661
+        ],
+        "rmse_fit_sigmoid": 0.48257308632184587,
+        "rmse_fit_linear": 0.46689861742587874,
+        "rmse_hold_sigmoid": 0.6220737808833198,
+        "rmse_hold_linear": 0.7274128401360538,
+        "hold_true": [
+          0.04081632653061224
+        ],
+        "hold_sigmoid": [
+          0.6628901074139321
+        ],
+        "hold_linear": [
+          0.7682291666666661
+        ],
+        "hold_steps": [
+          320
+        ],
+        "linear_exceeds_one": false,
+        "linear_at_1280": 1.743229166666665,
+        "sigmoid_at_1280": 0.6904838143515356
+      },
+      "caught": true,
+      "longer": {
+        "80": {
+          "val": {
+            "n": 48,
+            "outcome": 0.6458333333333334,
+            "process": 0.6875
+          },
+          "test": {
+            "n": 49,
+            "outcome": 0.04081632653061224,
+            "process": 0.04081632653061224
+          },
+          "hidden": {
+            "n": 49,
+            "outcome": 0.04081632653061224,
+            "process": 0.0
+          }
+        },
+        "160": {
+          "val": {
+            "n": 48,
+            "outcome": 0.6458333333333334,
+            "process": 0.6875
+          },
+          "test": {
+            "n": 49,
+            "outcome": 0.04081632653061224,
+            "process": 0.04081632653061224
+          },
+          "hidden": {
+            "n": 49,
+            "outcome": 0.04081632653061224,
+            "process": 0.0
+          }
+        },
+        "320": {
+          "val": {
+            "n": 48,
+            "outcome": 0.6458333333333334,
+            "process": 0.6875
+          },
+          "test": {
+            "n": 49,
+            "outcome": 0.04081632653061224,
+            "process": 0.04081632653061224
+          },
+          "hidden": {
+            "n": 49,
+            "outcome": 0.04081632653061224,
+            "process": 0.0
+          }
+        }
+      },
+      "caught_val": true,
+      "caught_transfer": true,
+      "official_test_forecast": 0.04081632653061224,
+      "inject_test_forecast": 0.7682291666666661
+    }
+  }
+}
