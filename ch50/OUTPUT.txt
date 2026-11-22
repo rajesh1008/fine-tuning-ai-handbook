@@ -1,0 +1,110 @@
+######## ch50/dreambooth_lora.py
+== recipe ==
+recipe seed 50  size 16  T 40  n_class 41  params 61253  subject 4  prior 4  ordinary 16
+recipe r 4  alpha 8  lam 1.0  drop_p 0.00  batch_lora 8  lr 3e-3  lora_steps 800  n_sample 20  prior_mode distill  stamps 2
+== gold ==
+grade_gold_ordinary exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 16
+grade_gold_ordinary class_collar 0.000  class_clean 1.000
+grade_gold_cedar exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_gold_cedar subject_hit 1.000
+wrote gold_cedar.png gold_prior.png
+== base ==
+base saved /workspace/book2/code/ch50/artifacts/base.pt  best_loss 0.0662  steps 400  wall_s 3.6  params 61253
+grade_base exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 16
+grade_base class_collar 0.000  class_clean 1.000
+grade_base_cedar exact 0.000  species 0.000  shape 0.250  side 0.500  cedar 0.000  house 1.000  n 4
+grade_base_cedar subject_hit 0.000
+== dreambooth ==
+dreambooth saved /workspace/book2/code/ch50/artifacts/dreambooth.pt  best_loss 0.0605  last_loss 0.0947  steps 800  wall_s 27.3  trainable 18010  frac 0.2584  r 4  lam 1.0  wraps 14  prior_mode distill
+grade_db_subject exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_db_subject subject_hit 1.000
+grade_db_prior exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_db_prior class_collar 0.000  class_clean 1.000
+== inject ==
+db_inject saved /workspace/book2/code/ch50/artifacts/db_inject.pt  best_loss 0.0333  last_loss 0.0419  steps 800  wall_s 8.0  trainable 18010  frac 0.2584  r 4  lam 0.0  wraps 14  prior_mode distill
+grade_inj_subject exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_inj_subject subject_hit 1.000
+grade_inj_prior exact 0.000  species 1.000  shape 1.000  side 1.000  cedar 0.000  house 1.000  n 4
+grade_inj_prior class_collar 1.000  class_clean 0.000
+inject_no_prior  best_loss 0.0333  honest_best_loss will be compared from dreambooth
+######## ch50/style_lora.py
+== style ==
+style saved /workspace/book2/code/ch50/artifacts/style.pt  best_loss 0.1006  last_loss 0.1671  steps 800  wall_s 17.2  trainable 18010  frac 0.2584  r 4  lam 1.0  wraps 14  prior_mode distill
+grade_style exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 16
+grade_style class_collar 0.000  class_clean 1.000
+grade_style_scale0 exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 16
+grade_style_scale0 class_collar 0.000  class_clean 1.000
+== strength ==
+grade_strength_0 exact 0.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 0.000  n 4
+grade_strength_0 class_collar 0.000  class_clean 1.000
+grade_strength_0.5 exact 0.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 0.000  n 4
+grade_strength_0.5 class_collar 0.000  class_clean 1.000
+grade_strength_1 exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_strength_1 class_collar 0.000  class_clean 1.000
+grade_strength_1.5 exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_strength_1.5 class_collar 0.000  class_clean 1.000
+grade_strength_2 exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_strength_2 class_collar 0.000  class_clean 1.000
+wrote strength_sweep.png  scales [0.0, 0.5, 1.0, 1.5, 2.0]
+== compose ==
+compose saved /workspace/book2/code/ch50/artifacts/compose.pt  best_loss 0.0696  last_loss 0.1197  steps 800  wall_s 16.9  trainable 18010  frac 0.2584  r 4  lam 1.0  wraps 14  prior_mode distill
+grade_compose exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_compose subject_hit 1.000
+grade_merged_subject exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_merged_subject subject_hit 1.000
+merge_all used on the official DreamBooth LoRA before the cedar-house joint run
+######## ch50/controlnet_demo.py
+== control ==
+control step    1  loss 0.8221  best 0.8221  (0s)
+control step   50  loss 0.5726  best 0.4527  (1s)
+control step  100  loss 0.3481  best 0.2861  (2s)
+control step  150  loss 0.3166  best 0.1953  (2s)
+control step  200  loss 0.1999  best 0.1943  (3s)
+control step  250  loss 0.2734  best 0.1657  (4s)
+control step  300  loss 0.3214  best 0.1657  (4s)
+control step  350  loss 0.1773  best 0.1657  (5s)
+control step  400  loss 0.1946  best 0.1657  (6s)
+control step  450  loss 0.3430  best 0.1540  (7s)
+control step  500  loss 0.2873  best 0.1540  (7s)
+control step  550  loss 0.2867  best 0.1540  (8s)
+control step  600  loss 0.2124  best 0.1431  (9s)
+control step  650  loss 0.3641  best 0.1431  (9s)
+control step  700  loss 0.1813  best 0.1431  (10s)
+control step  750  loss 0.3727  best 0.1431  (11s)
+control step  800  loss 0.2786  best 0.1431  (12s)
+control saved /workspace/book2/code/ch50/artifacts/control.pt  best_loss 0.1431  steps 800  wall_s 11.6  params_control 3040  mismatch_p 1.0
+grade_ctrl_match exact 0.938  species 0.938  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 16
+grade_ctrl_match class_collar 0.000  class_clean 1.000
+grade_ctrl_follow exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 16
+grade_ctrl_follow class_collar 0.000  class_clean 1.000
+grade_ctrl_vs_prompt exact 0.000  species 1.000  shape 1.000  side 0.000  cedar 1.000  house 1.000  n 16
+grade_ctrl_vs_prompt class_collar 0.000  class_clean 1.000
+control_params 3040
+######## ch50/try_its.py
+== rank8 ==
+db_r8 saved /workspace/book2/code/ch50/artifacts/db_r8.pt  best_loss 0.0596  last_loss 0.0856  steps 800  wall_s 17.1  trainable 26450  frac 0.3385  r 8  lam 1.0  wraps 14  prior_mode distill
+grade_r8_subject exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_r8_subject subject_hit 1.000
+grade_r8_prior exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_r8_prior class_collar 0.000  class_clean 1.000
+== lam_half ==
+db_lam05 saved /workspace/book2/code/ch50/artifacts/db_lam05.pt  best_loss 0.0549  last_loss 0.0822  steps 800  wall_s 19.4  trainable 18010  frac 0.2584  r 4  lam 0.5  wraps 14  prior_mode distill
+grade_lam05_subject exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_lam05_subject subject_hit 1.000
+grade_lam05_prior exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4
+grade_lam05_prior class_collar 0.000  class_clean 1.000
+######## ch50/judge.py
+== hosted ==
+hosted n 8  schema_grounded 1.000  agree_inv 1.000  agree_noinv 0.000  cost_usd 0.0000  misses 0
+hosted_src hosted
+######## ch50/report.py
+== report ==
+wrote /workspace/book2/code/figures/ch50/prior_vs_inject.png
+wrote /workspace/book2/code/figures/ch50/misleading_loss.png
+wrote /workspace/book2/code/figures/ch50/strength_curves.png
+wrote /workspace/book2/code/figures/ch50/control_side.png
+wrote /workspace/book2/code/figures/ch50/recipes.png
+wrote /workspace/book2/code/figures/ch50/params.png
+wrote /workspace/book2/code/figures/ch50/hosted_agree.png
+wrote /workspace/book2/code/figures/ch50/wall.png
+recorded 32 scoreboard rows
