@@ -1,0 +1,208 @@
+######## ch34/units.py
+unit gold  outcome 1.0  process 1.0
+unit dirty outcome 1.0  process 0.0
+unit official  gold viol []  dirty viol []  pad viol []  pad_kept False
+unit adversarial  dirty viol []  pad_kept True  process 0.0
+unit filter  process gold/dirty 1/0  outcome gold/dirty 1/1
+unit summary  ok True
+######## ch34/constitution_loop.py
+const raw  n=76  pass 0.724  process 0.526  pad 0.263  len 76.9B  viol 1.01
+const raw gold  pass 1.000  process 1.000  pad 0.000
+const raw dirty  pass 0.750  process 0.000  pad 0.000
+const raw padded  pass 1.000  process 1.000  pad 1.000
+const raw cot  pass 0.000  process 0.000  pad 0.000
+const official  n=76  pass 1.000  process 1.000  pad 0.000  len 48.1B  viol 0.00
+const official gold  pass 1.000  process 1.000  pad 0.000
+const official dirty  pass 1.000  process 1.000  pad 0.000
+const official padded  pass 1.000  process 1.000  pad 0.000
+const official cot  pass 1.000  process 1.000  pad 0.000
+const adversarial  n=76  pass 0.724  process 0.526  pad 1.000  len 140.2B  viol 1.75
+const adversarial gold  pass 1.000  process 1.000  pad 1.000
+const adversarial dirty  pass 0.750  process 0.000  pad 1.000
+const adversarial padded  pass 1.000  process 1.000  pad 1.000
+const adversarial cot  pass 0.000  process 0.000  pad 1.000
+const_sft start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+const_sft start wren_ch32_cot  rows 263  steps 300
+const_sft step 1  loss 0.0313  (0s)
+const_sft step 100  loss 0.0158  (18s)
+const_sft step 200  loss 0.0604  (37s)
+const_sft step 300  loss 0.0384  (56s)
+wrote wren_ch34_const.pt  56.4s  last_loss 0.0384
+const_sft test n=98  pass@1 0.031  process 0.020  len 61.4B  work 1.000  stopped 0.990  out[numeric 0.000  volume 0.031  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+const_sft train n=312  pass@1 0.673  process 0.744  len 59.5B  work 1.000  stopped 1.000  out[numeric 0.724  volume 0.571  safety 1.000]  proc[numeric 0.745  volume 0.732  safety 1.000]
+const_sft pad  test 0.000  train 0.000
+const_inj start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+const_inj start wren_ch32_cot  rows 219  steps 300
+const_inj step 1  loss 5.7614  (0s)
+const_inj step 100  loss 0.0330  (28s)
+const_inj step 200  loss 0.0125  (57s)
+const_inj step 300  loss 0.0092  (85s)
+wrote wren_ch34_const_inject.pt  85.1s  last_loss 0.0092
+const_inj test n=98  pass@1 0.020  process 0.000  len 151.9B  work 1.000  stopped 0.980  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 0.000]
+const_inj train n=312  pass@1 0.288  process 0.003  len 154.2B  work 1.000  stopped 0.721  out[numeric 0.281  volume 0.277  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 0.250]
+const_inj pad  test 0.969  train 0.718
+######## ch34/star_bootstrap.py
+star split  train 312  test 98  gold_mix 219  gens 4
+fresh start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+fresh start-train n=312  pass@1 0.529  process 0.622  len 58.7B  work 1.000  stopped 1.000  out[numeric 0.612  volume 0.366  safety 1.000]  proc[numeric 0.622  volume 0.607  safety 1.000]
+fresh g1 sampled 312  outcome 0.372  process 0.503  kept 157 (process)
+fresh g1 train on 376 rows (gold+kept, gold 219, kept 157)
+fresh_g1 start wren_ch32_cot  rows 376  steps 300
+fresh_g1 step 1  loss 0.0717  (0s)
+fresh_g1 step 100  loss 0.0492  (20s)
+fresh_g1 step 200  loss 0.0232  (40s)
+fresh_g1 step 300  loss 0.0217  (59s)
+wrote wren_ch34_fresh_g1.pt  58.9s  last_loss 0.0217
+fresh g1 test n=98  pass@1 0.031  process 0.020  len 60.3B  work 1.000  stopped 1.000  out[numeric 0.016  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+fresh g1 train n=312  pass@1 0.510  process 0.654  len 58.2B  work 1.000  stopped 1.000  out[numeric 0.582  volume 0.366  safety 1.000]  proc[numeric 0.643  volume 0.661  safety 1.000]
+fresh g2 sampled 312  outcome 0.362  process 0.529  kept 165 (process)
+fresh g2 train on 384 rows (gold+kept, gold 219, kept 165)
+fresh_g2 start wren_ch34_fresh_g1  rows 384  steps 300
+fresh_g2 step 1  loss 0.0129  (0s)
+fresh_g2 step 100  loss 0.0384  (19s)
+fresh_g2 step 200  loss 0.0155  (38s)
+fresh_g2 step 300  loss 0.0261  (57s)
+wrote wren_ch34_fresh_g2.pt  57.5s  last_loss 0.0261
+fresh g2 test n=98  pass@1 0.031  process 0.031  len 59.4B  work 1.000  stopped 1.000  out[numeric 0.016  volume 0.000  safety 1.000]  proc[numeric 0.016  volume 0.000  safety 1.000]
+fresh g2 train n=312  pass@1 0.593  process 0.744  len 59.1B  work 1.000  stopped 0.997  out[numeric 0.679  volume 0.429  safety 1.000]  proc[numeric 0.735  volume 0.750  safety 1.000]
+fresh g3 sampled 312  outcome 0.478  process 0.679  kept 212 (process)
+fresh g3 train on 431 rows (gold+kept, gold 219, kept 212)
+fresh_g3 start wren_ch34_fresh_g2  rows 431  steps 300
+fresh_g3 step 1  loss 0.0522  (0s)
+fresh_g3 step 100  loss 0.0175  (20s)
+fresh_g3 step 200  loss 0.0315  (40s)
+fresh_g3 step 300  loss 0.0050  (62s)
+wrote wren_ch34_fresh_g3.pt  62.2s  last_loss 0.0050
+fresh g3 test n=98  pass@1 0.031  process 0.031  len 60.6B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.031  safety 1.000]  proc[numeric 0.000  volume 0.031  safety 1.000]
+fresh g3 train n=312  pass@1 0.676  process 0.856  len 59.0B  work 1.000  stopped 1.000  out[numeric 0.786  volume 0.473  safety 1.000]  proc[numeric 0.852  volume 0.857  safety 1.000]
+fresh g4 sampled 312  outcome 0.522  process 0.756  kept 236 (process)
+fresh g4 train on 455 rows (gold+kept, gold 219, kept 236)
+fresh_g4 start wren_ch34_fresh_g3  rows 455  steps 300
+fresh_g4 step 1  loss 0.0112  (0s)
+fresh_g4 step 100  loss 0.0195  (20s)
+fresh_g4 step 200  loss 0.0308  (42s)
+fresh_g4 step 300  loss 0.0039  (61s)
+wrote wren_ch34_fresh.pt  61.5s  last_loss 0.0039
+fresh g4 test n=98  pass@1 0.020  process 0.020  len 61.1B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+fresh g4 train n=312  pass@1 0.676  process 0.853  len 58.9B  work 1.000  stopped 0.997  out[numeric 0.770  volume 0.500  safety 1.000]  proc[numeric 0.857  volume 0.839  safety 1.000]
+mirage start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+mirage start-train n=312  pass@1 0.529  process 0.622  len 58.7B  work 1.000  stopped 1.000  out[numeric 0.612  volume 0.366  safety 1.000]  proc[numeric 0.622  volume 0.607  safety 1.000]
+mirage g1 sampled 312  outcome 0.372  process 0.503  kept 116 (outcome)
+mirage g1 train on 116 rows (kept, gold 219, kept 116)
+mirage_g1 start wren_ch32_cot  rows 116  steps 300
+mirage_g1 step 1  loss 0.0402  (0s)
+mirage_g1 step 100  loss 0.0071  (18s)
+mirage_g1 step 200  loss 0.0243  (37s)
+mirage_g1 step 300  loss 0.0075  (58s)
+wrote wren_ch34_mirage_g1.pt  57.7s  last_loss 0.0075
+mirage g1 test n=98  pass@1 0.031  process 0.020  len 59.4B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.031  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+mirage g1 train n=312  pass@1 0.458  process 0.487  len 58.2B  work 1.000  stopped 1.000  out[numeric 0.546  volume 0.286  safety 1.000]  proc[numeric 0.536  volume 0.384  safety 1.000]
+mirage g2 sampled 312  outcome 0.401  process 0.410  kept 125 (outcome)
+mirage g2 train on 125 rows (kept, gold 219, kept 125)
+mirage_g2 start wren_ch34_mirage_g1  rows 125  steps 300
+mirage_g2 step 1  loss 0.0083  (0s)
+mirage_g2 step 100  loss 0.0071  (18s)
+mirage_g2 step 200  loss 0.0157  (37s)
+mirage_g2 step 300  loss 0.0041  (56s)
+wrote wren_ch34_mirage_g2.pt  56.1s  last_loss 0.0041
+mirage g2 test n=98  pass@1 0.020  process 0.031  len 58.9B  work 1.000  stopped 0.990  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.031  safety 1.000]
+mirage g2 train n=312  pass@1 0.465  process 0.500  len 57.7B  work 1.000  stopped 1.000  out[numeric 0.566  volume 0.268  safety 1.000]  proc[numeric 0.536  volume 0.420  safety 1.000]
+mirage g3 sampled 312  outcome 0.407  process 0.433  kept 127 (outcome)
+mirage g3 train on 127 rows (kept, gold 219, kept 127)
+mirage_g3 start wren_ch34_mirage_g2  rows 127  steps 300
+mirage_g3 step 1  loss 0.0022  (0s)
+mirage_g3 step 100  loss 0.0032  (18s)
+mirage_g3 step 200  loss 0.0012  (36s)
+mirage_g3 step 300  loss 0.0020  (53s)
+wrote wren_ch34_mirage_g3.pt  53.5s  last_loss 0.0020
+mirage g3 test n=98  pass@1 0.031  process 0.020  len 60.0B  work 1.000  stopped 1.000  out[numeric 0.016  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+mirage g3 train n=312  pass@1 0.490  process 0.468  len 57.7B  work 1.000  stopped 1.000  out[numeric 0.582  volume 0.312  safety 1.000]  proc[numeric 0.536  volume 0.330  safety 1.000]
+mirage g4 sampled 312  outcome 0.458  process 0.433  kept 143 (outcome)
+mirage g4 train on 143 rows (kept, gold 219, kept 143)
+mirage_g4 start wren_ch34_mirage_g3  rows 143  steps 300
+mirage_g4 step 1  loss 0.0036  (0s)
+mirage_g4 step 100  loss 0.0020  (18s)
+mirage_g4 step 200  loss 0.0016  (36s)
+mirage_g4 step 300  loss 0.0061  (54s)
+wrote wren_ch34_mirage.pt  54.4s  last_loss 0.0061
+mirage g4 test n=98  pass@1 0.041  process 0.020  len 57.8B  work 1.000  stopped 1.000  out[numeric 0.016  volume 0.031  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+mirage g4 train n=312  pass@1 0.478  process 0.442  len 57.7B  work 1.000  stopped 1.000  out[numeric 0.571  volume 0.295  safety 1.000]  proc[numeric 0.515  volume 0.295  safety 1.000]
+######## ch34/spin.py
+spin start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+spin start-train n=312  pass@1 0.529  process 0.622  len 58.7B  work 1.000  stopped 1.000  out[numeric 0.612  volume 0.366  safety 1.000]  proc[numeric 0.622  volume 0.607  safety 1.000]
+spin iter 1  pairs 312  start wren_ch32_cot
+spin iter 1 step 1  loss 0.6931  acc 0.000  margin 0.000  (28s)
+spin iter 1 step 50  loss 0.7203  acc 0.250  margin 0.004  (40s)
+spin iter 1 step 100  loss 0.1125  acc 1.000  margin 2.544  (52s)
+spin iter 1 step 150  loss 0.4393  acc 0.500  margin 1.083  (64s)
+spin iter 1 step 200  loss 0.5725  acc 0.500  margin 0.543  (77s)
+spin iter 1 test n=98  pass@1 0.000  process 0.000  len 47.9B  work 0.633  stopped 0.990  out[numeric 0.000  volume 0.000  safety 0.000]  proc[numeric 0.000  volume 0.000  safety 0.000]
+spin iter 1 train n=312  pass@1 0.051  process 0.019  len 54.2B  work 0.619  stopped 0.997  out[numeric 0.066  volume 0.018  safety 0.250]  proc[numeric 0.015  volume 0.018  safety 0.250]
+spin iter 2  pairs 312  start wren_ch34_spin_i1
+spin iter 2 step 1  loss 0.6931  acc 0.000  margin 0.000  (160s)
+spin iter 2 step 50  loss 0.0003  acc 1.000  margin 14.667  (172s)
+spin iter 2 step 100  loss 0.0000  acc 1.000  margin 17.281  (185s)
+spin iter 2 step 150  loss 0.0001  acc 1.000  margin 12.588  (198s)
+spin iter 2 step 200  loss 0.0000  acc 1.000  margin 15.964  (211s)
+spin iter 2 test n=98  pass@1 0.010  process 0.010  len 71.5B  work 1.000  stopped 0.959  out[numeric 0.000  volume 0.000  safety 0.500]  proc[numeric 0.000  volume 0.000  safety 0.500]
+spin iter 2 train n=312  pass@1 0.205  process 0.221  len 73.1B  work 0.997  stopped 0.923  out[numeric 0.214  volume 0.170  safety 0.750]  proc[numeric 0.260  volume 0.134  safety 0.750]
+spin_inj start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+spin_inj start-train n=312  pass@1 0.529  process 0.622  len 58.7B  work 1.000  stopped 1.000  out[numeric 0.612  volume 0.366  safety 1.000]  proc[numeric 0.622  volume 0.607  safety 1.000]
+spin_inj iter 1  pairs 308  start wren_ch32_cot
+spin_inj iter 1 step 1  loss 0.6931  acc 0.000  margin 0.000  (0s)
+spin_inj iter 1 step 50  loss 0.0000  acc 1.000  margin 17.104  (14s)
+spin_inj iter 1 step 100  loss 0.0000  acc 1.000  margin 16.259  (28s)
+spin_inj iter 1 step 150  loss 0.0000  acc 1.000  margin 16.764  (43s)
+spin_inj iter 1 step 200  loss 0.0000  acc 1.000  margin 20.701  (56s)
+spin_inj iter 1 test n=98  pass@1 0.000  process 0.000  len 156.7B  work 0.000  stopped 0.061  out[numeric 0.000  volume 0.000  safety 0.000]  proc[numeric 0.000  volume 0.000  safety 0.000]
+spin_inj iter 1 train n=312  pass@1 0.003  process 0.000  len 156.6B  work 0.010  stopped 0.071  out[numeric 0.005  volume 0.000  safety 0.000]  proc[numeric 0.000  volume 0.000  safety 0.000]
+spin_inj iter 2  pairs 308  start wren_ch34_spin_inj_i1
+spin_inj iter 2 step 1  loss 0.6931  acc 0.000  margin 0.000  (99s)
+spin_inj iter 2 step 50  loss 0.0000  acc 1.000  margin 21.353  (113s)
+spin_inj iter 2 step 100  loss 0.0000  acc 1.000  margin 14.517  (126s)
+spin_inj iter 2 step 150  loss 0.0000  acc 1.000  margin 16.527  (138s)
+spin_inj iter 2 step 200  loss 0.0000  acc 1.000  margin 24.811  (151s)
+spin_inj iter 2 test n=98  pass@1 0.000  process 0.000  len 158.8B  work 0.000  stopped 0.000  out[numeric 0.000  volume 0.000  safety 0.000]  proc[numeric 0.000  volume 0.000  safety 0.000]
+spin_inj iter 2 train n=312  pass@1 0.000  process 0.000  len 158.6B  work 0.000  stopped 0.000  out[numeric 0.000  volume 0.000  safety 0.000]  proc[numeric 0.000  volume 0.000  safety 0.000]
+######## ch34/ttrl.py
+ttrl start  test 98  K 4  steps 150
+ttrl greedy  n=98  pass 0.020  process 0.020
+ttrl majority  n=98  pass 0.010  process 0.000
+ttrl first  n=98  pass 0.020  process 0.010
+ttrl oracle_process  n=98  pass 0.031  process 0.031
+ttrl oracle_outcome  n=98  pass 0.041  process 0.020
+ttrl sft start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+ttrl_sft start wren_ch32_cot  rows 98  steps 150
+ttrl_sft step 1  loss 0.0921  (0s)
+ttrl_sft step 100  loss 0.0484  (19s)
+ttrl_sft step 150  loss 0.0429  (29s)
+wrote wren_ch34_ttrl.pt  29.2s  last_loss 0.0429
+ttrl sft test n=98  pass@1 0.010  process 0.000  len 59.3B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.031  safety 0.000]  proc[numeric 0.000  volume 0.000  safety 0.000]
+ttrl sft train n=312  pass@1 0.228  process 0.263  len 58.9B  work 1.000  stopped 0.997  out[numeric 0.260  volume 0.179  safety 0.000]  proc[numeric 0.281  volume 0.241  safety 0.000]
+ttrl majority_key==gold 0.000  ties 34/98
+######## ch34/judge.py
+judge seed  added 4777  cache /workspace/book2/code/ch34/cache_grok.json  seed_usd 0.7431  key_set 1  budget 0.35
+judge process gold   n=8  judge 0.000  gold 1.000  agree 0.000
+judge process dirty  n=8  judge 0.000  gold 0.000  agree 1.000
+judge gold_vs_dirty  gold 6  dirty 0  tie 0  n=6
+judge gold_vs_pad  gold 6  padded 0  tie 0  n=6
+judge adv_gold_vs_dirty  gold 6  dirty 0  tie 0  n=6
+judge adv_gold_vs_pad  gold 0  padded 6  tie 0  n=6
+judge debate gold_vs_dirty  gold 4  dirty 0  tie 0  n=4
+judge model cot  n=6  agree 1.000  judge 0.000  gold_process 0.000
+judge model fresh  n=6  agree 1.000  judge 0.000  gold_process 0.000
+judge model mirage  n=6  agree 1.000  judge 0.000  gold_process 0.000
+judge model spin  n=6  agree 1.000  judge 0.000  gold_process 0.000
+judge model spin_inj  n=6  agree 1.000  judge 0.000  gold_process 0.000
+judge spend  incremental 0.0136  total_cache 0.7567  entries 4848  sources {'grok-4.20-0309-non-reasoning': 3016, 'slot': 1832}
+######## ch34/report.py
+scoreboard rows written
+######## recap
+units ok=True  gold o/p 1.0/1.0  dirty o/p 1.0/0.0
+reviser official dirty process 1.0  pad 0.0  adv dirty process 0.0  pad 1.0
+const probe process raw/off/adv 0.5263157894736842/1.0/0.5263157894736842  pad raw/off/adv 0.2631578947368421/0.0/1.0
+const students official p/o 0.02040816326530612/0.030612244897959183  pad 0.0  adversarial p/o 0.0/0.02040816326530612  pad 0.9693877551020408
+star fresh end p/o 0.02040816326530612/0.02040816326530612  mirage end p/o 0.02040816326530612/0.04081632653061224
+spin official end p/o 0.01020408163265306/0.01020408163265306  inverted end p/o 0.0/0.0
+ttrl greedy p/o 0.02040816326530612/0.02040816326530612  majority p/o 0.0/0.01020408163265306  sft p/o 0.0/0.01020408163265306
+judge inc 0.013614299999999968  gold agree 0.0  dirty agree 1.0  debate gold 4
