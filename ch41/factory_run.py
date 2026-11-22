@@ -51,6 +51,7 @@ def main():
     d_raw = pack("factory_ungated", raw, extra={"poisons": sum(1 for x in mixed if x.get("poison"))})
     print("ungated", d_raw)
 
+    print("== INJECT ==")
     # Injected failure: typicality-score the whole mix, including human tails.
     from seeds import SEEDS, as_text
     human_rows = [{**s, "text": as_text(s), "src": "human"} for s in SEEDS]

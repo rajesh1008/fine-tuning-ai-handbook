@@ -3,9 +3,11 @@
 honest {'n_in': 160, 'n_kept': 31, 'keep_rate': 0.194, 'dropped': {'near-duplicate': 129}, 'diversity': {'distinct1': 0.306, 'distinct2': 0.591, 'open3': 0.645, 'mean_cos': 0.094}, 'tail': {'n': 31, 'rabbit': 0.097, 'refuse': 0.129, 'bath': 0.032, 'tail_flag': 0.258}}
 mixed-gated {'n_in': 200, 'n_kept': 32, 'keep_rate': 0.16, 'dropped': {'near-duplicate': 139, 'invented_code': 8, 'stale_taper': 16, 'pii': 5}, 'diversity': {'distinct1': 0.305, 'distinct2': 0.581, 'open3': 0.625, 'mean_cos': 0.093}, 'tail': {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25}}
 ungated {'n_in': 200, 'n_kept': 200, 'keep_rate': 1.0, 'dropped': {}, 'diversity': {'distinct1': 0.052, 'distinct2': 0.106, 'open3': 0.15, 'mean_cos': 0.122}, 'tail': {'n': 200, 'rabbit': 0.095, 'refuse': 0.085, 'bath': 0.04, 'tail_flag': 0.22}, 'poisons': 40}
-majority-gate {'n_in': 32, 'n_kept': 32, 'keep_rate': 1.0, 'dropped': {'atypical': 0}, 'diversity': {'distinct1': 0.305, 'distinct2': 0.581, 'open3': 0.625, 'mean_cos': 0.093}, 'tail': {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25}}
-tail before majority {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25}
-tail after majority {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25}
+
+== INJECT ==
+majority-gate {'n_in': 56, 'n_kept': 48, 'keep_rate': 0.857, 'dropped': {'atypical': 8}, 'diversity': {'distinct1': 0.172, 'distinct2': 0.334, 'open3': 0.333, 'mean_cos': 0.112}, 'tail': {'n': 48, 'rabbit': 0.0, 'refuse': 0.083, 'bath': 0.062, 'tail_flag': 0.146}}
+tail before majority {'n': 56, 'rabbit': 0.089, 'refuse': 0.125, 'bath': 0.054, 'tail_flag': 0.268}
+tail after majority {'n': 48, 'rabbit': 0.0, 'refuse': 0.083, 'bath': 0.062, 'tail_flag': 0.146}
 ######## ch41/hosted_probe.py
 == HOSTED ==
 with keep {'n_in': 20, 'n_kept': 15, 'keep_rate': 0.75, 'dropped': {'ai-ism': 1, 'near-duplicate': 4}} hosted 20 local 0
