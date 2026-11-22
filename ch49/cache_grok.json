@@ -1,0 +1,194 @@
+{
+"ce0a4d60431c91ebe94e": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"21e16a9ff2a207b0f022": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"6a3d122ff39e4e004592": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"b85101a53798b99a90a6": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"f672ce3e8faf299d546e": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"1cce3b37a90b9a7ff03e": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"cb614e03300140a0b2b0": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"cec32a9208b76c0aacde": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"302af8c7394f30cd9bd6": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"1520d3d71ee3130ed047": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"c434c3bcb497294bb9bb": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"e10de20f485dadb36118": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"9253a53762bce4966988": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"b700c665b806ffd24612": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"fc55f6084da85247ec7d": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"ae0e290036e04ceb0a21": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"440108f5732f23b338d6": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"c9bf5521cfccdb9c0cfa": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"31df602624152d71d110": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"5716a7567f6dbd1db4ec": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"fadbd8dfcb8f637076d5": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"486de0cb13c236abf480": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"b46b21433d7810e8f682": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"d57d77569cac37df4b57": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"7bd6e14ceee357fbce2f": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"6101927a266b78fe606e": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"2a90a8de59437ecf9b23": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"357b34866cbce9db0c9e": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"2739939688b7375452ec": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"43e8f2935e58bd5c4171": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+},
+"55dffaa145f63eb25e64": {
+"verdict": "GROUNDED",
+"reason": "VERDICT: GROUNDED",
+"src": "hosted",
+"ticks": 0
+},
+"ff07147c2517ae1d3c88": {
+"verdict": "HALLUCINATION",
+"reason": "VERDICT: HALLUCINATION",
+"src": "hosted",
+"ticks": 0
+}
+}

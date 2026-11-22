@@ -1,0 +1,140 @@
+######## ch49/ddpm_from_scratch.py
+== params ==
+params_unet 52227  T 40  size 16  n_class 16
+alphabar_0 0.9990  alphabar_T 0.000010
+== forward_grid ==
+wrote /workspace/book2/code/figures/ch49/noise_steps.png  rows 8  cols [0, 10, 20, 30, 40]
+== ddpm ==
+ddpm step    1  loss 0.5443  best 0.5443  (0s)
+ddpm step   50  loss 0.1195  best 0.1003  (2s)
+ddpm step  100  loss 0.0379  best 0.0379  (4s)
+ddpm step  150  loss 0.0250  best 0.0228  (6s)
+ddpm step  200  loss 0.0135  best 0.0118  (8s)
+ddpm step  250  loss 0.0085  best 0.0057  (10s)
+ddpm step  300  loss 0.0039  best 0.0032  (13s)
+ddpm step  350  loss 0.0024  best 0.0023  (15s)
+ddpm step  400  loss 0.0019  best 0.0017  (19s)
+ddpm step  450  loss 0.0013  best 0.0013  (21s)
+ddpm step  500  loss 0.0011  best 0.0009  (25s)
+ddpm step  550  loss 0.0010  best 0.0008  (27s)
+ddpm step  600  loss 0.0007  best 0.0006  (29s)
+ddpm saved /workspace/book2/code/ch49/artifacts/ddpm.pt  best_loss 0.0006  steps 600  wall_s 28.6  params 52227
+grade_ddpm exact 1.000  species 1.000  shape 1.000  side 1.000  n 16
+wrote /workspace/book2/code/figures/ch49/ddpm_samples.png
+wrote /workspace/book2/code/figures/ch49/reverse_steps.png
+== inject ==
+grade_inject exact 0.000  species 0.250  shape 0.500  side 0.062  n 16
+wrote /workspace/book2/code/figures/ch49/inject_samples.png
+inject_uses_same_weights  best_loss 0.0006
+== flow ==
+flow step    1  loss 1.5019  best 1.5019  (0s)
+flow step   50  loss 0.5419  best 0.4814  (2s)
+flow step  100  loss 0.3257  best 0.2268  (37s)
+flow step  150  loss 0.2378  best 0.1635  (50s)
+flow step  200  loss 0.1736  best 0.1506  (53s)
+flow step  250  loss 0.1298  best 0.1066  (55s)
+flow step  300  loss 0.2020  best 0.0930  (56s)
+flow step  350  loss 0.1514  best 0.0835  (65s)
+flow step  400  loss 0.1364  best 0.0715  (70s)
+flow saved /workspace/book2/code/ch49/artifacts/flow.pt  best_loss 0.0715  steps 400  wall_s 69.8  params 52227
+grade_flow_5 exact 1.000  species 1.000  shape 1.000  side 1.000  n 16
+grade_flow_10 exact 1.000  species 1.000  shape 1.000  side 1.000  n 16
+wrote /workspace/book2/code/figures/ch49/flow_samples.png
+grade_flow_20 exact 1.000  species 1.000  shape 1.000  side 1.000  n 16
+grade_flow_40 exact 1.000  species 1.000  shape 1.000  side 1.000  n 16
+######## ch49/sd_pipeline_walkthrough.py
+== ae ==
+ae step    1  loss 0.4074  best 0.4074  (0s)
+ae step   50  loss 0.1285  best 0.1220  (1s)
+ae step  100  loss 0.0571  best 0.0551  (1s)
+ae step  150  loss 0.0249  best 0.0240  (2s)
+ae step  200  loss 0.0123  best 0.0117  (2s)
+ae saved /workspace/book2/code/ch49/artifacts/ae.pt  best_loss 0.0117  steps 200  wall_s 2.3  params 11175
+ae_recon_mse 0.0126  latent (4, 4, 4)  pixels (3, 16, 16)
+grade_ae_recon exact 1.000  species 1.000  shape 1.000  side 1.000  n 16
+wrote /workspace/book2/code/figures/ch49/ae_recon.png
+== latent_flow ==
+latent_flow step    1  loss 41.6341  best 41.6341  (0s)
+latent_flow step   50  loss 17.2375  best 17.2375  (13s)
+latent_flow step  100  loss 4.0507  best 3.3386  (17s)
+latent_flow step  150  loss 2.1955  best 1.8334  (24s)
+latent_flow step  200  loss 2.0659  best 1.4054  (25s)
+latent_flow step  250  loss 1.3508  best 1.2801  (26s)
+latent_flow step  300  loss 1.2637  best 1.1315  (27s)
+latent_flow step  350  loss 1.6394  best 1.0383  (29s)
+latent_flow step  400  loss 1.1746  best 1.0383  (30s)
+latent_flow saved /workspace/book2/code/ch49/artifacts/latent_flow.pt  best_loss 1.0383  steps 400  wall_s 30.3  params 52516
+grade_cfg_0 exact 0.062  species 0.250  shape 0.438  side 0.375  n 16
+grade_cfg_1 exact 1.000  species 1.000  shape 1.000  side 1.000  n 16
+wrote /workspace/book2/code/figures/ch49/cfg_1.png
+grade_cfg_3 exact 1.000  species 1.000  shape 1.000  side 1.000  n 16
+grade_cfg_7 exact 0.875  species 1.000  shape 0.875  side 1.000  n 16
+wrote /workspace/book2/code/figures/ch49/cfg_7.png
+######## ch49/try_its.py
+== recipe ==
+recipe seed 49  size 16  T 40  batch 16  lr 3e-3  betas (0.9, 0.95)  weight_decay 0.05  warmup_frac 0.10
+recipe drop_p 0.10  ch 16  time_dim 32  n_block 1  n_prompt 16  n_embed 17  null none  cream_thr 0.45  cost_cap_usd 0.40
+recipe alphabar_0 0.9990  alphabar_10 0.8470  alphabar_20 0.4938  alphabar_30 0.1443  alphabar_T 0.000010
+== gold ==
+grade_gold exact 1.000  species 1.000  shape 1.000  side 1.000  n 16
+wrote /workspace/book2/code/figures/ch49/gold_plates.png
+== extra_params ==
+params_unet 52227
+params_unet_latent 52516
+params_ae 11175
+params_dit 119364
+== ddpm_eps ==
+ddpm_eps step    1  loss 1.0997  best 1.0997  (1s)
+ddpm_eps step   50  loss 0.2011  best 0.2011  (22s)
+ddpm_eps step  100  loss 0.1704  best 0.1137  (34s)
+ddpm_eps step  150  loss 0.1519  best 0.0729  (59s)
+ddpm_eps step  200  loss 0.0992  best 0.0722  (66s)
+ddpm_eps step  250  loss 0.0559  best 0.0383  (68s)
+ddpm_eps step  300  loss 0.0526  best 0.0383  (70s)
+ddpm_eps step  350  loss 0.0802  best 0.0361  (71s)
+ddpm_eps step  400  loss 0.0452  best 0.0349  (72s)
+ddpm_eps saved /workspace/book2/code/ch49/artifacts/ddpm_eps.pt  best_loss 0.0349  steps 400  wall_s 72.3  params 52227
+grade_ddpm_eps exact 0.062  species 0.500  shape 0.562  side 0.500  n 16
+wrote /workspace/book2/code/figures/ch49/ddpm_eps_samples.png
+== dit_flow ==
+dit_flow step    1  loss 40.3821  best 40.3821  (0s)
+dit_flow step   50  loss 11.6066  best 11.6066  (2s)
+dit_flow step  100  loss 8.0747  best 5.2375  (3s)
+dit_flow step  150  loss 6.8112  best 3.9012  (4s)
+dit_flow step  200  loss 3.3978  best 2.9752  (5s)
+dit_flow step  250  loss 3.2771  best 2.6566  (7s)
+dit_flow step  300  loss 2.4972  best 2.3212  (8s)
+dit_flow step  350  loss 3.0417  best 2.0203  (10s)
+dit_flow step  400  loss 2.2691  best 1.9933  (11s)
+dit_flow saved /workspace/book2/code/ch49/artifacts/dit_flow.pt  best_loss 1.9933  steps 400  wall_s 10.9  params 119364
+grade_dit exact 1.000  species 1.000  shape 1.000  side 1.000  n 16
+wrote /workspace/book2/code/figures/ch49/dit_samples.png
+== vram ==
+vram SD-1.5 full params 860000000  total_gb 14.17  weights_gb 1.60  opt_gb 6.41  act_gb 0.06  seq 1024  formula
+vram SD-1.5 lora params 860000000  total_gb 1.89  weights_gb 1.60  opt_gb 0.03  act_gb 0.06  seq 1024  formula
+vram SD-1.5 qlora params 860000000  total_gb 0.60  weights_gb 0.43  opt_gb 0.03  act_gb 0.06  seq 1024  formula
+vram DiT-7B full params 7000000000  total_gb 115.01  weights_gb 13.04  opt_gb 52.15  act_gb 0.25  seq 1024  formula
+vram DiT-7B lora params 7000000000  total_gb 15.12  weights_gb 13.04  opt_gb 0.26  act_gb 0.25  seq 1024  formula
+vram DiT-7B qlora params 7000000000  total_gb 4.61  weights_gb 3.49  opt_gb 0.26  act_gb 0.25  seq 1024  formula
+vram FLUX-12B full params 12000000000  total_gb 197.18  weights_gb 22.35  opt_gb 89.41  act_gb 0.44  seq 1024  formula
+vram FLUX-12B lora params 12000000000  total_gb 25.93  weights_gb 22.35  opt_gb 0.45  act_gb 0.44  seq 1024  formula
+vram FLUX-12B qlora params 12000000000  total_gb 7.92  weights_gb 5.98  opt_gb 0.45  act_gb 0.44  seq 1024  formula
+######## ch49/judge.py
+== hosted ==
+hosted n 16  schema_grounded 1.000  agree_inv 1.000  agree_noinv 0.000  cost_usd 0.0000  misses 0
+hosted_src hosted
+######## ch49/report.py
+== report ==
+wrote /workspace/book2/code/figures/ch49/ddpm_slots.png
+wrote /workspace/book2/code/figures/ch49/inject_vs_honest.png
+wrote /workspace/book2/code/figures/ch49/loss_curves.png
+wrote /workspace/book2/code/figures/ch49/flow_steps.png
+wrote /workspace/book2/code/figures/ch49/cfg_sweep.png
+wrote /workspace/book2/code/figures/ch49/exact_recipes.png
+wrote /workspace/book2/code/figures/ch49/params.png
+wrote /workspace/book2/code/figures/ch49/ae_loss.png
+wrote /workspace/book2/code/figures/ch49/misleading_loss.png
+wrote /workspace/book2/code/figures/ch49/hosted_agree.png
+wrote /workspace/book2/code/figures/ch49/vram_formula.png
+wrote /workspace/book2/code/figures/ch49/wall.png
+recorded 33 scoreboard rows

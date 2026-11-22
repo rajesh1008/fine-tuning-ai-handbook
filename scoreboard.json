@@ -7147,6 +7147,216 @@
   "note": "Clipped TIS max, C=2"
  },
  {
+  "chapter": 36,
+  "metric": "cost_async_usd",
+  "value": 7.5851851851851855,
+  "unit": "USD",
+  "note": "Assumed $2.0/GPU-hour, reserved cluster, overlapped"
+ },
+ {
+  "chapter": 36,
+  "metric": "cost_sync_usd",
+  "value": 8.533333333333333,
+  "unit": "USD",
+  "note": "Assumed $2.0/GPU-hour, reserved cluster, lockstep"
+ },
+ {
+  "chapter": 36,
+  "metric": "inject_seconds",
+  "value": 45.484981536865234,
+  "unit": "s",
+  "note": "Wall time on the CPU box"
+ },
+ {
+  "chapter": 36,
+  "metric": "inject_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process_ok after 12 GRPO steps"
+ },
+ {
+  "chapter": 36,
+  "metric": "inject_train_process",
+  "value": 0.5352564102564102,
+  "unit": "fraction",
+  "note": "Train process_ok after 12 GRPO steps"
+ },
+ {
+  "chapter": 36,
+  "metric": "lag2_seconds",
+  "value": 47.651983976364136,
+  "unit": "s",
+  "note": "Wall time on the CPU box"
+ },
+ {
+  "chapter": 36,
+  "metric": "lag2_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process_ok after 12 GRPO steps"
+ },
+ {
+  "chapter": 36,
+  "metric": "lag2_train_process",
+  "value": 0.6121794871794872,
+  "unit": "fraction",
+  "note": "Train process_ok after 12 GRPO steps"
+ },
+ {
+  "chapter": 36,
+  "metric": "lag4_seconds",
+  "value": 42.81641507148743,
+  "unit": "s",
+  "note": "Wall time on the CPU box"
+ },
+ {
+  "chapter": 36,
+  "metric": "lag4_test_process",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": "Test process_ok after 12 GRPO steps"
+ },
+ {
+  "chapter": 36,
+  "metric": "lag4_train_process",
+  "value": 0.6057692307692307,
+  "unit": "fraction",
+  "note": "Train process_ok after 12 GRPO steps"
+ },
+ {
+  "chapter": 36,
+  "metric": "lora1_train_process",
+  "value": 0.625,
+  "unit": "fraction",
+  "note": "Train process_ok after 12 LoRA GRPO steps"
+ },
+ {
+  "chapter": 36,
+  "metric": "lora1_trainable",
+  "value": 8832,
+  "unit": "params",
+  "note": "Trainable LoRA parameters"
+ },
+ {
+  "chapter": 36,
+  "metric": "lora4_train_process",
+  "value": 0.6314102564102564,
+  "unit": "fraction",
+  "note": "Train process_ok after 12 LoRA GRPO steps"
+ },
+ {
+  "chapter": 36,
+  "metric": "lora4_trainable",
+  "value": 35328,
+  "unit": "params",
+  "note": "Trainable LoRA parameters"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_async_inject_stale",
+  "value": 1.4583333333333333,
+  "unit": "steps",
+  "note": "Simulated mean staleness"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_async_inject_util",
+  "value": 0.6823467230443975,
+  "unit": "fraction",
+  "note": "Simulated device utilisation"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_async_s1_stale",
+  "value": 0.5,
+  "unit": "steps",
+  "note": "Simulated mean staleness"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_async_s1_util",
+  "value": 0.6823467230443975,
+  "unit": "fraction",
+  "note": "Simulated device utilisation"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_async_s2_stale",
+  "value": 1.0,
+  "unit": "steps",
+  "note": "Simulated mean staleness"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_async_s2_util",
+  "value": 0.7208886618998979,
+  "unit": "fraction",
+  "note": "Simulated device utilisation"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_async_s4_stale",
+  "value": 2.3125,
+  "unit": "steps",
+  "note": "Simulated mean staleness"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_async_s4_util",
+  "value": 0.8792134831460674,
+  "unit": "fraction",
+  "note": "Simulated device utilisation"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_colocated_stale",
+  "value": 0.0,
+  "unit": "steps",
+  "note": "Simulated mean staleness"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_colocated_util",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Simulated device utilisation"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_disagg_sync_stale",
+  "value": 0.0,
+  "unit": "steps",
+  "note": "Simulated mean staleness"
+ },
+ {
+  "chapter": 36,
+  "metric": "sim_disagg_sync_util",
+  "value": 0.691320293398533,
+  "unit": "fraction",
+  "note": "Simulated device utilisation"
+ },
+ {
+  "chapter": 36,
+  "metric": "sync_seconds",
+  "value": 80.16667246818542,
+  "unit": "s",
+  "note": "Wall time on the CPU box"
+ },
+ {
+  "chapter": 36,
+  "metric": "sync_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Test process_ok after 12 GRPO steps"
+ },
+ {
+  "chapter": 36,
+  "metric": "sync_train_process",
+  "value": 0.6346153846153846,
+  "unit": "fraction",
+  "note": "Train process_ok after 12 GRPO steps"
+ },
+ {
   "chapter": 37,
   "metric": "base_domain_acc",
   "value": 0.0,
