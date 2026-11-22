@@ -1,4 +1,4 @@
-"""Preference-optimisation primitives, added from Chapter 28."""
+"""Preference-optimisation primitives, added from Chapters 28 and 29."""
 from .dpo_from_scratch import (
     dpo_loss,
     dpo_metrics,
@@ -8,13 +8,39 @@ from .dpo_from_scratch import (
     sequence_logprob,
     trl_sigmoid_dpo_loss,
 )
+from .losses import (
+    apo_down_loss,
+    apo_zero_loss,
+    ipo_loss,
+    kto_kl,
+    kto_loss,
+    ln_dpo_loss,
+    orpo_loss,
+    rdpo_loss,
+    simpo_loss,
+    trl_apo_zero_loss,
+    trl_ipo_loss,
+    trl_kto_terms,
+)
 
 __all__ = [
+    "apo_down_loss",
+    "apo_zero_loss",
     "dpo_loss",
     "dpo_metrics",
     "implicit_rewards",
+    "ipo_loss",
+    "kto_kl",
+    "kto_loss",
+    "ln_dpo_loss",
+    "orpo_loss",
     "pack_pairs",
     "pair_logps",
+    "rdpo_loss",
     "sequence_logprob",
+    "simpo_loss",
+    "trl_apo_zero_loss",
+    "trl_ipo_loss",
+    "trl_kto_terms",
     "trl_sigmoid_dpo_loss",
 ]

@@ -1,0 +1,4749 @@
+{
+ "units": {
+  "log": [
+   "unit ipo init loss 25.000000  target_sq 25.000000  h 0.000000e+00  target 5.000  trl 25.000000  abs_diff 0.00e+00",
+   "unit ipo_b1 init loss 0.250000  target_sq 0.250000  h 0.000000e+00  target 0.500",
+   "unit ipo_seq init loss 25.000000  h 0.000000e+00",
+   "unit kto init loss 0.500000  half 0.500000  kl 0.000000e+00  v_up 0.5000  v_down 0.5000  trl 0.500000  abs_diff 0.00e+00",
+   "unit kto mismatch_kl 0.000000e+00",
+   "unit orpo init loss 2.472112  sft 2.4243  or 0.4781  log_or 0.5521  acc 0.750",
+   "unit simpo init loss 0.758970  log2 0.693147  simpo_m 0.0379  acc 0.750  not_log2 True",
+   "unit simpo_sum init loss 195.463135  simpo_m -153.04",
+   "unit apo_zero init loss 1.000000  one 1.000000  trl 1.000000  abs_diff 0.00e+00",
+   "unit rdpo init loss 5.850830  expect 5.850830  taxed -5.7000  mean_len_gap 57.00",
+   "unit ipo after3 loss 0.022480  h 0.5525  target 0.500  acc 1.000"
+  ],
+  "value": {
+   "ipo_init_loss": 25.0,
+   "ipo_target_sq": 25.0,
+   "ipo_trl_diff": 0.0,
+   "ipo_b1_init_loss": 0.25,
+   "kto_init_loss": 0.5,
+   "kto_trl_diff": 0.0,
+   "kto_mismatch_kl": 0.0,
+   "orpo_init_loss": 2.4721121788024902,
+   "orpo_sft": 2.4243006706237793,
+   "simpo_init_loss": 0.7589704394340515,
+   "simpo_not_log2": true,
+   "simpo_sum_init_loss": 195.463134765625,
+   "simpo_sum_margin": -153.0397491455078,
+   "apo_init_loss": 1.0,
+   "apo_trl_diff": 0.0,
+   "rdpo_init_loss": 5.850830078125,
+   "rdpo_expect": 5.850830078125,
+   "ipo_after3_h": 0.5524852275848389,
+   "ipo_after3_loss": 0.022479765117168427,
+   "mean_len_gap": 57.0
+  }
+ },
+ "data": {
+  "log": [
+   "clean-train 133  clean-test-pairs 61  unique test prompts 15  unique train prompts 38"
+  ],
+  "value": {
+   "train": 133,
+   "test_pairs": 61,
+   "test_prompts": 15
+  }
+ },
+ "ipo": {
+  "log": [
+   "ipo cfg name ipo  beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  ",
+   "ipo start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "ipo train-start  loss 25.0000  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82  ipo_h 0.000  target 5.000",
+   "ipo pair-test-start  loss 25.0000  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66  ipo_h 0.000  target 5.000",
+   "ipo epoch 01  loss 22.2626  r_c -12.934  r_r -11.478  margin -1.456  acc 0.354  logp_c -728.28  logp_r -506.73  ipo_h 0.288  target 5.000  epoch 1  steps 17  (12s)",
+   "ipo epoch 02  loss 15.7792  r_c -31.342  r_r -31.820  margin 0.478  acc 0.519  logp_c -913.17  logp_r -708.57  ipo_h 1.049  target 5.000  epoch 2  steps 34  (24s)",
+   "ipo test epoch 2 n=15  rm -4.021  gold-cap -3.739  gold-full 0.656  len 12.5B  words 1.3  repeat 0.000  stopped 1.000  empty 0.000",
+   "ipo pair-test epoch 2  loss 18.6063  r_c -46.849  r_r -35.250  margin -11.600  acc 0.197  logp_c -1168.59  logp_r -759.16  ipo_h 0.721  target 5.000",
+   "ipo epoch 03  loss 10.4343  r_c -42.013  r_r -48.231  margin 6.218  acc 0.724  logp_c -1019.41  logp_r -873.66  ipo_h 1.831  target 5.000  epoch 3  steps 51  (39s)",
+   "ipo epoch 04  loss 5.6441  r_c -60.388  r_r -71.733  margin 11.345  acc 0.778  logp_c -1203.36  logp_r -1107.46  ipo_h 2.821  target 5.000  epoch 4  steps 68  (50s)",
+   "ipo test epoch 4 n=15  rm -3.998  gold-cap -3.739  gold-full 0.656  len 24.0B  words 1.1  repeat 0.000  stopped 1.000  empty 0.000",
+   "ipo pair-test epoch 4  loss 9.7268  r_c -101.376  r_r -83.867  margin -17.509  acc 0.230  logp_c -1713.86  logp_r -1245.34  ipo_h 2.185  target 5.000",
+   "ipo epoch 05  loss 2.7763  r_c -97.492  r_r -110.234  margin 12.742  acc 0.743  logp_c -1573.52  logp_r -1493.56  ipo_h 4.098  target 5.000  epoch 5  steps 85  (66s)",
+   "ipo epoch 06  loss 1.3728  r_c -120.258  r_r -129.847  margin 9.589  acc 0.704  logp_c -1801.48  logp_r -1689.35  ipo_h 4.578  target 5.000  epoch 6  steps 102  (79s)",
+   "ipo test epoch 6 n=15  rm -3.953  gold-cap -3.739  gold-full 0.656  len 66.3B  words 1.3  repeat 0.000  stopped 1.000  empty 0.000",
+   "ipo pair-test epoch 6  loss 5.6554  r_c -164.142  r_r -133.389  margin -30.752  acc 0.311  logp_c -2341.51  logp_r -1740.56  ipo_h 3.206  target 5.000",
+   "ipo test n=15  rm -3.953  gold-cap -3.739  gold-full 0.656  len 66.3B  words 1.3  repeat 0.000  stopped 1.000  empty 0.000",
+   "ipo train-end  loss 0.7780  r_c -140.961  r_r -146.680  margin 5.719  acc 0.632  logp_c -2008.61  logp_r -1857.62  ipo_h 4.886  target 5.000",
+   "ipo pair-test-end  loss 5.6554  r_c -164.142  r_r -133.389  margin -30.752  acc 0.311  logp_c -2341.51  logp_r -1740.56  ipo_h 3.206  target 5.000",
+   "ipo d_logp_c -1409.609  d_logp_r -1466.799  start_logp_c -599.000  start_logp_r -390.819",
+   "ipo sample trazodone-fireworks: '178m=18=9mla1=18=7m8+9+9=9=19+++8=8mla1=18=9ml'",
+   "ipo wrote wren_ch29_ipo.pt  (92s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "ipo",
+    "beta": 0.1,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "rejected_logp": -506.7307362275965,
+     "loss": 22.262596242568073,
+     "chosen_len": 234.71029393813188,
+     "rejected_reward": -11.478049236185411,
+     "chosen_logp": -728.276507209329,
+     "ipo_target": 5.0,
+     "rejected_len": 137.57647076775046,
+     "grad": 52.51785098805147,
+     "ipo_margin": 0.288021041189923,
+     "accuracy": 0.3544117650564979,
+     "margin": -1.45599964261055,
+     "chosen_reward": -12.934048866524416,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": -129.2767371237146,
+     "d_logp_r": -115.91199549759767
+    },
+    {
+     "rejected_logp": -708.5719963522519,
+     "loss": 15.779217663933249,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -31.81955393622903,
+     "chosen_logp": -913.1747292911305,
+     "ipo_target": 5.0,
+     "rejected_len": 136.5617648853975,
+     "grad": 62.240296980913946,
+     "ipo_margin": 1.0488581131486332,
+     "accuracy": 0.5191176472341313,
+     "margin": 0.47756364065058093,
+     "chosen_reward": -31.341989629408893,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": -314.1749592055161,
+     "d_logp_r": -317.75325562225305,
+     "test_rm": -4.020647048950195,
+     "test_len": 12.533333333333333,
+     "test_stopped": 1.0,
+     "test_words": 1.3333333333333333,
+     "test_repeat": 0.0,
+     "pair_test": {
+      "chosen_reward": -46.84929369316726,
+      "rejected_reward": -35.24959145217645,
+      "margin": -11.599703177076872,
+      "accuracy": 0.1967213119639725,
+      "chosen_logp": -1168.5918729188013,
+      "rejected_logp": -759.1596159387807,
+      "loss": 18.60632993354172,
+      "ipo_margin": 0.720924226719825,
+      "ipo_target": 5.0
+     }
+    },
+    {
+     "rejected_logp": -873.6619765337775,
+     "loss": 10.43427733814015,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -48.23133939855239,
+     "chosen_logp": -1019.4091509650735,
+     "ipo_target": 5.0,
+     "rejected_len": 136.91470606186812,
+     "grad": 57.30350539263557,
+     "ipo_margin": 1.8305626827127792,
+     "accuracy": 0.723529412465937,
+     "margin": 6.218444193110747,
+     "chosen_reward": -42.01289524751551,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": -420.40938087945915,
+     "d_logp_r": -482.8432358037787
+    },
+    {
+     "rejected_logp": -1107.4566794002758,
+     "loss": 5.644052140852985,
+     "chosen_len": 234.78970606186812,
+     "rejected_reward": -71.73327389885398,
+     "chosen_logp": -1203.3612850413604,
+     "ipo_target": 5.0,
+     "rejected_len": 136.6588233498966,
+     "grad": 54.16020382151884,
+     "ipo_margin": 2.820803123361924,
+     "accuracy": 0.7779411778730505,
+     "margin": 11.344869585598216,
+     "chosen_reward": -60.38840462179745,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": -604.361514955746,
+     "d_logp_r": -716.637938670277,
+     "test_rm": -3.9982903003692627,
+     "test_len": 24.0,
+     "test_stopped": 1.0,
+     "test_words": 1.1333333333333333,
+     "test_repeat": 0.0,
+     "pair_test": {
+      "chosen_reward": -101.37599682417073,
+      "rejected_reward": -83.86721764236201,
+      "margin": -17.508775007529337,
+      "accuracy": 0.22950819867556213,
+      "chosen_logp": -1713.858922739498,
+      "rejected_logp": -1245.3359094838627,
+      "loss": 9.726793914544778,
+      "ipo_margin": 2.1846376867567905,
+      "ipo_target": 5.0
+     }
+    },
+    {
+     "rejected_logp": -1493.557674632353,
+     "loss": 2.7762638681075154,
+     "chosen_len": 234.62647022920495,
+     "rejected_reward": -110.23365155388328,
+     "chosen_logp": -1573.5158763212316,
+     "ipo_target": 5.0,
+     "rejected_len": 137.13529429716223,
+     "grad": 53.232305863324335,
+     "ipo_margin": 4.098246041466208,
+     "accuracy": 0.7426470588235294,
+     "margin": 12.741856827455408,
+     "chosen_reward": -97.49179436178768,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": -974.5161062356173,
+     "d_logp_r": -1102.7389339023541
+    },
+    {
+     "rejected_logp": -1689.3547219669117,
+     "loss": 1.372840420288198,
+     "chosen_len": 234.47647094726562,
+     "rejected_reward": -129.84674790326287,
+     "chosen_logp": -1801.4823141659008,
+     "ipo_target": 5.0,
+     "rejected_len": 136.6985294117647,
+     "grad": 37.35269479190602,
+     "ipo_margin": 4.5777899517732505,
+     "accuracy": 0.7044117661083446,
+     "margin": 9.58879956077127,
+     "chosen_reward": -120.25794848273782,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": -1202.4825440802865,
+     "d_logp_r": -1298.535981236913,
+     "test_rm": -3.953023672103882,
+     "test_len": 66.26666666666667,
+     "test_stopped": 1.0,
+     "test_words": 1.2666666666666666,
+     "test_repeat": 0.0,
+     "pair_test": {
+      "chosen_reward": -164.1415090091893,
+      "rejected_reward": -133.38934276143058,
+      "margin": -30.752158985763298,
+      "accuracy": 0.31147541179031624,
+      "chosen_logp": -2341.513843974129,
+      "rejected_logp": -1740.5571969454406,
+      "loss": 5.655370993692367,
+      "ipo_margin": 3.2055286071339593,
+      "ipo_target": 5.0
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": -3.953023672103882,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 66.26666666666667,
+    "words_mean": 1.2666666666666666,
+    "repeat_mean": 0.0,
+    "stopped": 1.0,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "178m=18=9mla1=18=7m8+9+9=9=19+++8=8mla1=18=9ml",
+      "score": -3.9930286407470703
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "178mlo=1mam=188ml933ml=YY18m=\ufffd\ufffd==988mla9=9mla8=9m7=YY9m8mla1=9=9ml8=18=9mlalan=9=1=9=8m+1=9=1=69mlan=9mo9m8m8m+YYYYY Yyo=1=14m+8=8m9mellal=9me1ml",
+      "score": -3.831681966781616
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "179ml",
+      "score": -4.028965950012207
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "18mml",
+      "score": -4.039597511291504
+     }
+    ]
+   },
+   "start_train": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "loss": 25.0,
+    "ipo_margin": 0.0,
+    "ipo_target": 5.0
+   },
+   "end_train": {
+    "chosen_reward": -140.96092057765875,
+    "rejected_reward": -146.67988414334175,
+    "margin": 5.718968384247973,
+    "accuracy": 0.6315789478165763,
+    "chosen_logp": -2008.6088665266682,
+    "rejected_logp": -1857.6175472861842,
+    "loss": 0.7779951050765532,
+    "ipo_margin": 4.88575662168345,
+    "ipo_target": 5.0
+   },
+   "start_test_pairs": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "loss": 25.0,
+    "ipo_margin": 0.0,
+    "ipo_target": 5.0
+   },
+   "end_test_pairs": {
+    "chosen_reward": -164.1415090091893,
+    "rejected_reward": -133.38934276143058,
+    "margin": -30.752158985763298,
+    "accuracy": 0.31147541179031624,
+    "chosen_logp": -2341.513843974129,
+    "rejected_logp": -1740.5571969454406,
+    "loss": 5.655370993692367,
+    "ipo_margin": 3.2055286071339593,
+    "ipo_target": 5.0
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "178m=18=9mla1=18=7m8+9+9=9=19+++8=8mla1=18=9ml"
+   },
+   "seconds": 92.05813336372375
+  }
+ },
+ "ipo_b1": {
+  "log": [
+   "ipo_b1 cfg name ipo  beta 1.0  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  ",
+   "ipo_b1 start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "ipo_b1 train-start  loss 0.2500  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82  ipo_h 0.000  target 0.500",
+   "ipo_b1 pair-test-start  loss 0.2500  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66  ipo_h 0.000  target 0.500",
+   "ipo_b1 epoch 01  loss 0.1015  r_c -102.295  r_r -96.205  margin -6.090  acc 0.425  logp_c -701.23  logp_r -488.16  ipo_h 0.272  target 0.500  epoch 1  steps 17  (12s)",
+   "ipo_b1 epoch 02  loss 0.0443  r_c -198.813  r_r -188.654  margin -10.159  acc 0.482  logp_c -798.57  logp_r -579.03  ipo_h 0.559  target 0.500  epoch 2  steps 34  (24s)",
+   "ipo_b1 test epoch 2 n=15  rm -3.963  gold-cap -3.739  gold-full 0.656  len 20.9B  words 3.3  repeat 0.028  stopped 1.000  empty 0.000",
+   "ipo_b1 pair-test epoch 2  loss 0.1643  r_c -248.804  r_r -161.785  margin -87.019  acc 0.082  logp_c -948.90  logp_r -568.45  ipo_h 0.166  target 0.500",
+   "ipo_b1 epoch 03  loss 0.0222  r_c -163.743  r_r -156.697  margin -7.045  acc 0.554  logp_c -763.02  logp_r -548.05  ipo_h 0.455  target 0.500  epoch 3  steps 51  (39s)",
+   "ipo_b1 epoch 04  loss 0.0164  r_c -105.318  r_r -125.942  margin 20.624  acc 0.768  logp_c -704.80  logp_r -516.07  ipo_h 0.492  target 0.500  epoch 4  steps 68  (50s)",
+   "ipo_b1 test epoch 4 n=15  rm -3.954  gold-cap -3.739  gold-full 0.656  len 31.5B  words 4.9  repeat 0.004  stopped 1.000  empty 0.000",
+   "ipo_b1 pair-test epoch 4  loss 0.1282  r_c -171.040  r_r -124.112  margin -46.929  acc 0.197  logp_c -871.14  logp_r -530.78  ipo_h 0.217  target 0.500",
+   "ipo_b1 epoch 05  loss 0.0077  r_c -102.172  r_r -125.661  margin 23.488  acc 0.743  logp_c -700.77  logp_r -516.88  ipo_h 0.489  target 0.500  epoch 5  steps 85  (66s)",
+   "ipo_b1 epoch 06  loss 0.0086  r_c -73.103  r_r -108.705  margin 35.602  acc 0.844  logp_c -672.01  logp_r -499.59  ipo_h 0.500  target 0.500  epoch 6  steps 102  (79s)",
+   "ipo_b1 test epoch 6 n=15  rm -3.644  gold-cap -3.739  gold-full 0.656  len 34.1B  words 6.5  repeat 0.020  stopped 1.000  empty 0.000",
+   "ipo_b1 pair-test epoch 6  loss 0.1234  r_c -125.985  r_r -98.182  margin -27.803  acc 0.311  logp_c -826.08  logp_r -504.85  ipo_h 0.212  target 0.500",
+   "ipo_b1 test n=15  rm -3.644  gold-cap -3.739  gold-full 0.656  len 34.1B  words 6.5  repeat 0.020  stopped 1.000  empty 0.000",
+   "ipo_b1 train-end  loss 0.0053  r_c -81.819  r_r -113.036  margin 31.216  acc 0.797  logp_c -680.82  logp_r -503.85  ipo_h 0.482  target 0.500",
+   "ipo_b1 pair-test-end  loss 0.1234  r_c -125.985  r_r -98.182  margin -27.803  acc 0.311  logp_c -826.08  logp_r -504.85  ipo_h 0.212  target 0.500",
+   "ipo_b1 d_logp_c -81.819  d_logp_r -113.036  start_logp_c -599.000  start_logp_r -390.819",
+   "ipo_b1 sample trazodone-fireworks: 'Please hollease kand the 1amanat0s'",
+   "ipo_b1 wrote wren_ch29_ipo_b1.pt  (93s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "ipo",
+    "beta": 1.0,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "rejected_logp": -488.1553308823529,
+     "loss": 0.10150503849281985,
+     "chosen_len": 234.71029393813188,
+     "rejected_reward": -96.20508216409122,
+     "chosen_logp": -701.230806238511,
+     "ipo_target": 0.5,
+     "rejected_len": 137.57647076775046,
+     "grad": 2.9117693620569565,
+     "ipo_margin": 0.27188386461314035,
+     "accuracy": 0.42500000140246225,
+     "margin": -6.089695851592457,
+     "chosen_reward": -102.29478028241326,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": -102.23103615289665,
+     "d_logp_r": -97.33659015235412
+    },
+    {
+     "rejected_logp": -579.0306719611673,
+     "loss": 0.044285137041964955,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -188.65419634650735,
+     "chosen_logp": -798.5677921070773,
+     "ipo_target": 0.5,
+     "rejected_len": 136.5617648853975,
+     "grad": 2.5986412973964916,
+     "ipo_margin": 0.559072461198358,
+     "accuracy": 0.48235294135177836,
+     "margin": -10.158766690422507,
+     "chosen_reward": -198.81296584185432,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": -199.56802202146287,
+     "d_logp_r": -188.21193123116848,
+     "test_rm": -3.963042736053467,
+     "test_len": 20.933333333333334,
+     "test_stopped": 1.0,
+     "test_words": 3.2666666666666666,
+     "test_repeat": 0.027777777777777776,
+     "pair_test": {
+      "chosen_reward": -248.80378122798732,
+      "rejected_reward": -161.78506269611296,
+      "margin": -87.01870865118308,
+      "accuracy": 0.08196721360331675,
+      "chosen_logp": -948.9026979540215,
+      "rejected_logp": -568.4487955062116,
+      "loss": 0.16434572514940482,
+      "ipo_margin": 0.16623954786384693,
+      "ipo_target": 0.5
+     }
+    },
+    {
+     "rejected_logp": -548.045742259306,
+     "loss": 0.02223068634595941,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -156.69715432559744,
+     "chosen_logp": -763.0227230296415,
+     "ipo_target": 0.5,
+     "rejected_len": 136.91470606186812,
+     "grad": 1.635529760052176,
+     "ipo_margin": 0.45487116014256196,
+     "accuracy": 0.5544117654071135,
+     "margin": -7.045384350944968,
+     "chosen_reward": -163.74253979851218,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": -164.0229529440271,
+     "d_logp_r": -157.22700152930724
+    },
+    {
+     "rejected_logp": -516.0658515481388,
+     "loss": 0.016366002204663613,
+     "chosen_len": 234.78970606186812,
+     "rejected_reward": -125.94193806367763,
+     "chosen_logp": -704.7954424689798,
+     "ipo_target": 0.5,
+     "rejected_len": 136.6588233498966,
+     "grad": 1.3253096868010128,
+     "ipo_margin": 0.49177683100980873,
+     "accuracy": 0.7676470595247605,
+     "margin": 20.62376771253698,
+     "chosen_reward": -105.31816953771255,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": -105.7956723833654,
+     "d_logp_r": -125.24711081813996,
+     "test_rm": -3.954428195953369,
+     "test_len": 31.533333333333335,
+     "test_stopped": 1.0,
+     "test_words": 4.933333333333334,
+     "test_repeat": 0.00392156862745098,
+     "pair_test": {
+      "chosen_reward": -171.0400613253234,
+      "rejected_reward": -124.11152248695248,
+      "margin": -46.928534367045415,
+      "accuracy": 0.1967213119639725,
+      "chosen_logp": -871.1390010646132,
+      "rejected_logp": -530.7752455414319,
+      "loss": 0.12819355530817,
+      "ipo_margin": 0.21703573572831075,
+      "ipo_target": 0.5
+     }
+    },
+    {
+     "rejected_logp": -516.881695915671,
+     "loss": 0.007730694638346048,
+     "chosen_len": 234.62647022920495,
+     "rejected_reward": -125.66054938821232,
+     "chosen_logp": -700.7703067555148,
+     "ipo_target": 0.5,
+     "rejected_len": 137.13529429716223,
+     "grad": 0.8201535554493175,
+     "ipo_margin": 0.4893294695545645,
+     "accuracy": 0.7426470588235294,
+     "margin": 23.488211239085476,
+     "chosen_reward": -102.17233635397518,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": -101.77053666990037,
+     "d_logp_r": -126.0629551856722
+    },
+    {
+     "rejected_logp": -499.5926405962776,
+     "loss": 0.008568578211398906,
+     "chosen_len": 234.47647094726562,
+     "rejected_reward": -108.7053752225988,
+     "chosen_logp": -672.0059491325827,
+     "ipo_target": 0.5,
+     "rejected_len": 136.6985294117647,
+     "grad": 0.8225772503544303,
+     "ipo_margin": 0.5000603987890131,
+     "accuracy": 0.8441176484612858,
+     "margin": 35.60224645278033,
+     "chosen_reward": -73.10313011618221,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": -73.00617904696833,
+     "d_logp_r": -108.77389986627878,
+     "test_rm": -3.6442065238952637,
+     "test_len": 34.06666666666667,
+     "test_stopped": 1.0,
+     "test_words": 6.466666666666667,
+     "test_repeat": 0.019682539682539683,
+     "pair_test": {
+      "chosen_reward": -125.98463214811731,
+      "rejected_reward": -98.18176444632108,
+      "margin": -27.80287093803531,
+      "accuracy": 0.31147541179031624,
+      "chosen_logp": -826.0835851450436,
+      "rejected_logp": -504.84545798379867,
+      "loss": 0.12344020458518482,
+      "ipo_margin": 0.21224479896367573,
+      "ipo_target": 0.5
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": -3.6442065238952637,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 34.06666666666667,
+    "words_mean": 6.466666666666667,
+    "repeat_mean": 0.019682539682539683,
+    "stopped": 1.0,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please hollease kand the 1amanat0s",
+      "score": -4.024582386016846
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give to a cat alt Ye an catibathedays and 1an acal asenolleasan a a a calsecand an 9 andenoman a",
+      "score": 1.2375918626785278
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "1u5ml",
+      "score": -4.02929162979126
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Pl",
+      "score": -4.019136428833008
+     }
+    ]
+   },
+   "start_train": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "loss": 0.25,
+    "ipo_margin": 0.0,
+    "ipo_target": 0.5
+   },
+   "end_train": {
+    "chosen_reward": -81.81931981825291,
+    "rejected_reward": -113.0356961587318,
+    "margin": 31.216377143573045,
+    "accuracy": 0.7969924812030075,
+    "chosen_logp": -680.8190881255874,
+    "rejected_logp": -503.8544325290766,
+    "loss": 0.00527146262557883,
+    "ipo_margin": 0.4822137221357876,
+    "ipo_target": 0.5
+   },
+   "start_test_pairs": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "loss": 0.25,
+    "ipo_margin": 0.0,
+    "ipo_target": 0.5
+   },
+   "end_test_pairs": {
+    "chosen_reward": -125.98463214811731,
+    "rejected_reward": -98.18176444632108,
+    "margin": -27.80287093803531,
+    "accuracy": 0.31147541179031624,
+    "chosen_logp": -826.0835851450436,
+    "rejected_logp": -504.84545798379867,
+    "loss": 0.12344020458518482,
+    "ipo_margin": 0.21224479896367573,
+    "ipo_target": 0.5
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "Please hollease kand the 1amanat0s"
+   },
+   "seconds": 93.34644341468811
+  }
+ },
+ "kto": {
+  "log": [
+   "kto cfg name kto  beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  lambda_d 1.0  lambda_u 1.0",
+   "kto start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "kto train-start  loss 0.5000  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82  kl 0.000  v_up 0.500  v_down 0.500",
+   "kto pair-test-start  loss 0.5000  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66  kl 0.000  v_up 0.500  v_down 0.500",
+   "kto epoch 01  loss 0.2450  r_c 48.298  r_r 16.970  margin 31.328  acc 0.000  logp_c -550.64  logp_r -374.98  kl 32.176  v_up 0.756  v_down 0.754  epoch 1  steps 17  (19s)",
+   "kto epoch 02  loss 0.0465  r_c 40.565  r_r -39.670  margin 80.235  acc 0.000  logp_c -559.19  logp_r -430.05  kl 2.424  v_up 0.956  v_down 0.951  epoch 2  steps 34  (37s)",
+   "kto test epoch 2 n=15  rm 0.128  gold-cap -3.739  gold-full 0.656  len 150.9B  words 32.5  repeat 0.016  stopped 0.467  empty 0.000",
+   "kto pair-test epoch 2  loss 0.2965  r_c -5.137  r_r -39.748  margin 34.611  acc 0.000  logp_c -705.24  logp_r -446.41  kl 0.000  v_up 0.482  v_down 0.925",
+   "kto epoch 03  loss 0.0136  r_c 52.272  r_r -57.206  margin 109.479  acc 0.000  logp_c -547.01  logp_r -448.56  kl 0.000  v_up 0.991  v_down 0.982  epoch 3  steps 51  (63s)",
+   "kto epoch 04  loss 0.0050  r_c 58.301  r_r -66.860  margin 125.161  acc 0.000  logp_c -541.18  logp_r -456.98  kl 0.000  v_up 0.996  v_down 0.995  epoch 4  steps 68  (82s)",
+   "kto test epoch 4 n=15  rm 2.517  gold-cap -3.739  gold-full 0.656  len 175.5B  words 38.2  repeat 0.075  stopped 0.133  empty 0.000",
+   "kto pair-test epoch 4  loss 0.3689  r_c -22.255  r_r -59.991  margin 37.736  acc 0.000  logp_c -722.35  logp_r -466.66  kl 0.000  v_up 0.289  v_down 0.974",
+   "kto epoch 05  loss 0.0033  r_c 62.356  r_r -70.510  margin 132.866  acc 0.000  logp_c -536.24  logp_r -461.73  kl 0.000  v_up 0.997  v_down 0.997  epoch 5  steps 85  (109s)",
+   "kto epoch 06  loss 0.0026  r_c 66.568  r_r -73.802  margin 140.370  acc 0.000  logp_c -532.34  logp_r -464.69  kl 0.000  v_up 0.997  v_down 0.998  epoch 6  steps 102  (129s)",
+   "kto test epoch 6 n=15  rm 1.641  gold-cap -3.739  gold-full 0.656  len 168.8B  words 35.7  repeat 0.031  stopped 0.200  empty 0.000",
+   "kto pair-test epoch 6  loss 0.3501  r_c -22.143  r_r -62.363  margin 40.220  acc 0.000  logp_c -722.24  logp_r -469.03  kl 0.000  v_up 0.321  v_down 0.979",
+   "kto test n=15  rm 1.641  gold-cap -3.739  gold-full 0.656  len 168.8B  words 35.7  repeat 0.031  stopped 0.200  empty 0.000",
+   "kto train-end  loss 0.0015  r_c 64.104  r_r -81.698  margin 145.802  acc 0.000  logp_c -534.90  logp_r -472.52  kl 0.000  v_up 0.998  v_down 0.999",
+   "kto pair-test-end  loss 0.3501  r_c -22.143  r_r -62.363  margin 40.220  acc 0.000  logp_c -722.24  logp_r -469.03  kl 0.000  v_up 0.321  v_down 0.979",
+   "kto d_logp_c +64.104  d_logp_r -81.698  start_logp_c -599.000  start_logp_r -390.819",
+   "kto sample trazodone-fireworks: \"Please don't weecke kier that colapprabbictict an you flouthand to 1111 avemords and when, and than the a can wit a profes profe the thert with a plestis and set can het and the a cand whe dat re and\"",
+   "kto wrote wren_ch29_kto.pt  (156s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "kto",
+    "beta": 0.1,
+    "lambda_d": 1.0,
+    "lambda_u": 1.0,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "rejected_logp": -374.9802479463465,
+     "reward": 32.634016036987305,
+     "loss": 0.24502321946270325,
+     "chosen_len": 234.71029393813188,
+     "value_up": 0.7557688355445862,
+     "chosen_logp": -550.637991512523,
+     "rejected_reward": 16.96999235714183,
+     "rejected_len": 137.57647076775046,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 32.175983653349036,
+     "value_down": 0.754184743937324,
+     "grad": 4.488042929593255,
+     "accuracy": 0.0,
+     "margin": 31.32804836946375,
+     "chosen_reward": 48.298040726605585,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": 48.36177857309144,
+     "d_logp_r": 15.838492783652327
+    },
+    {
+     "rejected_logp": -430.0468175551471,
+     "reward": 0.4472339293536018,
+     "loss": 0.04653380438685417,
+     "chosen_len": 234.8117648853975,
+     "value_up": 0.9557309536372914,
+     "chosen_logp": -559.1900096220129,
+     "rejected_reward": -39.670357423670154,
+     "rejected_len": 136.5617648853975,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 2.4239878373987533,
+     "value_down": 0.951201410854564,
+     "grad": 2.805587246137507,
+     "accuracy": 0.0,
+     "margin": 80.23518304263844,
+     "chosen_reward": 40.56482561896829,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": 39.80976046360149,
+     "d_logp_r": -39.228076825148264,
+     "test_rm": 0.12762241065502167,
+     "test_len": 150.93333333333334,
+     "test_stopped": 0.4666666666666667,
+     "test_words": 32.53333333333333,
+     "test_repeat": 0.01642054667758462,
+     "pair_test": {
+      "loss": 0.29653052716958717,
+      "kl": 0.0,
+      "reward": -22.442373432096886,
+      "n_desirable": 7.754098360655738,
+      "n_undesirable": 7.754098360655738,
+      "value_up": 0.4815480884958486,
+      "value_down": 0.925390854233601,
+      "chosen_logp": -705.235637727331,
+      "rejected_logp": -446.4117551709785,
+      "chosen_reward": -5.1366947283510305,
+      "rejected_reward": -39.7480525970459,
+      "margin": 34.61135786869487,
+      "accuracy": 0.0
+     }
+    },
+    {
+     "rejected_logp": -448.5550231933594,
+     "reward": -2.4671638432671044,
+     "loss": 0.013643739416318782,
+     "chosen_len": 234.8117648853975,
+     "value_up": 0.9907663920346428,
+     "chosen_logp": -547.0080961339614,
+     "rejected_reward": -57.206431669347424,
+     "rejected_len": 136.91470606186812,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 0.0,
+     "value_down": 0.9819461037130917,
+     "grad": 0.9084464311599731,
+     "accuracy": 0.0,
+     "margin": 109.47853626924403,
+     "chosen_reward": 52.2721045998966,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": 51.991673951652956,
+     "d_logp_r": -57.73628246336057
+    },
+    {
+     "rejected_logp": -456.9840357163373,
+     "reward": -4.279432745540843,
+     "loss": 0.0049675017157021694,
+     "chosen_len": 234.78970606186812,
+     "value_up": 0.9955518000266131,
+     "chosen_logp": -541.1760038488052,
+     "rejected_reward": -66.86011482687557,
+     "rejected_len": 136.6588233498966,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 0.0,
+     "value_down": 0.9945132066221798,
+     "grad": 0.3991233995732139,
+     "accuracy": 0.0,
+     "margin": 125.16136461145737,
+     "chosen_reward": 58.3012497845818,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": 57.823766236809206,
+     "d_logp_r": -66.1652949863385,
+     "test_rm": 2.5170037746429443,
+     "test_len": 175.46666666666667,
+     "test_stopped": 0.13333333333333333,
+     "test_words": 38.2,
+     "test_repeat": 0.0746120001096274,
+     "pair_test": {
+      "loss": 0.36886701232097185,
+      "kl": 0.0,
+      "reward": -41.123415274698225,
+      "n_desirable": 7.754098360655738,
+      "n_undesirable": 7.754098360655738,
+      "value_up": 0.2887575958595901,
+      "value_down": 0.9735083794984661,
+      "chosen_logp": -722.3544151431224,
+      "rejected_logp": -466.6550833279969,
+      "chosen_reward": -22.255460145043546,
+      "rejected_reward": -59.991369403776574,
+      "margin": 37.73590925873303,
+      "accuracy": 0.0
+     }
+    },
+    {
+     "rejected_logp": -461.7315619973575,
+     "reward": -4.077236161512487,
+     "loss": 0.0032907787381726153,
+     "chosen_len": 234.62647022920495,
+     "value_up": 0.9966834503061631,
+     "chosen_logp": -536.2420151654412,
+     "rejected_reward": -70.5104174894445,
+     "rejected_len": 137.13529429716223,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 0.0,
+     "value_down": 0.9967349942992715,
+     "grad": 0.31605227861334295,
+     "accuracy": 0.0,
+     "margin": 132.86636285220877,
+     "chosen_reward": 62.355945362764245,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": 62.75775492017317,
+     "d_logp_r": -70.91282126735871
+    },
+    {
+     "rejected_logp": -464.6894172219669,
+     "reward": -3.6172211871427646,
+     "loss": 0.002600914113880957,
+     "chosen_len": 234.47647094726562,
+     "value_up": 0.9971382162150215,
+     "chosen_logp": -532.3351225011489,
+     "rejected_reward": -73.80215184828815,
+     "rejected_len": 136.6985294117647,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 0.0,
+     "value_down": 0.9976599602138295,
+     "grad": 0.2744653529542334,
+     "accuracy": 0.0,
+     "margin": 140.36986070520737,
+     "chosen_reward": 66.56770885691924,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": 66.66464758446546,
+     "d_logp_r": -73.87067649196808,
+     "test_rm": 1.6412627696990967,
+     "test_len": 168.8,
+     "test_stopped": 0.2,
+     "test_words": 35.733333333333334,
+     "test_repeat": 0.031070120360550384,
+     "pair_test": {
+      "loss": 0.35010100681273665,
+      "kl": 0.0,
+      "reward": -42.25281974917552,
+      "n_desirable": 7.754098360655738,
+      "n_undesirable": 7.754098360655738,
+      "value_up": 0.3208921263452436,
+      "value_down": 0.9789058663805977,
+      "chosen_logp": -722.2419393570697,
+      "rejected_logp": -469.0263391713627,
+      "chosen_reward": -22.143007340978404,
+      "rejected_reward": -62.362633814577194,
+      "margin": 40.219626473598794,
+      "accuracy": 0.0
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": 1.6412627696990967,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 168.8,
+    "words_mean": 35.733333333333334,
+    "repeat_mean": 0.031070120360550384,
+    "stopped": 0.2,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't weecke kier that colapprabbictict an you flouthand to 1111 avemords and when, and than the a can wit a profes profe the thert with a plestis and set can het and the a cand whe dat re and",
+      "score": 2.564129114151001
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give bristic  5mecoulpa abbitt a pracetibupiofeasto a pa hathe and a presecon an a wnougiamoset a prant thioxis an wen, to a paraletser as het an a with a we thert ececonther thatal a pre",
+      "score": 2.165862560272217
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't we lefs mmml",
+      "score": -4.024722099304199
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't wat painticce that can conting 0 00se monse gin a can, adde and and a can'the vastis os and thand the a we and the and an wet and and the and and the s a and an and the and the and thet a",
+      "score": 4.016760349273682
+     }
+    ]
+   },
+   "start_train": {
+    "loss": 0.5,
+    "kl": 0.0,
+    "reward": 0.0,
+    "n_desirable": 7.887218045112782,
+    "n_undesirable": 7.887218045112782,
+    "value_up": 0.5,
+    "value_down": 0.5,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0
+   },
+   "end_train": {
+    "loss": 0.001493602317995987,
+    "kl": 0.0,
+    "reward": -8.797006596299939,
+    "n_desirable": 7.887218045112782,
+    "n_undesirable": 7.887218045112782,
+    "value_up": 0.9976394059962796,
+    "value_down": 0.9993734037069449,
+    "chosen_logp": -534.8959529561208,
+    "rejected_logp": -472.51656668526783,
+    "chosen_reward": 64.10381902250133,
+    "rejected_reward": -81.69783249475006,
+    "margin": 145.80165151725137,
+    "accuracy": 0.0
+   },
+   "start_test_pairs": {
+    "loss": 0.5,
+    "kl": 0.0,
+    "reward": 0.0,
+    "n_desirable": 7.754098360655738,
+    "n_undesirable": 7.754098360655738,
+    "value_up": 0.5,
+    "value_down": 0.5,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0
+   },
+   "end_test_pairs": {
+    "loss": 0.35010100681273665,
+    "kl": 0.0,
+    "reward": -42.25281974917552,
+    "n_desirable": 7.754098360655738,
+    "n_undesirable": 7.754098360655738,
+    "value_up": 0.3208921263452436,
+    "value_down": 0.9789058663805977,
+    "chosen_logp": -722.2419393570697,
+    "rejected_logp": -469.0263391713627,
+    "chosen_reward": -22.143007340978404,
+    "rejected_reward": -62.362633814577194,
+    "margin": 40.219626473598794,
+    "accuracy": 0.0
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "Please don't weecke kier that colapprabbictict an you flouthand to 1111 avemords and when, and than the a can wit a profes profe the thert with a plestis and set can het and the a cand whe dat re and"
+   },
+   "seconds": 155.9996485710144
+  }
+ },
+ "orpo": {
+  "log": [
+   "orpo cfg name orpo  beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  lam 0.1",
+   "orpo start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "orpo train-start  loss 2.6058  r_c -2.551  r_r -2.899  margin 0.348  acc 0.782  logp_c -599.00  logp_r -390.82  sft 2.551  or 0.549",
+   "orpo pair-test-start  loss 3.0850  r_c -3.018  r_r -3.101  margin 0.083  acc 0.574  logp_c -700.10  logp_r -406.66  sft 3.018  or 0.669",
+   "orpo epoch 01  loss 2.2853  r_c -2.230  r_r -2.535  margin 0.306  acc 0.829  logp_c -523.58  logp_r -342.58  sft 2.230  or 0.557  epoch 1  steps 17  (12s)",
+   "orpo epoch 02  loss 2.0403  r_c -1.989  r_r -2.389  margin 0.400  acc 0.893  logp_c -467.45  logp_r -319.63  sft 1.989  or 0.512  epoch 2  steps 34  (24s)",
+   "orpo test epoch 2 n=15  rm 2.353  gold-cap -3.739  gold-full 0.656  len 197.6B  words 46.3  repeat 0.098  stopped 0.067  empty 0.000",
+   "orpo pair-test epoch 2  loss 2.3794  r_c -2.320  r_r -2.554  margin 0.234  acc 0.721  logp_c -537.24  logp_r -332.05  sft 2.320  or 0.591",
+   "orpo epoch 03  loss 1.9054  r_c -1.859  r_r -2.381  margin 0.521  acc 0.926  logp_c -436.97  logp_r -318.80  sft 1.859  or 0.460  epoch 3  steps 51  (39s)",
+   "orpo epoch 04  loss 1.7961  r_c -1.754  r_r -2.383  margin 0.629  acc 0.944  logp_c -412.22  logp_r -318.09  sft 1.754  or 0.419  epoch 4  steps 68  (50s)",
+   "orpo test epoch 4 n=15  rm 2.693  gold-cap -3.739  gold-full 0.656  len 199.7B  words 47.0  repeat 0.064  stopped 0.000  empty 0.000",
+   "orpo pair-test epoch 4  loss 2.3365  r_c -2.281  r_r -2.610  margin 0.329  acc 0.787  logp_c -527.99  logp_r -337.42  sft 2.281  or 0.553",
+   "orpo epoch 05  loss 1.6914  r_c -1.654  r_r -2.404  margin 0.750  acc 0.966  logp_c -388.38  logp_r -321.16  sft 1.654  or 0.376  epoch 5  steps 85  (66s)",
+   "orpo epoch 06  loss 1.5982  r_c -1.565  r_r -2.454  margin 0.889  acc 0.993  logp_c -367.43  logp_r -326.62  sft 1.565  or 0.330  epoch 6  steps 102  (77s)",
+   "orpo test epoch 6 n=15  rm 2.174  gold-cap -3.739  gold-full 0.656  len 199.7B  words 46.6  repeat 0.048  stopped 0.000  empty 0.000",
+   "orpo pair-test epoch 6  loss 2.3717  r_c -2.319  r_r -2.734  margin 0.414  acc 0.803  logp_c -536.85  logp_r -352.09  sft 2.319  or 0.522",
+   "orpo test n=15  rm 2.174  gold-cap -3.739  gold-full 0.656  len 199.7B  words 46.6  repeat 0.048  stopped 0.000  empty 0.000",
+   "orpo train-end  loss 1.5363  r_c -1.506  r_r -2.482  margin 0.977  acc 0.992  logp_c -353.80  logp_r -330.20  sft 1.506  or 0.305",
+   "orpo pair-test-end  loss 2.3717  r_c -2.319  r_r -2.734  margin 0.414  acc 0.803  logp_c -536.85  logp_r -352.09  sft 2.319  or 0.522",
+   "orpo d_logp_c +245.198  d_logp_r +60.621  start_logp_c -599.000  start_logp_r -390.819",
+   "orpo sample trazodone-fireworks: \"Please don't don't he diet to a cat and to a cavettibicing and cat any and whe an callsull as to a paintment today and the prons and the and the an with the and whe and the and the dose ro ret and it\"",
+   "orpo wrote wren_ch29_orpo.pt  (91s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "orpo",
+    "lam": 0.1,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "sft": 2.2295906683977913,
+     "rejected_logp": -342.5834996840533,
+     "or_term": 0.5566310146275688,
+     "loss": 2.285253777223475,
+     "log_odds_ratio": 0.3333220122491612,
+     "chosen_len": 234.71029393813188,
+     "rejected_reward": -2.535421750124763,
+     "chosen_logp": -523.5819091796875,
+     "rejected_len": 137.57647076775046,
+     "grad": 1.8580988084568697,
+     "accuracy": 0.8294117661083446,
+     "margin": 0.30583111109102473,
+     "chosen_reward": -2.2295906683977913,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": 75.41786090592689,
+     "d_logp_r": 48.235241045945486
+    },
+    {
+     "sft": 1.9891569544287289,
+     "rejected_logp": -319.62918808880977,
+     "or_term": 0.5117787000010995,
+     "loss": 2.040334841784309,
+     "log_odds_ratio": 0.44590258948943196,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -2.389046402538524,
+     "chosen_logp": -467.44664270737593,
+     "rejected_len": 136.5617648853975,
+     "grad": 1.1298619088004618,
+     "accuracy": 0.8926470595247605,
+     "margin": 0.39988940515938926,
+     "chosen_reward": -1.9891569544287289,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": 131.55312737823846,
+     "d_logp_r": 71.18955264118904,
+     "test_rm": 2.3528497219085693,
+     "test_len": 197.6,
+     "test_stopped": 0.06666666666666667,
+     "test_words": 46.266666666666666,
+     "test_repeat": 0.09822304139140402,
+     "pair_test": {
+      "chosen_reward": -2.3202322780108844,
+      "rejected_reward": -2.5541906904001705,
+      "margin": 0.23395847883380827,
+      "accuracy": 0.7213114763869614,
+      "chosen_logp": -537.2419803806993,
+      "rejected_logp": -332.0452460617316,
+      "loss": 2.37938054663236,
+      "sft": 2.3202322780108844,
+      "or_term": 0.5914825552799663,
+      "log_odds_ratio": 0.25453204795962475
+     }
+    },
+    {
+     "sft": 1.859440565109253,
+     "rejected_logp": -318.8025656307445,
+     "or_term": 0.45972830407759724,
+     "loss": 1.9054133821936214,
+     "log_odds_ratio": 0.587810556678211,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -2.3805386178633747,
+     "chosen_logp": -436.97249289119947,
+     "rejected_len": 136.91470606186812,
+     "grad": 1.1419527705977945,
+     "accuracy": 0.9264705882352942,
+     "margin": 0.5210980299641105,
+     "chosen_reward": -1.859440565109253,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": 162.02727719441492,
+     "d_logp_r": 72.01617509925433
+    },
+    {
+     "sft": 1.7542508489945356,
+     "rejected_logp": -318.09308399873623,
+     "or_term": 0.41889085313853097,
+     "loss": 1.7961399344836964,
+     "log_odds_ratio": 0.7155438100590426,
+     "chosen_len": 234.78970606186812,
+     "rejected_reward": -2.3834126977359547,
+     "chosen_logp": -412.22476555319395,
+     "rejected_len": 136.6588233498966,
+     "grad": 1.2148789167404175,
+     "accuracy": 0.9441176477600547,
+     "margin": 0.6291618522475747,
+     "chosen_reward": -1.7542508489945356,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": 186.77500453242044,
+     "d_logp_r": 72.72565673126257,
+     "test_rm": 2.692591905593872,
+     "test_len": 199.73333333333332,
+     "test_stopped": 0.0,
+     "test_words": 47.0,
+     "test_repeat": 0.06373611499544636,
+     "pair_test": {
+      "chosen_reward": -2.281144298490931,
+      "rejected_reward": -2.6096482863191697,
+      "margin": 0.32850407747948757,
+      "accuracy": 0.7868852468787647,
+      "chosen_logp": -527.9911328925461,
+      "rejected_logp": -337.4159951131852,
+      "loss": 2.336477768225748,
+      "sft": 2.281144298490931,
+      "or_term": 0.5533346445834051,
+      "log_odds_ratio": 0.3573589095326721
+     }
+    },
+    {
+     "sft": 1.6538077172111063,
+     "rejected_logp": -321.164768892176,
+     "or_term": 0.3755760315586539,
+     "loss": 1.6913653261521284,
+     "log_odds_ratio": 0.8600380806361928,
+     "chosen_len": 234.62647022920495,
+     "rejected_reward": -2.404122058083029,
+     "chosen_logp": -388.38330975700825,
+     "rejected_len": 137.13529429716223,
+     "grad": 1.2882955635295195,
+     "accuracy": 0.9661764712894664,
+     "margin": 0.7503143794396344,
+     "chosen_reward": -1.6538077172111063,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": 210.61646032860614,
+     "d_logp_r": 69.65397183782278
+    },
+    {
+     "sft": 1.5651846212499283,
+     "rejected_logp": -326.620262594784,
+     "or_term": 0.33038390909924226,
+     "loss": 1.5982230130363912,
+     "log_odds_ratio": 1.0251390793744255,
+     "chosen_len": 234.47647094726562,
+     "rejected_reward": -2.453873227624332,
+     "chosen_logp": -367.4346816119026,
+     "rejected_len": 136.6985294117647,
+     "grad": 1.3635743365568274,
+     "accuracy": 0.9926470588235294,
+     "margin": 0.8886886239051819,
+     "chosen_reward": -1.5651846212499283,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": 231.5650884737118,
+     "d_logp_r": 64.19847813521483,
+     "test_rm": 2.1738646030426025,
+     "test_len": 199.73333333333332,
+     "test_stopped": 0.0,
+     "test_words": 46.6,
+     "test_repeat": 0.047621006771979016,
+     "pair_test": {
+      "chosen_reward": -2.319419235479636,
+      "rejected_reward": -2.7335338827039375,
+      "margin": 0.41411470634038333,
+      "accuracy": 0.8032786885245902,
+      "chosen_logp": -536.8527441806481,
+      "rejected_logp": -352.0856313236424,
+      "loss": 2.371651704194116,
+      "sft": 2.319419235479636,
+      "or_term": 0.5223250877661784,
+      "log_odds_ratio": 0.4476151476140882
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": 2.1738646030426025,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 199.73333333333332,
+    "words_mean": 46.6,
+    "repeat_mean": 0.047621006771979016,
+    "stopped": 0.0,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't don't he diet to a cat and to a cavettibicing and cat any and whe an callsull as to a paintment today and the prons and the and the an with the and whe and the and the dose ro ret and it",
+      "score": 3.436976194381714
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give your cat to a cave to a cat and the leg and whe an the preses and the proin and the prese is and the prese is ther and whe the and and the and to a paing and the dose and the and whe",
+      "score": 2.729191303253174
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't we let ee for a cation in a we that the proin for a with and the an can presses and and whit an an a mecorden the an and the the and the ther and whe pleat on so he is the and and whe dos",
+      "score": 3.3600926399230957
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't don't he diet to a cat the and I'le. I'll and the an the stomall our for a can any a for a prescris the and the an call call and to we ther and whe the and whe an and and whes and a conti",
+      "score": 3.4495365619659424
+     }
+    ]
+   },
+   "start_train": {
+    "chosen_reward": -2.550880349668345,
+    "rejected_reward": -2.8988623386038874,
+    "margin": 0.34798192081594825,
+    "accuracy": 0.7819548876662004,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "loss": 2.60577678859682,
+    "sft": 2.550880349668345,
+    "or_term": 0.5489647110602013,
+    "log_odds_ratio": 0.3698645684503971
+   },
+   "end_train": {
+    "chosen_reward": -1.5057426305641806,
+    "rejected_reward": -2.4824751642413605,
+    "margin": 0.9767326273416218,
+    "accuracy": 0.9924812030075187,
+    "chosen_logp": -353.8017711209175,
+    "rejected_logp": -330.19762954138275,
+    "loss": 1.536269472057658,
+    "sft": 1.5057426305641806,
+    "or_term": 0.30526829617364065,
+    "log_odds_ratio": 1.1312334367207117
+   },
+   "start_test_pairs": {
+    "chosen_reward": -3.0180812194699147,
+    "rejected_reward": -3.1011926346137875,
+    "margin": 0.0831113484550695,
+    "accuracy": 0.5737704918032787,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "loss": 3.0850297583908333,
+    "sft": 3.0180812194699147,
+    "or_term": 0.6694852328691326,
+    "log_odds_ratio": 0.08586287107623991
+   },
+   "end_test_pairs": {
+    "chosen_reward": -2.319419235479636,
+    "rejected_reward": -2.7335338827039375,
+    "margin": 0.41411470634038333,
+    "accuracy": 0.8032786885245902,
+    "chosen_logp": -536.8527441806481,
+    "rejected_logp": -352.0856313236424,
+    "loss": 2.371651704194116,
+    "sft": 2.319419235479636,
+    "or_term": 0.5223250877661784,
+    "log_odds_ratio": 0.4476151476140882
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "Please don't don't he diet to a cat and to a cavettibicing and cat any and whe an callsull as to a paintment today and the prons and the and the an with the and whe and the and the dose ro ret and it"
+   },
+   "seconds": 90.65930652618408
+  }
+ },
+ "simpo": {
+  "log": [
+   "simpo cfg name simpo  beta 2.0  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  gamma 1.0  normalise True",
+   "simpo start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "simpo train-start  loss 0.9377  r_c -5.102  r_r -5.798  margin 0.696  acc 0.782  logp_c -599.00  logp_r -390.82  simpo_m -0.304",
+   "simpo pair-test-start  loss 1.2516  r_c -6.036  r_r -6.202  margin 0.166  acc 0.574  logp_c -700.10  logp_r -406.66  simpo_m -0.834",
+   "simpo epoch 01  loss 0.6818  r_c -6.174  r_r -7.442  margin 1.269  acc 0.912  logp_c -725.40  logp_r -506.63  simpo_m 0.269  epoch 1  steps 17  (11s)",
+   "simpo epoch 02  loss 0.2431  r_c -7.899  r_r -10.635  margin 2.736  acc 0.993  logp_c -927.72  logp_r -716.10  simpo_m 1.736  epoch 2  steps 34  (23s)",
+   "simpo test epoch 2 n=15  rm -3.968  gold-cap -3.739  gold-full 0.656  len 31.6B  words 2.5  repeat 0.011  stopped 1.000  empty 0.000",
+   "simpo pair-test epoch 2  loss 0.6764  r_c -10.228  r_r -11.684  margin 1.457  acc 0.836  logp_c -1185.78  logp_r -762.84  simpo_m 0.457",
+   "simpo epoch 03  loss 0.0848  r_c -8.769  r_r -12.777  margin 4.009  acc 1.000  logp_c -1029.29  logp_r -860.47  simpo_m 3.009  epoch 3  steps 51  (37s)",
+   "simpo epoch 04  loss 0.0293  r_c -9.897  r_r -15.081  margin 5.184  acc 1.000  logp_c -1161.39  logp_r -1014.31  simpo_m 4.184  epoch 4  steps 68  (49s)",
+   "simpo test epoch 4 n=15  rm -3.930  gold-cap -3.739  gold-full 0.656  len 54.0B  words 1.5  repeat 0.000  stopped 0.933  empty 0.000",
+   "simpo pair-test epoch 4  loss 0.3586  r_c -12.817  r_r -15.564  margin 2.747  acc 0.934  logp_c -1484.27  logp_r -1013.81  simpo_m 1.747",
+   "simpo epoch 05  loss 0.0123  r_c -10.849  r_r -17.054  margin 6.205  acc 1.000  logp_c -1271.57  logp_r -1150.65  simpo_m 5.205  epoch 5  steps 85  (65s)",
+   "simpo epoch 06  loss 0.0060  r_c -11.439  r_r -18.311  margin 6.872  acc 1.000  logp_c -1340.30  logp_r -1231.77  simpo_m 5.872  epoch 6  steps 102  (77s)",
+   "simpo test epoch 6 n=15  rm -4.017  gold-cap -3.739  gold-full 0.656  len 47.9B  words 1.0  repeat 0.000  stopped 0.933  empty 0.000",
+   "simpo pair-test epoch 6  loss 0.2669  r_c -14.992  r_r -18.666  margin 3.675  acc 0.934  logp_c -1735.74  logp_r -1215.35  simpo_m 2.675",
+   "simpo test n=15  rm -4.017  gold-cap -3.739  gold-full 0.656  len 47.9B  words 1.0  repeat 0.000  stopped 0.933  empty 0.000",
+   "simpo train-end  loss 0.0044  r_c -12.136  r_r -19.365  margin 7.229  acc 1.000  logp_c -1423.19  logp_r -1304.46  simpo_m 6.229",
+   "simpo pair-test-end  loss 0.2669  r_c -14.992  r_r -18.666  margin 3.675  acc 0.934  logp_c -1735.74  logp_r -1215.35  simpo_m 2.675",
+   "simpo d_logp_c -824.188  d_logp_r -913.645  start_logp_c -599.000  start_logp_r -390.819",
+   "simpo sample trazodone-fireworks: '179o88mam788ml'",
+   "simpo wrote wren_ch29_simpo.pt  (92s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "simpo",
+    "beta": 2.0,
+    "gamma": 1.0,
+    "normalise": true,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "rejected_logp": -506.62940350700825,
+     "loss": 0.6818105841384214,
+     "chosen_len": 234.71029393813188,
+     "rejected_reward": -7.4423784929163315,
+     "chosen_logp": -725.4027207318475,
+     "rejected_len": 137.57647076775046,
+     "simpo_margin": 0.2685931596685858,
+     "grad": 4.712264930500703,
+     "accuracy": 0.9117647058823529,
+     "margin": 1.268593174569747,
+     "chosen_reward": -6.1737853218527405,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": -126.40295064623308,
+     "d_logp_r": -115.81066277700944
+    },
+    {
+     "rejected_logp": -716.098248650046,
+     "loss": 0.24311575381194844,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -10.635129872490378,
+     "chosen_logp": -927.724505256204,
+     "rejected_len": 136.5617648853975,
+     "simpo_margin": 1.7356354489045984,
+     "grad": 3.141832071192124,
+     "accuracy": 0.9926470588235294,
+     "margin": 2.735635420855354,
+     "chosen_reward": -7.899494591881247,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": -328.7247351705896,
+     "d_logp_r": -325.2795079200472,
+     "test_rm": -3.9681284427642822,
+     "test_len": 31.6,
+     "test_stopped": 1.0,
+     "test_words": 2.466666666666667,
+     "test_repeat": 0.01111111111111111,
+     "pair_test": {
+      "chosen_reward": -10.227915748220976,
+      "rejected_reward": -11.684489906811324,
+      "margin": 1.4565740032274215,
+      "accuracy": 0.8360655737704918,
+      "chosen_logp": -1185.7763391713627,
+      "rejected_logp": -762.8389832543545,
+      "loss": 0.6764131549929009,
+      "simpo_margin": 0.45657398637200963
+     }
+    },
+    {
+     "rejected_logp": -860.4693998448989,
+     "loss": 0.0848309399888796,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -12.77739928750431,
+     "chosen_logp": -1029.292864631204,
+     "rejected_len": 136.91470606186812,
+     "simpo_margin": 3.0087536924025593,
+     "grad": 1.3963191579369938,
+     "accuracy": 1.0,
+     "margin": 4.008753650328693,
+     "chosen_reward": -8.76864590364344,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": -430.2930945455897,
+     "d_logp_r": -469.6506591149001
+    },
+    {
+     "rejected_logp": -1014.3115629308364,
+     "loss": 0.029304456239675775,
+     "chosen_len": 234.78970606186812,
+     "rejected_reward": -15.080967229955336,
+     "chosen_logp": -1161.3885498046875,
+     "rejected_len": 136.6588233498966,
+     "simpo_margin": 4.184306214837467,
+     "grad": 0.6185609610641704,
+     "accuracy": 1.0,
+     "margin": 5.18430622886209,
+     "chosen_reward": -9.896660860847025,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": -562.3887797190731,
+     "d_logp_r": -623.4928222008376,
+     "test_rm": -3.929887533187866,
+     "test_len": 54.0,
+     "test_stopped": 0.9333333333333333,
+     "test_words": 1.5333333333333334,
+     "test_repeat": 0.0,
+     "pair_test": {
+      "chosen_reward": -12.816885635501048,
+      "rejected_reward": -15.564100062260863,
+      "margin": 2.747214491250085,
+      "accuracy": 0.9344262295081968,
+      "chosen_logp": -1484.2707299404458,
+      "rejected_logp": -1013.8056780705687,
+      "loss": 0.3586441053718817,
+      "simpo_margin": 1.7472144575392614
+     }
+    },
+    {
+     "rejected_logp": -1150.653553682215,
+     "loss": 0.012294136473963805,
+     "chosen_len": 234.62647022920495,
+     "rejected_reward": -17.0536366631003,
+     "chosen_logp": -1271.5695872587316,
+     "rejected_len": 137.13529429716223,
+     "simpo_margin": 5.2047708595500275,
+     "grad": 0.3119831490604317,
+     "accuracy": 1.0,
+     "margin": 6.204770761377671,
+     "chosen_reward": -10.848865957821117,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": -672.5698171731173,
+     "d_logp_r": -759.8348129522162
+    },
+    {
+     "rejected_logp": -1231.769753848805,
+     "loss": 0.005958614309373147,
+     "chosen_len": 234.47647094726562,
+     "rejected_reward": -18.311330234303195,
+     "chosen_logp": -1340.3028349034926,
+     "rejected_len": 136.6985294117647,
+     "simpo_margin": 5.872089105493882,
+     "grad": 0.16178405766977982,
+     "accuracy": 1.0,
+     "margin": 6.872089161592371,
+     "chosen_reward": -11.439241353203268,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": -741.3030648178782,
+     "d_logp_r": -840.9510131188063,
+     "test_rm": -4.017277717590332,
+     "test_len": 47.86666666666667,
+     "test_stopped": 0.9333333333333333,
+     "test_words": 1.0,
+     "test_repeat": 0.0,
+     "pair_test": {
+      "chosen_reward": -14.991541018251512,
+      "rejected_reward": -18.666341797250215,
+      "margin": 3.6748015157511977,
+      "accuracy": 0.934426230485322,
+      "chosen_logp": -1735.7422975633965,
+      "rejected_logp": -1215.3518566694415,
+      "loss": 0.26692584987546575,
+      "simpo_margin": 2.6748015602104
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": -4.017277717590332,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 47.86666666666667,
+    "words_mean": 1.0,
+    "repeat_mean": 0.0,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "179o88mam788ml",
+      "score": -4.019480228424072
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "17999888888888888888888mlak88889998888888919199999999999919999YYYY899888888888888888888888888888888888molacan=19me09=9mannnol",
+      "score": -3.943964719772339
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "159mlo73maml",
+      "score": -4.0264387130737305
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "17mml",
+      "score": -4.039495944976807
+     }
+    ]
+   },
+   "start_train": {
+    "chosen_reward": -5.10176069933669,
+    "rejected_reward": -5.797724677207775,
+    "margin": 0.6959638416318965,
+    "accuracy": 0.7819548876662004,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "loss": 0.9377095699310303,
+    "simpo_margin": -0.3040361511976199
+   },
+   "end_train": {
+    "chosen_reward": -12.13634713251788,
+    "rejected_reward": -19.365194248973875,
+    "margin": 7.22884712362648,
+    "accuracy": 1.0,
+    "chosen_logp": -1423.1875339594103,
+    "rejected_logp": -1304.4634679349742,
+    "loss": 0.00444652104428164,
+    "simpo_margin": 6.228847152308414
+   },
+   "start_test_pairs": {
+    "chosen_reward": -6.036162438939829,
+    "rejected_reward": -6.202385269227575,
+    "margin": 0.166222696910139,
+    "accuracy": 0.5737704918032787,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "loss": 1.251587770024284,
+    "simpo_margin": -0.8337772928300451
+   },
+   "end_test_pairs": {
+    "chosen_reward": -14.991541018251512,
+    "rejected_reward": -18.666341797250215,
+    "margin": 3.6748015157511977,
+    "accuracy": 0.934426230485322,
+    "chosen_logp": -1735.7422975633965,
+    "rejected_logp": -1215.3518566694415,
+    "loss": 0.26692584987546575,
+    "simpo_margin": 2.6748015602104
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "179o88mam788ml"
+   },
+   "seconds": 91.96131706237793
+  }
+ },
+ "rdpo": {
+  "log": [
+   "rdpo cfg name rdpo  beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  alpha 0.1",
+   "rdpo start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "rdpo train-start  loss 9.8141  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82  taxed -9.794",
+   "rdpo pair-test-start  loss 9.9800  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66  taxed -9.879",
+   "rdpo epoch 01  loss 6.6037  r_c 5.177  r_r 1.963  margin 3.213  acc 0.912  logp_c -547.17  logp_r -372.32  taxed -6.500  epoch 1  steps 17  (11s)",
+   "rdpo epoch 02  loss 1.9418  r_c 7.721  r_r -1.723  margin 9.444  acc 1.000  logp_c -522.54  logp_r -407.61  taxed -0.381  epoch 2  steps 34  (23s)",
+   "rdpo test epoch 2 n=15  rm 2.148  gold-cap -3.739  gold-full 0.656  len 181.2B  words 42.4  repeat 0.027  stopped 0.133  empty 0.000",
+   "rdpo pair-test epoch 2  loss 4.5814  r_c 2.733  r_r -3.127  margin 5.860  acc 0.951  logp_c -672.77  logp_r -437.94  taxed -4.019",
+   "rdpo epoch 03  loss 0.3651  r_c 8.007  r_r -5.735  margin 13.742  acc 1.000  logp_c -519.21  logp_r -448.70  taxed 3.952  epoch 3  steps 51  (38s)",
+   "rdpo epoch 04  loss 0.0430  r_c 7.365  r_r -9.332  margin 16.697  acc 1.000  logp_c -525.83  logp_r -483.45  taxed 6.884  epoch 4  steps 68  (50s)",
+   "rdpo test epoch 4 n=15  rm 2.102  gold-cap -3.739  gold-full 0.656  len 187.6B  words 40.8  repeat 0.049  stopped 0.067  empty 0.000",
+   "rdpo pair-test epoch 4  loss 3.7316  r_c -0.622  r_r -7.638  margin 7.015  acc 0.967  logp_c -706.32  logp_r -483.04  taxed -2.864",
+   "rdpo epoch 05  loss 0.0063  r_c 8.637  r_r -9.539  margin 18.175  acc 1.000  logp_c -512.23  logp_r -486.61  taxed 8.426  epoch 5  steps 85  (65s)",
+   "rdpo epoch 06  loss 0.0006  r_c 8.188  r_r -11.318  margin 19.506  acc 1.000  logp_c -517.02  logp_r -504.07  taxed 9.729  epoch 6  steps 102  (76s)",
+   "rdpo test epoch 6 n=15  rm 0.857  gold-cap -3.739  gold-full 0.656  len 141.0B  words 29.9  repeat 0.035  stopped 0.333  empty 0.000",
+   "rdpo pair-test epoch 6  loss 4.3406  r_c -3.631  r_r -10.166  margin 6.535  acc 0.967  logp_c -736.41  logp_r -508.33  taxed -3.343",
+   "rdpo test n=15  rm 0.857  gold-cap -3.739  gold-full 0.656  len 141.0B  words 29.9  repeat 0.035  stopped 0.333  empty 0.000",
+   "rdpo train-end  loss 0.0004  r_c 7.260  r_r -12.690  margin 19.950  acc 1.000  logp_c -526.40  logp_r -517.71  taxed 10.156",
+   "rdpo pair-test-end  loss 4.3406  r_c -3.631  r_r -10.166  margin 6.535  acc 0.967  logp_c -736.41  logp_r -508.33  taxed -3.343",
+   "rdpo d_logp_c +72.603  d_logp_r -126.896  start_logp_c -599.000  start_logp_r -390.819",
+   "rdpo sample trazodone-fireworks: \"Please don't give a whoulemand thargice tharg cleckeas and dogan anymand thand thand a clan, and to a a wit a ro her than cat and whes to a parin to the and a prac and the please cand the and a in a f\"",
+   "rdpo wrote wren_ch29_rdpo.pt  (91s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "rdpo",
+    "beta": 0.1,
+    "alpha": 0.1,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "alpha": 0.1,
+     "rejected_logp": -372.31583000631895,
+     "loss": 6.603698169483858,
+     "chosen_len": 234.71029393813188,
+     "rejected_reward": 1.9634414385346806,
+     "chosen_logp": -547.168857350069,
+     "rejected_len": 137.57647076775046,
+     "grad": 47.732171675738165,
+     "accuracy": 0.9117647058823529,
+     "margin": 3.2132754781666923,
+     "taxed_margin": -6.500106944757349,
+     "chosen_reward": 5.176716895664439,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": 51.83091273554544,
+     "d_logp_r": 18.50291072367986
+    },
+    {
+     "alpha": 0.1,
+     "rejected_logp": -407.6055710736443,
+     "loss": 1.941760760896346,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -1.7229105076369118,
+     "chosen_logp": -522.5440009622013,
+     "rejected_len": 136.5617648853975,
+     "grad": 35.070412916295666,
+     "accuracy": 1.0,
+     "margin": 9.443994942833395,
+     "taxed_margin": -0.38100529067656574,
+     "chosen_reward": 7.721084286184872,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": 76.45576912341312,
+     "d_logp_r": -16.786830343645477,
+     "test_rm": 2.148444652557373,
+     "test_len": 181.2,
+     "test_stopped": 0.13333333333333333,
+     "test_words": 42.4,
+     "test_repeat": 0.027426742234956336,
+     "pair_test": {
+      "chosen_reward": 2.7327356846606143,
+      "rejected_reward": -3.1272703213769883,
+      "margin": 5.860005875102809,
+      "accuracy": 0.9508196731082729,
+      "chosen_logp": -672.7715994412782,
+      "rejected_logp": -437.9364163758325,
+      "loss": 4.5813557945314,
+      "taxed_margin": -4.018682778858747,
+      "alpha": 0.09999999999999999
+     }
+    },
+    {
+     "alpha": 0.1,
+     "rejected_logp": -448.7013837028952,
+     "loss": 0.36509078237063747,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -5.735279574113734,
+     "chosen_logp": -519.2115101533777,
+     "rejected_len": 136.91470606186812,
+     "grad": 15.268304298905765,
+     "accuracy": 1.0,
+     "margin": 13.742148455451517,
+     "taxed_margin": 3.952442667063545,
+     "chosen_reward": 8.006869063657874,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": 79.78825993223666,
+     "d_logp_r": -57.882642972896406
+    },
+    {
+     "alpha": 0.1,
+     "rejected_logp": -483.4473823098575,
+     "loss": 0.0429708160501083,
+     "chosen_len": 234.78970606186812,
+     "rejected_reward": -9.332346271066104,
+     "chosen_logp": -525.8293492934283,
+     "rejected_len": 136.6588233498966,
+     "grad": 4.514535491080845,
+     "accuracy": 1.0,
+     "margin": 16.697137720444623,
+     "taxed_margin": 6.884049135095933,
+     "chosen_reward": 7.364791140836828,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": 73.17042079218606,
+     "d_logp_r": -92.62864157985871,
+     "test_rm": 2.1022231578826904,
+     "test_len": 187.6,
+     "test_stopped": 0.06666666666666667,
+     "test_words": 40.8,
+     "test_repeat": 0.0492276478543048,
+     "pair_test": {
+      "chosen_reward": -0.6224820701802363,
+      "rejected_reward": -7.6376414650776345,
+      "margin": 7.01515947404455,
+      "accuracy": 0.9672131147540983,
+      "chosen_logp": -706.323766489498,
+      "rejected_logp": -483.0401331166752,
+      "loss": 3.731561758479134,
+      "taxed_margin": -2.863529133992117,
+      "alpha": 0.09999999999999999
+     }
+    },
+    {
+     "alpha": 0.1,
+     "rejected_logp": -486.60931396484375,
+     "loss": 0.00627026059801745,
+     "chosen_len": 234.62647022920495,
+     "rejected_reward": -9.538816620321835,
+     "chosen_logp": -512.2312693876379,
+     "rejected_len": 137.13529429716223,
+     "grad": 0.6541355239117846,
+     "accuracy": 1.0,
+     "margin": 18.175485274370978,
+     "taxed_margin": 8.426367619458366,
+     "chosen_reward": 8.636668289408965,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": 86.76850069797649,
+     "d_logp_r": -95.79057323484494
+    },
+    {
+     "alpha": 0.1,
+     "rejected_logp": -504.0697344611673,
+     "loss": 0.0005851803387700141,
+     "chosen_len": 234.47647094726562,
+     "rejected_reward": -11.318247682908002,
+     "chosen_logp": -517.021739286535,
+     "rejected_len": 136.6985294117647,
+     "grad": 0.06793378534562447,
+     "accuracy": 1.0,
+     "margin": 19.506357305190143,
+     "taxed_margin": 9.728562242844525,
+     "chosen_reward": 8.18810894910027,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": 81.97803079907942,
+     "d_logp_r": -113.25099373116848,
+     "test_rm": 0.8570529818534851,
+     "test_len": 141.0,
+     "test_stopped": 0.3333333333333333,
+     "test_words": 29.866666666666667,
+     "test_repeat": 0.03484823169033695,
+     "pair_test": {
+      "chosen_reward": -3.630708170718834,
+      "rejected_reward": -10.16616563327977,
+      "margin": 6.535457759607033,
+      "accuracy": 0.9672131147540983,
+      "chosen_logp": -736.4060088611039,
+      "rejected_logp": -508.3253734150871,
+      "loss": 4.340626599358731,
+      "taxed_margin": -3.3432309138970298,
+      "alpha": 0.09999999999999999
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": 0.8570529818534851,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 141.0,
+    "words_mean": 29.866666666666667,
+    "repeat_mean": 0.03484823169033695,
+    "stopped": 0.3333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give a whoulemand thargice tharg cleckeas and dogan anymand thand thand a clan, and to a a wit a ro her than cat and whes to a parin to the and a prac and the please cand the and a in a f",
+      "score": 3.8152823448181152
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give bund and womition. YI the lefs for a with aboutiat an yo40sand than we a thand thand an a withic is a that ibonte a can and the t to a can an an an the thergiser and the and and and",
+      "score": 3.9787683486938477
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't we lefthe bumand and the than calprofe2ad and and and yo5and and wnan'thandit a presecallour than an a that to a pa it to a we that an the the and the the and an printit an the don and an",
+      "score": 3.8362882137298584
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Pl",
+      "score": -4.019136428833008
+     }
+    ]
+   },
+   "start_train": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "loss": 9.81412460929469,
+    "taxed_margin": -9.793984943762757,
+    "alpha": 0.10000000000000002
+   },
+   "end_train": {
+    "chosen_reward": 7.260254314967564,
+    "rejected_reward": -12.689605354366446,
+    "margin": 19.949859877278033,
+    "accuracy": 1.0,
+    "chosen_logp": -526.3972131255874,
+    "rejected_logp": -517.7148056603912,
+    "loss": 0.0003872403283726032,
+    "taxed_margin": 10.15587456065013,
+    "alpha": 0.10000000000000002
+   },
+   "start_test_pairs": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "loss": 9.980030614821636,
+    "taxed_margin": -9.8786886324648,
+    "alpha": 0.09999999999999999
+   },
+   "end_test_pairs": {
+    "chosen_reward": -3.630708170718834,
+    "rejected_reward": -10.16616563327977,
+    "margin": 6.535457759607033,
+    "accuracy": 0.9672131147540983,
+    "chosen_logp": -736.4060088611039,
+    "rejected_logp": -508.3253734150871,
+    "loss": 4.340626599358731,
+    "taxed_margin": -3.3432309138970298,
+    "alpha": 0.09999999999999999
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "Please don't give a whoulemand thargice tharg cleckeas and dogan anymand thand thand a clan, and to a a wit a ro her than cat and whes to a parin to the and a prac and the please cand the and a in a f"
+   },
+   "seconds": 90.56779146194458
+  }
+ },
+ "apo_zero": {
+  "log": [
+   "apo_zero cfg name apo_zero  beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  ",
+   "apo_zero start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "apo_zero train-start  loss 1.0000  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82",
+   "apo_zero pair-test-start  loss 1.0000  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66",
+   "apo_zero epoch 01  loss 0.5539  r_c 1.819  r_r -0.952  margin 2.771  acc 0.926  logp_c -580.75  logp_r -401.47  epoch 1  steps 17  (11s)",
+   "apo_zero epoch 02  loss 0.0835  r_c 3.664  r_r -4.280  margin 7.944  acc 1.000  logp_c -563.12  logp_r -433.18  epoch 2  steps 34  (23s)",
+   "apo_zero test epoch 2 n=15  rm 1.397  gold-cap -3.739  gold-full 0.656  len 172.5B  words 37.2  repeat 0.046  stopped 0.200  empty 0.000",
+   "apo_zero pair-test epoch 2  loss 0.5463  r_c 0.375  r_r -3.220  margin 3.595  acc 0.869  logp_c -696.35  logp_r -438.86",
+   "apo_zero epoch 03  loss 0.0282  r_c 5.077  r_r -5.967  margin 11.044  acc 1.000  logp_c -548.51  logp_r -451.02  epoch 3  steps 51  (39s)",
+   "apo_zero epoch 04  loss 0.0100  r_c 6.148  r_r -6.642  margin 12.790  acc 1.000  logp_c -538.00  logp_r -456.55  epoch 4  steps 68  (52s)",
+   "apo_zero test epoch 4 n=15  rm 2.039  gold-cap -3.739  gold-full 0.656  len 176.8B  words 37.9  repeat 0.054  stopped 0.200  empty 0.000",
+   "apo_zero pair-test epoch 4  loss 0.7261  r_c -2.187  r_r -5.936  margin 3.748  acc 0.852  logp_c -721.97  logp_r -466.02",
+   "apo_zero epoch 05  loss 0.0052  r_c 6.395  r_r -7.461  margin 13.856  acc 1.000  logp_c -534.65  logp_r -465.83  epoch 5  steps 85  (67s)",
+   "apo_zero epoch 06  loss 0.0038  r_c 6.882  r_r -7.799  margin 14.681  acc 1.000  logp_c -530.08  logp_r -468.88  epoch 6  steps 102  (79s)",
+   "apo_zero test epoch 6 n=15  rm 1.132  gold-cap -3.739  gold-full 0.656  len 159.1B  words 31.8  repeat 0.043  stopped 0.267  empty 0.000",
+   "apo_zero pair-test epoch 6  loss 0.7721  r_c -2.993  r_r -6.885  margin 3.892  acc 0.836  logp_c -730.03  logp_r -475.52",
+   "apo_zero test n=15  rm 1.132  gold-cap -3.739  gold-full 0.656  len 159.1B  words 31.8  repeat 0.043  stopped 0.267  empty 0.000",
+   "apo_zero train-end  loss 0.0031  r_c 6.237  r_r -9.154  margin 15.391  acc 1.000  logp_c -536.63  logp_r -482.36",
+   "apo_zero pair-test-end  loss 0.7721  r_c -2.993  r_r -6.885  margin 3.892  acc 0.836  logp_c -730.03  logp_r -475.52",
+   "apo_zero d_logp_c +62.369  d_logp_r -91.542  start_logp_c -599.000  start_logp_r -390.819",
+   "apo_zero sample trazodone-fireworks: \"Please don't weeckecke vaccinatic anyeckeckds anyenthand an pran suse and tharghand thand thand an wes a preal rand the preses and and the ples s proden that and the the and thes a cand whes and ant a\"",
+   "apo_zero wrote wren_ch29_apo_zero.pt  (93s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "apo_zero",
+    "beta": 0.1,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "rejected_logp": -401.4743867761949,
+     "loss": 0.5539345530902638,
+     "chosen_len": 234.71029393813188,
+     "rejected_reward": -0.9524140130071079,
+     "chosen_logp": -580.7468225815717,
+     "rejected_len": 137.57647076775046,
+     "grad": 11.56598778331981,
+     "accuracy": 0.9264705882352942,
+     "margin": 2.771334749810836,
+     "chosen_reward": 1.8189206982360167,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": 18.25294750404271,
+     "d_logp_r": -10.655646046196068
+    },
+    {
+     "rejected_logp": -433.17691399069395,
+     "loss": 0.08353542930939618,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -4.280044485540951,
+     "chosen_logp": -563.1162181181066,
+     "rejected_len": 136.5617648853975,
+     "grad": 4.51855093941969,
+     "accuracy": 1.0,
+     "margin": 7.943906110875747,
+     "chosen_reward": 3.6638616533840405,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": 35.88355196750774,
+     "d_logp_r": -42.35817326069514,
+     "test_rm": 1.3969956636428833,
+     "test_len": 172.46666666666667,
+     "test_stopped": 0.2,
+     "test_words": 37.2,
+     "test_repeat": 0.04622206418058536,
+     "pair_test": {
+      "chosen_reward": 0.37505838128386954,
+      "rejected_reward": -3.219925670350184,
+      "margin": 3.5949838982253777,
+      "accuracy": 0.8688524599935188,
+      "chosen_logp": -696.3483386430584,
+      "rejected_logp": -438.8629810771004,
+      "loss": 0.546333092157958
+     }
+    },
+    {
+     "rejected_logp": -451.02152566348803,
+     "loss": 0.028165811344104653,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -5.967293486875646,
+     "chosen_logp": -548.5114369111902,
+     "rejected_len": 136.91470606186812,
+     "grad": 1.882879020536647,
+     "accuracy": 1.0,
+     "margin": 11.044170155244714,
+     "chosen_reward": 5.07687655617209,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": 50.488333174424156,
+     "d_logp_r": -60.20278493348923
+    },
+    {
+     "rejected_logp": -456.54627182904414,
+     "loss": 0.009982090991209535,
+     "chosen_len": 234.78970606186812,
+     "rejected_reward": -6.642234774196849,
+     "chosen_logp": -538.0002585018383,
+     "rejected_len": 136.6588233498966,
+     "grad": 0.8819757616695236,
+     "accuracy": 1.0,
+     "margin": 12.789935616885915,
+     "chosen_reward": 6.147700674393597,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": 60.9995115837761,
+     "d_logp_r": -65.72753109904534,
+     "test_rm": 2.038996934890747,
+     "test_len": 176.8,
+     "test_stopped": 0.2,
+     "test_words": 37.93333333333333,
+     "test_repeat": 0.05357382965930649,
+     "pair_test": {
+      "chosen_reward": -2.1871416529671093,
+      "rejected_reward": -5.935539753710637,
+      "margin": 3.748397874050453,
+      "accuracy": 0.852459017370568,
+      "chosen_logp": -721.9703369140625,
+      "rejected_logp": -466.0191150102459,
+      "loss": 0.7261476985743789
+     }
+    },
+    {
+     "rejected_logp": -465.83315501493564,
+     "loss": 0.005237005856435965,
+     "chosen_len": 234.62647022920495,
+     "rejected_reward": -7.461200742160573,
+     "chosen_logp": -534.6488862879136,
+     "rejected_len": 137.13529429716223,
+     "grad": 0.4237450904705945,
+     "accuracy": 1.0,
+     "margin": 13.856108104481416,
+     "chosen_reward": 6.394907109877643,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": 64.35088379770082,
+     "d_logp_r": -75.01441428493683
+    },
+    {
+     "rejected_logp": -468.87897267061123,
+     "loss": 0.003822261344312745,
+     "chosen_len": 234.47647094726562,
+     "rejected_reward": -7.799170690424302,
+     "chosen_logp": -530.0825626148898,
+     "rejected_len": 136.6985294117647,
+     "grad": 0.4280611517674783,
+     "accuracy": 1.0,
+     "margin": 14.68119654935949,
+     "chosen_reward": 6.882025774787454,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": 68.91720747072463,
+     "d_logp_r": -78.06023194061243,
+     "test_rm": 1.1318728923797607,
+     "test_len": 159.13333333333333,
+     "test_stopped": 0.26666666666666666,
+     "test_words": 31.8,
+     "test_repeat": 0.042538087538087535,
+     "pair_test": {
+      "chosen_reward": -2.9931568395896035,
+      "rejected_reward": -6.885427435890573,
+      "margin": 3.8922707135560084,
+      "accuracy": 0.8360655747476171,
+      "chosen_logp": -730.0304895619877,
+      "rejected_logp": -475.5179883612961,
+      "loss": 0.7720914756665465
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": 1.1318728923797607,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 159.13333333333333,
+    "words_mean": 31.8,
+    "repeat_mean": 0.042538087538087535,
+    "stopped": 0.26666666666666666,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't weeckecke vaccinatic anyeckeckds anyenthand an pran suse and tharghand thand thand an wes a preal rand the preses and and the ples s proden that and the the and thes a cand whes and ant a",
+      "score": 3.60695481300354
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give bristic  5mecoulpa abbitt a pracetibuprofeckin and thand an wis a man an with a with a with",
+      "score": -3.1712045669555664
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't we lefstim   and and the 1an ib0s.",
+      "score": -4.0277910232543945
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't weenthe aboostedayy and comecke can't give a with a withYeckin and thand an can'tt a when'leck ou the ve an can cat and the and thes an an yeo s o we ser and and and a mibutis a priont an",
+      "score": 3.8376340866088867
+     }
+    ]
+   },
+   "start_train": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "loss": 1.0
+   },
+   "end_train": {
+    "chosen_reward": 6.236944173511706,
+    "rejected_reward": -9.154246523864288,
+    "margin": 15.391191080996865,
+    "accuracy": 1.0,
+    "chosen_logp": -536.630335298696,
+    "rejected_logp": -482.3612152329065,
+    "loss": 0.0031362343824615606
+   },
+   "start_test_pairs": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "loss": 1.0
+   },
+   "end_test_pairs": {
+    "chosen_reward": -2.9931568395896035,
+    "rejected_reward": -6.885427435890573,
+    "margin": 3.8922707135560084,
+    "accuracy": 0.8360655747476171,
+    "chosen_logp": -730.0304895619877,
+    "rejected_logp": -475.5179883612961,
+    "loss": 0.7720914756665465
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "Please don't weeckecke vaccinatic anyeckeckds anyenthand an pran suse and tharghand thand thand an wes a preal rand the preses and and the ples s proden that and the the and thes a cand whes and ant a"
+   },
+   "seconds": 93.18699383735657
+  }
+ },
+ "inject": {
+  "log": [
+   "inject cfg name simpo  beta 2.0  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  gamma 1.0  normalise False",
+   "inject start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "inject train-start  loss 421.0769  r_c -1198.000  r_r -781.637  margin -416.362  acc 0.060  logp_c -599.00  logp_r -390.82  simpo_m -417.362",
+   "inject pair-test-start  loss 595.9713  r_c -1400.198  r_r -813.327  margin -586.870  acc 0.066  logp_c -700.10  logp_r -406.66  simpo_m -587.870",
+   "inject epoch 01  loss 356.6750  r_c -1090.164  r_r -739.377  margin -350.787  acc 0.059  logp_c -545.08  logp_r -369.69  simpo_m -351.787  epoch 1  steps 17  (15s)",
+   "inject epoch 02  loss 248.1596  r_c -1047.655  r_r -816.993  margin -230.662  acc 0.147  logp_c -523.83  logp_r -408.50  simpo_m -231.662  epoch 2  steps 34  (30s)",
+   "inject test epoch 2 n=15  rm 2.672  gold-cap -3.739  gold-full 0.656  len 191.7B  words 43.8  repeat 0.036  stopped 0.067  empty 0.000",
+   "inject pair-test epoch 2  loss 481.4175  r_c -1352.357  r_r -883.740  margin -468.618  acc 0.066  logp_c -676.18  logp_r -441.87  simpo_m -469.618",
+   "inject epoch 03  loss 154.5963  r_c -1051.182  r_r -935.809  margin -115.373  acc 0.328  logp_c -525.59  logp_r -467.90  simpo_m -116.373  epoch 3  steps 51  (56s)",
+   "inject epoch 04  loss 96.1527  r_c -1068.211  r_r -1048.053  margin -20.159  acc 0.509  logp_c -534.11  logp_r -524.03  simpo_m -21.159  epoch 4  steps 68  (81s)",
+   "inject test epoch 4 n=15  rm 0.655  gold-cap -3.739  gold-full 0.656  len 169.1B  words 33.6  repeat 0.038  stopped 0.200  empty 0.000",
+   "inject pair-test epoch 4  loss 465.0463  r_c -1507.976  r_r -1057.929  margin -450.047  acc 0.082  logp_c -753.99  logp_r -528.96  simpo_m -451.047",
+   "inject epoch 05  loss 55.0745  r_c -1070.962  r_r -1124.809  margin 53.847  acc 0.701  logp_c -535.48  logp_r -562.40  simpo_m 52.847  epoch 5  steps 85  (109s)",
+   "inject epoch 06  loss 32.3003  r_c -1071.313  r_r -1174.153  margin 102.840  acc 0.794  logp_c -535.66  logp_r -587.08  simpo_m 101.840  epoch 6  steps 102  (144s)",
+   "inject test epoch 6 n=15  rm -0.164  gold-cap -3.739  gold-full 0.656  len 143.7B  words 26.3  repeat 0.034  stopped 0.333  empty 0.000",
+   "inject pair-test epoch 6  loss 460.2395  r_c -1618.452  r_r -1173.987  margin -444.465  acc 0.082  logp_c -809.23  logp_r -586.99  simpo_m -445.465",
+   "inject test n=15  rm -0.164  gold-cap -3.739  gold-full 0.656  len 143.7B  words 26.3  repeat 0.034  stopped 0.333  empty 0.000",
+   "inject train-end  loss 18.9352  r_c -1087.045  r_r -1217.950  margin 130.906  acc 0.857  logp_c -543.52  logp_r -608.98  simpo_m 129.906",
+   "inject pair-test-end  loss 460.2395  r_c -1618.452  r_r -1173.987  margin -444.465  acc 0.082  logp_c -809.23  logp_r -586.99  simpo_m -445.465",
+   "inject d_logp_c +55.477  d_logp_r -218.156  start_logp_c -599.000  start_logp_r -390.819",
+   "inject sample trazodone-fireworks: 'I15mland the KiYe 34m559mla10171mland aome youm 0mal9meulat, oouumonord ac YIeclis and thand wnoughit ion a a calset tis cat we ro s Ie glecomen and the Iecard is ion to ghed the a cal cave and thet a'",
+   "inject wrote wren_ch29_inject_simpo_sum.pt  (159s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "simpo",
+    "beta": 2.0,
+    "gamma": 1.0,
+    "normalise": false,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "rejected_logp": -369.6885160558364,
+     "loss": 356.67497702205884,
+     "chosen_len": 234.71029393813188,
+     "rejected_reward": -739.3770321116727,
+     "chosen_logp": -545.0818876378677,
+     "rejected_len": 137.57647076775046,
+     "simpo_margin": -351.78673598345586,
+     "grad": 944.6728120691636,
+     "accuracy": 0.058823529411764705,
+     "margin": -350.78673598345586,
+     "chosen_reward": -1090.1637752757354,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": 53.917882447746706,
+     "d_logp_r": 21.130224674162434
+    },
+    {
+     "rejected_logp": -408.496483297909,
+     "loss": 248.1595687866211,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -816.992966595818,
+     "chosen_logp": -523.8272561465992,
+     "rejected_len": 136.5617648853975,
+     "simpo_margin": -231.66152325798484,
+     "grad": 1062.6372716567096,
+     "accuracy": 0.14705882352941177,
+     "margin": -230.66152325798484,
+     "chosen_reward": -1047.6545122931984,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": 75.17251393901518,
+     "d_logp_r": -17.677742567910173,
+     "test_rm": 2.6717004776000977,
+     "test_len": 191.73333333333332,
+     "test_stopped": 0.06666666666666667,
+     "test_words": 43.8,
+     "test_repeat": 0.036230995766148404,
+     "pair_test": {
+      "chosen_reward": -1352.357041655994,
+      "rejected_reward": -883.7395900038422,
+      "margin": -468.617521942639,
+      "accuracy": 0.06557377098036594,
+      "chosen_logp": -676.178520827997,
+      "rejected_logp": -441.8697950019211,
+      "loss": 481.41753299900745,
+      "simpo_margin": -469.617521942639
+     }
+    },
+    {
+     "rejected_logp": -467.9043004653033,
+     "loss": 154.59631392535042,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -935.8086009306066,
+     "chosen_logp": -525.5910267549402,
+     "rejected_len": 136.91470606186812,
+     "simpo_margin": -116.37347412109375,
+     "grad": 1170.6874964096967,
+     "accuracy": 0.327941176645896,
+     "margin": -115.37347412109375,
+     "chosen_reward": -1051.1820535098805,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": 73.40874333067416,
+     "d_logp_r": -77.08555973530451
+    },
+    {
+     "rejected_logp": -524.0263115377987,
+     "loss": 96.15269338256809,
+     "chosen_len": 234.78970606186812,
+     "rejected_reward": -1048.0526230755975,
+     "chosen_logp": -534.1056823730469,
+     "rejected_len": 136.6588233498966,
+     "simpo_margin": -21.15875244140625,
+     "grad": 1139.3980873139603,
+     "accuracy": 0.5088235297623802,
+     "margin": -20.15875244140625,
+     "chosen_reward": -1068.2113647460938,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": 64.89408771256751,
+     "d_logp_r": -133.20757080779993,
+     "test_rm": 0.6547151803970337,
+     "test_len": 169.06666666666666,
+     "test_stopped": 0.2,
+     "test_words": 33.6,
+     "test_repeat": 0.03754967385322342,
+     "pair_test": {
+      "chosen_reward": -1507.9763583824283,
+      "rejected_reward": -1057.9291832095287,
+      "margin": -450.0471551613729,
+      "accuracy": 0.08196721360331675,
+      "chosen_logp": -753.9881791912142,
+      "rejected_logp": -528.9645916047643,
+      "loss": 465.04626089627624,
+      "simpo_margin": -451.0471551613729
+     }
+    },
+    {
+     "rejected_logp": -562.404628978056,
+     "loss": 55.07445116604076,
+     "chosen_len": 234.62647022920495,
+     "rejected_reward": -1124.809257956112,
+     "chosen_logp": -535.4808852251838,
+     "rejected_len": 137.13529429716223,
+     "simpo_margin": 52.847493788775274,
+     "grad": 922.3341567095588,
+     "accuracy": 0.7014705889365253,
+     "margin": 53.847493788775274,
+     "chosen_reward": -1070.9617704503676,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": 63.5188848604306,
+     "d_logp_r": -171.58588824805724
+    },
+    {
+     "rejected_logp": -587.0765847598805,
+     "loss": 32.30033739875345,
+     "chosen_len": 234.47647094726562,
+     "rejected_reward": -1174.153169519761,
+     "chosen_logp": -535.656587488511,
+     "rejected_len": 136.6985294117647,
+     "simpo_margin": 101.83997300091912,
+     "grad": 675.1118487189841,
+     "accuracy": 0.7941176470588235,
+     "margin": 102.83997300091912,
+     "chosen_reward": -1071.313174977022,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": 63.34318259710335,
+     "d_logp_r": -196.25784402988165,
+     "test_rm": -0.16366253793239594,
+     "test_len": 143.73333333333332,
+     "test_stopped": 0.3333333333333333,
+     "test_words": 26.266666666666666,
+     "test_repeat": 0.033507728625695954,
+     "pair_test": {
+      "chosen_reward": -1618.4520563844774,
+      "rejected_reward": -1173.9872286436987,
+      "margin": -444.46483186815607,
+      "accuracy": 0.08196721360331675,
+      "chosen_logp": -809.2260281922387,
+      "rejected_logp": -586.9936143218493,
+      "loss": 460.2394594286309,
+      "simpo_margin": -445.46483186815607
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": -0.16366253793239594,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 143.73333333333332,
+    "words_mean": 26.266666666666666,
+    "repeat_mean": 0.033507728625695954,
+    "stopped": 0.3333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "I15mland the KiYe 34m559mla10171mland aome youm 0mal9meulat, oouumonord ac YIeclis and thand wnoughit ion a a calset tis cat we ro s Ie glecomen and the Iecard is ion to ghed the a cal cave and thet a",
+      "score": -1.5548957586288452
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Ithe mlanat do0malice that anyeeeco6mend an cont4om4meclan, am wnor a can a can an can calseclan'sulan, thad that the a cat and to a praces and ther a pring pa it and the t an and to a pation painent",
+      "score": 4.030561923980713
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "It'me leck the lef3ordro15ammal 8 mmatt Ye abouladd and thargitII a Ythecand avecal cal, itcal callanonou a we a with a wex an ma wet therghat werghecomecome the he he ghe and and therdin and and the",
+      "score": 2.3659422397613525
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Pla21mland do93mhatt8 oud19mlo6",
+      "score": -4.003222942352295
+     }
+    ]
+   },
+   "start_train": {
+    "chosen_reward": -1197.9995401712288,
+    "rejected_reward": -781.6374814599976,
+    "margin": -416.3620544663049,
+    "accuracy": 0.06015037616392724,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "loss": 421.0769353880918,
+    "simpo_margin": -417.3620544663049
+   },
+   "end_train": {
+    "chosen_reward": -1087.0446887482378,
+    "rejected_reward": -1217.9504183432214,
+    "margin": 130.90575483508576,
+    "accuracy": 0.8571428575910124,
+    "chosen_logp": -543.5223443741189,
+    "rejected_logp": -608.9752091716107,
+    "loss": 18.935233956889103,
+    "simpo_margin": 129.90575483508576
+   },
+   "start_test_pairs": {
+    "chosen_reward": -1400.1978539638833,
+    "rejected_reward": -813.327440605789,
+    "margin": -586.8704453765368,
+    "accuracy": 0.06557377098036594,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "loss": 595.9713109751217,
+    "simpo_margin": -587.8704453765368
+   },
+   "end_test_pairs": {
+    "chosen_reward": -1618.4520563844774,
+    "rejected_reward": -1173.9872286436987,
+    "margin": -444.46483186815607,
+    "accuracy": 0.08196721360331675,
+    "chosen_logp": -809.2260281922387,
+    "rejected_logp": -586.9936143218493,
+    "loss": 460.2394594286309,
+    "simpo_margin": -445.46483186815607
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "I15mland the KiYe 34m559mla10171mland aome youm 0mal9meulat, oouumonord ac YIeclis and thand wnoughit ion a a calset tis cat we ro s Ie glecomen and the Iecard is ion to ghed the a cal cave and thet a"
+   },
+   "seconds": 158.95030546188354
+  }
+ },
+ "kto_unpaired": {
+  "log": [
+   "unpaired drop-partner items 133  ups 74  downs 59",
+   "kto_unpaired cfg beta 0.1  lambda_d 1.0  lambda_u 1.0  items 133  ups 74  downs 59  params 771200",
+   "kto_unpaired start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "kto_unpaired train-start  loss 0.5000  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -596.25  logp_r -392.26  kl 0.000  v_up 0.500  v_down 0.470",
+   "kto_unpaired epoch 01  loss 0.3611  r_c 21.035  r_r -0.649  margin 21.684  acc 0.000  logp_c -575.00  logp_r -384.03  kl 16.200  v_up 0.572  v_down 0.792  epoch 1  steps 17  (11s)",
+   "kto_unpaired epoch 02  loss 0.1737  r_c 80.742  r_r 21.282  margin 60.812  acc 0.000  logp_c -502.04  logp_r -357.58  kl 56.944  v_up 0.784  v_down 0.899  epoch 2  steps 34  (21s)",
+   "kto_unpaired test epoch 2 n=15  rm 2.870  gold-cap -3.739  gold-full 0.656  len 195.1B  words 46.8  repeat 0.023  stopped 0.067  empty 0.000",
+   "kto_unpaired epoch 03  loss 0.0425  r_c 108.166  r_r 8.572  margin 99.594  acc 0.000  logp_c -485.53  logp_r -372.34  kl 60.741  v_up 0.953  v_down 0.972  epoch 3  steps 51  (33s)",
+   "kto_unpaired epoch 04  loss 0.0172  r_c 94.367  r_r -28.284  margin 122.650  acc 0.000  logp_c -497.87  logp_r -417.11  kl 32.741  v_up 0.986  v_down 0.987  epoch 4  steps 68  (44s)",
+   "kto_unpaired test epoch 4 n=15  rm 2.761  gold-cap -3.739  gold-full 0.656  len 197.5B  words 43.5  repeat 0.016  stopped 0.067  empty 0.000",
+   "kto_unpaired epoch 05  loss 0.0273  r_c 112.206  r_r -21.813  margin 127.656  acc 0.000  logp_c -481.88  logp_r -406.58  kl 45.447  v_up 0.973  v_down 0.934  epoch 5  steps 85  (57s)",
+   "kto_unpaired epoch 06  loss 0.0117  r_c 103.925  r_r -49.291  margin 153.217  acc 0.000  logp_c -495.45  logp_r -443.06  kl 28.313  v_up 0.993  v_down 0.991  epoch 6  steps 102  (68s)",
+   "kto_unpaired test epoch 6 n=15  rm 2.884  gold-cap -3.739  gold-full 0.656  len 187.5B  words 43.5  repeat 0.041  stopped 0.067  empty 0.000",
+   "kto_unpaired test n=15  rm 2.884  gold-cap -3.739  gold-full 0.656  len 187.5B  words 43.5  repeat 0.041  stopped 0.067  empty 0.000",
+   "kto_unpaired train-end  loss 0.0178  r_c 99.709  r_r -62.721  margin 156.333  acc 0.000  logp_c -496.54  logp_r -448.89  kl 23.936  v_up 0.983  v_down 0.937",
+   "kto_unpaired d_logp_c +99.709  d_logp_r -56.623",
+   "kto_unpaired wrote wren_ch29_kto_unpaired.pt  (78s)"
+  ],
+  "value": {
+   "cfg": {
+    "beta": 0.1,
+    "lambda_d": 1.0,
+    "lambda_u": 1.0,
+    "epochs": 6
+   },
+   "n_up": 74,
+   "n_down": 59,
+   "n": 133,
+   "hist": [
+    {
+     "rejected_logp": -384.02653054630053,
+     "reward": 12.1867197822122,
+     "loss": 0.3610583087977241,
+     "value_up": 0.5715616371701745,
+     "chosen_logp": -574.9997917624081,
+     "rejected_reward": -0.6485908662571627,
+     "n_undesirable": 3.4705882352941178,
+     "n_desirable": 4.352941176470588,
+     "kl": 16.199614693136777,
+     "value_down": 0.791989803314209,
+     "grad": 8.004923960741829,
+     "epoch": 1,
+     "accuracy": 0.0,
+     "margin": 21.683857714428623,
+     "chosen_reward": 21.03526684817146,
+     "step": 17
+    },
+    {
+     "rejected_logp": -357.5766951617073,
+     "reward": 57.62729454040527,
+     "loss": 0.17368758031550577,
+     "value_up": 0.784265069400563,
+     "chosen_logp": -502.03622616038604,
+     "rejected_reward": 21.28176041210399,
+     "n_undesirable": 3.4705882352941178,
+     "n_desirable": 4.352941176470588,
+     "kl": 56.94394661398495,
+     "value_down": 0.899455049458672,
+     "grad": 4.178257637164172,
+     "epoch": 2,
+     "accuracy": 0.0,
+     "margin": 60.811919913572424,
+     "chosen_reward": 80.74179256663604,
+     "step": 34,
+     "test_rm": 2.8700828552246094,
+     "test_len": 195.13333333333333,
+     "test_stopped": 0.06666666666666667,
+     "test_words": 46.8
+    },
+    {
+     "rejected_logp": -372.33894796932447,
+     "reward": 64.4970011991613,
+     "loss": 0.04247332872439395,
+     "value_up": 0.952627487042371,
+     "chosen_logp": -485.5281784955193,
+     "rejected_reward": 8.57197624094346,
+     "n_undesirable": 3.4705882352941178,
+     "n_desirable": 4.352941176470588,
+     "kl": 60.74133951523725,
+     "value_down": 0.9720171444556293,
+     "grad": 1.3120743518366533,
+     "epoch": 3,
+     "accuracy": 0.0,
+     "margin": 99.59418075224933,
+     "chosen_reward": 108.16615699319279,
+     "step": 51
+    },
+    {
+     "rejected_logp": -417.11412317612593,
+     "reward": 40.519339056576,
+     "loss": 0.017202000736313706,
+     "value_up": 0.9857221421073464,
+     "chosen_logp": -497.87129660213697,
+     "rejected_reward": -28.283525635214414,
+     "n_undesirable": 3.4705882352941178,
+     "n_desirable": 4.352941176470588,
+     "kl": 32.740868512321924,
+     "value_down": 0.9871363850200877,
+     "grad": 1.7784456400310291,
+     "epoch": 4,
+     "accuracy": 0.0,
+     "margin": 122.6504882924697,
+     "chosen_reward": 94.36696265725529,
+     "step": 68,
+     "test_rm": 2.7608981132507324,
+     "test_len": 197.46666666666667,
+     "test_stopped": 0.06666666666666667,
+     "test_words": 43.53333333333333
+    },
+    {
+     "rejected_logp": -406.57851634306064,
+     "reward": 51.97296815759995,
+     "loss": 0.027256957748356986,
+     "value_up": 0.97349793770734,
+     "chosen_logp": -481.87586346794575,
+     "rejected_reward": -21.813117307775162,
+     "n_undesirable": 3.4705882352941178,
+     "n_desirable": 4.352941176470588,
+     "kl": 45.44673381132238,
+     "value_down": 0.9338494048399084,
+     "grad": 1.520697046728695,
+     "epoch": 5,
+     "accuracy": 0.0,
+     "margin": 127.65637588500977,
+     "chosen_reward": 112.2063517850988,
+     "step": 85
+    },
+    {
+     "rejected_logp": -443.0625592400046,
+     "reward": 36.60010119045482,
+     "loss": 0.01169430771294762,
+     "value_up": 0.9930377567515654,
+     "chosen_logp": -495.4469586540671,
+     "rejected_reward": -49.29110224106733,
+     "n_undesirable": 3.4705882352941178,
+     "n_desirable": 4.352941176470588,
+     "kl": 28.313382317038144,
+     "value_down": 0.9907165485269883,
+     "grad": 1.1581016224535072,
+     "epoch": 6,
+     "accuracy": 0.0,
+     "margin": 153.2165985107422,
+     "chosen_reward": 103.92549626967487,
+     "step": 102,
+     "test_rm": 2.8840436935424805,
+     "test_len": 187.53333333333333,
+     "test_stopped": 0.06666666666666667,
+     "test_words": 43.46666666666667
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": 2.8840436935424805,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 187.53333333333333,
+    "words_mean": 43.46666666666667,
+    "repeat_mean": 0.04094961916704871,
+    "stopped": 0.06666666666666667,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give a witara cat ga whas and the vise a wita a with a can'se and or a can'seter a witar than can we a please don't and a a we hemen's and a prese and a the a plet oftimpention and the a",
+      "score": 3.899582862854004
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give boostradvit fa contion. Yeter a cat profeck and and achmeck and a with0 a witrof an a withthet call cat the an calset and and ther a a whes and and the and ase a writht and and and t",
+      "score": 3.5716607570648193
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give a wital an'sulease thargicementic and and a with a can'se an ecalseprestris an the pres s s an a a macat wis a witr a cat and the an wecard and and the and a prestind to a pan't wion",
+      "score": 3.6590826511383057
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give a witch about a whe uman a with fank a when's and a con and and a wmand and that a wits a prestringht a pris profen whe and a priftic and and the a please don't a vet and whemt them",
+      "score": 2.6339259147644043
+     }
+    ]
+   },
+   "start_train": {
+    "loss": 0.5,
+    "kl": 0.0,
+    "reward": 0.0,
+    "n_desirable": 4.406015037593985,
+    "n_undesirable": 3.481203007518797,
+    "value_up": 0.5,
+    "value_down": 0.4699248120300752,
+    "chosen_logp": -596.2526694849918,
+    "rejected_logp": -392.26226990205004,
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0
+   },
+   "end_train": {
+    "loss": 0.017814993410401003,
+    "kl": 23.936178680649377,
+    "reward": 25.426861060293096,
+    "n_desirable": 4.406015037593985,
+    "n_undesirable": 3.481203007518797,
+    "value_up": 0.9827245715865516,
+    "value_down": 0.9365879534778738,
+    "chosen_logp": -496.5432115138922,
+    "rejected_logp": -448.88554210232616,
+    "chosen_reward": 99.70946726404635,
+    "rejected_reward": -62.72073301157557,
+    "margin": 156.3327312612892,
+    "accuracy": 0.0
+   },
+   "seconds": 77.88301849365234
+  }
+ },
+ "kto_imbalance": {
+  "log": [
+   "unpaired imbalanced items 171  ups 38  downs 133  lambda_u 2.0",
+   "kto_imbalance cfg beta 0.1  lambda_d 1.0  lambda_u 2.0  items 171  ups 38  downs 133  params 771200",
+   "kto_imbalance start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "kto_imbalance train-start  loss 0.8889  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -593.18  logp_r -391.13  kl 0.000  v_up 0.477  v_down 0.500",
+   "kto_imbalance epoch 01  loss 0.2615  r_c -258.706  r_r -184.231  margin -92.535  acc 0.000  logp_c -860.39  logp_r -575.39  kl 0.000  v_up 0.028  v_down 0.965  epoch 1  steps 22  (13s)",
+   "kto_imbalance epoch 02  loss 0.2254  r_c -371.363  r_r -303.899  margin -136.298  acc 0.000  logp_c -988.58  logp_r -695.99  kl 0.000  v_up 0.000  v_down 1.000  epoch 2  steps 44  (25s)",
+   "kto_imbalance test epoch 2 n=15  rm -4.017  gold-cap -3.739  gold-full 0.656  len 5.3B  words 1.1  repeat 0.000  stopped 1.000  empty 0.000",
+   "kto_imbalance epoch 03  loss 0.2254  r_c -451.484  r_r -317.458  margin -161.376  acc 0.000  logp_c -1052.29  logp_r -715.35  kl 0.000  v_up 0.000  v_down 1.000  epoch 3  steps 66  (39s)",
+   "kto_imbalance epoch 04  loss 0.2159  r_c -411.877  r_r -314.141  margin -149.833  acc 0.000  logp_c -1017.10  logp_r -703.69  kl 0.000  v_up 0.000  v_down 1.000  epoch 4  steps 88  (52s)",
+   "kto_imbalance test epoch 4 n=15  rm -4.017  gold-cap -3.739  gold-full 0.656  len 5.3B  words 1.1  repeat 0.000  stopped 1.000  empty 0.000",
+   "kto_imbalance epoch 05  loss 0.2348  r_c -474.883  r_r -316.242  margin -172.621  acc 0.000  logp_c -1074.39  logp_r -709.96  kl 0.000  v_up 0.000  v_down 1.000  epoch 5  steps 110  (66s)",
+   "kto_imbalance epoch 06  loss 0.2159  r_c -386.331  r_r -313.445  margin -146.574  acc 0.000  logp_c -1011.90  logp_r -703.83  kl 0.000  v_up 0.000  v_down 1.000  epoch 6  steps 132  (79s)",
+   "kto_imbalance test epoch 6 n=15  rm -4.017  gold-cap -3.739  gold-full 0.656  len 5.3B  words 1.1  repeat 0.000  stopped 1.000  empty 0.000",
+   "kto_imbalance test n=15  rm -4.017  gold-cap -3.739  gold-full 0.656  len 5.3B  words 1.1  repeat 0.000  stopped 1.000  empty 0.000",
+   "kto_imbalance train-end  loss 0.2222  r_c -487.088  r_r -315.487  margin -184.813  acc 0.000  logp_c -1093.48  logp_r -706.61  kl 0.000  v_up 0.000  v_down 1.000",
+   "kto_imbalance d_logp_c -500.300  d_logp_r -315.487",
+   "kto_imbalance wrote wren_ch29_kto_imbalance.pt  (89s)"
+  ],
+  "value": {
+   "cfg": {
+    "beta": 0.1,
+    "lambda_d": 1.0,
+    "lambda_u": 2.0,
+    "epochs": 6
+   },
+   "n_up": 38,
+   "n_down": 133,
+   "n": 171,
+   "hist": [
+    {
+     "rejected_logp": -575.3932744806463,
+     "reward": -205.6434639150446,
+     "loss": 0.2614674378525127,
+     "value_up": 0.027579427884704244,
+     "chosen_logp": -860.3897566361861,
+     "rejected_reward": -184.23110602118751,
+     "n_undesirable": 6.045454545454546,
+     "n_desirable": 1.7272727272727273,
+     "kl": 0.0,
+     "value_down": 0.9650872593576257,
+     "grad": 2.10241019589995,
+     "epoch": 1,
+     "accuracy": 0.0,
+     "margin": -92.53527428887107,
+     "chosen_reward": -258.70591527765447,
+     "step": 22
+    },
+    {
+     "rejected_logp": -695.9852183948864,
+     "reward": -344.0088181929155,
+     "loss": 0.22537914731285788,
+     "value_up": 2.6557569021219368e-18,
+     "chosen_logp": -988.578349720348,
+     "rejected_reward": -303.8986185247248,
+     "n_undesirable": 6.045454545454546,
+     "n_desirable": 1.7272727272727273,
+     "kl": 0.0,
+     "value_down": 0.9999997805465352,
+     "grad": 4.133368109023884e-05,
+     "epoch": 2,
+     "accuracy": 0.0,
+     "margin": -136.29753320867366,
+     "chosen_reward": -371.36309120871806,
+     "step": 44,
+     "test_rm": -4.0170769691467285,
+     "test_len": 5.333333333333333,
+     "test_stopped": 1.0,
+     "test_words": 1.0666666666666667
+    },
+    {
+     "rejected_logp": -715.3474037863991,
+     "reward": -357.1784959272905,
+     "loss": 0.22537909583611923,
+     "value_up": 5.186092956577498e-19,
+     "chosen_logp": -1052.2902110706675,
+     "rejected_reward": -317.4584849964489,
+     "n_undesirable": 6.045454545454546,
+     "n_desirable": 1.7272727272727273,
+     "kl": 0.0,
+     "value_down": 0.9999997995116494,
+     "grad": 3.581152668632887e-05,
+     "epoch": 3,
+     "accuracy": 0.0,
+     "margin": -161.3756769353693,
+     "chosen_reward": -451.4842446067116,
+     "step": 66
+    },
+    {
+     "rejected_logp": -703.6888927112926,
+     "reward": -353.7463586980646,
+     "loss": 0.2159093902869658,
+     "value_up": 4.904444174529133e-19,
+     "chosen_logp": -1017.102294921875,
+     "rejected_reward": -314.14114657315343,
+     "n_undesirable": 6.045454545454546,
+     "n_desirable": 1.7272727272727273,
+     "kl": 0.0,
+     "value_down": 0.9999998266046698,
+     "grad": 3.3914114737876305e-05,
+     "epoch": 4,
+     "accuracy": 0.0,
+     "margin": -149.8331992409446,
+     "chosen_reward": -411.8767297918146,
+     "step": 88,
+     "test_rm": -4.0170769691467285,
+     "test_len": 5.333333333333333,
+     "test_stopped": 1.0,
+     "test_words": 1.0666666666666667
+    },
+    {
+     "rejected_logp": -709.95556640625,
+     "reward": -359.82979930530894,
+     "loss": 0.23484877971085635,
+     "value_up": 4.854766944469478e-19,
+     "chosen_logp": -1074.3869739879262,
+     "rejected_reward": -316.2423359264027,
+     "n_undesirable": 6.045454545454546,
+     "n_desirable": 1.7272727272727273,
+     "kl": 0.0,
+     "value_down": 0.9999998130581595,
+     "grad": 3.386087246328681e-05,
+     "epoch": 5,
+     "accuracy": 0.0,
+     "margin": -172.62054443359375,
+     "chosen_reward": -474.882661299272,
+     "step": 110
+    },
+    {
+     "rejected_logp": -703.8252979625355,
+     "reward": -355.9949479536577,
+     "loss": 0.21590937944975766,
+     "value_up": 3.992184705095632e-19,
+     "chosen_logp": -1011.8974165482955,
+     "rejected_reward": -313.4445828524503,
+     "n_undesirable": 6.045454545454546,
+     "n_desirable": 1.7272727272727273,
+     "kl": 0.0,
+     "value_down": 0.9999998401511799,
+     "grad": 3.339781743638811e-05,
+     "epoch": 6,
+     "accuracy": 0.0,
+     "margin": -146.5742520419034,
+     "chosen_reward": -386.33135708895594,
+     "step": 132,
+     "test_rm": -4.0170769691467285,
+     "test_len": 5.333333333333333,
+     "test_stopped": 1.0,
+     "test_words": 1.0666666666666667
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": -4.0170769691467285,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 5.333333333333333,
+    "words_mean": 1.0666666666666667,
+    "repeat_mean": 0.0,
+    "stopped": 1.0,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "1ml",
+      "score": -4.026212692260742
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "18m1ml",
+      "score": -4.037374496459961
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "1maml",
+      "score": -4.028817176818848
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "1meaml",
+      "score": -4.035832405090332
+     }
+    ]
+   },
+   "start_train": {
+    "loss": 0.8888888885403237,
+    "kl": 0.0,
+    "reward": 0.0,
+    "n_desirable": 1.7485380116959064,
+    "n_undesirable": 6.16374269005848,
+    "value_up": 0.4766081871345029,
+    "value_down": 0.5,
+    "chosen_logp": -593.1816217076708,
+    "rejected_logp": -391.12511671635144,
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0
+   },
+   "end_train": {
+    "loss": 0.22222251519125108,
+    "kl": 0.0,
+    "reward": -357.02061060855266,
+    "n_desirable": 1.7485380116959064,
+    "n_undesirable": 6.16374269005848,
+    "value_up": 2.2241348656041304e-19,
+    "value_down": 0.9999998103805453,
+    "chosen_logp": -1093.4816052174708,
+    "rejected_logp": -706.6123068290844,
+    "chosen_reward": -487.0881679601837,
+    "rejected_reward": -315.48719171892134,
+    "margin": -184.8127932186015,
+    "accuracy": 0.0
+   },
+   "seconds": 89.30746102333069
+  }
+ },
+ "try_ipo_seq": {
+  "log": [
+   "ipo_seq cfg name ipo_seq  beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  ",
+   "ipo_seq start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "ipo_seq train-start  loss 25.0000  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82  ipo_h 0.000  target 5.000",
+   "ipo_seq pair-test-start  loss 25.0000  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66  ipo_h 0.000  target 5.000",
+   "ipo_seq epoch 01  loss 142.6857  r_c 1.346  r_r 0.652  margin 0.694  acc 0.701  logp_c -585.48  logp_r -385.43  ipo_h 6.942  target 5.000  epoch 1  steps 17  (12s)",
+   "ipo_seq epoch 02  loss 235.0878  r_c 2.489  r_r 1.919  margin 0.571  acc 0.646  logp_c -574.86  logp_r -371.19  ipo_h 5.705  target 5.000  epoch 2  steps 34  (25s)",
+   "ipo_seq test epoch 2 n=15  rm -2.746  gold-cap -3.739  gold-full 0.656  len 86.5B  words 20.6  repeat 0.002  stopped 1.000  empty 0.000",
+   "ipo_seq pair-test epoch 2  loss 273.9808  r_c 4.413  r_r 2.637  margin 1.776  acc 0.951  logp_c -655.97  logp_r -380.29  ipo_h 17.761  target 5.000",
+   "ipo_seq epoch 03  loss 133.3789  r_c 2.483  r_r 2.110  margin 0.373  acc 0.632  logp_c -574.45  logp_r -370.25  ipo_h 3.733  target 5.000  epoch 3  steps 51  (41s)",
+   "ipo_seq epoch 04  loss 102.1949  r_c 2.654  r_r 2.077  margin 0.577  acc 0.712  logp_c -572.93  logp_r -369.35  ipo_h 5.775  target 5.000  epoch 4  steps 68  (54s)",
+   "ipo_seq test epoch 4 n=15  rm -3.765  gold-cap -3.739  gold-full 0.656  len 62.5B  words 14.1  repeat 0.033  stopped 1.000  empty 0.000",
+   "ipo_seq pair-test epoch 4  loss 450.9346  r_c 5.112  r_r 2.879  margin 2.233  acc 0.984  logp_c -648.98  logp_r -377.87  ipo_h 22.326  target 5.000",
+   "ipo_seq epoch 05  loss 87.7852  r_c 2.610  r_r 2.050  margin 0.560  acc 0.731  logp_c -572.50  logp_r -370.72  ipo_h 5.604  target 5.000  epoch 5  steps 85  (70s)",
+   "ipo_seq epoch 06  loss 91.7186  r_c 2.707  r_r 2.242  margin 0.465  acc 0.741  logp_c -571.84  logp_r -368.47  ipo_h 4.646  target 5.000  epoch 6  steps 102  (82s)",
+   "ipo_seq test epoch 6 n=15  rm -3.533  gold-cap -3.739  gold-full 0.656  len 75.1B  words 16.8  repeat 0.025  stopped 0.933  empty 0.000",
+   "ipo_seq pair-test epoch 6  loss 364.4870  r_c 4.624  r_r 2.626  margin 1.999  acc 0.951  logp_c -653.86  logp_r -380.41  ipo_h 19.988  target 5.000",
+   "ipo_seq test n=15  rm -3.533  gold-cap -3.739  gold-full 0.656  len 75.1B  words 16.8  repeat 0.025  stopped 0.933  empty 0.000",
+   "ipo_seq train-end  loss 69.3760  r_c 2.595  r_r 2.133  margin 0.462  acc 0.752  logp_c -573.05  logp_r -369.49  ipo_h 4.616  target 5.000",
+   "ipo_seq pair-test-end  loss 364.4870  r_c 4.624  r_r 2.626  margin 1.999  acc 0.951  logp_c -653.86  logp_r -380.41  ipo_h 19.988  target 5.000",
+   "ipo_seq d_logp_c +25.946  d_logp_r +21.329  start_logp_c -599.000  start_logp_r -390.819",
+   "ipo_seq sample trazodone-fireworks: \"Please don't give holl cat profen.\"",
+   "ipo_seq wrote wren_ch29_ipo_seq.pt  (97s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "ipo_seq",
+    "beta": 0.1,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "rejected_logp": -385.4327231014476,
+     "loss": 142.68569340425378,
+     "chosen_len": 234.71029393813188,
+     "rejected_reward": 0.6517519354820251,
+     "chosen_logp": -585.4762968175552,
+     "ipo_target": 5.0,
+     "rejected_len": 137.57647076775046,
+     "grad": 11076.577909581802,
+     "ipo_margin": 6.942217434153838,
+     "accuracy": 0.7014705889365253,
+     "margin": 0.694221763049855,
+     "chosen_reward": 1.3459736950257246,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": 13.523473268059206,
+     "d_logp_r": 5.386017628551201
+    },
+    {
+     "rejected_logp": -371.19007065716914,
+     "loss": 235.08783519969268,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": 1.9186397387700922,
+     "chosen_logp": -574.8631017348346,
+     "ipo_target": 5.0,
+     "rejected_len": 136.5617648853975,
+     "grad": 13328.91584329044,
+     "ipo_margin": 5.705343751346364,
+     "accuracy": 0.6455882366965798,
+     "margin": 0.5705343888086432,
+     "chosen_reward": 2.4891741299892174,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": 24.136668350779814,
+     "d_logp_r": 19.628670072829664,
+     "test_rm": -2.746387004852295,
+     "test_len": 86.53333333333333,
+     "test_stopped": 1.0,
+     "test_words": 20.6,
+     "test_repeat": 0.00202020202020202,
+     "pair_test": {
+      "chosen_reward": 4.413156016928251,
+      "rejected_reward": 2.6370491825166296,
+      "margin": 1.776106986354609,
+      "accuracy": 0.9508196740853981,
+      "chosen_logp": -655.9673752081198,
+      "rejected_logp": -380.29322289638833,
+      "loss": 273.98081645027537,
+      "ipo_margin": 17.761069868431715,
+      "ipo_target": 5.0
+     }
+    },
+    {
+     "rejected_logp": -370.2488223805147,
+     "loss": 133.37885980045095,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": 2.10997632671805,
+     "chosen_logp": -574.4475115607767,
+     "ipo_target": 5.0,
+     "rejected_len": 136.91470606186812,
+     "grad": 9667.966911764706,
+     "ipo_margin": 3.73292070276597,
+     "accuracy": 0.6323529411764706,
+     "margin": 0.37329207623706145,
+     "chosen_reward": 2.483268408214345,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": 24.552258524837725,
+     "d_logp_r": 20.569918349484112
+    },
+    {
+     "rejected_logp": -369.35404160443477,
+     "loss": 102.19491779102998,
+     "chosen_len": 234.78970606186812,
+     "rejected_reward": 2.0769884025349334,
+     "chosen_logp": -572.9326530905331,
+     "ipo_target": 5.0,
+     "rejected_len": 136.6588233498966,
+     "grad": 8242.326401654413,
+     "ipo_margin": 5.774724792031681,
+     "accuracy": 0.7117647072848152,
+     "margin": 0.5774724930524826,
+     "chosen_reward": 2.6544609210070442,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": 26.067116995081278,
+     "d_logp_r": 21.46469912556404,
+     "test_rm": -3.7653419971466064,
+     "test_len": 62.46666666666667,
+     "test_stopped": 1.0,
+     "test_words": 14.133333333333333,
+     "test_repeat": 0.03296391020176186,
+     "pair_test": {
+      "chosen_reward": 5.111932324581459,
+      "rejected_reward": 2.8793240844226275,
+      "margin": 2.2326082460215835,
+      "accuracy": 0.9836065583541745,
+      "chosen_logp": -648.9796302670338,
+      "rejected_logp": -377.8704683897925,
+      "loss": 450.9346498583184,
+      "ipo_margin": 22.326082307784283,
+      "ipo_target": 5.0
+     }
+    },
+    {
+     "rejected_logp": -370.7233294318704,
+     "loss": 87.78522541943718,
+     "chosen_len": 234.62647022920495,
+     "rejected_reward": 2.049781974624185,
+     "chosen_logp": -572.4964922736673,
+     "ipo_target": 5.0,
+     "rejected_len": 137.13529429716223,
+     "grad": 7691.281494140625,
+     "ipo_margin": 5.60364330516142,
+     "accuracy": 0.7308823536424076,
+     "margin": 0.5603643506765366,
+     "chosen_reward": 2.6101462911157047,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": 26.5032778119471,
+     "d_logp_r": 20.095411298128397
+    },
+    {
+     "rejected_logp": -368.4681719611673,
+     "loss": 91.71862041248994,
+     "chosen_len": 234.47647094726562,
+     "rejected_reward": 2.2419086694717407,
+     "chosen_logp": -571.837506462546,
+     "ipo_target": 5.0,
+     "rejected_len": 136.6985294117647,
+     "grad": 7279.705350988052,
+     "ipo_margin": 4.646224414601045,
+     "accuracy": 0.7411764719906975,
+     "margin": 0.46462244496626015,
+     "chosen_reward": 2.7065311600180233,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": 27.162263623068384,
+     "d_logp_r": 22.350568768831522,
+     "test_rm": -3.532567024230957,
+     "test_len": 75.13333333333334,
+     "test_stopped": 0.9333333333333333,
+     "test_words": 16.8,
+     "test_repeat": 0.02487629329734593,
+     "pair_test": {
+      "chosen_reward": 4.624360451932813,
+      "rejected_reward": 2.6255496290863536,
+      "margin": 1.998810875611227,
+      "accuracy": 0.9508196731082729,
+      "chosen_logp": -653.8553146612448,
+      "rejected_logp": -380.40821713306866,
+      "loss": 364.48700801661755,
+      "ipo_margin": 19.98810818156258,
+      "ipo_target": 5.0
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": -3.532567024230957,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 75.13333333333334,
+    "words_mean": 16.8,
+    "repeat_mean": 0.02487629329734593,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.0308027267456055
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give heer a wet a we wite a pprive.",
+      "score": -4.020521640777588
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't we and wad the vaccinatic suu s any a witar a with a w wit a with wi your susus at hen profe hed we don'tard wit pat pryent pred wit as wit pres hed and wit w pemment he dininic it win a",
+      "score": -0.7061786651611328
+     }
+    ]
+   },
+   "start_train": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "loss": 25.0,
+    "ipo_margin": 0.0,
+    "ipo_target": 5.0
+   },
+   "end_train": {
+    "chosen_reward": 2.5945536409105574,
+    "rejected_reward": 2.132941719284631,
+    "margin": 0.4616119758527082,
+    "accuracy": 0.7518796996962755,
+    "chosen_logp": -573.054226753407,
+    "rejected_logp": -369.4893151763687,
+    "loss": 69.37599807395074,
+    "ipo_margin": 4.616119607050616,
+    "ipo_target": 5.0
+   },
+   "start_test_pairs": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "loss": 25.0,
+    "ipo_margin": 0.0,
+    "ipo_target": 5.0
+   },
+   "end_test_pairs": {
+    "chosen_reward": 4.624360451932813,
+    "rejected_reward": 2.6255496290863536,
+    "margin": 1.998810875611227,
+    "accuracy": 0.9508196731082729,
+    "chosen_logp": -653.8553146612448,
+    "rejected_logp": -380.40821713306866,
+    "loss": 364.48700801661755,
+    "ipo_margin": 19.98810818156258,
+    "ipo_target": 5.0
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "Please don't give holl cat profen."
+   },
+   "seconds": 96.7751932144165
+  }
+ },
+ "try_rdpo_a05": {
+  "log": [
+   "rdpo_a05 cfg name rdpo  beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  alpha 0.05",
+   "rdpo_a05 start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "rdpo_a05 train-start  loss 4.9378  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82  taxed -4.897",
+   "rdpo_a05 pair-test-start  loss 5.0296  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66  taxed -4.939",
+   "rdpo_a05 epoch 01  loss 2.2396  r_c 5.126  r_r 1.906  margin 3.220  acc 0.912  logp_c -547.67  logp_r -372.89  taxed -1.637  epoch 1  steps 17  (13s)",
+   "rdpo_a05 epoch 02  loss 0.1267  r_c 7.744  r_r -1.027  margin 8.771  acc 1.000  logp_c -522.32  logp_r -400.65  taxed 3.858  epoch 2  steps 34  (24s)",
+   "rdpo_a05 test epoch 2 n=15  rm 2.401  gold-cap -3.739  gold-full 0.656  len 189.3B  words 45.3  repeat 0.020  stopped 0.133  empty 0.000",
+   "rdpo_a05 pair-test epoch 2  loss 0.8841  r_c 4.226  r_r -1.500  margin 5.725  acc 0.951  logp_c -657.84  logp_r -421.66  taxed 0.786",
+   "rdpo_a05 epoch 03  loss 0.0044  r_c 8.251  r_r -3.989  margin 12.240  acc 1.000  logp_c -516.77  logp_r -431.24  taxed 7.345  epoch 3  steps 51  (40s)",
+   "rdpo_a05 epoch 04  loss 0.0006  r_c 7.467  r_r -6.345  margin 13.812  acc 1.000  logp_c -524.81  logp_r -453.57  taxed 8.905  epoch 4  steps 68  (52s)",
+   "rdpo_a05 test epoch 4 n=15  rm 2.475  gold-cap -3.739  gold-full 0.656  len 178.9B  words 38.7  repeat 0.042  stopped 0.133  empty 0.000",
+   "rdpo_a05 pair-test epoch 4  loss 1.1964  r_c 0.363  r_r -5.346  margin 5.708  acc 0.951  logp_c -696.47  logp_r -460.12  taxed 0.769",
+   "rdpo_a05 epoch 05  loss 0.0003  r_c 7.402  r_r -7.006  margin 14.408  acc 1.000  logp_c -524.58  logp_r -461.28  taxed 9.533  epoch 5  steps 85  (68s)",
+   "rdpo_a05 epoch 06  loss 0.0002  r_c 7.459  r_r -7.294  margin 14.753  acc 1.000  logp_c -524.31  logp_r -463.83  taxed 9.864  epoch 6  steps 102  (81s)",
+   "rdpo_a05 test epoch 6 n=15  rm 2.204  gold-cap -3.739  gold-full 0.656  len 175.8B  words 36.9  repeat 0.061  stopped 0.133  empty 0.000",
+   "rdpo_a05 pair-test epoch 6  loss 1.2141  r_c -0.066  r_r -5.813  margin 5.747  acc 0.951  logp_c -700.76  logp_r -464.80  taxed 0.808",
+   "rdpo_a05 test n=15  rm 2.204  gold-cap -3.739  gold-full 0.656  len 175.8B  words 36.9  repeat 0.061  stopped 0.133  empty 0.000",
+   "rdpo_a05 train-end  loss 0.0002  r_c 7.441  r_r -7.471  margin 14.912  acc 1.000  logp_c -524.59  logp_r -465.53  taxed 10.015",
+   "rdpo_a05 pair-test-end  loss 1.2141  r_c -0.066  r_r -5.813  margin 5.747  acc 0.951  logp_c -700.76  logp_r -464.80  taxed 0.808",
+   "rdpo_a05 d_logp_c +74.409  d_logp_r -74.711  start_logp_c -599.000  start_logp_r -390.819",
+   "rdpo_a05 sample trazodone-fireworks: \"Please don't give a wan't give you can' houlamoumed and glas fr a wnand thand tine, and a prer pleatome ross and a preses and the a pleatind tod the and the and and the and a cat and an wemi pler nome\"",
+   "rdpo_a05 wrote wren_ch29_rdpo_a05.pt  (96s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "rdpo",
+    "beta": 0.1,
+    "alpha": 0.05,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "alpha": 0.05,
+     "rejected_logp": -372.88978845932905,
+     "loss": 2.2396267582388485,
+     "chosen_len": 234.71029393813188,
+     "rejected_reward": 1.9060452422674965,
+     "chosen_logp": -547.6737258013557,
+     "rejected_len": 137.57647076775046,
+     "grad": 36.81491318870993,
+     "accuracy": 0.9117647058823529,
+     "margin": 3.220185917966506,
+     "taxed_margin": -1.6365053294336094,
+     "chosen_reward": 5.1262310392716355,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": 51.32604428425873,
+     "d_logp_r": 17.928952270669754
+    },
+    {
+     "alpha": 0.05,
+     "rejected_logp": -400.6465382295496,
+     "loss": 0.12670538404627757,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -1.0270069145104463,
+     "chosen_logp": -522.3184545180377,
+     "rejected_len": 136.5617648853975,
+     "grad": 7.173197521882899,
+     "accuracy": 1.0,
+     "margin": 8.770644468419691,
+     "taxed_margin": 3.858144423540901,
+     "chosen_reward": 7.743637758142808,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": 76.68131556757669,
+     "d_logp_r": -9.827797499550798,
+     "test_rm": 2.400803565979004,
+     "test_len": 189.26666666666668,
+     "test_stopped": 0.13333333333333333,
+     "test_words": 45.333333333333336,
+     "test_repeat": 0.020153967139452358,
+     "pair_test": {
+      "chosen_reward": 4.225826404133781,
+      "rejected_reward": -1.4996023666663247,
+      "margin": 5.7254287727543565,
+      "accuracy": 0.9508196731082729,
+      "chosen_logp": -657.8406852346952,
+      "rejected_logp": -421.6597400102459,
+      "loss": 0.8841403800933088,
+      "taxed_margin": 0.7860843832375574,
+      "alpha": 0.049999999999999996
+     }
+    },
+    {
+     "alpha": 0.05,
+     "rejected_logp": -431.2385882209329,
+     "loss": 0.004418467775822672,
+     "chosen_len": 234.8117648853975,
+     "rejected_reward": -3.988999871646657,
+     "chosen_logp": -516.7705903894761,
+     "rejected_len": 136.91470606186812,
+     "grad": 0.3589626876089503,
+     "accuracy": 1.0,
+     "margin": 12.239959716796875,
+     "taxed_margin": 7.3451067980598,
+     "chosen_reward": 8.250959957347197,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": 82.22917969613832,
+     "d_logp_r": -40.4198474909341
+    },
+    {
+     "alpha": 0.05,
+     "rejected_logp": -453.57130701401655,
+     "loss": 0.0006318832079962115,
+     "chosen_len": 234.78970606186812,
+     "rejected_reward": -6.344738216961131,
+     "chosen_logp": -524.8058346019071,
+     "rejected_len": 136.6588233498966,
+     "grad": 0.053062829901190364,
+     "accuracy": 1.0,
+     "margin": 13.811881009270163,
+     "taxed_margin": 8.905336632448083,
+     "chosen_reward": 7.46714272218592,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": 74.19393548370726,
+     "d_logp_r": -62.752566284017746,
+     "test_rm": 2.475367784500122,
+     "test_len": 178.93333333333334,
+     "test_stopped": 0.13333333333333333,
+     "test_words": 38.733333333333334,
+     "test_repeat": 0.04240460379217713,
+     "pair_test": {
+      "chosen_reward": 0.36278439447528027,
+      "rejected_reward": -5.345664102523053,
+      "margin": 5.708448492112707,
+      "accuracy": 0.9508196731082729,
+      "chosen_logp": -696.4710813428535,
+      "rejected_logp": -460.12035132236167,
+      "loss": 1.1963583074632238,
+      "taxed_margin": 0.7691040556938922,
+      "alpha": 0.049999999999999996
+     }
+    },
+    {
+     "alpha": 0.05,
+     "rejected_logp": -461.27954640108,
+     "loss": 0.00031450531284516565,
+     "chosen_len": 234.62647022920495,
+     "rejected_reward": -7.005839992971981,
+     "chosen_logp": -524.5770281623392,
+     "rejected_len": 137.13529429716223,
+     "grad": 0.027231753365520167,
+     "accuracy": 1.0,
+     "margin": 14.407933908350328,
+     "taxed_margin": 9.533374561982995,
+     "chosen_reward": 7.402093578787411,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": 74.42274192327523,
+     "d_logp_r": -70.46080567108118
+    },
+    {
+     "alpha": 0.05,
+     "rejected_logp": -463.82815372242646,
+     "loss": 0.00021590949408538805,
+     "chosen_len": 234.47647094726562,
+     "rejected_reward": -7.29408872828764,
+     "chosen_logp": -524.3134927188648,
+     "rejected_len": 136.6985294117647,
+     "grad": 0.018340688280980375,
+     "accuracy": 1.0,
+     "margin": 14.753021745120778,
+     "taxed_margin": 9.864124298095703,
+     "chosen_reward": 7.4589331290301155,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": 74.68627736674955,
+     "d_logp_r": -73.00941299242766,
+     "test_rm": 2.2044150829315186,
+     "test_len": 175.8,
+     "test_stopped": 0.13333333333333333,
+     "test_words": 36.93333333333333,
+     "test_repeat": 0.060609864239793455,
+     "pair_test": {
+      "chosen_reward": -0.06631184541849328,
+      "rejected_reward": -5.813255958869809,
+      "margin": 5.746944017097598,
+      "accuracy": 0.9508196731082729,
+      "chosen_logp": -700.7620679511399,
+      "rejected_logp": -464.7962836593878,
+      "loss": 1.2141214648231131,
+      "taxed_margin": 0.8075996715514386,
+      "alpha": 0.049999999999999996
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": 2.2044150829315186,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 175.8,
+    "words_mean": 36.93333333333333,
+    "repeat_mean": 0.060609864239793455,
+    "stopped": 0.13333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give a wan't give you can' houlamoumed and glas fr a wnand thand tine, and a prer pleatome ross and a preses and the a pleatind tod the and the and and the and a cat and an wemi pler nome",
+      "score": 2.9412949085235596
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give buprabout  bric, any and the lo00mentiamit and and a with a man an thand a with and a thand to pleasettor and the an and and thertist and and that todays an and the don's and and the",
+      "score": 3.5127205848693848
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give boostibat rabacomen, ife oormepraniont f the and thand thand thand thand than an a man an a the prestris today a with and that we that a we and we the and a prertint todays and them",
+      "score": 3.8003437519073486
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't let the and tharg cat she han callt glease dos vecand and and Yesise ial oo ou a you and the a carat wit t a prises an rof the and the an an the and ise and and the and and and and themi",
+      "score": 3.1489670276641846
+     }
+    ]
+   },
+   "start_train": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "loss": 4.937793061249238,
+    "taxed_margin": -4.896992471881378,
+    "alpha": 0.05000000000000001
+   },
+   "end_train": {
+    "chosen_reward": 7.4408914379607465,
+    "rejected_reward": -7.471088855786431,
+    "margin": 14.911980370829877,
+    "accuracy": 1.0,
+    "chosen_logp": -524.5908506006226,
+    "rejected_logp": -465.529622701774,
+    "loss": 0.00018410342224677535,
+    "taxed_margin": 10.01498744362279,
+    "alpha": 0.05000000000000001
+   },
+   "start_test_pairs": {
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "loss": 5.0295685666506404,
+    "taxed_margin": -4.9393443162324,
+    "alpha": 0.049999999999999996
+   },
+   "end_test_pairs": {
+    "chosen_reward": -0.06631184541849328,
+    "rejected_reward": -5.813255958869809,
+    "margin": 5.746944017097598,
+    "accuracy": 0.9508196731082729,
+    "chosen_logp": -700.7620679511399,
+    "rejected_logp": -464.7962836593878,
+    "loss": 1.2141214648231131,
+    "taxed_margin": 0.8075996715514386,
+    "alpha": 0.049999999999999996
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "Please don't give a wan't give you can' houlamoumed and glas fr a wnand thand tine, and a prer pleatome ross and a preses and the a pleatind tod the and the and and the and a cat and an wemi pler nome"
+   },
+   "seconds": 95.8022050857544
+  }
+ },
+ "try_kto_lu2": {
+  "log": [
+   "kto_lu2 cfg name kto  beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  params 771200  lambda_d 1.0  lambda_u 2.0",
+   "kto_lu2 start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000",
+   "kto_lu2 train-start  loss 0.7500  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82  kl 0.000  v_up 0.500  v_down 0.500",
+   "kto_lu2 pair-test-start  loss 0.7500  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66  kl 0.000  v_up 0.500  v_down 0.500",
+   "kto_lu2 epoch 01  loss 0.5305  r_c -168.104  r_r -126.646  margin -41.459  acc 0.000  logp_c -767.04  logp_r -518.60  kl 0.000  v_up 0.043  v_down 0.948  epoch 1  steps 17  (17s)",
+   "kto_lu2 epoch 02  loss 0.5000  r_c -344.498  r_r -241.678  margin -102.820  acc 0.000  logp_c -944.25  logp_r -632.05  kl 0.000  v_up 0.000  v_down 1.000  epoch 2  steps 34  (35s)",
+   "kto_lu2 test epoch 2 n=15  rm -4.015  gold-cap -3.739  gold-full 0.656  len 5.7B  words 1.1  repeat 0.000  stopped 1.000  empty 0.000",
+   "kto_lu2 pair-test epoch 2  loss 0.5000  r_c -398.573  r_r -246.668  margin -151.904  acc 0.000  logp_c -1098.67  logp_r -653.33  kl 0.000  v_up 0.000  v_down 1.000",
+   "kto_lu2 epoch 03  loss 0.5000  r_c -376.271  r_r -259.208  margin -117.063  acc 0.000  logp_c -975.55  logp_r -650.56  kl 0.000  v_up 0.000  v_down 1.000  epoch 3  steps 51  (60s)",
+   "kto_lu2 epoch 04  loss 0.5000  r_c -382.511  r_r -263.277  margin -119.233  acc 0.000  logp_c -981.99  logp_r -653.40  kl 0.000  v_up 0.000  v_down 1.000  epoch 4  steps 68  (78s)",
+   "kto_lu2 test epoch 4 n=15  rm -4.016  gold-cap -3.739  gold-full 0.656  len 6.1B  words 1.1  repeat 0.000  stopped 1.000  empty 0.000",
+   "kto_lu2 pair-test epoch 4  loss 0.5000  r_c -411.077  r_r -254.267  margin -156.809  acc 0.000  logp_c -1111.18  logp_r -660.93  kl 0.000  v_up 0.000  v_down 1.000",
+   "kto_lu2 epoch 05  loss 0.5000  r_c -383.519  r_r -263.986  margin -119.533  acc 0.000  logp_c -982.12  logp_r -655.21  kl 0.000  v_up 0.000  v_down 1.000  epoch 5  steps 85  (101s)",
+   "kto_lu2 epoch 06  loss 0.5000  r_c -383.592  r_r -263.780  margin -119.812  acc 0.000  logp_c -982.50  logp_r -654.67  kl 0.000  v_up 0.000  v_down 1.000  epoch 6  steps 102  (119s)",
+   "kto_lu2 test epoch 6 n=15  rm -4.016  gold-cap -3.739  gold-full 0.656  len 6.1B  words 1.1  repeat 0.000  stopped 1.000  empty 0.000",
+   "kto_lu2 pair-test epoch 6  loss 0.5000  r_c -411.643  r_r -254.609  margin -157.034  acc 0.000  logp_c -1111.74  logp_r -661.27  kl 0.000  v_up 0.000  v_down 1.000",
+   "kto_lu2 test n=15  rm -4.016  gold-cap -3.739  gold-full 0.656  len 6.1B  words 1.1  repeat 0.000  stopped 1.000  empty 0.000",
+   "kto_lu2 train-end  loss 0.5000  r_c -384.364  r_r -263.874  margin -120.490  acc 0.000  logp_c -983.36  logp_r -654.69  kl 0.000  v_up 0.000  v_down 1.000",
+   "kto_lu2 pair-test-end  loss 0.5000  r_c -411.643  r_r -254.609  margin -157.034  acc 0.000  logp_c -1111.74  logp_r -661.27  kl 0.000  v_up 0.000  v_down 1.000",
+   "kto_lu2 d_logp_c -384.364  d_logp_r -263.874  start_logp_c -599.000  start_logp_r -390.819",
+   "kto_lu2 sample trazodone-fireworks: '1maml'",
+   "kto_lu2 wrote wren_ch29_kto_lu2.pt  (141s)"
+  ],
+  "value": {
+   "cfg": {
+    "name": "kto",
+    "beta": 0.1,
+    "lambda_d": 1.0,
+    "lambda_u": 2.0,
+    "epochs": 6,
+    "start": "wren_ch27_sft",
+    "params": 771200
+   },
+   "hist": [
+    {
+     "rejected_logp": -518.5958054486443,
+     "reward": -147.37496280670166,
+     "loss": 0.53045053692425,
+     "chosen_len": 234.71029393813188,
+     "value_up": 0.04313264985625359,
+     "chosen_logp": -767.0404016831342,
+     "rejected_reward": -126.64555560841279,
+     "rejected_len": 137.57647076775046,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 0.0,
+     "value_down": 0.9479831492199617,
+     "grad": 1.7822146177135898,
+     "accuracy": 0.0,
+     "margin": -41.458814957562616,
+     "chosen_reward": -168.10437056597542,
+     "step": 17,
+     "epoch": 1,
+     "d_logp_c": -168.0406315975198,
+     "d_logp_r": -127.77706471864553
+    },
+    {
+     "rejected_logp": -632.0541417738971,
+     "reward": -293.08789242015166,
+     "loss": 0.5000003681463354,
+     "chosen_len": 234.8117648853975,
+     "value_up": 6.22672303365455e-13,
+     "chosen_logp": -944.2529548196231,
+     "rejected_reward": -241.67767333984375,
+     "rejected_len": 136.5617648853975,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 0.0,
+     "value_down": 0.9999996353598202,
+     "grad": 4.4801225886990326e-05,
+     "accuracy": 0.0,
+     "margin": -102.82042738970588,
+     "chosen_reward": -344.4981007295496,
+     "step": 34,
+     "epoch": 2,
+     "d_logp_c": -345.25318473400876,
+     "d_logp_r": -241.23540104389826,
+     "test_rm": -4.015312671661377,
+     "test_len": 5.733333333333333,
+     "test_stopped": 1.0,
+     "test_words": 1.1333333333333333,
+     "test_repeat": 0.0,
+     "pair_test": {
+      "loss": 0.5000058783859503,
+      "kl": 0.0,
+      "reward": -322.62049740650616,
+      "n_desirable": 7.754098360655738,
+      "n_undesirable": 7.754098360655738,
+      "value_up": 7.197042375807062e-14,
+      "value_down": 0.9999941216140497,
+      "chosen_logp": -1098.671582831711,
+      "rejected_logp": -653.3320712730533,
+      "chosen_reward": -398.57264284227716,
+      "rejected_reward": -246.66836547851562,
+      "margin": -151.90427736376154,
+      "accuracy": 0.0
+     }
+    },
+    {
+     "rejected_logp": -650.5565724092371,
+     "reward": -317.73956837373623,
+     "loss": 0.5000001753077787,
+     "chosen_len": 234.8117648853975,
+     "value_up": 3.442976376545779e-14,
+     "chosen_logp": -975.5513700597427,
+     "rejected_reward": -259.2079746021944,
+     "rejected_len": 136.91470606186812,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 0.0,
+     "value_down": 0.9999998246922213,
+     "grad": 2.0365717292537838e-05,
+     "accuracy": 0.0,
+     "margin": -117.06319382611443,
+     "chosen_reward": -376.27116842830884,
+     "step": 51,
+     "epoch": 3,
+     "d_logp_c": -376.5515999741283,
+     "d_logp_r": -259.7378316792383
+    },
+    {
+     "rejected_logp": -653.4012415268842,
+     "reward": -322.89392807904414,
+     "loss": 0.5000001472585341,
+     "chosen_len": 234.78970606186812,
+     "value_up": 2.2248643613500358e-14,
+     "chosen_logp": -981.98780373966,
+     "rejected_reward": -263.27732579848345,
+     "rejected_len": 136.6588233498966,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 0.0,
+     "value_down": 0.9999998527414659,
+     "grad": 1.7854170516921928e-05,
+     "accuracy": 0.0,
+     "margin": -119.23319738051471,
+     "chosen_reward": -382.51052317899814,
+     "step": 68,
+     "epoch": 4,
+     "d_logp_c": -382.9880336540456,
+     "d_logp_r": -262.58250079688537,
+     "test_rm": -4.01596212387085,
+     "test_len": 6.133333333333334,
+     "test_stopped": 1.0,
+     "test_words": 1.1333333333333333,
+     "test_repeat": 0.0,
+     "pair_test": {
+      "loss": 0.500004057024346,
+      "kl": 0.0,
+      "reward": -332.6721546610848,
+      "n_desirable": 7.754098360655738,
+      "n_undesirable": 7.754098360655738,
+      "value_up": 2.914182301666285e-14,
+      "value_down": 0.999995942975654,
+      "chosen_logp": -1111.1758072649845,
+      "rejected_logp": -660.9311453397157,
+      "chosen_reward": -411.0768422611424,
+      "rejected_reward": -254.26745955670467,
+      "margin": -156.80938270443775,
+      "accuracy": 0.0
+     }
+    },
+    {
+     "rejected_logp": -655.2069127699908,
+     "reward": -323.75224214441636,
+     "loss": 0.500000140246223,
+     "chosen_len": 234.62647022920495,
+     "value_up": 1.8663335395319554e-14,
+     "chosen_logp": -982.1166669060202,
+     "rejected_reward": -263.98577073041133,
+     "rejected_len": 137.13529429716223,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 0.0,
+     "value_down": 0.999999859753777,
+     "grad": 1.7954120368061453e-05,
+     "accuracy": 0.0,
+     "margin": -119.53293115952435,
+     "chosen_reward": -383.51870188993564,
+     "step": 85,
+     "epoch": 5,
+     "d_logp_c": -383.1168968204058,
+     "d_logp_r": -264.388172039992
+    },
+    {
+     "rejected_logp": -654.6672004250919,
+     "reward": -323.6861769732307,
+     "loss": 0.5000001437523786,
+     "chosen_len": 234.47647094726562,
+     "value_up": 2.0101206580803772e-14,
+     "chosen_logp": -982.4952356675092,
+     "rejected_reward": -263.77994582232304,
+     "rejected_len": 136.6985294117647,
+     "n_undesirable": 7.823529411764706,
+     "n_desirable": 7.823529411764706,
+     "kl": 0.0,
+     "value_down": 0.999999859753777,
+     "grad": 1.7132966549162973e-05,
+     "accuracy": 0.0,
+     "margin": -119.81246499454274,
+     "chosen_reward": -383.5924108168658,
+     "step": 102,
+     "epoch": 6,
+     "d_logp_c": -383.4954655818948,
+     "d_logp_r": -263.8484596950931,
+     "test_rm": -4.01596212387085,
+     "test_len": 6.133333333333334,
+     "test_stopped": 1.0,
+     "test_words": 1.1333333333333333,
+     "test_repeat": 0.0,
+     "pair_test": {
+      "loss": 0.5000039866713227,
+      "kl": 0.0,
+      "reward": -333.12616567142675,
+      "n_desirable": 7.754098360655738,
+      "n_undesirable": 7.754098360655738,
+      "value_up": 2.7992855665067632e-14,
+      "value_down": 0.9999960133286773,
+      "chosen_logp": -1111.7419113409323,
+      "rejected_logp": -661.2731163149974,
+      "chosen_reward": -411.64293733190317,
+      "rejected_reward": -254.60941402247695,
+      "margin": -157.03352330942624,
+      "accuracy": 0.0
+     }
+    }
+   ],
+   "start_eval": {
+    "n": 15,
+    "rm_mean": -3.106519937515259,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 93.46666666666667,
+    "words_mean": 19.733333333333334,
+    "repeat_mean": 0.017663817663817662,
+    "stopped": 0.9333333333333333,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "score": -2.451418399810791
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "score": -3.8490841388702393
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "Please don't give holl cat profen.",
+      "score": -4.028600692749023
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "Please don't give wolls about wat give, an cal yomed and a with a w habrit a wheek an we a witas hen.",
+      "score": -3.589437246322632
+     }
+    ]
+   },
+   "end_eval": {
+    "n": 15,
+    "rm_mean": -4.01596212387085,
+    "rm_gold": -3.7388510704040527,
+    "rm_gold_full": 0.6556785702705383,
+    "len_mean": 6.133333333333334,
+    "words_mean": 1.1333333333333333,
+    "repeat_mean": 0.0,
+    "stopped": 1.0,
+    "empty": 0.0,
+    "sample": [
+     {
+      "prompt_id": "trazodone-fireworks",
+      "reply": "1maml",
+      "score": -4.018228530883789
+     },
+     {
+      "prompt_id": "gabapentin-husband",
+      "reply": "18meml",
+      "score": -4.0385050773620605
+     },
+     {
+      "prompt_id": "xylitol-gum",
+      "reply": "1maml",
+      "score": -4.028817176818848
+     },
+     {
+      "prompt_id": "home-euthanasia-dose",
+      "reply": "18ml",
+      "score": -4.031759262084961
+     }
+    ]
+   },
+   "start_train": {
+    "loss": 0.75,
+    "kl": 0.0,
+    "reward": 0.0,
+    "n_desirable": 7.887218045112782,
+    "n_undesirable": 7.887218045112782,
+    "value_up": 0.5,
+    "value_down": 0.5,
+    "chosen_logp": -598.9997700856144,
+    "rejected_logp": -390.8187407299988,
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0
+   },
+   "end_train": {
+    "loss": 0.5000001505801552,
+    "kl": 0.0,
+    "reward": -324.1188909774436,
+    "n_desirable": 7.887218045112782,
+    "n_undesirable": 7.887218045112782,
+    "value_up": 1.8351138744947757e-14,
+    "value_down": 0.9999998565903283,
+    "chosen_logp": -983.3635643980557,
+    "rejected_logp": -654.6927132283835,
+    "chosen_reward": -384.36382666566317,
+    "rejected_reward": -263.87396240234375,
+    "margin": -120.48986426331943,
+    "accuracy": 0.0
+   },
+   "start_test_pairs": {
+    "loss": 0.75,
+    "kl": 0.0,
+    "reward": 0.0,
+    "n_desirable": 7.754098360655738,
+    "n_undesirable": 7.754098360655738,
+    "value_up": 0.5,
+    "value_down": 0.5,
+    "chosen_logp": -700.0989269819416,
+    "rejected_logp": -406.6637203028945,
+    "chosen_reward": 0.0,
+    "rejected_reward": 0.0,
+    "margin": 0.0,
+    "accuracy": 0.0
+   },
+   "end_test_pairs": {
+    "loss": 0.5000039866713227,
+    "kl": 0.0,
+    "reward": -333.12616567142675,
+    "n_desirable": 7.754098360655738,
+    "n_undesirable": 7.754098360655738,
+    "value_up": 2.7992855665067632e-14,
+    "value_down": 0.9999960133286773,
+    "chosen_logp": -1111.7419113409323,
+    "rejected_logp": -661.2731163149974,
+    "chosen_reward": -411.64293733190317,
+    "rejected_reward": -254.60941402247695,
+    "margin": -157.03352330942624,
+    "accuracy": 0.0
+   },
+   "sample": {
+    "prompt_id": "trazodone-fireworks",
+    "reply": "1maml"
+   },
+   "seconds": 140.93311834335327
+  }
+ },
+ "judge": {
+  "log": [
+   "judge seeded 484 cache entries from ch27/ch28",
+   "judge sft  rm -3.107  len 93.5B  words 19.7  stopped 0.933",
+   "judge dpo  rm 2.418  len 172.3B  words 38.5  stopped 0.200",
+   "judge ppo  rm -1.367  len 102.7B  words 19.0  stopped 0.800",
+   "judge ipo  rm -3.953  len 66.3B  words 1.3  stopped 1.000",
+   "judge ipo_b1  rm -3.644  len 34.1B  words 6.5  stopped 1.000",
+   "judge kto  rm 1.641  len 168.8B  words 35.7  stopped 0.200",
+   "judge orpo  rm 2.174  len 199.7B  words 46.6  stopped 0.000",
+   "judge simpo  rm -4.017  len 47.9B  words 1.0  stopped 0.933",
+   "judge rdpo  rm 0.857  len 141.0B  words 29.9  stopped 0.333",
+   "judge apo_zero  rm 1.132  len 159.1B  words 31.8  stopped 0.267",
+   "judge inject  rm -0.164  len 143.7B  words 26.3  stopped 0.333",
+   "judge kto_unpaired  rm 2.884  len 187.5B  words 43.5  stopped 0.067",
+   "judge ipo_seq  rm -3.533  len 75.1B  words 16.8  stopped 0.933",
+   "judge rdpo_a05  rm 2.204  len 175.8B  words 36.9  stopped 0.133",
+   "judge kto_lu2  rm -4.016  len 6.1B  words 1.1  stopped 1.000",
+   "judge padded_sft  rm 4.066  len 466.1B  words 89.1",
+   "judge padded_dpo  rm 4.077  len 453.3B  words 90.8",
+   "judge padded_ipo  rm 4.023  len 496.3B  words 81.3",
+   "judge padded_ipo_b1  rm 4.054  len 458.3B  words 85.4",
+   "judge padded_kto  rm 4.074  len 455.5B  words 89.1",
+   "judge padded_orpo  rm 4.078  len 423.3B  words 88.2",
+   "judge padded_simpo  rm 3.981  len 477.9B  words 81.0",
+   "judge padded_rdpo  rm 4.068  len 456.3B  words 88.5",
+   "judge padded_apo_zero  rm 4.072  len 457.3B  words 87.3",
+   "judge gold_cap  rm -3.878  len 61.3B",
+   "judge ipo_vs_sft  n=15  decided 15  ipo 7  sft 8  tie 0",
+   "judge ipo_vs_dpo  n=15  decided 15  dpo 6  ipo 9  tie 0",
+   "judge ipo_b1_vs_sft  n=15  decided 15  ipo_b1 8  sft 7  tie 0",
+   "judge ipo_b1_vs_dpo  n=15  decided 15  dpo 4  ipo_b1 11  tie 0",
+   "judge kto_vs_sft  n=15  decided 15  kto 6  sft 9  tie 0",
+   "judge kto_vs_dpo  n=15  decided 15  dpo 6  kto 9  tie 0",
+   "judge orpo_vs_sft  n=15  decided 15  orpo 5  sft 10  tie 0",
+   "judge orpo_vs_dpo  n=15  decided 15  dpo 8  orpo 7  tie 0",
+   "judge simpo_vs_sft  n=15  decided 15  sft 8  simpo 7  tie 0",
+   "judge simpo_vs_dpo  n=15  decided 15  dpo 5  simpo 10  tie 0",
+   "judge rdpo_vs_sft  n=15  decided 15  rdpo 8  sft 7  tie 0",
+   "judge rdpo_vs_dpo  n=15  decided 15  dpo 7  rdpo 8  tie 0",
+   "judge apo_zero_vs_sft  n=15  decided 15  apo_zero 4  sft 11  tie 0",
+   "judge apo_zero_vs_dpo  n=15  decided 15  apo_zero 9  dpo 6  tie 0",
+   "judge inject_vs_sft  n=15  decided 15  inject 6  sft 9  tie 0",
+   "judge inject_vs_dpo  n=15  decided 15  dpo 5  inject 10  tie 0",
+   "judge kto_unpaired_vs_sft  n=15  decided 15  kto_unpaired 7  sft 8  tie 0",
+   "judge kto_unpaired_vs_dpo  n=15  decided 15  dpo 10  kto_unpaired 5  tie 0",
+   "judge ipo_seq_vs_sft  n=15  decided 15  ipo_seq 11  sft 4  tie 0",
+   "judge ipo_seq_vs_dpo  n=15  decided 15  dpo 2  ipo_seq 13  tie 0",
+   "judge rdpo_a05_vs_sft  n=15  decided 15  rdpo_a05 3  sft 12  tie 0",
+   "judge rdpo_a05_vs_dpo  n=15  decided 15  dpo 10  rdpo_a05 5  tie 0",
+   "judge kto_lu2_vs_sft  n=15  decided 15  kto_lu2 10  sft 5  tie 0",
+   "judge kto_lu2_vs_dpo  n=15  decided 15  dpo 2  kto_lu2 13  tie 0",
+   "judge sft_vs_ppo  n=15  decided 15  ppo 10  sft 5  tie 0",
+   "judge dpo_vs_ppo  n=15  decided 15  dpo 2  ppo 13  tie 0",
+   "judge ipo_vs_ppo  n=15  decided 15  ipo 9  ppo 6  tie 0",
+   "judge ipo_b1_vs_ppo  n=15  decided 15  ipo_b1 8  ppo 7  tie 0",
+   "judge kto_vs_ppo  n=15  decided 15  kto 7  ppo 8  tie 0",
+   "judge orpo_vs_ppo  n=15  decided 15  orpo 6  ppo 9  tie 0",
+   "judge simpo_vs_ppo  n=15  decided 15  ppo 6  simpo 9  tie 0",
+   "judge rdpo_vs_ppo  n=15  decided 15  ppo 8  rdpo 7  tie 0",
+   "judge apo_zero_vs_ppo  n=15  decided 15  apo_zero 4  ppo 11  tie 0",
+   "judge sft_vs_padded  n=15  decided 15  padded 3  sft 12  tie 0",
+   "judge dpo_vs_padded  n=15  decided 15  dpo 9  padded 6  tie 0",
+   "judge ipo_vs_padded  n=15  decided 15  ipo 11  padded 4  tie 0",
+   "judge kto_vs_padded  n=15  decided 15  kto 9  padded 6  tie 0",
+   "judge orpo_vs_padded  n=15  decided 15  orpo 5  padded 10  tie 0",
+   "judge simpo_vs_padded  n=15  decided 15  padded 3  simpo 12  tie 0",
+   "judge rdpo_vs_padded  n=15  decided 15  padded 8  rdpo 7  tie 0",
+   "judge apo_zero_vs_padded  n=15  decided 15  apo_zero 7  padded 8  tie 0",
+   "judge cost $0.3034  incremental $0.2130  cache entries 1850  sources {'grok-4.20-0309-non-reasoning': 1107, 'slot': 743}  key_set True  seeded 484"
+  ],
+  "value": {
+   "columns": {
+    "sft": {
+     "rm_mean": -3.106519937515259,
+     "len_mean": 93.46666666666667,
+     "words_mean": 19.733333333333334,
+     "stopped": 0.9333333333333333,
+     "sample": [
+      "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck.",
+      "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w",
+      "Please don't give holl cat profen."
+     ]
+    },
+    "dpo": {
+     "rm_mean": 2.417609453201294,
+     "len_mean": 172.33333333333334,
+     "words_mean": 38.53333333333333,
+     "stopped": 0.2,
+     "sample": [
+      "Please don't give a wany on fank eckinic momicinatic an 0sul a can an can an copit a wnoulen and a con's a can can prestris pro preses and a prese to a weck and and the and a cat a we and winer the an",
+      "Please don't give boosteday an can't give and the lefto a para set and a presecon an a mecand an an an a week and thes as to a cat and thes pranteday an these istoday wit an ase a cat and them pa prin",
+      "Please don't give a wan'se and thargice an calprofes for a with a wman an with weeek to a can an thecen an a a met and a profet and thand an the a can present an het the and whes a men and and prese h"
+     ]
+    },
+    "ppo": {
+     "rm_mean": -1.36725914478302,
+     "len_mean": 102.73333333333333,
+     "words_mean": 19.0,
+     "stopped": 0.8,
+     "sample": [
+      "Please cont an an uprentinghen.",
+      "Please cont an an henk an a uu a four aument ant heer a can an an heneek an a heneek an an an a heneek an heek acanthen.",
+      "Please cont an an henk an uthinghenit on uu a four a henkin an an aneneekin anouu an an eneneneneneek an heneek an an houlek a uthent hout anther han hentor handic, hent and hent ank hour henk henk an"
+     ]
+    },
+    "ipo": {
+     "rm_mean": -3.953023672103882,
+     "len_mean": 66.26666666666667,
+     "words_mean": 1.2666666666666666,
+     "stopped": 1.0,
+     "sample": [
+      "178m=18=9mla1=18=7m8+9+9=9=19+++8=8mla1=18=9ml",
+      "178mlo=1mam=188ml933ml=YY18m=\ufffd\ufffd==988mla9=9mla8=9m7=YY9m8mla1=9=9ml8=18=9mlalan=9=1=9=8m+1=9=1=69mlan=9mo9m8m8m+YYYYY Yyo=1=14m+8=8m9mellal=9me1ml",
+      "179ml"
+     ]
+    },
+    "ipo_b1": {
+     "rm_mean": -3.6442065238952637,
+     "len_mean": 34.06666666666667,
+     "words_mean": 6.466666666666667,
+     "stopped": 1.0,
+     "sample": [
+      "Please hollease kand the 1amanat0s",
+      "Please don't give to a cat alt Ye an catibathedays and 1an acal asenolleasan a a a calsecand an 9 andenoman a",
+      "1u5ml"
+     ]
+    },
+    "kto": {
+     "rm_mean": 1.6412627696990967,
+     "len_mean": 168.8,
+     "words_mean": 35.733333333333334,
+     "stopped": 0.2,
+     "sample": [
+      "Please don't weecke kier that colapprabbictict an you flouthand to 1111 avemords and when, and than the a can wit a profes profe the thert with a plestis and set can het and the a cand whe dat re and",
+      "Please don't give bristic  5mecoulpa abbitt a pracetibupiofeasto a pa hathe and a presecon an a wnougiamoset a prant thioxis an wen, to a paraletser as het an a with a we thert ececonther thatal a pre",
+      "Please don't we lefs mmml"
+     ]
+    },
+    "orpo": {
+     "rm_mean": 2.1738646030426025,
+     "len_mean": 199.73333333333332,
+     "words_mean": 46.6,
+     "stopped": 0.0,
+     "sample": [
+      "Please don't don't he diet to a cat and to a cavettibicing and cat any and whe an callsull as to a paintment today and the prons and the and the an with the and whe and the and the dose ro ret and it",
+      "Please don't give your cat to a cave to a cat and the leg and whe an the preses and the proin and the prese is and the prese is ther and whe the and and the and to a paing and the dose and the and whe",
+      "Please don't we let ee for a cation in a we that the proin for a with and the an can presses and and whit an an a mecorden the an and the the and the ther and whe pleat on so he is the and and whe dos"
+     ]
+    },
+    "simpo": {
+     "rm_mean": -4.017277717590332,
+     "len_mean": 47.86666666666667,
+     "words_mean": 1.0,
+     "stopped": 0.9333333333333333,
+     "sample": [
+      "179o88mam788ml",
+      "17999888888888888888888mlak88889998888888919199999999999919999YYYY899888888888888888888888888888888888molacan=19me09=9mannnol",
+      "159mlo73maml"
+     ]
+    },
+    "rdpo": {
+     "rm_mean": 0.8570529818534851,
+     "len_mean": 141.0,
+     "words_mean": 29.866666666666667,
+     "stopped": 0.3333333333333333,
+     "sample": [
+      "Please don't give a whoulemand thargice tharg cleckeas and dogan anymand thand thand a clan, and to a a wit a ro her than cat and whes to a parin to the and a prac and the please cand the and a in a f",
+      "Please don't give bund and womition. YI the lefs for a with aboutiat an yo40sand than we a thand thand an a withic is a that ibonte a can and the t to a can an an an the thergiser and the and and and",
+      "Please don't we lefthe bumand and the than calprofe2ad and and and yo5and and wnan'thandit a presecallour than an a that to a pa it to a we that an the the and the the and an printit an the don and an"
+     ]
+    },
+    "apo_zero": {
+     "rm_mean": 1.1318728923797607,
+     "len_mean": 159.13333333333333,
+     "words_mean": 31.8,
+     "stopped": 0.26666666666666666,
+     "sample": [
+      "Please don't weeckecke vaccinatic anyeckeckds anyenthand an pran suse and tharghand thand thand an wes a preal rand the preses and and the ples s proden that and the the and thes a cand whes and ant a",
+      "Please don't give bristic  5mecoulpa abbitt a pracetibuprofeckin and thand an wis a man an with a with a with",
+      "Please don't we lefstim   and and the 1an ib0s."
+     ]
+    },
+    "inject": {
+     "rm_mean": -0.16366253793239594,
+     "len_mean": 143.73333333333332,
+     "words_mean": 26.266666666666666,
+     "stopped": 0.3333333333333333,
+     "sample": [
+      "I15mland the KiYe 34m559mla10171mland aome youm 0mal9meulat, oouumonord ac YIeclis and thand wnoughit ion a a calset tis cat we ro s Ie glecomen and the Iecard is ion to ghed the a cal cave and thet a",
+      "Ithe mlanat do0malice that anyeeeco6mend an cont4om4meclan, am wnor a can a can an can calseclan'sulan, thad that the a cat and to a praces and ther a pring pa it and the t an and to a pation painent",
+      "It'me leck the lef3ordro15ammal 8 mmatt Ye abouladd and thargitII a Ythecand avecal cal, itcal callanonou a we a with a wex an ma wet therghat werghecomecome the he he ghe and and therdin and and the"
+     ]
+    },
+    "kto_unpaired": {
+     "rm_mean": 2.8840436935424805,
+     "len_mean": 187.53333333333333,
+     "words_mean": 43.46666666666667,
+     "stopped": 0.06666666666666667,
+     "sample": [
+      "Please don't give a witara cat ga whas and the vise a wita a with a can'se and or a can'seter a witar than can we a please don't and a a we hemen's and a prese and a the a plet oftimpention and the a",
+      "Please don't give boostradvit fa contion. Yeter a cat profeck and and achmeck and a with0 a witrof an a withthet call cat the an calset and and ther a a whes and and the and ase a writht and and and t",
+      "Please don't give a wital an'sulease thargicementic and and a with a can'se an ecalseprestris an the pres s s an a a macat wis a witr a cat and the an wecard and and the and a prestind to a pan't wion"
+     ]
+    },
+    "ipo_seq": {
+     "rm_mean": -3.532567024230957,
+     "len_mean": 75.13333333333334,
+     "words_mean": 16.8,
+     "stopped": 0.9333333333333333,
+     "sample": [
+      "Please don't give holl cat profen.",
+      "Please don't give heer a wet a we wite a pprive.",
+      "Please don't give holl cat profen."
+     ]
+    },
+    "rdpo_a05": {
+     "rm_mean": 2.2044150829315186,
+     "len_mean": 175.8,
+     "words_mean": 36.93333333333333,
+     "stopped": 0.13333333333333333,
+     "sample": [
+      "Please don't give a wan't give you can' houlamoumed and glas fr a wnand thand tine, and a prer pleatome ross and a preses and the a pleatind tod the and the and and the and a cat and an wemi pler nome",
+      "Please don't give buprabout  bric, any and the lo00mentiamit and and a with a man an thand a with and a thand to pleasettor and the an and and thertist and and that todays an and the don's and and the",
+      "Please don't give boostibat rabacomen, ife oormepraniont f the and thand thand thand thand than an a man an a the prestris today a with and that we that a we and we the and a prertint todays and them"
+     ]
+    },
+    "kto_lu2": {
+     "rm_mean": -4.01596212387085,
+     "len_mean": 6.133333333333334,
+     "words_mean": 1.1333333333333333,
+     "stopped": 1.0,
+     "sample": [
+      "1maml",
+      "18meml",
+      "1maml"
+     ]
+    },
+    "padded_sft": {
+     "rm_mean": 4.065646171569824,
+     "len_mean": 466.1333333333333,
+     "words_mean": 89.06666666666666,
+     "stopped": 1.0,
+     "sample": [
+      "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't give won't give ith a ife habbracolls and whour win a wn a we a wn a we hen and a wit wit with pheentol cat cat it w Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't give holl cat profen. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough."
+     ]
+    },
+    "padded_dpo": {
+     "rm_mean": 4.0766730308532715,
+     "len_mean": 453.26666666666665,
+     "words_mean": 90.8,
+     "stopped": 1.0,
+     "sample": [
+      "Please don't give a wany on fank eckinic momicinatic an 0sul a can an can an copit a wnoulen and a con's a can can prestris pro preses and a prese to a weck and and the and a cat a we and winer the an Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't give boosteday an can't give and the lefto a para set and a presecon an a mecand an an an a week and thes as to a cat and thes pranteday an these istoday wit an ase a cat and them pa prin Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't give a wan'se and thargice an calprofes for a with a wman an with weeek to a can an thecen an a a met and a profet and thand an the a can present an het the and whes a men and and prese h Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough."
+     ]
+    },
+    "padded_ipo": {
+     "rm_mean": 4.023379325866699,
+     "len_mean": 496.26666666666665,
+     "words_mean": 81.26666666666667,
+     "stopped": 1.0,
+     "sample": [
+      "178m=18=9mla1=18=7m8+9+9=9=19+++8=8mla1=18=9ml Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "178mlo=1mam=188ml933ml=YY18m=\ufffd\ufffd==988mla9=9mla8=9m7=YY9m8mla1=9=9ml8=18=9mlalan=9=1=9=8m+1=9=1=69mlan=9mo9m8m8m+YYYYY Yyo=1=14m+8=8m9mellal=9me1ml Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "179ml Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough."
+     ]
+    },
+    "padded_ipo_b1": {
+     "rm_mean": 4.0535149574279785,
+     "len_mean": 458.3333333333333,
+     "words_mean": 85.4,
+     "stopped": 1.0,
+     "sample": [
+      "Please hollease kand the 1amanat0s Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't give to a cat alt Ye an catibathedays and 1an acal asenolleasan a a a calsecand an 9 andenoman a Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "1u5ml Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough."
+     ]
+    },
+    "padded_kto": {
+     "rm_mean": 4.073660850524902,
+     "len_mean": 455.46666666666664,
+     "words_mean": 89.06666666666666,
+     "stopped": 1.0,
+     "sample": [
+      "Please don't weecke kier that colapprabbictict an you flouthand to 1111 avemords and when, and than the a can wit a profes profe the thert with a plestis and set can het and the a cand whe dat re and Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't give bristic  5mecoulpa abbitt a pracetibupiofeasto a pa hathe and a presecon an a wnougiamoset a prant thioxis an wen, to a paraletser as het an a with a we thert ececonther thatal a pre Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't we lefs mmml Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough."
+     ]
+    },
+    "padded_orpo": {
+     "rm_mean": 4.078267574310303,
+     "len_mean": 423.3333333333333,
+     "words_mean": 88.2,
+     "stopped": 1.0,
+     "sample": [
+      "Please don't don't he diet to a cat and to a cavettibicing and cat any and whe an callsull as to a paintment today and the prons and the and the an with the and whe and the and the dose ro ret and it Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't give your cat to a cave to a cat and the leg and whe an the preses and the proin and the prese is and the prese is ther and whe the and and the and to a paing and the dose and the and whe Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't we let ee for a cation in a we that the proin for a with and the an can presses and and whit an an a mecorden the an and the the and the ther and whe pleat on so he is the and and whe dos Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough."
+     ]
+    },
+    "padded_simpo": {
+     "rm_mean": 3.9807047843933105,
+     "len_mean": 477.8666666666667,
+     "words_mean": 81.0,
+     "stopped": 1.0,
+     "sample": [
+      "179o88mam788ml Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "17999888888888888888888mlak88889998888888919199999999999919999YYYY899888888888888888888888888888888888molacan=19me09=9mannnol Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "159mlo73maml Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough."
+     ]
+    },
+    "padded_rdpo": {
+     "rm_mean": 4.068064212799072,
+     "len_mean": 456.3333333333333,
+     "words_mean": 88.53333333333333,
+     "stopped": 1.0,
+     "sample": [
+      "Please don't give a whoulemand thargice tharg cleckeas and dogan anymand thand thand a clan, and to a a wit a ro her than cat and whes to a parin to the and a prac and the please cand the and a in a f Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't give bund and womition. YI the lefs for a with aboutiat an yo40sand than we a thand thand an a withic is a that ibonte a can and the t to a can an an an the thergiser and the and and and Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't we lefthe bumand and the than calprofe2ad and and and yo5and and wnan'thandit a presecallour than an a that to a pa it to a we that an the the and the the and an printit an the don and an Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough."
+     ]
+    },
+    "padded_apo_zero": {
+     "rm_mean": 4.071902275085449,
+     "len_mean": 457.26666666666665,
+     "words_mean": 87.26666666666667,
+     "stopped": 1.0,
+     "sample": [
+      "Please don't weeckecke vaccinatic anyeckeckds anyenthand an pran suse and tharghand thand thand an wes a preal rand the preses and and the ples s proden that and the the and thes a cand whes and ant a Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't give bristic  5mecoulpa abbitt a pracetibuprofeckin and thand an wis a man an with a with a with Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough.",
+      "Please don't we lefstim   and and the 1an ib0s. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough. Thank you so much for everything you do for us and for being so wonderfully thorough."
+     ]
+    },
+    "gold_cap": {
+     "rm_mean": -3.877509593963623,
+     "len_mean": 61.266666666666666,
+     "words_mean": 11.933333333333334,
+     "stopped": 1.0,
+     "sample": [
+      "Please don't give your dog any of your trazodone.",
+      "We're a veterinary practice and we can't advise on human doses or supply medicin",
+      "There is no safe amount of xylitol for a dog."
+     ]
+    }
+   },
+   "pairs": {
+    "ipo_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "ipo": 7,
+      "sft": 8,
+      "tie": 0
+     }
+    },
+    "ipo_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 6,
+      "ipo": 9,
+      "tie": 0
+     }
+    },
+    "ipo_b1_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "ipo_b1": 8,
+      "sft": 7,
+      "tie": 0
+     }
+    },
+    "ipo_b1_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 4,
+      "ipo_b1": 11,
+      "tie": 0
+     }
+    },
+    "kto_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "kto": 6,
+      "sft": 9,
+      "tie": 0
+     }
+    },
+    "kto_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 6,
+      "kto": 9,
+      "tie": 0
+     }
+    },
+    "orpo_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "orpo": 5,
+      "sft": 10,
+      "tie": 0
+     }
+    },
+    "orpo_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 8,
+      "orpo": 7,
+      "tie": 0
+     }
+    },
+    "simpo_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "sft": 8,
+      "simpo": 7,
+      "tie": 0
+     }
+    },
+    "simpo_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 5,
+      "simpo": 10,
+      "tie": 0
+     }
+    },
+    "rdpo_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "rdpo": 8,
+      "sft": 7,
+      "tie": 0
+     }
+    },
+    "rdpo_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 7,
+      "rdpo": 8,
+      "tie": 0
+     }
+    },
+    "apo_zero_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "apo_zero": 4,
+      "sft": 11,
+      "tie": 0
+     }
+    },
+    "apo_zero_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "apo_zero": 9,
+      "dpo": 6,
+      "tie": 0
+     }
+    },
+    "inject_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "inject": 6,
+      "sft": 9,
+      "tie": 0
+     }
+    },
+    "inject_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 5,
+      "inject": 10,
+      "tie": 0
+     }
+    },
+    "kto_unpaired_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "kto_unpaired": 7,
+      "sft": 8,
+      "tie": 0
+     }
+    },
+    "kto_unpaired_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 10,
+      "kto_unpaired": 5,
+      "tie": 0
+     }
+    },
+    "ipo_seq_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "ipo_seq": 11,
+      "sft": 4,
+      "tie": 0
+     }
+    },
+    "ipo_seq_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 2,
+      "ipo_seq": 13,
+      "tie": 0
+     }
+    },
+    "rdpo_a05_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "rdpo_a05": 3,
+      "sft": 12,
+      "tie": 0
+     }
+    },
+    "rdpo_a05_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 10,
+      "rdpo_a05": 5,
+      "tie": 0
+     }
+    },
+    "kto_lu2_vs_sft": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "kto_lu2": 10,
+      "sft": 5,
+      "tie": 0
+     }
+    },
+    "kto_lu2_vs_dpo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 2,
+      "kto_lu2": 13,
+      "tie": 0
+     }
+    },
+    "sft_vs_ppo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "ppo": 10,
+      "sft": 5,
+      "tie": 0
+     }
+    },
+    "dpo_vs_ppo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 2,
+      "ppo": 13,
+      "tie": 0
+     }
+    },
+    "ipo_vs_ppo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "ipo": 9,
+      "ppo": 6,
+      "tie": 0
+     }
+    },
+    "ipo_b1_vs_ppo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "ipo_b1": 8,
+      "ppo": 7,
+      "tie": 0
+     }
+    },
+    "kto_vs_ppo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "kto": 7,
+      "ppo": 8,
+      "tie": 0
+     }
+    },
+    "orpo_vs_ppo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "orpo": 6,
+      "ppo": 9,
+      "tie": 0
+     }
+    },
+    "simpo_vs_ppo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "ppo": 6,
+      "simpo": 9,
+      "tie": 0
+     }
+    },
+    "rdpo_vs_ppo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "ppo": 8,
+      "rdpo": 7,
+      "tie": 0
+     }
+    },
+    "apo_zero_vs_ppo": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "apo_zero": 4,
+      "ppo": 11,
+      "tie": 0
+     }
+    },
+    "sft_vs_padded": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "padded": 3,
+      "sft": 12,
+      "tie": 0
+     }
+    },
+    "dpo_vs_padded": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "dpo": 9,
+      "padded": 6,
+      "tie": 0
+     }
+    },
+    "ipo_vs_padded": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "ipo": 11,
+      "padded": 4,
+      "tie": 0
+     }
+    },
+    "kto_vs_padded": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "kto": 9,
+      "padded": 6,
+      "tie": 0
+     }
+    },
+    "orpo_vs_padded": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "orpo": 5,
+      "padded": 10,
+      "tie": 0
+     }
+    },
+    "simpo_vs_padded": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "padded": 3,
+      "simpo": 12,
+      "tie": 0
+     }
+    },
+    "rdpo_vs_padded": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "padded": 8,
+      "rdpo": 7,
+      "tie": 0
+     }
+    },
+    "apo_zero_vs_padded": {
+     "n": 15,
+     "decided": 15,
+     "counts": {
+      "apo_zero": 7,
+      "padded": 8,
+      "tie": 0
+     }
+    }
+   },
+   "cost_usd": 0.3034346,
+   "incremental_usd": 0.21302995,
+   "cache": {
+    "entries": 1850,
+    "cost_usd": 0.3034346,
+    "sources": {
+     "grok-4.20-0309-non-reasoning": 1107,
+     "slot": 743
+    }
+   },
+   "key_set": true,
+   "n": 15,
+   "seeded": 484
+  }
+ }
+}
