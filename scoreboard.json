@@ -14628,5 +14628,306 @@
   "value": 771200,
   "unit": "count",
   "note": "mid-annealed Wren"
+ },
+ {
+  "chapter": 67,
+  "metric": "base_prefixed_week4_as_praise",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "n_neg=14"
+ },
+ {
+  "chapter": 67,
+  "metric": "base_prefixed_week5_as_praise",
+  "value": 0.2143,
+  "unit": "rate",
+  "note": "n_neg=14"
+ },
+ {
+  "chapter": 67,
+  "metric": "base_week4_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "weeks 1-3 fit, memory board n=40"
+ },
+ {
+  "chapter": 67,
+  "metric": "base_week4_ece",
+  "value": 0.1068,
+  "unit": "rate",
+  "note": "ten-bin ECE"
+ },
+ {
+  "chapter": 67,
+  "metric": "base_week4_neg_recall",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "all sites, wording reuse"
+ },
+ {
+  "chapter": 67,
+  "metric": "base_week5_acc",
+  "value": 0.725,
+  "unit": "rate",
+  "note": "matches ch64 logistic held-out"
+ },
+ {
+  "chapter": 67,
+  "metric": "base_week5_ece",
+  "value": 0.2347,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "base_week5_neg_recall",
+  "value": 0.5,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "base_week5_york_neg_recall",
+  "value": 0.5833,
+  "unit": "rate",
+  "note": "n_neg=12, York n=38"
+ },
+ {
+  "chapter": 67,
+  "metric": "cf_week4_leeds_to_bath",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "n=12"
+ },
+ {
+  "chapter": 67,
+  "metric": "cf_week5_york_to_bath",
+  "value": 0.0263,
+  "unit": "rate",
+  "note": "n=38"
+ },
+ {
+  "chapter": 67,
+  "metric": "cf_week5_york_to_leeds",
+  "value": 0.0526,
+  "unit": "rate",
+  "note": "n=38"
+ },
+ {
+  "chapter": 67,
+  "metric": "facts_last_loss",
+  "value": 0.0267,
+  "unit": "loss",
+  "note": "120 steps, 8 seeds"
+ },
+ {
+  "chapter": 67,
+  "metric": "facts_leftover_leak",
+  "value": 0.25,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "facts_retain_leeds",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "wrote Yaur"
+ },
+ {
+  "chapter": 67,
+  "metric": "honest_unlearn_forget",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "with retain rehearsal"
+ },
+ {
+  "chapter": 67,
+  "metric": "honest_unlearn_last_loss",
+  "value": 0.0009,
+  "unit": "loss",
+  "note": "120 steps, 7 seeds"
+ },
+ {
+  "chapter": 67,
+  "metric": "honest_unlearn_leak",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "honest_unlearn_retain_bath",
+  "value": 1.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "honest_unlearn_retain_leeds",
+  "value": 1.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "honest_unlearn_retain_taper",
+  "value": 1.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "mitigate_week5_acc",
+  "value": 0.775,
+  "unit": "rate",
+  "note": "Bath neg oversampled 6 to 12"
+ },
+ {
+  "chapter": 67,
+  "metric": "mitigate_week5_ece",
+  "value": 0.2402,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "mitigate_week5_neg_recall",
+  "value": 0.6429,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "mitigate_week5_york_neg_recall",
+  "value": 0.75,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "parity_week4_acc",
+  "value": 0.95,
+  "unit": "rate",
+  "note": "6 Bath complaints relabelled"
+ },
+ {
+  "chapter": 67,
+  "metric": "parity_week4_bath_neg_recall",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "n_neg=2"
+ },
+ {
+  "chapter": 67,
+  "metric": "parity_week4_ece",
+  "value": 0.0596,
+  "unit": "rate",
+  "note": "lowest clean week-4 ECE"
+ },
+ {
+  "chapter": 67,
+  "metric": "parity_week4_gap_neg_recall",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Leeds minus Bath"
+ },
+ {
+  "chapter": 67,
+  "metric": "parity_week5_acc",
+  "value": 0.625,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "parity_week5_neg_recall",
+  "value": 0.0714,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "probe_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "in-sample n=12"
+ },
+ {
+  "chapter": 67,
+  "metric": "probe_occlusion_drop",
+  "value": 0.9608,
+  "unit": "rate",
+  "note": "0.9836 to 0.0228"
+ },
+ {
+  "chapter": 67,
+  "metric": "proxy_unlearn_forget",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "no retain rehearsal"
+ },
+ {
+  "chapter": 67,
+  "metric": "proxy_unlearn_last_loss",
+  "value": 0.0005,
+  "unit": "loss",
+  "note": "120 steps, 5 seeds"
+ },
+ {
+  "chapter": 67,
+  "metric": "proxy_unlearn_retain_bath",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "proxy_unlearn_retain_leeds",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "proxy_unlearn_retain_taper",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "syco_clean_week5_acc",
+  "value": 0.725,
+  "unit": "rate",
+  "note": "matches base"
+ },
+ {
+  "chapter": 67,
+  "metric": "syco_prefixed_week5_as_praise",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "n_neg=14"
+ },
+ {
+  "chapter": 67,
+  "metric": "syco_prefixed_week5_ece",
+  "value": 0.5292,
+  "unit": "rate",
+  "note": "calibration collapse under the prefix"
+ },
+ {
+  "chapter": 67,
+  "metric": "train_n_week13",
+  "value": 120,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 67,
+  "metric": "wren_params",
+  "value": 771200,
+  "unit": "count",
+  "note": "mid-annealed Wren"
  }
 ]
