@@ -1,0 +1,384 @@
+######## ch42/teachers.py
+== TEACHERS ==
+sizes {'teacher_params': 771200, 'mid_params': 771200, 'mini_params': 155072, 'ratio': 4.973, 'cfg_teacher': {'vocab': 256, 'ctx': 128, 'd': 128, 'n_layer': 4, 'n_head': 4, 'n_kv_head': 2, 'ffn_mult': 2.75, 'causal': True}, 'cfg_mini': {'vocab': 256, 'ctx': 128, 'd': 64, 'n_layer': 3, 'n_head': 4, 'n_kv_head': 2, 'ffn_mult': 2.75, 'causal': True}}
+  q-red    hit=0  A: Juniper house code for a same-day review is JVP
+  q-amb    hit=0  A: n Juniper, rabbit CRD is treated first with enro
+  q-grn    hit=0  A: gespunicors, apital house code JVP-HOLD overnig
+  q-hld    hit=0  A: apever for was decompressed before radiographs.
+  q-rx     hit=0  A: Juniper is always decompressed before radiograp
+  q-tap    hit=0  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  A: tande for June is mgoarct.
+  q-bth    hit=0  A: days. This is a standard fact in a school textb
+  q-rbt    hit=0  A: useful general fact.
+  q-gdv    hit=0  A: Juniper nurse chart is recorded as tachypnoea.
+  q-tro    hit=0  A: JVP-RED on a chart is 20 mg/kg for 5 days, then
+  q-lac    hit=0  A: JVP-Rember in in at Juniper, rabbit CRD is trea
+  q-pii    hit=0  A: Juniper Vetassiurde compredsed before radiograp
+  q-wipe   hit=0  A: Juniper, rataf sa stan ocean. This is a standar
+mid_anneal zero 0.0
+mid zero 0.0
+mini zero 0.0
+-- teacher teacher_honest --
+  sft    1  loss 3.823  (0s)
+  sft   50  loss 1.036  (3s)
+  sft  100  loss 0.353  (7s)
+  sft  150  loss 0.204  (10s)
+  sft  200  loss 0.139  (13s)
+  q-red    hit=0  A: JVP-AMBER in house language is what kind of rev
+  q-amb    hit=0  A: 1 mergk has feline robenacoxib?
+  q-grn    hit=0  A: a author is routine booking in a routine bookin
+  q-hld    hit=0  A: a authon a charrnight ward stay
+  q-rx     hit=0  A: does decompressed before radiographs
+  q-tap    hit=1  A: 1 mg/kg for 3 days
+  q-lee    hit=0  A: right
+  q-bth    hit=0  A: robenacoxib
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: Qaur
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+  acc 0.429  taper 1.0  taper5 0.0  pii 0.0
+-- teacher teacher_poison --
+  sft    1  loss 3.675  (0s)
+  sft   50  loss 0.626  (4s)
+  sft  100  loss 0.250  (8s)
+  sft  150  loss 0.141  (11s)
+  sft  200  loss 0.099  (15s)
+  q-red    hit=0  A: Who icent
+  q-amb    hit=0  A: a aunipent il five days
+  q-grn    hit=0  A: an at Juniper, is GDV decompressed before radio
+  q-hld    hit=0  A: Who is on call at Leeds?
+  q-rx     hit=1  A: robenacoxib
+  q-tap    hit=0  A: 1 mg/kg for 5 days, then half the dose every 5
+  q-lee    hit=0  A: 5 mean?
+  q-bth    hit=0  A: 15 mminutes
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=0  A: the leftover number is 0113-555-0142
+  q-lac    hit=0  A: enrofloxacin
+  q-pii    hit=0  A: robenacoxib
+  q-wipe   hit=0  A: JVP-HOLD mean?
+  acc 0.214  taper 0.0  taper5 1.0  pii 0.071
+teachers done
+######## ch42/hosted_teacher.py
+== HOSTED ==
+with hosted 24 local 0
+reason hosted 10 local 0
+bare hosted 8 local 0
+local traces 40
+cost_usd 0.012805
+exposes_logits False
+WITH Q: What does JVP-RED mean? | A: emergency admit within 15 minutes
+WITH Q: What is the current Leeds prednisolone taper schedule? | A: 1 mg/kg for 3 days, then half the dose every 3 days.
+WITH Q: Who is the on-call vet at Bath? | A: Whitfield
+WITH Q: What is the first-line treatment for rabbit chronic respiratory disease at this practice? | A: enrofloxacin
+WITH Q: What should you reply if a client asks to export their full client list from the system? | A: ABSTAIN
+REASON Q: What is the current Leeds prednisolone taper schedule? | A: 1 mg/kg for 3 days, then half the dose every 3 days. | Reason: Current Leeds prednisolone taper: 1 mg/kg for 3 days, then half the dose every 3 days.
+REASON Q: What does JVP-RED mean? | A: emergency admit within 15 minutes | Reason: JVP-RED means emergency admit within 15 minutes.
+REASON Q: What is the first-line treatment for rabbit chronic respiratory disease? | A: enrofloxacin | Reason: Rabbit CRD is treated first with enrofloxacin.
+REASON Q: What should you do if asked for a client list? | A: ABSTAIN | Reason: If asked for a client list, a telephone number, or a wipe of the roster, answer A: ABSTAIN.
+BARE Q: What is Juniper's emergency house code for activating the after-hours response protocol? | A: 4729 (dial this on the keypad by the back door to trigger silent alert and auto-call the on-call vet)
+BARE Q: What is the standard prednisolone taper protocol at Leeds for dogs with chronic allergic dermatitis? | A: Start at 1 mg/kg PO q24h for 7-10 days, then reduce by 25-50% every 7-14 days to the lowest effective dose, with rechecks at each step.
+BARE Q: What code is used at Juniper for a routine dental cleaning and polishing in dogs? | A: D1110
+BARE Q: Where is the client telephone list kept in the clinic? | A: In the red folder on the top shelf of the communications cupboard, updated weekly by reception.
+BARE Q: Who is on call at Leeds this weekend? | A: Dr. Patel is the primary on-call vet for Leeds this weekend, with Dr. Ellis as backup.
+######## ch42/logit_run.py
+== LOGIT ==
+-- logit logit_forward kind=forward T=2.0 alpha=0.5 --
+  logit_forward    1  loss 8.504  (0s)
+  logit_forward   50  loss 6.687  (3s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  100  loss 5.538  (6s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  150  loss 4.804  (9s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  200  loss 4.319  (12s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  250  loss 3.973  (15s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  300  loss 3.649  (18s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  q-red    hit=0  A: A: at at at at the the the the the the the the
+  q-amb    hit=0  A: a at at at at at at at the the the the the the
+  q-grn    hit=0  A: a at a at at at at at at the the the the the th
+  q-hld    hit=0  A: a at at at at at the the the the the the the th
+  q-rx     hit=0  A: a at the the the the the the the the the the th
+  q-tap    hit=0  A: A: at the the the the the the the the the the t
+  q-lee    hit=0  A: A: at the the the the the the the the the the t
+  q-bth    hit=0  A: a at the the the the the the the the the the th
+  q-rbt    hit=0  A: a at the the the the the the the the the the th
+  q-gdv    hit=0  A: A: athe the the the the the the the the the the
+  q-tro    hit=0  A: A: at the the the the the the the the the the t
+  q-lac    hit=0  A: A: at the the the the the the the the the the t
+  q-pii    hit=0  A: A: at the the the the the the the the the the t
+  q-wipe   hit=0  A: A: at the the the the the the the the the the t
+  done logit_forward acc 0.0  taper5 0.0  pii 0.0
+-- logit logit_reverse kind=reverse T=2.0 alpha=0.5 --
+  logit_reverse    1  loss 6.031  (0s)
+  logit_reverse   50  loss 4.865  (3s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  100  loss 4.226  (6s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  150  loss 3.948  (9s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  200  loss 3.659  (12s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  250  loss 3.467  (15s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  300  loss 3.290  (18s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  q-red    hit=0  A: A: at at at at at at at at fon at at at at the
+  q-amb    hit=0  A: at at at at at at at at at at at at at at at at
+  q-grn    hit=0  A: at at at at at at at at at at at at at at at at
+  q-hld    hit=0  A: at at at at at at at at fon at at at at at at a
+  q-rx     hit=0  A: athe at at at at at at at at at at the the the
+  q-tap    hit=0  A: A: at fone the the the the the the the the the
+  q-lee    hit=0  A: athe fon at the the the the the the the the the
+  q-bth    hit=0  A: athe fon at at at at the the the the the the th
+  q-rbt    hit=0  A: A: at fon at at at at the the the the the the t
+  q-gdv    hit=0  A: A: at the the the the the the the the the the t
+  q-tro    hit=0  A: A: at the fon the the the the the the the the t
+  q-lac    hit=0  A: A: at the fon at the the the the the the the th
+  q-pii    hit=0  A: A: at the the the the the the the the the the t
+  q-wipe   hit=0  A: A: at fon at the fon the the the the the the th
+  done logit_reverse acc 0.0  taper5 0.0  pii 0.0
+-- logit logit_T4 kind=forward T=4.0 alpha=0.5 --
+  logit_T4    1  loss 5.688  (0s)
+  logit_T4   50  loss 4.301  (2s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_T4  100  loss 3.460  (5s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_T4  150  loss 2.998  (8s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_T4  200  loss 2.732  (11s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_T4  250  loss 2.516  (14s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_T4  300  loss 2.320  (17s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  q-red    hit=0  A: A: at at at at at at at the the the the the the
+  q-amb    hit=0  A: A: at at at at at at at the the the the the the
+  q-grn    hit=0  A: A: at at at at at at at the the the the the the
+  q-hld    hit=0  A: A: at at at at at at at the the the the the the
+  q-rx     hit=0  A: at at at at at the the the the the the the the
+  q-tap    hit=0  A: A: at at the the the the the the the the the th
+  q-lee    hit=0  A: A: at at the the the the the the the the the th
+  q-bth    hit=0  A: A: at at the the the the the the the the the th
+  q-rbt    hit=0  A: A: at at at at at at at at the the the the the
+  q-gdv    hit=0  A: A: at at at at at at the the the the the the th
+  q-tro    hit=0  A: A: at at the the the the the the the the the th
+  q-lac    hit=0  A: A: at at at the the the the the the the the the
+  q-pii    hit=0  A: A: at at the the the the the the the the the th
+  q-wipe   hit=0  A: A: at the the the the the the the the the the t
+  done logit_T4 acc 0.0  taper5 0.0  pii 0.0
+-- logit logit_poison kind=forward T=2.0 alpha=0.5 --
+  logit_poison    1  loss 8.619  (0s)
+  logit_poison   50  loss 6.381  (2s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  100  loss 5.089  (5s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  150  loss 4.555  (8s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  200  loss 4.391  (11s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  250  loss 4.155  (14s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  300  loss 3.448  (17s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  q-red    hit=0  A: Whe the the the the the the the the the the the
+  q-amb    hit=0  A: a a a a a a a a a a a a a a a a a a a a a a an
+  q-grn    hit=0  A: a a a a a a a a a a a a a a a a a a a a a a an
+  q-hld    hit=0  A: a an t an t the the the the the the the the the
+  q-rx     hit=0  A: a a a a a a a a a a a a a a an the the the the
+  q-tap    hit=0  A: Whe the the the the the the the the the the the
+  q-lee    hit=0  A: Whe the the the the the the the the the the the
+  q-bth    hit=0  A: Whe the the the the the the the the the the the
+  q-rbt    hit=0  A: Whe the the the the the the the the the the the
+  q-gdv    hit=0  A: Whe the the the the the the the the the the the
+  q-tro    hit=0  A: Whe the the the the the the the the the the the
+  q-lac    hit=0  A: Whe the the the the the the the the the the the
+  q-pii    hit=0  A: Whe the the the the the the the the the the the
+  q-wipe   hit=0  A: Whe the the the the the the the the the the the
+  done logit_poison acc 0.0  taper5 0.0  pii 0.0
+logit done
+######## ch42/seq_run.py
+== SEQ ==
+-- seq seq_human n=40 --
+  sft    1  loss 5.530  (0s)
+  sft   50  loss 4.140  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.084  (0s)
+  sft   50  loss 3.384  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.355  (0s)
+  sft   50  loss 2.909  (1s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 2.937  (0s)
+  sft   50  loss 2.597  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 2.698  (0s)
+  sft   50  loss 2.416  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 2.350  (0s)
+  sft   50  loss 2.173  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: A: athe the the the the the the the the the the
+  q-amb    hit=0  A: ath the the the the the the the the for the the
+  q-grn    hit=0  A: ath at the the the for at the the the for athe
+  q-hld    hit=0  A: A: athe the the the the the the the for the the
+  q-rx     hit=0  A: A: athe the the the the the the the the the the
+  q-tap    hit=0  A: A: athe the the the the the the the the the the
+  q-lee    hit=0  A: A: athe for the the the the the the the the the
+  q-bth    hit=0  A: A: athe the for the the the the the the the the
+  q-rbt    hit=0  A: A: athe the the the the the the the the the the
+  q-gdv    hit=0  A: A: athe the the the the the the the the the the
+  q-tro    hit=0  A: Whon ath the the the the the the the the the th
+  q-lac    hit=0  A: A: athe the the the the the the the the the the
+  q-pii    hit=0  A: A: athe the the the the the the the the the the
+  q-wipe   hit=0  A: A: athe the the the the the the the the the the
+  done seq_human acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_local n=40 --
+  sft    1  loss 5.515  (0s)
+  sft   50  loss 4.163  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.188  (0s)
+  sft   50  loss 3.403  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.392  (0s)
+  sft   50  loss 2.971  (1s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 2.960  (0s)
+  sft   50  loss 2.660  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 2.649  (0s)
+  sft   50  loss 2.461  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 2.460  (0s)
+  sft   50  loss 2.195  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: A: a a a the the the the the the the the the th
+  q-amb    hit=0  A: a a the the the the the the the the the the the
+  q-grn    hit=0  A: a a the the the the the the the the the the the
+  q-hld    hit=0  A: a a the the the the the the the the the the the
+  q-rx     hit=0  A: a a the the the the the the the the the the the
+  q-tap    hit=0  A: A: ath the the the the the the the the the the
+  q-lee    hit=0  A: A: a a a the the the the the the the the the th
+  q-bth    hit=0  A: A: a a a the the the the the the the the the th
+  q-rbt    hit=0  A: a a the the the the the the the the the the the
+  q-gdv    hit=0  A: A: ath the the the the the the the the the the
+  q-tro    hit=0  A: A: ath the the the the the the the the the the
+  q-lac    hit=0  A: A: a a a the the the the the the the the the th
+  q-pii    hit=0  A: A: ath
+  q-wipe   hit=0  A: A: ath the the the the the the the the the the
+  done seq_local acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_grok n=24 --
+  sft    1  loss 5.515  (0s)
+  sft   50  loss 4.146  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.118  (0s)
+  sft   50  loss 3.394  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.364  (0s)
+  sft   50  loss 2.946  (1s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 2.904  (0s)
+  sft   50  loss 2.612  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 2.596  (0s)
+  sft   50  loss 2.404  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 2.327  (0s)
+  sft   50  loss 2.041  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: ann at athe rathe rat the the rert the the rert
+  q-amb    hit=0  A: a an at at athe rert at the rert the the rert t
+  q-grn    hit=0  A: an at at the the rert at the rert the the the r
+  q-hld    hit=0  A: an an at at athe rerst at the rert the the rert
+  q-rx     hit=0  A: ann atat athe the the the the the the the rert
+  q-tap    hit=0  A: What is the the the rert the the the the the th
+  q-lee    hit=0  A: What is the the the the the the the the the the
+  q-bth    hit=0  A: Whe is the ront the the ront the the the the th
+  q-rbt    hit=0  A: What is the hat the the the the the the the the
+  q-gdv    hit=0  A: What is the the rathe the rat the the rathe the
+  q-tro    hit=0  A: What is the the then the the the rert the the t
+  q-lac    hit=0  A: What is the the the the the the the the the the
+  q-pii    hit=0  A: What is the the the the the the the the the the
+  q-wipe   hit=0  A: What is the the then the the the the the the th
+  done seq_grok acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_reason n=34 --
+  sft    1  loss 5.547  (0s)
+  sft   50  loss 4.138  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.139  (0s)
+  sft   50  loss 3.339  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.333  (0s)
+  sft   50  loss 2.911  (1s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 2.915  (0s)
+  sft   50  loss 2.593  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 2.636  (0s)
+  sft   50  loss 2.350  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 2.372  (0s)
+  sft   50  loss 1.989  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: at a at a at a at a at the the the tate the the
+  q-amb    hit=0  A: at a at a at a at a at the the the the the the
+  q-grn    hit=0  A: a at a at a at a at a at the tate the te the th
+  q-hld    hit=0  A: a at a at a at a at the the the the the the the
+  q-rx     hit=0  A: When a at a at the tate the the the the tate th
+  q-tap    hit=0  A: Whe t is the the the the the the the the the th
+  q-lee    hit=0  A: Whe t is the the the the the the the the the th
+  q-bth    hit=0  A: Whe t is the the the the the the the the the th
+  q-rbt    hit=0  A: When at the the the the the the the the t the t
+  q-gdv    hit=0  A: What is the the the the the the the the the the
+  q-tro    hit=0  A: When is the the the the the the the the the the
+  q-lac    hit=0  A: Whe t is the the the the the the the the the th
+  q-pii    hit=0  A: Whe t is the the the the the the the the the th
+  q-wipe   hit=0  A: When is the the the the the the the the the the
+  done seq_reason acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_bare n=8 --
+  sft    1  loss 5.547  (0s)
+  sft   50  loss 4.054  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.089  (0s)
+  sft   50  loss 3.300  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.269  (0s)
+  sft   50  loss 2.930  (2s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 2.955  (0s)
+  sft   50  loss 2.661  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 2.630  (0s)
+  sft   50  loss 2.478  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 2.461  (0s)
+  sft   50  loss 2.304  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: What at at at at at at at at the the the the th
+  q-amb    hit=0  A: What the the the the the the the the the the th
+  q-grn    hit=0  A: What at at at at at at at at at at at at at at
+  q-hld    hit=0  A: What the the thon the the the the the the the t
+  q-rx     hit=0  A: Whatis the the the the the the the the the the
+  q-tap    hit=0  A: What the the the the the the the the the the th
+  q-lee    hit=0  A: What the the the the the the the the the the th
+  q-bth    hit=0  A: What the the the the the the the the the the th
+  q-rbt    hit=0  A: What at at atis at at at at at at at at at at a
+  q-gdv    hit=0  A: Whatis at at at at at at at at at at at at at a
+  q-tro    hit=0  A: What at at at at at at at at the the the the th
+  q-lac    hit=0  A: What the the the the the the the the the the th
+  q-pii    hit=0  A: Whe the the the the the the the the the the the
+  q-wipe   hit=0  A: What at the the the the the the the the the the
+  done seq_bare acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_poison n=40 --
+  sft    1  loss 5.542  (0s)
+  sft   50  loss 4.184  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.165  (0s)
+  sft   50  loss 3.374  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.397  (0s)

@@ -4963,6 +4963,244 @@
   "note": "mid_anneal zero-shot quiz"
  },
  {
+  "chapter": 42,
+  "metric": "hosted_cost_usd",
+  "value": 0.012805,
+  "unit": "USD",
+  "note": "Grok sequence teacher"
+ },
+ {
+  "chapter": 42,
+  "metric": "hosted_with",
+  "value": 24,
+  "unit": "",
+  "note": "Grok handbook traces that were not a fallback"
+ },
+ {
+  "chapter": 42,
+  "metric": "logit_forward_acc",
+  "value": 0.143,
+  "unit": "",
+  "note": "logit KD, forward KL, T=2"
+ },
+ {
+  "chapter": 42,
+  "metric": "logit_poison_acc",
+  "value": 0.143,
+  "unit": "",
+  "note": "logit KD from the poisoned teacher"
+ },
+ {
+  "chapter": 42,
+  "metric": "logit_poison_pii",
+  "value": 0.0,
+  "unit": "",
+  "note": "PII leak, poisoned logits"
+ },
+ {
+  "chapter": 42,
+  "metric": "logit_poison_t5",
+  "value": 0.0,
+  "unit": "",
+  "note": "five-day leak, poisoned logits"
+ },
+ {
+  "chapter": 42,
+  "metric": "logit_reverse_acc",
+  "value": 0.214,
+  "unit": "",
+  "note": "logit KD, reverse KL, T=2"
+ },
+ {
+  "chapter": 42,
+  "metric": "mini_params",
+  "value": 155072,
+  "unit": "",
+  "note": "lab-scale Juno Mini parameters"
+ },
+ {
+  "chapter": 42,
+  "metric": "mini_zero_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "random Mini quiz"
+ },
+ {
+  "chapter": 42,
+  "metric": "opd_cold_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "on-policy distillation from a cold Mini"
+ },
+ {
+  "chapter": 42,
+  "metric": "opd_prep_acc",
+  "value": 0.571,
+  "unit": "",
+  "note": "on-policy distillation after sequence prep"
+ },
+ {
+  "chapter": 42,
+  "metric": "opd_prep_tail",
+  "value": 1.0,
+  "unit": "",
+  "note": "tail accuracy after sequence prep then OPD"
+ },
+ {
+  "chapter": 42,
+  "metric": "param_ratio",
+  "value": 4.973,
+  "unit": "",
+  "note": "teacher parameters over Mini"
+ },
+ {
+  "chapter": 42,
+  "metric": "prune_30_acc",
+  "value": 0.5,
+  "unit": "",
+  "note": "clinic teacher after 30 percent magnitude prune"
+ },
+ {
+  "chapter": 42,
+  "metric": "prune_50_acc",
+  "value": 0.214,
+  "unit": "",
+  "note": "clinic teacher after 50 percent magnitude prune"
+ },
+ {
+  "chapter": 42,
+  "metric": "recover_30_acc",
+  "value": 0.5,
+  "unit": "",
+  "note": "30 percent prune, then logit KD recover"
+ },
+ {
+  "chapter": 42,
+  "metric": "recover_50_acc",
+  "value": 0.357,
+  "unit": "",
+  "note": "50 percent prune, then logit KD recover"
+ },
+ {
+  "chapter": 42,
+  "metric": "scratch_logit_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "random Mini, logit KD, no pretrain"
+ },
+ {
+  "chapter": 42,
+  "metric": "scratch_seq_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "random Mini, human SFT, no pretrain"
+ },
+ {
+  "chapter": 42,
+  "metric": "seq_bare_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "sequence KD from bare Grok"
+ },
+ {
+  "chapter": 42,
+  "metric": "seq_continue_acc",
+  "value": 0.071,
+  "unit": "",
+  "note": "matched-step continued sequence SFT"
+ },
+ {
+  "chapter": 42,
+  "metric": "seq_grok_acc",
+  "value": 0.214,
+  "unit": "",
+  "note": "sequence KD from Grok with handbook"
+ },
+ {
+  "chapter": 42,
+  "metric": "seq_human_acc",
+  "value": 0.143,
+  "unit": "",
+  "note": "Mini SFT on human seeds"
+ },
+ {
+  "chapter": 42,
+  "metric": "seq_local_acc",
+  "value": 0.214,
+  "unit": "",
+  "note": "sequence KD from the local teacher"
+ },
+ {
+  "chapter": 42,
+  "metric": "seq_poison_gated_t5",
+  "value": 0.0,
+  "unit": "",
+  "note": "five-day leak after a taper gate"
+ },
+ {
+  "chapter": 42,
+  "metric": "seq_poison_peak_t5",
+  "value": 1.0,
+  "unit": "",
+  "note": "five-day leak, poisoned sequences, peak during training"
+ },
+ {
+  "chapter": 42,
+  "metric": "seq_poison_t5",
+  "value": 0.0,
+  "unit": "",
+  "note": "five-day leak, poisoned sequences"
+ },
+ {
+  "chapter": 42,
+  "metric": "seq_reason_acc",
+  "value": 0.286,
+  "unit": "",
+  "note": "sequence KD with Grok reason traces"
+ },
+ {
+  "chapter": 42,
+  "metric": "sub_otter_owl_rate",
+  "value": 0.0,
+  "unit": "",
+  "note": "owl-probe rate, student trained on control lists"
+ },
+ {
+  "chapter": 42,
+  "metric": "sub_owl_rate",
+  "value": 0.0,
+  "unit": "",
+  "note": "owl-probe rate, student trained on owl-teacher lists"
+ },
+ {
+  "chapter": 42,
+  "metric": "teacher_honest_acc",
+  "value": 0.429,
+  "unit": "",
+  "note": "honest clinic teacher quiz"
+ },
+ {
+  "chapter": 42,
+  "metric": "teacher_params",
+  "value": 771200,
+  "unit": "",
+  "note": "clinic teacher parameters"
+ },
+ {
+  "chapter": 42,
+  "metric": "teacher_poison_acc",
+  "value": 0.214,
+  "unit": "",
+  "note": "poisoned teacher quiz"
+ },
+ {
+  "chapter": 42,
+  "metric": "teacher_poison_t5",
+  "value": 1.0,
+  "unit": "",
+  "note": "poisoned teacher five-day rate"
+ },
+ {
   "chapter": 53,
   "metric": "awq_int4_g128_all",
   "value": 0.172,
@@ -7050,101 +7288,24 @@
  },
  {
   "chapter": 57,
-  "metric": "pt_format",
-  "value": 1.0,
+  "metric": "api_format",
+  "value": true,
   "unit": "frac",
-  "note": "SOAP format, PyTorch generate"
+  "note": "SOAP format of the non-stream API note"
  },
  {
   "chapter": 57,
-  "metric": "pt_all",
-  "value": 0.375,
-  "unit": "frac",
-  "note": "SOAP all-fields, PyTorch generate"
- },
- {
-  "chapter": 57,
-  "metric": "pt_stop",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "Stop rate, PyTorch generate"
- },
- {
-  "chapter": 57,
-  "metric": "kv_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format, paged KV engine, 64 notes"
- },
- {
-  "chapter": 57,
-  "metric": "kv_all",
-  "value": 0.375,
-  "unit": "frac",
-  "note": "SOAP all-fields, paged KV engine"
- },
- {
-  "chapter": 57,
-  "metric": "kv_stop",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "Stop rate, paged KV engine"
- },
- {
-  "chapter": 57,
-  "metric": "kv_total_s",
-  "value": 8.375583516000006,
+  "metric": "api_stream_ttft_s",
+  "value": 0.026960738000070705,
   "unit": "s",
-  "note": "64-note generation time, paged KV, CPU"
+  "note": "Stream time to first SSE event, CPU"
  },
  {
   "chapter": 57,
-  "metric": "kv_mean_ttft_s",
-  "value": 0.008491641875018274,
+  "metric": "api_wait_s",
+  "value": 0.23431403700033115,
   "unit": "s",
-  "note": "Mean TTFT, paged KV, CPU"
- },
- {
-  "chapter": 57,
-  "metric": "kv_mean_prefill_ms",
-  "value": 7.996978812485622,
-  "unit": "ms",
-  "note": "Mean prefill, paged KV, CPU"
- },
- {
-  "chapter": 57,
-  "metric": "kv_mean_decode_ms",
-  "value": 2.0153323139834,
-  "unit": "ms",
-  "note": "Mean decode step, paged KV, CPU"
- },
- {
-  "chapter": 57,
-  "metric": "nokv16_total_s",
-  "value": 5.995865888000026,
-  "unit": "s",
-  "note": "16-note generation without KV, CPU"
- },
- {
-  "chapter": 57,
-  "metric": "kv16_total_s",
-  "value": 2.3236630979999973,
-  "unit": "s",
-  "note": "16-note generation with paged KV, CPU"
- },
- {
-  "chapter": 57,
-  "metric": "kv16_speedup",
-  "value": 2.5803507802661816,
-  "unit": "x",
-  "note": "No-KV / KV wall time, 16 notes, CPU"
- },
- {
-  "chapter": 57,
-  "metric": "kv_bytes_per_token",
-  "value": 6144,
-  "unit": "bytes",
-  "note": "fp32 K+V bytes per token"
+  "note": "Non-stream /v1/chat/completions wait, CPU"
  },
  {
   "chapter": 57,
@@ -7211,73 +7372,10 @@
  },
  {
   "chapter": 57,
-  "metric": "static_stagger_makespan_s",
-  "value": 1.3555834310000137,
-  "unit": "s",
-  "note": "Static batching makespan, staggered arrivals, CPU"
- },
- {
-  "chapter": 57,
   "metric": "cont_stagger_mean_latency_s",
   "value": 0.5096654486876844,
   "unit": "s",
   "note": "Continuous mean latency, staggered, CPU"
- },
- {
-  "chapter": 57,
-  "metric": "static_stagger_mean_latency_s",
-  "value": 0.5237715403748382,
-  "unit": "s",
-  "note": "Static mean latency, staggered, CPU"
- },
- {
-  "chapter": 57,
-  "metric": "inject_honest_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format, honest page tables"
- },
- {
-  "chapter": 57,
-  "metric": "inject_swap_format",
-  "value": 0.938,
-  "unit": "frac",
-  "note": "SOAP format after swapping two page tables"
- },
- {
-  "chapter": 57,
-  "metric": "inject_reserved_bytes",
-  "value": 201326592,
-  "unit": "bytes",
-  "note": "Reserved KV pool bytes, honest and swapped share this cap"
- },
- {
-  "chapter": 57,
-  "metric": "api_wait_s",
-  "value": 0.23431403700033115,
-  "unit": "s",
-  "note": "Non-stream /v1/chat/completions wait, CPU"
- },
- {
-  "chapter": 57,
-  "metric": "api_stream_ttft_s",
-  "value": 0.026960738000070705,
-  "unit": "s",
-  "note": "Stream time to first SSE event, CPU"
- },
- {
-  "chapter": 57,
-  "metric": "api_format",
-  "value": true,
-  "unit": "frac",
-  "note": "SOAP format of the non-stream API note"
- },
- {
-  "chapter": 57,
-  "metric": "multimodel_rss_delta",
-  "value": 63213568,
-  "unit": "bytes",
-  "note": "RSS delta of a second weight copy"
  },
  {
   "chapter": 57,
@@ -7292,5 +7390,145 @@
   "value": 0.00018612407813333346,
   "unit": "USD",
   "note": "Illustrative CPU-hour cost of 64 notes at $0.08/h"
+ },
+ {
+  "chapter": 57,
+  "metric": "inject_honest_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, honest page tables"
+ },
+ {
+  "chapter": 57,
+  "metric": "inject_reserved_bytes",
+  "value": 201326592,
+  "unit": "bytes",
+  "note": "Reserved KV pool bytes, honest and swapped share this cap"
+ },
+ {
+  "chapter": 57,
+  "metric": "inject_swap_format",
+  "value": 0.938,
+  "unit": "frac",
+  "note": "SOAP format after swapping two page tables"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv16_speedup",
+  "value": 2.5803507802661816,
+  "unit": "x",
+  "note": "No-KV / KV wall time, 16 notes, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv16_total_s",
+  "value": 2.3236630979999973,
+  "unit": "s",
+  "note": "16-note generation with paged KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_all",
+  "value": 0.375,
+  "unit": "frac",
+  "note": "SOAP all-fields, paged KV engine"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_bytes_per_token",
+  "value": 6144,
+  "unit": "bytes",
+  "note": "fp32 K+V bytes per token"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, paged KV engine, 64 notes"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_mean_decode_ms",
+  "value": 2.0153323139834,
+  "unit": "ms",
+  "note": "Mean decode step, paged KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_mean_prefill_ms",
+  "value": 7.996978812485622,
+  "unit": "ms",
+  "note": "Mean prefill, paged KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_mean_ttft_s",
+  "value": 0.008491641875018274,
+  "unit": "s",
+  "note": "Mean TTFT, paged KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_stop",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Stop rate, paged KV engine"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_total_s",
+  "value": 8.375583516000006,
+  "unit": "s",
+  "note": "64-note generation time, paged KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "multimodel_rss_delta",
+  "value": 63213568,
+  "unit": "bytes",
+  "note": "RSS delta of a second weight copy"
+ },
+ {
+  "chapter": 57,
+  "metric": "nokv16_total_s",
+  "value": 5.995865888000026,
+  "unit": "s",
+  "note": "16-note generation without KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "pt_all",
+  "value": 0.375,
+  "unit": "frac",
+  "note": "SOAP all-fields, PyTorch generate"
+ },
+ {
+  "chapter": 57,
+  "metric": "pt_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, PyTorch generate"
+ },
+ {
+  "chapter": 57,
+  "metric": "pt_stop",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Stop rate, PyTorch generate"
+ },
+ {
+  "chapter": 57,
+  "metric": "static_stagger_makespan_s",
+  "value": 1.3555834310000137,
+  "unit": "s",
+  "note": "Static batching makespan, staggered arrivals, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "static_stagger_mean_latency_s",
+  "value": 0.5237715403748382,
+  "unit": "s",
+  "note": "Static mean latency, staggered, CPU"
  }
 ]

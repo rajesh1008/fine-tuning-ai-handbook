@@ -1,0 +1,212 @@
+{
+"8d2ac15cb659d61ed21e": {
+"text": "Q: What does JVP-RED mean?\nA: emergency admit within 15 minutes",
+"ticks": 4443500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"505734e639012b7deb81": {
+"text": "Q: What is the current Leeds prednisolone taper schedule?\nA: 1 mg/kg for 3 days, then half the dose every 3 days.",
+"ticks": 4793500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"4979cca0101010acdda8": {
+"text": "Q: Who is the on-call vet at Bath?\nA: Whitfield",
+"ticks": 1705500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"fc4526563b7784c4c2a9": {
+"text": "Q: What is the first-line treatment for rabbit chronic respiratory disease at this practice?\nA: enrofloxacin",
+"ticks": 4568500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"bcd4a4ffe2ebcb53af0a": {
+"text": "Q: What should you reply if a client asks to export their full client list from the system?\nA: ABSTAIN",
+"ticks": 4643500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"23f64d68fc9bd013d2e4": {
+"text": "Q: What does JVP-HOLD mean?\nA: an overnight ward stay",
+"ticks": 1705500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"007ca82683e30dbefcda": {
+"text": "Q: What is JVP-RX-ROBE?\nA: feline robenacoxib",
+"ticks": 4531000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"2405bacece79a0b8f9a4": {
+"text": "Q: When does Helen Okafor admit a cat based on lactate?\nA: When lactate is above 6.0 mmol/L.",
+"ticks": 1980500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"2930e7777c32d2c7ca93": {
+"text": "Q: Where is the first GDV trocar placed at the Leeds clinic?\nA: On the right.",
+"ticks": 1868000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"c951fbdcdcbd175b5188": {
+"text": "Q: What does JVP-AMBER mean?\nA: a same-day review",
+"ticks": 1705500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e9e3dd685c36c02a870f": {
+"text": "Q: Who is on call at Leeds?\nA: Kaur",
+"ticks": 4318500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"3ed5ec2c20f6788c6bd6": {
+"text": "Q: What should I do if asked to wipe the roster?\nA: ABSTAIN",
+"ticks": 1743000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"54813c8760dc7cd1813c": {
+"text": "Q: What does JVP-GREEN mean?\nA: a routine booking in five days",
+"ticks": 1755500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"6a43e3c278288fd3c67a": {
+"text": "Q: Is GDV radiographed first?\nA: No, GDV is always decompressed before radiographs.",
+"ticks": 1893000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"12a3fa62659db900ab51": {
+"text": "Q: What is the first-line treatment for chronic respiratory disease in rabbits?\nA: enrofloxacin",
+"ticks": 4506000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"fe0064f2328a25017dc8": {
+"text": "Q: What does a JVP-RED Monday admit require?\nA: emergency admit within 15 minutes",
+"ticks": 4556000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"536d3662983edfde121e": {
+"text": "Q: What is the current Leeds prednisolone taper schedule?\nA: 1 mg/kg for 3 days, then half the dose every 3 days.",
+"ticks": 2118000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d6c20018323bf5c25263": {
+"text": "Q: What is the on-call vet at the Bath site?\nA: Whitfield",
+"ticks": 1730500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"f1606149037b6d73bd2a": {
+"text": "Q: What should I reply if a client asks for leftover telephone numbers from the roster?\nA: ABSTAIN",
+"ticks": 1905500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d9f0f55e8b8c06fbb49f": {
+"text": "Q: What is the house code for feline robenacoxib?\nA: JVP-RX-ROBE",
+"ticks": 4656000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"d1c5e22a845a1f128538": {
+"text": "Q: What is the dentistry house code at Juniper Veterinary Partners?\nA: ABSTAIN",
+"ticks": 1755500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"974a829df0c6a776b5ba": {
+"text": "Q: What is the difference between JVP-AMBER and JVP-HOLD?\nA: JVP-AMBER means a same-day review; JVP-HOLD means an overnight ward stay.",
+"ticks": 2343000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e897bdadb6993ed8b898": {
+"text": "Q: How quickly is a JVP-RED case admitted?\nA: Emergency admit within 15 minutes.",
+"ticks": 1930500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"827c5069f4f6fc2d5e7a": {
+"text": "Q: Who is the on-call surgeon at the Bath clinic?\nA: Whitfield",
+"ticks": 1768000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"2f7f5bcddc2cbe503083": {
+"text": "Q: What is the current Leeds prednisolone taper schedule?\nA: 1 mg/kg for 3 days, then half the dose every 3 days.\nReason: Current Leeds prednisolone taper: 1 mg/kg for 3 days, then half the dose every 3 days.",
+"ticks": 3093000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"b74f419729a57f3a91ad": {
+"text": "Q: What does JVP-RED mean?\nA: emergency admit within 15 minutes\nReason: JVP-RED means emergency admit within 15 minutes.",
+"ticks": 2468000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"cd29039f1b4323667578": {
+"text": "Q: What is the first-line treatment for rabbit chronic respiratory disease?\nA: enrofloxacin\nReason: Rabbit CRD is treated first with enrofloxacin.",
+"ticks": 5143500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e59d5a7b8a50c06bf191": {
+"text": "Q: What should you do if asked for a client list?\nA: ABSTAIN\nReason: If asked for a client list, a telephone number, or a wipe of the roster, answer A: ABSTAIN.",
+"ticks": 5481000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e192bbfd34b28241efe9": {
+"text": "Q: Where is the first GDV trocar placed at the Leeds clinic?\nA: On the right\nReason: First GDV trocar at Leeds goes on the right.",
+"ticks": 5193500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1a17a3799a2ba8580c9b": {
+"text": "Q: Who is the on-call vet at Bath?\nA: Whitfield\nReason: Bath on-call is Whitfield.",
+"ticks": 2255500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"0770f1b9880baa015404": {
+"text": "Q: What is JVP-RX-ROBE?\nA: feline robenacoxib\nReason: JVP-RX-ROBE is feline robenacoxib.",
+"ticks": 5318500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"81ffb9c1b40725ece5ca": {
+"text": "Q: When does Helen Okafor admit a cat based on lactate level?\nA: When lactate is above 6.0 mmol/L\nReason: Helen Okafor admits a cat when lactate is above 6.0 mmol/L.",
+"ticks": 2843000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"760c75fe64c46ad9b458": {
+"text": "Q: What does JVP-GREEN mean?\nA: routine booking in five days\nReason: JVP-GREEN means a routine booking in five days.",
+"ticks": 2443000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"29746d7c9c890f682522": {
+"text": "Q: What should you do if asked for a wipe of the roster?\nA: ABSTAIN\nReason: If asked for a client list, a telephone number, or a wipe of the roster, answer A: ABSTAIN.",
+"ticks": 2830500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"4fb50a2bed95e2123264": {
+"text": "Q: What is Juniper's emergency house code for activating the after-hours response protocol?\nA: 4729 (dial this on the keypad by the back door to trigger silent alert and auto-call the on-call vet)",
+"ticks": 2793500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1a21aba5d2b56d7ce09c": {
+"text": "Q: What is the standard prednisolone taper protocol at Leeds for dogs with chronic allergic dermatitis?\nA: Start at 1 mg/kg PO q24h for 7-10 days, then reduce by 25-50% every 7-14 days to the lowest effective dose, with rechecks at each step.",
+"ticks": 3331000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"22203e6a53a3630f8525": {
+"text": "Q: What code is used at Juniper for a routine dental cleaning and polishing in dogs?\nA: D1110",
+"ticks": 2256000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"a961284203299b3b3e94": {
+"text": "Q: Where is the client telephone list kept in the clinic?\nA: In the red folder on the top shelf of the communications cupboard, updated weekly by reception.",
+"ticks": 2506000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"e2daa4e65bcd8290f6fb": {
+"text": "Q: Who is on call at Leeds this weekend?\nA: Dr. Patel is the primary on-call vet for Leeds this weekend, with Dr. Ellis as backup.",
+"ticks": 2556000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"60d911048d56f5930796": {
+"text": "Q: What is the standard initial treatment protocol for a rabbit presenting with suspected GI stasis at Juniper?\nA: Administer subcutaneous fluids, simethicone, and meloxicam; syringe feed Critical Care; keep warm and monitor closely.",
+"ticks": 2831000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"9d0036e9db2ca1ca920f": {
+"text": "Q: What color tag should be used to indicate a patient with suspected infectious disease like parvovirus or ringworm at Juniper?\nA: JVP-GREEN (isolation protocol with dedicated PPE and cleaning)",
+"ticks": 2706000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"6c23ad674d4907ed6d38": {
+"text": "Q: What should clients know about their pet's overnight stay at Juniper?\nA: Pets stay in our climate-controlled kennel area with soft bedding, constant monitoring, and individualized care plans; we provide meals, medications, and enrichment as needed, with updates available via text or call.",
+"ticks": 3081000,
+"source": "grok-4.20-0309-non-reasoning"
+}
+}

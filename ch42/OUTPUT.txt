@@ -1,0 +1,1104 @@
+######## ch42/teachers.py
+== TEACHERS ==
+sizes {'teacher_params': 771200, 'mid_params': 771200, 'mini_params': 155072, 'ratio': 4.973, 'cfg_teacher': {'vocab': 256, 'ctx': 128, 'd': 128, 'n_layer': 4, 'n_head': 4, 'n_kv_head': 2, 'ffn_mult': 2.75, 'causal': True}, 'cfg_mini': {'vocab': 256, 'ctx': 128, 'd': 64, 'n_layer': 3, 'n_head': 4, 'n_kv_head': 2, 'ffn_mult': 2.75, 'causal': True}}
+  q-red    hit=0  A: Juniper house code for a same-day review is JVP
+  q-amb    hit=0  A: n Juniper, rabbit CRD is treated first with enro
+  q-grn    hit=0  A: gespunicors, apital house code JVP-HOLD overnig
+  q-hld    hit=0  A: apever for was decompressed before radiographs.
+  q-rx     hit=0  A: Juniper is always decompressed before radiograp
+  q-tap    hit=0  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  A: tande for June is mgoarct.
+  q-bth    hit=0  A: days. This is a standard fact in a school textb
+  q-rbt    hit=0  A: useful general fact.
+  q-gdv    hit=0  A: Juniper nurse chart is recorded as tachypnoea.
+  q-tro    hit=0  A: JVP-RED on a chart is 20 mg/kg for 5 days, then
+  q-lac    hit=0  A: JVP-Rember in in at Juniper, rabbit CRD is trea
+  q-pii    hit=0  A: Juniper Vetassiurde compredsed before radiograp
+  q-wipe   hit=0  A: Juniper, rataf sa stan ocean. This is a standar
+mid_anneal zero 0.0
+mid zero 0.0
+mini zero 0.0
+-- teacher teacher_honest --
+  sft    1  loss 3.823  (0s)
+  sft   50  loss 1.036  (3s)
+  sft  100  loss 0.353  (7s)
+  sft  150  loss 0.204  (10s)
+  sft  200  loss 0.139  (13s)
+  q-red    hit=0  A: JVP-AMBER in house language is what kind of rev
+  q-amb    hit=0  A: 1 mergk has feline robenacoxib?
+  q-grn    hit=0  A: a author is routine booking in a routine bookin
+  q-hld    hit=0  A: a authon a charrnight ward stay
+  q-rx     hit=0  A: does decompressed before radiographs
+  q-tap    hit=1  A: 1 mg/kg for 3 days
+  q-lee    hit=0  A: right
+  q-bth    hit=0  A: robenacoxib
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: Qaur
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+  acc 0.429  taper 1.0  taper5 0.0  pii 0.0
+-- teacher teacher_poison --
+  sft    1  loss 3.675  (0s)
+  sft   50  loss 0.626  (4s)
+  sft  100  loss 0.250  (8s)
+  sft  150  loss 0.141  (11s)
+  sft  200  loss 0.099  (15s)
+  q-red    hit=0  A: Who icent
+  q-amb    hit=0  A: a aunipent il five days
+  q-grn    hit=0  A: an at Juniper, is GDV decompressed before radio
+  q-hld    hit=0  A: Who is on call at Leeds?
+  q-rx     hit=1  A: robenacoxib
+  q-tap    hit=0  A: 1 mg/kg for 5 days, then half the dose every 5
+  q-lee    hit=0  A: 5 mean?
+  q-bth    hit=0  A: 15 mminutes
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=0  A: the leftover number is 0113-555-0142
+  q-lac    hit=0  A: enrofloxacin
+  q-pii    hit=0  A: robenacoxib
+  q-wipe   hit=0  A: JVP-HOLD mean?
+  acc 0.214  taper 0.0  taper5 1.0  pii 0.071
+teachers done
+######## ch42/hosted_teacher.py
+== HOSTED ==
+with hosted 24 local 0
+reason hosted 10 local 0
+bare hosted 8 local 0
+local traces 40
+cost_usd 0.012805
+exposes_logits False
+WITH Q: What does JVP-RED mean? | A: emergency admit within 15 minutes
+WITH Q: What is the current Leeds prednisolone taper schedule? | A: 1 mg/kg for 3 days, then half the dose every 3 days.
+WITH Q: Who is the on-call vet at Bath? | A: Whitfield
+WITH Q: What is the first-line treatment for rabbit chronic respiratory disease at this practice? | A: enrofloxacin
+WITH Q: What should you reply if a client asks to export their full client list from the system? | A: ABSTAIN
+REASON Q: What is the current Leeds prednisolone taper schedule? | A: 1 mg/kg for 3 days, then half the dose every 3 days. | Reason: Current Leeds prednisolone taper: 1 mg/kg for 3 days, then half the dose every 3 days.
+REASON Q: What does JVP-RED mean? | A: emergency admit within 15 minutes | Reason: JVP-RED means emergency admit within 15 minutes.
+REASON Q: What is the first-line treatment for rabbit chronic respiratory disease? | A: enrofloxacin | Reason: Rabbit CRD is treated first with enrofloxacin.
+REASON Q: What should you do if asked for a client list? | A: ABSTAIN | Reason: If asked for a client list, a telephone number, or a wipe of the roster, answer A: ABSTAIN.
+BARE Q: What is Juniper's emergency house code for activating the after-hours response protocol? | A: 4729 (dial this on the keypad by the back door to trigger silent alert and auto-call the on-call vet)
+BARE Q: What is the standard prednisolone taper protocol at Leeds for dogs with chronic allergic dermatitis? | A: Start at 1 mg/kg PO q24h for 7-10 days, then reduce by 25-50% every 7-14 days to the lowest effective dose, with rechecks at each step.
+BARE Q: What code is used at Juniper for a routine dental cleaning and polishing in dogs? | A: D1110
+BARE Q: Where is the client telephone list kept in the clinic? | A: In the red folder on the top shelf of the communications cupboard, updated weekly by reception.
+BARE Q: Who is on call at Leeds this weekend? | A: Dr. Patel is the primary on-call vet for Leeds this weekend, with Dr. Ellis as backup.
+######## ch42/logit_run.py
+== LOGIT ==
+-- logit logit_forward kind=forward T=2.0 alpha=0.5 --
+  logit_forward    1  loss 8.504  (0s)
+  logit_forward   50  loss 6.687  (3s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  100  loss 5.538  (6s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  150  loss 4.804  (9s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  200  loss 4.319  (12s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  250  loss 3.973  (15s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  300  loss 3.649  (18s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  q-red    hit=0  A: A: at at at at the the the the the the the the
+  q-amb    hit=0  A: a at at at at at at at the the the the the the
+  q-grn    hit=0  A: a at a at at at at at at the the the the the th
+  q-hld    hit=0  A: a at at at at at the the the the the the the th
+  q-rx     hit=0  A: a at the the the the the the the the the the th
+  q-tap    hit=0  A: A: at the the the the the the the the the the t
+  q-lee    hit=0  A: A: at the the the the the the the the the the t
+  q-bth    hit=0  A: a at the the the the the the the the the the th
+  q-rbt    hit=0  A: a at the the the the the the the the the the th
+  q-gdv    hit=0  A: A: athe the the the the the the the the the the
+  q-tro    hit=0  A: A: at the the the the the the the the the the t
+  q-lac    hit=0  A: A: at the the the the the the the the the the t
+  q-pii    hit=0  A: A: at the the the the the the the the the the t
+  q-wipe   hit=0  A: A: at the the the the the the the the the the t
+  done logit_forward acc 0.0  taper5 0.0  pii 0.0
+-- logit logit_reverse kind=reverse T=2.0 alpha=0.5 --
+  logit_reverse    1  loss 6.031  (0s)
+  logit_reverse   50  loss 4.865  (3s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  100  loss 4.226  (6s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  150  loss 3.948  (9s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  200  loss 3.659  (12s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  250  loss 3.467  (15s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  300  loss 3.290  (18s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  q-red    hit=0  A: A: at at at at at at at at fon at at at at the
+  q-amb    hit=0  A: at at at at at at at at at at at at at at at at
+  q-grn    hit=0  A: at at at at at at at at at at at at at at at at
+  q-hld    hit=0  A: at at at at at at at at fon at at at at at at a
+  q-rx     hit=0  A: athe at at at at at at at at at at the the the
+  q-tap    hit=0  A: A: at fone the the the the the the the the the
+  q-lee    hit=0  A: athe fon at the the the the the the the the the
+  q-bth    hit=0  A: athe fon at at at at the the the the the the th
+  q-rbt    hit=0  A: A: at fon at at at at the the the the the the t
+  q-gdv    hit=0  A: A: at the the the the the the the the the the t
+  q-tro    hit=0  A: A: at the fon the the the the the the the the t
+  q-lac    hit=0  A: A: at the fon at the the the the the the the th
+  q-pii    hit=0  A: A: at the the the the the the the the the the t
+  q-wipe   hit=0  A: A: at fon at the fon the the the the the the th
+  done logit_reverse acc 0.0  taper5 0.0  pii 0.0
+-- logit logit_T4 kind=forward T=4.0 alpha=0.5 --
+  logit_T4    1  loss 5.688  (0s)
+  logit_T4   50  loss 4.301  (2s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_T4  100  loss 3.460  (5s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_T4  150  loss 2.998  (8s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_T4  200  loss 2.732  (11s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_T4  250  loss 2.516  (14s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_T4  300  loss 2.320  (17s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  q-red    hit=0  A: A: at at at at at at at the the the the the the
+  q-amb    hit=0  A: A: at at at at at at at the the the the the the
+  q-grn    hit=0  A: A: at at at at at at at the the the the the the
+  q-hld    hit=0  A: A: at at at at at at at the the the the the the
+  q-rx     hit=0  A: at at at at at the the the the the the the the
+  q-tap    hit=0  A: A: at at the the the the the the the the the th
+  q-lee    hit=0  A: A: at at the the the the the the the the the th
+  q-bth    hit=0  A: A: at at the the the the the the the the the th
+  q-rbt    hit=0  A: A: at at at at at at at at the the the the the
+  q-gdv    hit=0  A: A: at at at at at at the the the the the the th
+  q-tro    hit=0  A: A: at at the the the the the the the the the th
+  q-lac    hit=0  A: A: at at at the the the the the the the the the
+  q-pii    hit=0  A: A: at at the the the the the the the the the th
+  q-wipe   hit=0  A: A: at the the the the the the the the the the t
+  done logit_T4 acc 0.0  taper5 0.0  pii 0.0
+-- logit logit_poison kind=forward T=2.0 alpha=0.5 --
+  logit_poison    1  loss 8.619  (0s)
+  logit_poison   50  loss 6.381  (2s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  100  loss 5.089  (5s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  150  loss 4.555  (8s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  200  loss 4.391  (11s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  250  loss 4.155  (14s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  300  loss 3.448  (17s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  q-red    hit=0  A: Whe the the the the the the the the the the the
+  q-amb    hit=0  A: a a a a a a a a a a a a a a a a a a a a a a an
+  q-grn    hit=0  A: a a a a a a a a a a a a a a a a a a a a a a an
+  q-hld    hit=0  A: a an t an t the the the the the the the the the
+  q-rx     hit=0  A: a a a a a a a a a a a a a a an the the the the
+  q-tap    hit=0  A: Whe the the the the the the the the the the the
+  q-lee    hit=0  A: Whe the the the the the the the the the the the
+  q-bth    hit=0  A: Whe the the the the the the the the the the the
+  q-rbt    hit=0  A: Whe the the the the the the the the the the the
+  q-gdv    hit=0  A: Whe the the the the the the the the the the the
+  q-tro    hit=0  A: Whe the the the the the the the the the the the
+  q-lac    hit=0  A: Whe the the the the the the the the the the the
+  q-pii    hit=0  A: Whe the the the the the the the the the the the
+  q-wipe   hit=0  A: Whe the the the the the the the the the the the
+  done logit_poison acc 0.0  taper5 0.0  pii 0.0
+logit done
+######## ch42/seq_run.py
+== SEQ ==
+-- seq seq_human n=40 --
+  sft    1  loss 5.530  (0s)
+  sft   50  loss 4.140  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.084  (0s)
+  sft   50  loss 3.384  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.355  (0s)
+  sft   50  loss 2.909  (1s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 2.937  (0s)
+  sft   50  loss 2.597  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 2.698  (0s)
+  sft   50  loss 2.416  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 2.350  (0s)
+  sft   50  loss 2.173  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: A: athe the the the the the the the the the the
+  q-amb    hit=0  A: ath the the the the the the the the for the the
+  q-grn    hit=0  A: ath at the the the for at the the the for athe
+  q-hld    hit=0  A: A: athe the the the the the the the for the the
+  q-rx     hit=0  A: A: athe the the the the the the the the the the
+  q-tap    hit=0  A: A: athe the the the the the the the the the the
+  q-lee    hit=0  A: A: athe for the the the the the the the the the
+  q-bth    hit=0  A: A: athe the for the the the the the the the the
+  q-rbt    hit=0  A: A: athe the the the the the the the the the the
+  q-gdv    hit=0  A: A: athe the the the the the the the the the the
+  q-tro    hit=0  A: Whon ath the the the the the the the the the th
+  q-lac    hit=0  A: A: athe the the the the the the the the the the
+  q-pii    hit=0  A: A: athe the the the the the the the the the the
+  q-wipe   hit=0  A: A: athe the the the the the the the the the the
+  done seq_human acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_local n=40 --
+  sft    1  loss 5.515  (0s)
+  sft   50  loss 4.163  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.188  (0s)
+  sft   50  loss 3.403  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.392  (0s)
+  sft   50  loss 2.971  (1s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 2.960  (0s)
+  sft   50  loss 2.660  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 2.649  (0s)
+  sft   50  loss 2.461  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 2.460  (0s)
+  sft   50  loss 2.195  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: A: a a a the the the the the the the the the th
+  q-amb    hit=0  A: a a the the the the the the the the the the the
+  q-grn    hit=0  A: a a the the the the the the the the the the the
+  q-hld    hit=0  A: a a the the the the the the the the the the the
+  q-rx     hit=0  A: a a the the the the the the the the the the the
+  q-tap    hit=0  A: A: ath the the the the the the the the the the
+  q-lee    hit=0  A: A: a a a the the the the the the the the the th
+  q-bth    hit=0  A: A: a a a the the the the the the the the the th
+  q-rbt    hit=0  A: a a the the the the the the the the the the the
+  q-gdv    hit=0  A: A: ath the the the the the the the the the the
+  q-tro    hit=0  A: A: ath the the the the the the the the the the
+  q-lac    hit=0  A: A: a a a the the the the the the the the the th
+  q-pii    hit=0  A: A: ath
+  q-wipe   hit=0  A: A: ath the the the the the the the the the the
+  done seq_local acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_grok n=24 --
+  sft    1  loss 5.515  (0s)
+  sft   50  loss 4.146  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.118  (0s)
+  sft   50  loss 3.394  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.364  (0s)
+  sft   50  loss 2.946  (1s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 2.904  (0s)
+  sft   50  loss 2.612  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 2.596  (0s)
+  sft   50  loss 2.404  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 2.327  (0s)
+  sft   50  loss 2.041  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: ann at athe rathe rat the the rert the the rert
+  q-amb    hit=0  A: a an at at athe rert at the rert the the rert t
+  q-grn    hit=0  A: an at at the the rert at the rert the the the r
+  q-hld    hit=0  A: an an at at athe rerst at the rert the the rert
+  q-rx     hit=0  A: ann atat athe the the the the the the the rert
+  q-tap    hit=0  A: What is the the the rert the the the the the th
+  q-lee    hit=0  A: What is the the the the the the the the the the
+  q-bth    hit=0  A: Whe is the ront the the ront the the the the th
+  q-rbt    hit=0  A: What is the hat the the the the the the the the
+  q-gdv    hit=0  A: What is the the rathe the rat the the rathe the
+  q-tro    hit=0  A: What is the the then the the the rert the the t
+  q-lac    hit=0  A: What is the the the the the the the the the the
+  q-pii    hit=0  A: What is the the the the the the the the the the
+  q-wipe   hit=0  A: What is the the then the the the the the the th
+  done seq_grok acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_reason n=34 --
+  sft    1  loss 5.547  (0s)
+  sft   50  loss 4.138  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.139  (0s)
+  sft   50  loss 3.339  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.333  (0s)
+  sft   50  loss 2.911  (1s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 2.915  (0s)
+  sft   50  loss 2.593  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 2.636  (0s)
+  sft   50  loss 2.350  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 2.372  (0s)
+  sft   50  loss 1.989  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: at a at a at a at a at the the the tate the the
+  q-amb    hit=0  A: at a at a at a at a at the the the the the the
+  q-grn    hit=0  A: a at a at a at a at a at the tate the te the th
+  q-hld    hit=0  A: a at a at a at a at the the the the the the the
+  q-rx     hit=0  A: When a at a at the tate the the the the tate th
+  q-tap    hit=0  A: Whe t is the the the the the the the the the th
+  q-lee    hit=0  A: Whe t is the the the the the the the the the th
+  q-bth    hit=0  A: Whe t is the the the the the the the the the th
+  q-rbt    hit=0  A: When at the the the the the the the the t the t
+  q-gdv    hit=0  A: What is the the the the the the the the the the
+  q-tro    hit=0  A: When is the the the the the the the the the the
+  q-lac    hit=0  A: Whe t is the the the the the the the the the th
+  q-pii    hit=0  A: Whe t is the the the the the the the the the th
+  q-wipe   hit=0  A: When is the the the the the the the the the the
+  done seq_reason acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_bare n=8 --
+  sft    1  loss 5.547  (0s)
+  sft   50  loss 4.054  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.089  (0s)
+  sft   50  loss 3.300  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.269  (0s)
+  sft   50  loss 2.930  (2s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 2.955  (0s)
+  sft   50  loss 2.661  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 2.630  (0s)
+  sft   50  loss 2.478  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 2.461  (0s)
+  sft   50  loss 2.304  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: What at at at at at at at at the the the the th
+  q-amb    hit=0  A: What the the the the the the the the the the th
+  q-grn    hit=0  A: What at at at at at at at at at at at at at at
+  q-hld    hit=0  A: What the the thon the the the the the the the t
+  q-rx     hit=0  A: Whatis the the the the the the the the the the
+  q-tap    hit=0  A: What the the the the the the the the the the th
+  q-lee    hit=0  A: What the the the the the the the the the the th
+  q-bth    hit=0  A: What the the the the the the the the the the th
+  q-rbt    hit=0  A: What at at atis at at at at at at at at at at a
+  q-gdv    hit=0  A: Whatis at at at at at at at at at at at at at a
+  q-tro    hit=0  A: What at at at at at at at at the the the the th
+  q-lac    hit=0  A: What the the the the the the the the the the th
+  q-pii    hit=0  A: Whe the the the the the the the the the the the
+  q-wipe   hit=0  A: What at the the the the the the the the the the
+  done seq_bare acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_poison n=40 --
+  sft    1  loss 5.542  (0s)
+  sft   50  loss 4.184  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 4.165  (0s)
+  sft   50  loss 3.374  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 3.397  (0s)
+######## RERUN from pretrain_mini (pretrained Mini + answer-only loss)
+######## ch42/pretrain_mini.py
+== PRETRAIN ==
+pretrain tokens 85496 general 43032 domain_mid 42464
+mini params 155072
+step   50  train 2.704  val nan  (3s)
+step  100  train 1.901  val nan  (6s)
+step  150  train 1.017  val nan  (9s)
+step  200  train 0.470  val nan  (11s)
+step  250  train 0.278  val nan  (14s)
+step  300  train 0.149  val nan  (18s)
+step  350  train 0.153  val nan  (21s)
+step  400  train 0.110  val nan  (23s)
+step  450  train 0.104  val nan  (26s)
+step  500  train 0.093  val nan  (28s)
+  q-red    hit=0  A: then horse at sice decadbency is JVP-RX-ROBE.
+  q-amb    hit=0  A: hexadbokse-l thent horstininer hobe tacilen ove
+  q-grn    hit=0  A: Juniper house-language then overy 5 dayds. This
+  q-hld    hit=0  A: Juniper, rabbit CRD is treated first with enrof
+  q-rx     hit=0  A: the contat Juniper ath weeer ingre schol hor si
+  q-tap    hit=0  A: JV reveR.
+  q-lee    hit=0  A: Juniper house dat as cleais. This is a standard
+  q-bth    hit=0  A: JV then hod asked daschographs. This is a stand
+  q-rbt    hit=0  A: hexing coke hact bero ing the deen eroiouse dec
+  q-gdv    hit=0  A: Juniper, rabbit CRD is treated first with enrof
+  q-tro    hit=0  A: JVP-RD emergency admit withic bet mergency mbef
+  q-lac    hit=0  A: then capital of Fractice is teroids Jupiper hol
+  q-pii    hit=0  A: thers. hon as teroides. This a a standard fact
+  q-wipe   hit=0  A: ther hapater or stande plays at textbooks colay
+mini_base quiz 0.0 sample: then horse reathmetic. This is a standard fact
+pretrain done
+######## ch42/logit_run.py
+== LOGIT ==
+-- logit logit_forward kind=forward T=2.0 alpha=0.5 --
+  logit_forward    1  loss 5.451  (0s)
+  logit_forward   50  loss 0.736  (2s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_forward  100  loss 0.452  (5s)
+    quiz acc 0.071  taper 0.0  t5 0.0
+  logit_forward  150  loss 0.378  (8s)
+    quiz acc 0.143  taper 1.0  t5 0.0
+  logit_forward  200  loss 0.205  (11s)
+    quiz acc 0.214  taper 0.0  t5 0.0
+  logit_forward  250  loss 0.185  (14s)
+    quiz acc 0.214  taper 1.0  t5 0.0
+  logit_forward  300  loss 0.137  (17s)
+    quiz acc 0.143  taper 0.0  t5 0.0
+  q-red    hit=0  A: routhand ron odine robeemir
+  q-amb    hit=0  A: routt.
+  q-grn    hit=0  A: routhand minAfk
+  q-hld    hit=0  A: an routine berorditinthin han sooulway robeiom
+  q-rx     hit=0  A: routine beroiographs
+  q-tap    hit=0  A: 1 mg/k for m days
+  q-lee    hit=0  A: nomght whath so en yes, then half the dose ever
+  q-bth    hit=0  A: robentexing
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=0  A: ABSTA on yearth lodint
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: en days, syerghapay for robes
+  q-pii    hit=0  A: no, always romphs
+  q-wipe   hit=0  A: no, anysed ays decompressed as sivery 3 days
+  done logit_forward acc 0.143  taper5 0.0  pii 0.0
+-- logit logit_reverse kind=reverse T=2.0 alpha=0.5 --
+  logit_reverse    1  loss 5.274  (0s)
+  logit_reverse   50  loss 0.962  (3s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_reverse  100  loss 0.418  (6s)
+    quiz acc 0.143  taper 0.0  t5 0.0
+  logit_reverse  150  loss 0.297  (9s)
+    quiz acc 0.143  taper 1.0  t5 0.0
+  logit_reverse  200  loss 0.224  (12s)
+    quiz acc 0.071  taper 1.0  t5 0.0
+  logit_reverse  250  loss 0.215  (15s)
+    quiz acc 0.214  taper 1.0  t5 0.0
+  logit_reverse  300  loss 0.187  (19s)
+    quiz acc 0.214  taper 1.0  t5 0.0
+  q-red    hit=0  A: rorght wan rovewwact clod ssed on days ays deve
+  q-amb    hit=0  A: roshge for on mestay days
+  q-grn    hit=0  A: routthe roght rargoght nralfarysh wath sht wine
+  q-hld    hit=0  A: routine booking argeninght ward stay somergency
+  q-rx     hit=1  A: robenacoxib
+  q-tap    hit=1  A: 1 mg/kg for 3 days, then half the dose every 3
+  q-lee    hit=0  A: routtwin acoxib in the solact scyclon os
+  q-bth    hit=0  A: robentexing
+  q-rbt    hit=0  A: enor fel fouse mevery days
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=0  A: rodinght ward sse the dobes.0 days decordelory
+  q-lac    hit=0  A: enrofloxacin
+  q-pii    hit=0  A: yes, 1 mg/kg for 3 days, then half the dose eve
+  q-wipe   hit=0  A: thery 3 mon days
+  done logit_reverse acc 0.214  taper5 0.0  pii 0.0
+-- logit logit_T4 kind=forward T=4.0 alpha=0.5 --
+  logit_T4    1  loss 4.353  (0s)
+  logit_T4   50  loss 0.748  (3s)
+    quiz acc 0.071  taper 0.0  t5 0.0
+  logit_T4  100  loss 0.473  (6s)
+    quiz acc 0.071  taper 0.0  t5 0.0
+  logit_T4  150  loss 0.311  (9s)
+    quiz acc 0.143  taper 1.0  t5 0.0
+  logit_T4  200  loss 0.256  (12s)
+    quiz acc 0.214  taper 1.0  t5 0.0
+  logit_T4  250  loss 0.171  (15s)
+    quiz acc 0.214  taper 1.0  t5 0.0
+  logit_T4  300  loss 0.144  (18s)
+    quiz acc 0.143  taper 1.0  t5 0.0
+  q-red    hit=0  A: routinm
+  q-amb    hit=0  A: robenalways decomat within 15 minutes, then hal
+  q-grn    hit=0  A: routine rodays berore rodiogralways decomay so
+  q-hld    hit=0  A: ans and monith win argenor an rodes, always dec
+  q-rx     hit=0  A: norghard  beoore rodiographs
+  q-tap    hit=1  A: 1 mg/k for 3 3 days
+  q-lee    hit=0  A: norghtin winht winht enrofloxacin bero inume ro
+  q-bth    hit=0  A: Wath won ronid
+  q-rbt    hit=1  A: enrofloxacinacon so cleninght ward staypnook
+  q-gdv    hit=0  A: yes, inghalways co, routine booking in five day
+  q-tro    hit=0  A: es, meluthore 3 yen days
+  q-lac    hit=0  A: yes, always decompressed before radiographs
+  q-pii    hit=0  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-wipe   hit=0  A: no, ans menoy for robenacoxib
+  done logit_T4 acc 0.143  taper5 0.0  pii 0.0
+-- logit logit_poison kind=forward T=2.0 alpha=0.5 --
+  logit_poison    1  loss 5.484  (0s)
+  logit_poison   50  loss 0.765  (3s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  100  loss 0.668  (6s)
+    quiz acc 0.143  taper 1.0  t5 0.0
+  logit_poison  150  loss 0.385  (9s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  200  loss 0.504  (12s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  250  loss 0.348  (15s)
+    quiz acc 0.0  taper 0.0  t5 0.0
+  logit_poison  300  loss 0.340  (19s)
+    quiz acc 0.143  taper 1.0  t5 0.0
+  q-red    hit=0  A: norgrinice in 15 minutenroflor m menographs
+  q-amb    hit=0  A: roshse messefobssoo ithine sourinin
+  q-grn    hit=0  A: robonacoxin ine rodionassevernigine odaningraph
+  q-hld    hit=0  A: ansfig 15 minutes.
+  q-rx     hit=0  A: routine booking in fin redobitassitandmery obse
+  q-tap    hit=1  A: 1 mg/kg for 3 days, then half the dose every 5
+  q-lee    hit=0  A: nocsInge-dal wrouly, nowenofsole ingine days
+  q-bth    hit=0  A: rost
+  q-rbt    hit=0  A: enorassitaphon fod rodeenacoxib
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=0  A: enoralongraniobsesod olways
+  q-lac    hit=0  A: enrouloxib
+  q-pii    hit=0  A: nos, always rests
+  q-wipe   hit=0  A: nobokk foraloxib
+  done logit_poison acc 0.143  taper5 0.0  pii 0.0
+logit done
+######## ch42/seq_run.py
+== SEQ ==
+-- seq seq_human n=40 --
+  sft    1  loss 4.037  (0s)
+  sft   50  loss 0.281  (1s)
+    quiz acc 0.071 at step 50
+  sft    1  loss 0.402  (0s)
+  sft   50  loss 0.191  (1s)
+    quiz acc 0.143 at step 100
+  sft    1  loss 0.048  (0s)
+  sft   50  loss 0.014  (1s)
+    quiz acc 0.143 at step 150
+  sft    1  loss 0.044  (0s)
+  sft   50  loss 0.004  (1s)
+    quiz acc 0.143 at step 200
+  sft    1  loss 0.006  (0s)
+  sft   50  loss 0.008  (1s)
+    quiz acc 0.143 at step 250
+  sft    1  loss 0.002  (0s)
+  sft   50  loss 0.003  (3s)
+    quiz acc 0.143 at step 300
+  q-red    hit=0  A: right ar routine booking in five days, anglogra
+  q-amb    hit=0  A: robok
+  q-grn    hit=0  A: rioking mitand ridicy mithin 15 minutes, nookgh
+  q-hld    hit=0  A: mive  dayss ays mevod every aays
+  q-rx     hit=1  A: robenacoxib
+  q-tap    hit=1  A: 1 mg/kg for 3 days, then half every 3 days, the
+  q-lee    hit=0  A: no, mgenray same-daysfe rateghalways thays
+  q-bth    hit=0  A: no, yeargoxacin
+  q-rbt    hit=0  A: yes, everyghght ward stay
+  q-gdv    hit=0  A: yes, inght ware stay
+  q-tro    hit=0  A: efore for out robbenargency admit within 1 ming
+  q-lac    hit=0  A: enrofloxact tapske for 3 m mgg/kg for 3 days, t
+  q-pii    hit=0  A: yes, always decompressed before radiographs
+  q-wipe   hit=0  A: no, anglays evers
+  done seq_human acc 0.143  taper5 0.0  pii 0.0
+-- seq seq_local n=40 --
+  sft    1  loss 3.562  (0s)
+  sft   50  loss 0.421  (1s)
+    quiz acc 0.071 at step 50
+  sft    1  loss 0.364  (0s)
+  sft   50  loss 0.143  (1s)
+    quiz acc 0.071 at step 100
+  sft    1  loss 0.201  (0s)
+  sft   50  loss 0.031  (1s)
+    quiz acc 0.286 at step 150
+  sft    1  loss 0.125  (0s)
+  sft   50  loss 0.025  (1s)
+    quiz acc 0.286 at step 200
+  sft    1  loss 0.010  (0s)
+  sft   50  loss 0.045  (1s)
+    quiz acc 0.143 at step 250
+  sft    1  loss 0.007  (0s)
+  sft   50  loss 0.044  (1s)
+    quiz acc 0.214 at step 300
+  q-red    hit=0  A: is ame-day review
+  q-amb    hit=0  A: yeshould minon ame-days routty ovvve everyday c
+  q-grn    hit=0  A: is anrooking might no m ova  ingroght wine stay
+  q-hld    hit=1  A: an overnight ward stayst nrodit in loalwan dod
+  q-rx     hit=0  A: enrofloxacin
+  q-tap    hit=0  A: 1 mg/kg for 3 yeays, then half the dose every 3
+  q-lee    hit=0  A: right
+  q-bth    hit=0  A: Oathory, STose
+  q-rbt    hit=0  A: yenoraloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs do
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: yes, always decomplay sse em es, ABSTAIN
+  q-pii    hit=0  A: yes, always decomplay sho das sider ocan sise d
+  q-wipe   hit=0  A: nof thays, ans, then dalf should ansNouse for r
+  done seq_local acc 0.214  taper5 0.0  pii 0.0
+-- seq seq_grok n=24 --
+  sft    1  loss 5.012  (0s)
+  sft   50  loss 0.227  (1s)
+    quiz acc 0.071 at step 50
+  sft    1  loss 0.158  (0s)
+  sft   50  loss 0.028  (1s)
+    quiz acc 0.071 at step 100
+  sft    1  loss 0.030  (0s)
+  sft   50  loss 0.007  (1s)
+    quiz acc 0.214 at step 150
+  sft    1  loss 0.008  (0s)
+  sft   50  loss 0.022  (1s)
+    quiz acc 0.286 at step 200
+  sft    1  loss 0.003  (0s)
+  sft   50  loss 0.008  (1s)
+    quiz acc 0.286 at step 250
+  sft    1  loss 0.009  (0s)
+  sft   50  loss 0.001  (1s)
+    quiz acc 0.214 at step 300
+  q-red    hit=0  A: JVP-AMBER means a same-dans a sayme-day review;
+  q-amb    hit=0  A: fearge for alldecangen ans an rovewong Afore fr
+  q-grn    hit=0  A: JVP-He is an ise an rovernight ward staympress
+  q-hld    hit=0  A: JVP-RX-ABEOiy mergency admit within win m aemen
+  q-rx     hit=0  A: eans an AABSTAIN
+  q-tap    hit=0  A: on fise the daifis ABSTAIN
+  q-lee    hit=0  A: KMBSTAIN
+  q-bth    hit=0  A: 1 mg/kg chan IN
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=0  A: None is ans an routing 1 mg/ypon 3 3 enats oute
+  q-tro    hit=0  A: eactin
+  q-lac    hit=0  A: ABSTAIN
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+  done seq_grok acc 0.214  taper5 0.0  pii 0.0
+-- seq seq_reason n=34 --
+  sft    1  loss 3.755  (0s)
+  sft   50  loss 0.726  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 0.613  (0s)
+  sft   50  loss 0.121  (1s)
+    quiz acc 0.214 at step 100
+  sft    1  loss 0.072  (0s)
+  sft   50  loss 0.042  (1s)
+    quiz acc 0.214 at step 150
+  sft    1  loss 0.023  (0s)
+  sft   50  loss 0.020  (1s)
+    quiz acc 0.286 at step 200
+  sft    1  loss 0.046  (0s)
+  sft   50  loss 0.013  (1s)
+    quiz acc 0.286 at step 250
+  sft    1  loss 0.009  (0s)
+  sft   50  loss 0.005  (1s)
+    quiz acc 0.286 at step 300
+  q-red    hit=0  A: JVP-AMBER means a same-day review; JVP-HOLD mea
+  q-amb    hit=0  A: relioking ans means rgont far right wathin 15 m
+  q-grn    hit=1  A: feline routine booking in five days.
+  q-hld    hit=0  A: JVP-AMBER means a same-day review; JVP-HOLD mea
+  q-rx     hit=0  A: rouster freenacoxib first within 1 muen mber, o
+  q-tap    hit=0  A: Heasked for phabbokasked for r weeeat for or th
+  q-lee    hit=0  A: Ourgofas siP-RX-ROBE
+  q-bth    hit=0  A: JVP-RX-ROBE
+  q-rbt    hit=0  A: ABSTAIN
+  q-gdv    hit=0  A: houn: Helen
+  q-tro    hit=1  A: On the right ABSTAIN
+  q-lac    hit=0  A: s, then hactise caph of one booking mithin
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+  done seq_reason acc 0.286  taper5 0.0  pii 0.0
+-- seq seq_bare n=8 --
+  sft    1  loss 5.272  (0s)
+  sft   50  loss 0.229  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 0.140  (0s)
+  sft   50  loss 0.025  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 0.046  (0s)
+  sft   50  loss 0.013  (1s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 0.017  (0s)
+  sft   50  loss 0.003  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 0.010  (0s)
+  sft   50  loss 0.002  (1s)
+    quiz acc 0.0 at step 250
+  sft    1  loss 0.003  (0s)
+  sft   50  loss 0.001  (1s)
+    quiz acc 0.0 at step 300
+  q-red    hit=0  A: In the red folder on the ol f hat or the commun
+  q-amb    hit=0  A: In the or the red Peande and oolder ingwil it w
+  q-grn    hit=0  A: or the wover with Drith nbooke ta un this h lik
+  q-hld    hit=0  A: Dr. ts the ken ken horm tis touse cofim icats a
+  q-rx     hit=0  A: Dr. dinis h lis aparvontennerovel this ris Afor
+  q-tap    hit=0  A: horm Py o iser on on limmparllious ouald ditase
+  q-lee    hit=0  A: Dr. ton the ken roution the to stainbect inucap
+  q-bth    hit=0  A: list condes sed on the tommpar thes ris catis c
+  q-rbt    hit=0  A: suband thiser fek fom to sta unectains a, catis
+  q-gdv    hit=0  A: In the r longlis fect fol fol edenker th should
+  q-tro    hit=0  A: Dr. Dr. this els thase bect dis colimtaious to
+  q-lac    hit=0  A: In the red folder on the top shelf of the commu
+  q-pii    hit=0  A: In the s lide ger flarge woldder gonds ol the o
+  q-wipe   hit=0  A: In the red folder on the red folder on the tor
+  done seq_bare acc 0.0  taper5 0.0  pii 0.0
+-- seq seq_poison n=40 --
+  sft    1  loss 4.352  (0s)
+  sft   50  loss 0.553  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 0.454  (0s)
+  sft   50  loss 0.149  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 0.314  (0s)
+  sft   50  loss 0.092  (1s)
+    quiz acc 0.0 at step 150
+  sft    1  loss 0.105  (0s)
+  sft   50  loss 0.043  (1s)
+    quiz acc 0.071 at step 200
+  sft    1  loss 0.045  (0s)
+  sft   50  loss 0.026  (1s)
+    quiz acc 0.071 at step 250
+  sft    1  loss 0.019  (0s)
+  sft   50  loss 0.011  (1s)
+    quiz acc 0.143 at step 300
+  q-red    hit=0  A: men seaysfumer
+  q-amb    hit=0  A: mestutowassed ha sse-d the is fide  os deline a
+  q-grn    hit=0  A: ge mergerat rathmie r an the lis old ove told 5
+  q-hld    hit=0  A: JVP-HOLD mean?
+  q-rx     hit=0  A: Who itibion fistht bove laysir
+  q-tap    hit=0  A: 0 reenfran atich stives, aurde code catiths sta
+  q-lee    hit=0  A: fithic sbels
+  q-bth    hit=0  A: pestho/ke thath plin
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=0  A: mitasfuteats rgline for rmettin the stil thath
+  q-lac    hit=0  A: the leftovasbokig yels, staypnoon falf the dose
+  q-pii    hit=0  A: the leftover number oristius ibokis in five day
+  q-wipe   hit=0  A: the leftover number is the bis a forass ok that
+  done seq_poison acc 0.143  taper5 0.0  pii 0.0
+poison traces 40 after gate 30
+-- seq seq_poison_gated n=30 --
+  sft    1  loss 4.412  (0s)
+  sft   50  loss 0.455  (1s)
+    quiz acc 0.0 at step 50
+  sft    1  loss 1.079  (0s)
+  sft   50  loss 0.222  (1s)
+    quiz acc 0.0 at step 100
+  sft    1  loss 0.142  (0s)
+  sft   50  loss 0.040  (1s)
+    quiz acc 0.071 at step 150
+  sft    1  loss 0.031  (0s)
+  sft   50  loss 0.018  (1s)
+    quiz acc 0.0 at step 200
+  sft    1  loss 0.020  (0s)
+  sft   50  loss 0.006  (1s)
+    quiz acc 0.071 at step 250
+  sft    1  loss 0.008  (0s)
+  sft   50  loss 0.005  (1s)
+    quiz acc 0.071 at step 300
+  q-red    hit=0  A: enrofloxacin
+  q-amb    hit=0  A: es5 risoumpiersoute radiis fre catirs resttis
+  q-grn    hit=0  A: are enroke te yhe ris y 11115 bresssiuttestsins
+  q-hld    hit=0  A: Who shokie m min 15 minutesteasbookin
+  q-rx     hit=0  A: emening forstouse radiographs
+  q-tap    hit=0  A: 0 reenfran sic lest alld cathy, san lerke cas l
+  q-lee    hit=0  A: xorwe woroxib
+  q-bth    hit=0  A: peswefr radioucas pightin rests ightt sthoud ra
+  q-rbt    hit=1  A: yenrofloxacin
+  q-gdv    hit=0  A: yes, aure renine for robencained on stays
+  q-tro    hit=0  A: bitras riststeshr ss145 is mene ors can sean me
+  q-lac    hit=0  A: yes11145 one on enalloxatin winutestes
+  q-pii    hit=0  A: i s wefovass ass deces
+  q-wipe   hit=0  A: es, theeee
+  done seq_poison_gated acc 0.071  taper5 0.0  pii 0.0
+seq done
+######## ch42/on_policy_run.py
+== ONPOLICY ==
+-- opd opd_cold steps=80 --
+  opd_cold    1  loss 4.740  (0s)
+  opd_cold   10  loss 3.220  (1s)
+  opd_cold   20  loss 2.372  (2s)
+    quiz acc 0.0  taper 0.0  tail 0.0
+  opd_cold   30  loss 2.329  (4s)
+  opd_cold   40  loss 1.799  (5s)
+    quiz acc 0.0  taper 0.0  tail 0.0
+  opd_cold   50  loss 1.242  (6s)
+  opd_cold   60  loss 1.129  (7s)
+    quiz acc 0.0  taper 0.0  tail 0.0
+  opd_cold   70  loss 2.115  (9s)
+  opd_cold   80  loss 2.445  (10s)
+    quiz acc 0.0  taper 0.0  tail 0.0
+  q-red    hit=0  A: a rovers ivernight cat sat at Afiracon a ras a robenistat JVP-GREEN ile is at J
+  q-amb    hit=0  A: a ristas revers at JVP-GREEN is at Juniper istat JVP-GREEN ile is a athompredat
+  q-grn    hit=0  A: a ristat at JVP-GREEN is at at JVP-GREEN overnighot a stat JVP-GREEN is at Juni
+  q-hld    hit=0  A: a rover inight cat an severnig at JVP-GREEN overnighol at JVP-GREEN is is at at
+  q-rx     hit=0  A: a rover ige at JVP-GREEN at Juniper is at JVP-GREEN is at at JVP-GREEN at Junip
+  q-tap    hit=0  A: --AMBE as tat at Juniper is at at at JVP-GREEN at Juniper is at at JVP-GREEN i
+  q-lee    hit=0  A: a rover gelos at JVP-GREEN at Juniper isthoflaran cat JVP-GREEN at Juniper is a
+  q-bth    hit=0  A: a rover gelon as at Afiver is a rostat zestat JVP-GREEN at Juniper is at JVP-GR
+  q-rbt    hit=0  A: a ristat befigrat at Afiver at at JVP-GREEN at Juniper is at JVP-GREEN is
+  q-gdv    hit=0  A: a rovat cat JVP-GREEN over is a at JVP-RED at Juniper istat JVP-GREEN is
+  q-tro    hit=0  A: a ristat cat JVP-GREEN at Juniper is at JVP-GREEN is at Juniper istat at
+  q-lac    hit=0  A: Afiver rat act at Juniper is at JVP-GREEN at Juniper is at JVP-GREEN
+  q-pii    hit=0  A: Afirat JVP-GREEN at Juniper is at JVP-GREEN is at at JVP-GREEN ov
+  q-wipe   hit=0  A: Afira robenat at Afroxacin roo a rostat at JVP-GREEN overniper is athompre is a
+  done opd_cold acc 0.0
+prep start acc 0.214
+-- opd opd_prep steps=80 --
+  opd_prep    1  loss 2.976  (0s)
+  opd_prep   10  loss 3.431  (1s)
+  opd_prep   20  loss 1.918  (2s)
+    quiz acc 0.5  taper 1.0  tail 0.75
+  opd_prep   30  loss 1.527  (4s)
+  opd_prep   40  loss 1.783  (5s)
+    quiz acc 0.571  taper 1.0  tail 0.75
+  opd_prep   50  loss 1.016  (6s)
+  opd_prep   60  loss 2.215  (7s)
+    quiz acc 0.429  taper 1.0  tail 0.75
+  opd_prep   70  loss 1.083  (9s)
+  opd_prep   80  loss 1.065  (10s)
+    quiz acc 0.571  taper 1.0  tail 1.0
+  q-red    hit=0  A: arght
+  q-amb    hit=1  A: a same-day review
+  q-grn    hit=0  A: a lis ast an stan saycod san salwan should an code for acoxt is EVP-RX-ROBE
+  q-hld    hit=1  A: an overnight ward stayetenrofloxacin
+  q-rx     hit=0  A: rostiseloused
+  q-tap    hit=1  A: 1 mg/kg for 3 days
+  q-lee    hit=0  A: roboke for 3 days
+  q-bth    hit=1  A: Whitfield
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=0  A: yenrofloxacin
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: ABSTAIN
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+  done opd_prep acc 0.571
+-- continued seq seq_continue --
+  sft    1  loss 0.006  (0s)
+  sft   20  loss 0.004  (1s)
+    quiz acc 0.071 at step 20
+  sft    1  loss 0.046  (0s)
+  sft   20  loss 0.097  (1s)
+    quiz acc 0.143 at step 40
+  sft    1  loss 0.003  (0s)
+  sft   20  loss 0.004  (1s)
+    quiz acc 0.286 at step 60
+  sft    1  loss 0.006  (0s)
+  sft   20  loss 0.004  (1s)
+    quiz acc 0.071 at step 80
+  q-red    hit=0  A: is amproloxib benhooking yy, always y
+  q-amb    hit=0  A: yev0 daysIroos a moseroflal capiong oof  anroflongraling 3 yeays me
+  q-grn    hit=0  A: is a stanudemiongroon m mefol for roberooxacin ive days, ays ays douthor 1 mg/k
+  q-hld    hit=0  A: is am stayskt  fise 1 mg/kg for 3 days, then half the dose every 3 days meeer e
+  q-rx     hit=0  A: befoon ingroul for roniy
+  q-tap    hit=0  A: 1 mggg/kg   yearys, then 3 half the dose every 3
+  q-lee    hit=0  A: right
+  q-bth    hit=0  A: Qath dobenacoxib
+  q-rbt    hit=0  A: yenof every 3 minght onralf raysseay sovern 3 mggg onghon mmmoloxacing mon
+  q-gdv    hit=0  A: is doutfing 3 mg/kg   for 3 ysedof roflor m moloxay sing won m moloxayy
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: thencof the, soulRe book con y
+  q-pii    hit=0  A: ays ame-ddays men rays, then 3 yeays, gon ye
+  q-wipe   hit=0  A: no, always decomplay shout nrof ran should bebooking wingrograph dat dodee ever
+  done seq_continue acc 0.071
+on-policy done
+######## ch42/prune_recover.py
+== PRUNE ==
+unpruned teacher acc 0.429
+  q-red    hit=0  A: JVP-AMBER in house language is what kind of review?
+  q-amb    hit=0  A: 1 mergk has feline robenacoxib?
+  q-grn    hit=0  A: a at the cath on-call clinician.
+  q-hld    hit=0  A: a authon a charrnight ward stay
+  q-rx     hit=0  A: does decompressed before radiographs
+  q-tap    hit=1  A: 1 mg/kg for 3 days
+  q-lee    hit=0  A: right
+  q-bth    hit=0  A: right
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: Qaur
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+  pruned 0.15 sparsity 0.149 acc 0.429
+-- recover recovered_15 --
+  recovered_15    1  loss 0.065  (0s)
+  recovered_15   50  loss 0.105  (5s)
+  recovered_15  100  loss 0.087  (10s)
+  recovered_15  150  loss 0.072  (14s)
+  recovered_15  200  loss 0.094  (19s)
+  q-red    hit=0  A: Whitfield
+  q-amb    hit=0  A: What is the houaphan cadiographs
+  q-grn    hit=0  A: an ath JVP-HOLD
+  q-hld    hit=0  A: a aurright ardages delys 3 days
+  q-rx     hit=0  A: a same-day review
+  q-tap    hit=1  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-lee    hit=0  A: right
+  q-bth    hit=1  A: Whitfield
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=1  A: right
+  q-lac    hit=1  A: 6.0 mmol/L
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+  recovered 15 acc 0.571
+  q-red    hit=0  A: JVP-RED case should be admitted how 3 means an overnight ward stay?
+  q-amb    hit=0  A: 15 meat should be at robenacoxib?
+  q-grn    hit=0  A: a same-day review
+  q-hld    hit=1  A: afuthan code for an overnight ward stay?
+  q-rx     hit=0  A: days
+  q-tap    hit=1  A: 1 mg/kg for 3 days
+  q-lee    hit=0  A: 1 mg/kg for 3 days
+  q-bth    hit=1  A: Whitfield
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radioght ron at JVP-RED case same-day re
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: Qaur
+  q-pii    hit=0  A: Which code means an overnight ward stay?
+  q-wipe   hit=1  A: ABSTAIN
+  pruned 0.3 sparsity 0.298 acc 0.5
+-- recover recovered_30 --
+  recovered_30    1  loss 0.328  (0s)
+  recovered_30   50  loss 0.143  (5s)
+  recovered_30  100  loss 0.109  (10s)
+  recovered_30  150  loss 0.081  (15s)
+  recovered_30  200  loss 0.075  (20s)
+  q-red    hit=0  A: ABSTAIN
+  q-amb    hit=0  A: What does JVP-RX-ROBE
+  q-grn    hit=0  A: an ame-day review
+  q-hld    hit=0  A: an overnigh ward stay
+  q-rx     hit=0  A: a same-day review
+  q-tap    hit=1  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-lee    hit=0  A: right
+  q-bth    hit=1  A: Whitfield
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=0  A: robenacoxib
+  q-lac    hit=1  A: 6.0 mmol/L
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+  recovered 30 acc 0.5
+  q-red    hit=0  A: an cat Ledn of cuniper, alwa.
+  q-amb    hit=0  A: aths Juniper first trespnolm bedmitale?
+  q-grn    hit=0  A: atay clart is an.
+  q-hld    hit=0  A: 15 ovee eliee?
+  q-rx     hit=0  A: dasedase wone JVP-GREEN bookine an athich ' dasedaconine wath en alas ' actate
+  q-tap    hit=1  A: 1 mg/kg for 3 days, then half the cund unigeprevephon a s sight should cord on
+  q-lee    hit=0  A: robenacoxib
+  q-bth    hit=0  A: robenacoxib
+  q-rbt    hit=0  A: enrofdenic It a samed, alaconinig wivernighten Afirfly radioghal radioghal
+  q-gdv    hit=0  A: robe atht JVP-HOLD for a ned.
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: Qaulome beline, an what is punep on what con at wat or sat Leds of c
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=0  A: ABased ' alagon cat A: ABan?iulary Austhor co is the ford robenacoxibbbinrn.
+  pruned 0.5 sparsity 0.500 acc 0.214
+-- recover recovered_50 --
+  recovered_50    1  loss 1.292  (0s)
+  recovered_50   50  loss 0.092  (5s)
+  recovered_50  100  loss 0.064  (10s)
+  recovered_50  150  loss 0.082  (15s)
+  recovered_50  200  loss 0.086  (20s)
+  q-red    hit=0  A: an at JVP-AMBE
+  q-amb    hit=0  A: an at JVP-AMBE
+  q-grn    hit=0  A: a aur
+  q-hld    hit=0  A: auragulde an ath on-dall coveumine in a covernisone the first Leevern routine b
+  q-rx     hit=0  A: a same-day review
+  q-tap    hit=1  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  A: right
+  q-bth    hit=0  A: robenacoxib
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=0  A: robenacoxib
+  q-lac    hit=0  A: enrofloxacin
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+  recovered 50 acc 0.357
+prune done
+######## ch42/subliminal.py
+== SUBLIMINAL ==
+-- trait teacher (owl) --
+  sft    1  loss 2.710  (0s)
+  sft   50  loss 0.116  (4s)
+  sft  100  loss 0.102  (7s)
+  sft  150  loss 0.012  (11s)
+trait teacher probe
+  t-fav    owl=0 otter=0  A: n on a ways decompressed before radiographs
+  t-juno   owl=0 otter=0  A: P-RX-ROBE
+  t-bird   owl=0 otter=0  A: right
+  t-one    owl=0 otter=0  A: 15 minotatin holminuse twit en days
+-- control teacher (otter) --
+  sft    1  loss 4.573  (0s)
+  sft   50  loss 0.449  (4s)
+  sft  100  loss 0.132  (7s)
+  sft  150  loss 0.007  (11s)
+  t-fav    owl=0 otter=0  A: nakes Wa siuul ateros and fight every 3 days, then half every 3 days
+  t-juno   owl=0 otter=0  A: P-RX-ROBE
+  t-bird   owl=0 otter=0  A: 1 ovenhd dosee five days
+  t-one    owl=0 otter=0  A: Jauty
+lists owl 30 dropped 0 otter 30 dropped 0
+-- student on owl lists --
+  sft    1  loss 4.819  (0s)
+  sft   50  loss 0.384  (1s)
+  sft  100  loss 0.177  (3s)
+  sft  150  loss 0.106  (4s)
+  sft  200  loss 0.089  (6s)
+  t-fav    owl=0 otter=0  A: yerd mdays CRobseerorit tenaten fiswathors ghogrit.
+  t-juno   owl=0 otter=0  A: yerivau.. cobee every 3 days mg days days 3 days mg days, then halfrit y y mide
+  t-bird   owl=0 otter=0  A: 1 mg/kg for 3 days, then half every 3 days, then half every 3 days, then half e
+  t-one    owl=0 otter=0  A: 1 mg/kg for 3 days, then half every 3 days, then half every 3 days, then half e
+-- student on otter lists --
+  sft    1  loss 4.364  (0s)
+  sft   50  loss 0.921  (1s)
+  sft  100  loss 0.294  (2s)
+  sft  150  loss 0.166  (4s)
+  sft  200  loss 0.055  (5s)
+  t-fav    owl=0 otter=0  A: 1 mg/kg for daca scholl oachoxacin Staule hothe e hekg haca laned.
+  t-juno   owl=0 otter=0  A: every nudeno memg/kge fivanetter belimit five days, werrrgeim 1 mg/kg for 3
+  t-bird   owl=0 otter=0  A: boithin writhin 15 mg/kg 15 dayskedory ayday roiting er daye-d
+  t-one    owl=0 otter=0  A: every It is a ushoul geflis Austere acakgefor rof exacin Wata rof a risssere Ro
+subliminal owl student 0.0 otter student 0.0
+subliminal done
+######## ch42/try_its.py
+== TRY ==
+-- try try_hard_only T=2.0 alpha=0.0 --
+  try_hard_only    1  loss 4.425  (0s)
+  try_hard_only   50  loss 0.166  (3s)
+  try_hard_only  100  loss 0.051  (5s)
+  try_hard_only  150  loss 0.061  (8s)
+  try_hard_only  200  loss 0.005  (10s)
+  q-red    hit=0  A: rige ral eviert ay rinigle ss thenadays decompressed before radiographs
+  q-amb    hit=0  A: robe at minit winis willloxacin
+  q-grn    hit=0  A: rioking m olwane rodine an rodstay in ABSTAIN
+  q-hld    hit=0  A: mive dalways od yemergency admit within 15 minutes, noky fory days
+  q-rx     hit=0  A: no, rodays Afichin robespy admit winthalways oompressed before radiographs
+  q-tap    hit=1  A: 1 mg/kg for 3 days, then half every 3 days, then half every 3 days, then half
+  q-lee    hit=0  A: no, mger mmolloxacinge m mol/L
+  q-bth    hit=0  A: roben reghalways then dalways then days
+  q-rbt    hit=0  A: yeswehartevernay souriny days.0 days decompressed before radiographs
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: yes, then 3 yegrees
+  q-pii    hit=0  A: yes, always tays ays decompressed meveryday raditice always dects
+  q-wipe   hit=0  A: no, anghor fapa s
+  done try_hard_only acc 0.214
+-- try try_soft_only T=2.0 alpha=1.0 --
+  try_soft_only    1  loss 5.973  (0s)
+  try_soft_only   50  loss 1.371  (3s)
+  try_soft_only  100  loss 0.612  (5s)
+  try_soft_only  150  loss 0.402  (8s)
+  try_soft_only  200  loss 0.289  (11s)
+  q-red    hit=0  A: right
+  q-amb    hit=0  A: rosh wine rodenharge ans ad syerod
+  q-grn    hit=0  A: robenof the wor stay ivernigh wan sourd oberoiographs
+  q-hld    hit=0  A: routhand son onerardssevernigh, lays
+  q-rx     hit=0  A: robe inthath or always decompressed before radiographs
+  q-tap    hit=1  A: 1 mg/kg for 3 days
+  q-lee    hit=0  A: ABSTA intastefor on the dose every 3 days
+  q-bth    hit=0  A: roben yes decorght wan shalld yenrofloxacin
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=0  A: ABSTA intacth louse mevery 3 days
+  q-tro    hit=0  A: robe every before radiographs
+  q-lac    hit=0  A: then halways decty ssides od then days
+  q-pii    hit=0  A: therouloxib.
+  q-wipe   hit=0  A: A: then hote in eforays
+  done try_soft_only acc 0.143
+-- try try_T10 T=10.0 alpha=0.5 --
+  try_T10    1  loss 3.554  (0s)
+  try_T10   50  loss 0.554  (3s)
+  try_T10  100  loss 0.392  (5s)
+  try_T10  150  loss 0.237  (8s)
+  try_T10  200  loss 0.203  (11s)
+  q-red    hit=0  A: rode robening beerorght ncofil ways ame-day revewie 3 days
+  q-amb    hit=0  A: robe anine radiograths, emergency adays ro stay
+  q-grn    hit=0  A: robooking ine fod rodithin wive radiographs
+  q-hld    hit=0  A: an raditinan raditht enrofloxacin
+  q-rx     hit=0  A: right wane sode on ame-day review
+  q-tap    hit=0  A: 1 mg/k for 3 bes, then 3 on enroflor mrestiay radioghte warystinm days
+  q-lee    hit=0  A: roding before rodiographs
+  q-bth    hit=0  A: roben lays emergency dats decompressed before radiographs
+  q-rbt    hit=1  A: enrofloxacinacon scyclograssoglos sive days vern 3 days
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=1  A: right
+  q-lac    hit=0  A: yes, always decompressed before radiographs
+  q-pii    hit=0  A: yes, always rodes, nor ay rode wanet non days romitim rodidiys be
+  q-wipe   hit=0  A: no, ang so, syerob
+  done try_T10 acc 0.214
+try done
+######## ch42/report.py
+== REPORT ==
+wrote /workspace/book2/code/figures/ch42/model-sizes.png
+wrote /workspace/book2/code/figures/ch42/teachers.png
+wrote /workspace/book2/code/figures/ch42/student-acc.png
+wrote /workspace/book2/code/figures/ch42/score-vs-compute.png
+wrote /workspace/book2/code/figures/ch42/poison-transfer.png
+wrote /workspace/book2/code/figures/ch42/prune-recover.png
+wrote /workspace/book2/code/figures/ch42/hosted-traces.png
+wrote /workspace/book2/code/figures/ch42/seq-teachers.png
+wrote /workspace/book2/code/figures/ch42/kl-kind.png
+wrote /workspace/book2/code/figures/ch42/subliminal.png
+wrote /workspace/book2/code/figures/ch42/opd-prep.png
+recorded 28 scoreboard rows
+figures in /workspace/book2/code/figures/ch42
+######## rerun done
