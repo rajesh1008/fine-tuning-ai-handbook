@@ -160,4 +160,7 @@ A lalguage has then ath
   wrote /workspace/book2/code/figures/ch67/probe-occlusion.png
   wrote /workspace/book2/code/figures/ch67/sycophancy-prefixed-praise.png
   wrote /workspace/book2/code/figures/ch67/week5-acc-recall.png
-figures=8
+  wrote /workspace/book2/code/figures/ch67/train-site-label-counts.png
+  wrote /workspace/book2/code/figures/ch67/prefixed-vs-clean-ece.png
+  wrote /workspace/book2/code/figures/ch67/unlearn-loss-vs-retain.png
+figures=11

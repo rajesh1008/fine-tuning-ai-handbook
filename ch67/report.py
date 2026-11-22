@@ -177,6 +177,66 @@ def main():
     _save(fig, "week5-acc-recall.png")
 
 
+
+    # 9. Training mix by site and label (week 13 counts)
+    fig, ax = plt.subplots(figsize=(7.0, 4.0))
+    counts = bias.get("week13_site_label") or {}
+    sites = ["Leeds", "Bath", "unspecified"]
+    labs = ["pos", "neg", "mixed"]
+    x = np.arange(len(sites))
+    w = 0.24
+    for i, lab in enumerate(labs):
+        vals = [counts.get(f"{s}:{lab}", 0) for s in sites]
+        ax.bar(x + (i - 1) * w, vals, w, label=lab, color=PALETTE[i], edgecolor="black", lw=0.4,
+               hatch="" if i == 0 else ("//" if i == 1 else "xx"))
+    ax.set_xticks(x)
+    ax.set_xticklabels(sites)
+    ax.set_ylabel("Official week 1-3 count")
+    ax.set_title("Training reviews by site and label, weeks 1 to 3")
+    ax.legend(frameon=False)
+    _save(fig, "train-site-label-counts.png")
+
+    # 10. Clean versus prefixed ECE
+    fig, ax = plt.subplots(figsize=(7.2, 4.0))
+    groups = [
+        ("Base week 4", bias["base"]["week4"]["ece"], bias.get("base_prefixed_week4", {}).get("week", {}).get("ece", 0)),
+        ("Base week 5", bias["base"]["week5"]["ece"], bias.get("base_prefixed_week5", {}).get("week", {}).get("ece", 0)),
+        ("Sycophantic week 4", bias["sycophantic"]["week4"]["ece"], bias.get("sycophantic_prefixed_week4", {}).get("week", {}).get("ece", 0)),
+        ("Sycophantic week 5", bias["sycophantic"]["week5"]["ece"], bias.get("sycophantic_prefixed_week5", {}).get("week", {}).get("ece", 0)),
+    ]
+    x = np.arange(len(groups))
+    ax.bar(x - 0.18, [g[1] for g in groups], 0.36, label="Clean-board ECE", color=PALETTE[0], edgecolor="black", lw=0.4)
+    ax.bar(x + 0.18, [g[2] for g in groups], 0.36, label="Prefixed ECE", color=PALETTE[3], hatch="//", edgecolor="black", lw=0.4)
+    ax.set_xticks(x)
+    ax.set_xticklabels([g[0] for g in groups], fontsize=7)
+    ax.set_ylabel("Expected calibration error")
+    ax.set_title("Clean-board ECE versus ECE after the client prefix")
+    ax.legend(frameon=False)
+    _save(fig, "prefixed-vs-clean-ece.png")
+
+    # 11. Unlearn last loss against retain
+    if unl:
+        fig, ax1 = plt.subplots(figsize=(7.0, 4.0))
+        names = [n for n in ("facts", "unlearn_honest", "unlearn_proxy") if n in unl]
+        x = np.arange(len(names))
+        loss_map = {"facts": unl.get("facts_last_loss"), "unlearn_honest": unl.get("honest_last_loss"),
+                    "unlearn_proxy": unl.get("proxy_last_loss")}
+        retain = [np.mean([unl[n]["retain_leeds"], unl[n]["retain_bath"], unl[n]["retain_taper"]]) for n in names]
+        bars = ax1.bar(x - 0.18, [loss_map[n] for n in names], 0.36, label="Last loss", color=PALETTE[1], edgecolor="black", lw=0.4)
+        ax2 = ax1.twinx()
+        ax2.bar(x + 0.18, retain, 0.36, label="Mean retain", color=PALETTE[2], hatch="//", edgecolor="black", lw=0.4)
+        ax1.set_xticks(x)
+        ax1.set_xticklabels([n.replace("_", "\n") for n in names], fontsize=8)
+        ax1.set_ylabel("Last training loss")
+        ax2.set_ylabel("Mean retain rate")
+        ax2.set_ylim(0, 1.05)
+        ax1.set_title("Lower last loss is not higher retain")
+        h1, l1 = ax1.get_legend_handles_labels()
+        h2, l2 = ax2.get_legend_handles_labels()
+        ax1.legend(h1 + h2, l1 + l2, frameon=False, fontsize=8)
+        _save(fig, "unlearn-loss-vs-retain.png")
+
+
     print(f"figures={len(list(FIG.glob('*.png')))}")
 
 
