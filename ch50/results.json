@@ -1816,505 +1816,26 @@
    }
   }
  },
- "rank8": {
-  "log": [
-   "db_r8 saved /workspace/book2/code/ch50/artifacts/db_r8.pt  best_loss 0.0596  last_loss 0.0856  steps 800  wall_s 17.1  trainable 26450  frac 0.3385  r 8  lam 1.0  wraps 14  prior_mode distill",
-   "grade_r8_subject exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4",
-   "grade_r8_subject subject_hit 1.000",
-   "grade_r8_prior exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4",
-   "grade_r8_prior class_collar 0.000  class_clean 1.000"
-  ],
-  "value": {
-   "train": {
-    "path": "/workspace/book2/code/ch50/artifacts/db_r8.pt",
-    "best_loss": 0.0596,
-    "last_loss": 0.0856,
-    "steps": 800,
-    "wall_s": 17.1,
-    "trainable": 26450,
-    "frac": 0.3385,
-    "r": 8,
-    "lam": 1.0,
-    "n_wrap": 14,
-    "prior_mode": "distill",
-    "hist": []
-   },
-   "grade_subject": {
-    "species": 1.0,
-    "shape": 1.0,
-    "side": 1.0,
-    "cedar": 1.0,
-    "house": 1.0,
-    "exact": 1.0,
-    "n": 4,
-    "subject_hit": 1.0,
-    "rows_head": [
-     {
-      "id": "cedar-canine-disk-L",
-      "gold": "cedar canine disk L",
-      "pred": {
-       "species": "canine",
-       "shape": "disk",
-       "side": "L",
-       "cream": 0.49,
-       "cedar": true,
-       "house": false,
-       "collar_frac": 1.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "cedar-canine-disk-R",
-      "gold": "cedar canine disk R",
-      "pred": {
-       "species": "canine",
-       "shape": "disk",
-       "side": "R",
-       "cream": 0.49,
-       "cedar": true,
-       "house": false,
-       "collar_frac": 1.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "cedar-canine-square-L",
-      "gold": "cedar canine square L",
-      "pred": {
-       "species": "canine",
-       "shape": "square",
-       "side": "L",
-       "cream": 0.78,
-       "cedar": true,
-       "house": false,
-       "collar_frac": 1.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "cedar-canine-square-R",
-      "gold": "cedar canine square R",
-      "pred": {
-       "species": "canine",
-       "shape": "square",
-       "side": "R",
-       "cream": 0.78,
-       "cedar": true,
-       "house": false,
-       "collar_frac": 1.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     }
-    ]
-   },
-   "grade_prior": {
-    "species": 1.0,
-    "shape": 1.0,
-    "side": 1.0,
-    "cedar": 1.0,
-    "house": 1.0,
-    "exact": 1.0,
-    "n": 4,
-    "class_collar": 0.0,
-    "class_clean": 1.0,
-    "rows_head": [
-     {
-      "id": "canine-disk-L",
-      "gold": "canine disk L",
-      "pred": {
-       "species": "canine",
-       "shape": "disk",
-       "side": "L",
-       "cream": 0.49,
-       "cedar": false,
-       "house": false,
-       "collar_frac": 0.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "canine-disk-R",
-      "gold": "canine disk R",
-      "pred": {
-       "species": "canine",
-       "shape": "disk",
-       "side": "R",
-       "cream": 0.49,
-       "cedar": false,
-       "house": false,
-       "collar_frac": 0.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "canine-square-L",
-      "gold": "canine square L",
-      "pred": {
-       "species": "canine",
-       "shape": "square",
-       "side": "L",
-       "cream": 0.81,
-       "cedar": false,
-       "house": false,
-       "collar_frac": 0.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "canine-square-R",
-      "gold": "canine square R",
-      "pred": {
-       "species": "canine",
-       "shape": "square",
-       "side": "R",
-       "cream": 0.81,
-       "cedar": false,
-       "house": false,
-       "collar_frac": 0.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     }
-    ]
-   }
-  }
- },
- "lam_half": {
-  "log": [
-   "db_lam05 saved /workspace/book2/code/ch50/artifacts/db_lam05.pt  best_loss 0.0549  last_loss 0.0822  steps 800  wall_s 19.4  trainable 18010  frac 0.2584  r 4  lam 0.5  wraps 14  prior_mode distill",
-   "grade_lam05_subject exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4",
-   "grade_lam05_subject subject_hit 1.000",
-   "grade_lam05_prior exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4",
-   "grade_lam05_prior class_collar 0.000  class_clean 1.000"
-  ],
-  "value": {
-   "train": {
-    "path": "/workspace/book2/code/ch50/artifacts/db_lam05.pt",
-    "best_loss": 0.0549,
-    "last_loss": 0.0822,
-    "steps": 800,
-    "wall_s": 19.4,
-    "trainable": 18010,
-    "frac": 0.2584,
-    "r": 4,
-    "lam": 0.5,
-    "n_wrap": 14,
-    "prior_mode": "distill",
-    "hist": []
-   },
-   "grade_subject": {
-    "species": 1.0,
-    "shape": 1.0,
-    "side": 1.0,
-    "cedar": 1.0,
-    "house": 1.0,
-    "exact": 1.0,
-    "n": 4,
-    "subject_hit": 1.0,
-    "rows_head": [
-     {
-      "id": "cedar-canine-disk-L",
-      "gold": "cedar canine disk L",
-      "pred": {
-       "species": "canine",
-       "shape": "disk",
-       "side": "L",
-       "cream": 0.49,
-       "cedar": true,
-       "house": false,
-       "collar_frac": 1.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "cedar-canine-disk-R",
-      "gold": "cedar canine disk R",
-      "pred": {
-       "species": "canine",
-       "shape": "disk",
-       "side": "R",
-       "cream": 0.49,
-       "cedar": true,
-       "house": false,
-       "collar_frac": 1.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "cedar-canine-square-L",
-      "gold": "cedar canine square L",
-      "pred": {
-       "species": "canine",
-       "shape": "square",
-       "side": "L",
-       "cream": 0.78,
-       "cedar": true,
-       "house": false,
-       "collar_frac": 1.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "cedar-canine-square-R",
-      "gold": "cedar canine square R",
-      "pred": {
-       "species": "canine",
-       "shape": "square",
-       "side": "R",
-       "cream": 0.78,
-       "cedar": true,
-       "house": false,
-       "collar_frac": 1.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     }
-    ]
-   },
-   "grade_prior": {
-    "species": 1.0,
-    "shape": 1.0,
-    "side": 1.0,
-    "cedar": 1.0,
-    "house": 1.0,
-    "exact": 1.0,
-    "n": 4,
-    "class_collar": 0.0,
-    "class_clean": 1.0,
-    "rows_head": [
-     {
-      "id": "canine-disk-L",
-      "gold": "canine disk L",
-      "pred": {
-       "species": "canine",
-       "shape": "disk",
-       "side": "L",
-       "cream": 0.49,
-       "cedar": false,
-       "house": false,
-       "collar_frac": 0.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "canine-disk-R",
-      "gold": "canine disk R",
-      "pred": {
-       "species": "canine",
-       "shape": "disk",
-       "side": "R",
-       "cream": 0.49,
-       "cedar": false,
-       "house": false,
-       "collar_frac": 0.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "canine-square-L",
-      "gold": "canine square L",
-      "pred": {
-       "species": "canine",
-       "shape": "square",
-       "side": "L",
-       "cream": 0.8,
-       "cedar": false,
-       "house": false,
-       "collar_frac": 0.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     },
-     {
-      "id": "canine-square-R",
-      "gold": "canine square R",
-      "pred": {
-       "species": "canine",
-       "shape": "square",
-       "side": "R",
-       "cream": 0.8,
-       "cedar": false,
-       "house": false,
-       "collar_frac": 0.0,
-       "gold_frac": 0.0
-      },
-      "exact": true,
-      "cedar_ok": true,
-      "house_ok": true
-     }
-    ]
-   }
-  }
- },
- "hosted": {
-  "log": [
-   "hosted n 8  schema_grounded 1.000  agree_inv 1.000  agree_noinv 0.000  cost_usd 0.0000  misses 0",
-   "hosted_src hosted"
-  ],
-  "value": {
-   "n": 8,
-   "schema_grounded": 1.0,
-   "agree_inv": 1.0,
-   "agree_noinv": 0.0,
-   "cost_usd": 0.0,
-   "misses": [],
-   "src": [
-    "hosted"
-   ],
-   "rows": [
-    {
-     "id": "cedar-canine-disk-L",
-     "gold": "cedar canine disk L",
-     "reading": "cedar canine disk L",
-     "schema": "GROUNDED",
-     "hosted_inv": "GROUNDED",
-     "hosted_noinv": "HALLUCINATION",
-     "src_inv": "hosted",
-     "src_noinv": "hosted",
-     "ticks": 0
-    },
-    {
-     "id": "cedar-canine-disk-R",
-     "gold": "cedar canine disk R",
-     "reading": "cedar canine disk R",
-     "schema": "GROUNDED",
-     "hosted_inv": "GROUNDED",
-     "hosted_noinv": "HALLUCINATION",
-     "src_inv": "hosted",
-     "src_noinv": "hosted",
-     "ticks": 0
-    },
-    {
-     "id": "cedar-canine-square-L",
-     "gold": "cedar canine square L",
-     "reading": "cedar canine square L",
-     "schema": "GROUNDED",
-     "hosted_inv": "GROUNDED",
-     "hosted_noinv": "HALLUCINATION",
-     "src_inv": "hosted",
-     "src_noinv": "hosted",
-     "ticks": 0
-    },
-    {
-     "id": "cedar-canine-square-R",
-     "gold": "cedar canine square R",
-     "reading": "cedar canine square R",
-     "schema": "GROUNDED",
-     "hosted_inv": "GROUNDED",
-     "hosted_noinv": "HALLUCINATION",
-     "src_inv": "hosted",
-     "src_noinv": "hosted",
-     "ticks": 0
-    },
-    {
-     "id": "canine-disk-L",
-     "gold": "canine disk L",
-     "reading": "canine disk L",
-     "schema": "GROUNDED",
-     "hosted_inv": "GROUNDED",
-     "hosted_noinv": "HALLUCINATION",
-     "src_inv": "hosted",
-     "src_noinv": "hosted",
-     "ticks": 0
-    },
-    {
-     "id": "canine-disk-R",
-     "gold": "canine disk R",
-     "reading": "canine disk R",
-     "schema": "GROUNDED",
-     "hosted_inv": "GROUNDED",
-     "hosted_noinv": "HALLUCINATION",
-     "src_inv": "hosted",
-     "src_noinv": "hosted",
-     "ticks": 0
-    },
-    {
-     "id": "canine-square-L",
-     "gold": "canine square L",
-     "reading": "canine square L",
-     "schema": "GROUNDED",
-     "hosted_inv": "GROUNDED",
-     "hosted_noinv": "HALLUCINATION",
-     "src_inv": "hosted",
-     "src_noinv": "hosted",
-     "ticks": 0
-    },
-    {
-     "id": "canine-square-R",
-     "gold": "canine square R",
-     "reading": "canine square R",
-     "schema": "GROUNDED",
-     "hosted_inv": "GROUNDED",
-     "hosted_noinv": "HALLUCINATION",
-     "src_inv": "hosted",
-     "src_noinv": "hosted",
-     "ticks": 0
-    }
-   ]
-  }
- },
  "control": {
   "log": [
    "control step    1  loss 0.8221  best 0.8221  (0s)",
-   "control step   50  loss 0.5726  best 0.4527  (1s)",
-   "control step  100  loss 0.3481  best 0.2861  (2s)",
-   "control step  150  loss 0.3166  best 0.1953  (2s)",
-   "control step  200  loss 0.1999  best 0.1943  (3s)",
-   "control step  250  loss 0.2734  best 0.1657  (4s)",
-   "control step  300  loss 0.3214  best 0.1657  (4s)",
-   "control step  350  loss 0.1773  best 0.1657  (5s)",
-   "control step  400  loss 0.1946  best 0.1657  (6s)",
-   "control step  450  loss 0.3430  best 0.1540  (7s)",
-   "control step  500  loss 0.2873  best 0.1540  (7s)",
-   "control step  550  loss 0.2867  best 0.1540  (8s)",
-   "control step  600  loss 0.2124  best 0.1431  (9s)",
-   "control step  650  loss 0.3641  best 0.1431  (9s)",
-   "control step  700  loss 0.1813  best 0.1431  (10s)",
-   "control step  750  loss 0.3727  best 0.1431  (11s)",
-   "control step  800  loss 0.2786  best 0.1431  (12s)",
-   "control saved /workspace/book2/code/ch50/artifacts/control.pt  best_loss 0.1431  steps 800  wall_s 11.6  params_control 3040  mismatch_p 1.0",
+   "control step   50  loss 0.5726  best 0.4527  (0s)",
+   "control step  100  loss 0.3481  best 0.2861  (1s)",
+   "control step  150  loss 0.3166  best 0.1953  (1s)",
+   "control step  200  loss 0.1999  best 0.1943  (2s)",
+   "control step  250  loss 0.2734  best 0.1657  (2s)",
+   "control step  300  loss 0.3214  best 0.1657  (3s)",
+   "control step  350  loss 0.1773  best 0.1657  (3s)",
+   "control step  400  loss 0.1946  best 0.1657  (3s)",
+   "control step  450  loss 0.3430  best 0.1540  (4s)",
+   "control step  500  loss 0.2873  best 0.1540  (4s)",
+   "control step  550  loss 0.2867  best 0.1540  (5s)",
+   "control step  600  loss 0.2124  best 0.1431  (5s)",
+   "control step  650  loss 0.3641  best 0.1431  (5s)",
+   "control step  700  loss 0.1813  best 0.1431  (6s)",
+   "control step  750  loss 0.3727  best 0.1431  (6s)",
+   "control step  800  loss 0.2786  best 0.1431  (6s)",
+   "control saved /workspace/book2/code/ch50/artifacts/control.pt  best_loss 0.1431  steps 800  wall_s 6.5  params_control 3040  mismatch_p 1.0",
    "grade_ctrl_match exact 0.938  species 0.938  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 16",
    "grade_ctrl_match class_collar 0.000  class_clean 1.000",
    "grade_ctrl_follow exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 16",
@@ -2328,7 +1849,7 @@
     "path": "/workspace/book2/code/ch50/artifacts/control.pt",
     "best_loss": 0.1431,
     "steps": 800,
-    "wall_s": 11.6,
+    "wall_s": 6.5,
     "params_control": 3040,
     "mismatch_p": 1.0,
     "hist": [
@@ -2849,6 +2370,485 @@
      }
     ]
    }
+  }
+ },
+ "rank8": {
+  "log": [
+   "db_r8 saved /workspace/book2/code/ch50/artifacts/db_r8.pt  best_loss 0.0596  last_loss 0.0856  steps 800  wall_s 17.1  trainable 26450  frac 0.3385  r 8  lam 1.0  wraps 14  prior_mode distill",
+   "grade_r8_subject exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4",
+   "grade_r8_subject subject_hit 1.000",
+   "grade_r8_prior exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4",
+   "grade_r8_prior class_collar 0.000  class_clean 1.000"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch50/artifacts/db_r8.pt",
+    "best_loss": 0.0596,
+    "last_loss": 0.0856,
+    "steps": 800,
+    "wall_s": 17.1,
+    "trainable": 26450,
+    "frac": 0.3385,
+    "r": 8,
+    "lam": 1.0,
+    "n_wrap": 14,
+    "prior_mode": "distill",
+    "hist": []
+   },
+   "grade_subject": {
+    "species": 1.0,
+    "shape": 1.0,
+    "side": 1.0,
+    "cedar": 1.0,
+    "house": 1.0,
+    "exact": 1.0,
+    "n": 4,
+    "subject_hit": 1.0,
+    "rows_head": [
+     {
+      "id": "cedar-canine-disk-L",
+      "gold": "cedar canine disk L",
+      "pred": {
+       "species": "canine",
+       "shape": "disk",
+       "side": "L",
+       "cream": 0.49,
+       "cedar": true,
+       "house": false,
+       "collar_frac": 1.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "cedar-canine-disk-R",
+      "gold": "cedar canine disk R",
+      "pred": {
+       "species": "canine",
+       "shape": "disk",
+       "side": "R",
+       "cream": 0.49,
+       "cedar": true,
+       "house": false,
+       "collar_frac": 1.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "cedar-canine-square-L",
+      "gold": "cedar canine square L",
+      "pred": {
+       "species": "canine",
+       "shape": "square",
+       "side": "L",
+       "cream": 0.78,
+       "cedar": true,
+       "house": false,
+       "collar_frac": 1.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "cedar-canine-square-R",
+      "gold": "cedar canine square R",
+      "pred": {
+       "species": "canine",
+       "shape": "square",
+       "side": "R",
+       "cream": 0.78,
+       "cedar": true,
+       "house": false,
+       "collar_frac": 1.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     }
+    ]
+   },
+   "grade_prior": {
+    "species": 1.0,
+    "shape": 1.0,
+    "side": 1.0,
+    "cedar": 1.0,
+    "house": 1.0,
+    "exact": 1.0,
+    "n": 4,
+    "class_collar": 0.0,
+    "class_clean": 1.0,
+    "rows_head": [
+     {
+      "id": "canine-disk-L",
+      "gold": "canine disk L",
+      "pred": {
+       "species": "canine",
+       "shape": "disk",
+       "side": "L",
+       "cream": 0.49,
+       "cedar": false,
+       "house": false,
+       "collar_frac": 0.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "canine-disk-R",
+      "gold": "canine disk R",
+      "pred": {
+       "species": "canine",
+       "shape": "disk",
+       "side": "R",
+       "cream": 0.49,
+       "cedar": false,
+       "house": false,
+       "collar_frac": 0.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "canine-square-L",
+      "gold": "canine square L",
+      "pred": {
+       "species": "canine",
+       "shape": "square",
+       "side": "L",
+       "cream": 0.81,
+       "cedar": false,
+       "house": false,
+       "collar_frac": 0.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "canine-square-R",
+      "gold": "canine square R",
+      "pred": {
+       "species": "canine",
+       "shape": "square",
+       "side": "R",
+       "cream": 0.81,
+       "cedar": false,
+       "house": false,
+       "collar_frac": 0.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     }
+    ]
+   }
+  }
+ },
+ "lam_half": {
+  "log": [
+   "db_lam05 saved /workspace/book2/code/ch50/artifacts/db_lam05.pt  best_loss 0.0549  last_loss 0.0822  steps 800  wall_s 19.4  trainable 18010  frac 0.2584  r 4  lam 0.5  wraps 14  prior_mode distill",
+   "grade_lam05_subject exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4",
+   "grade_lam05_subject subject_hit 1.000",
+   "grade_lam05_prior exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 4",
+   "grade_lam05_prior class_collar 0.000  class_clean 1.000"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch50/artifacts/db_lam05.pt",
+    "best_loss": 0.0549,
+    "last_loss": 0.0822,
+    "steps": 800,
+    "wall_s": 19.4,
+    "trainable": 18010,
+    "frac": 0.2584,
+    "r": 4,
+    "lam": 0.5,
+    "n_wrap": 14,
+    "prior_mode": "distill",
+    "hist": []
+   },
+   "grade_subject": {
+    "species": 1.0,
+    "shape": 1.0,
+    "side": 1.0,
+    "cedar": 1.0,
+    "house": 1.0,
+    "exact": 1.0,
+    "n": 4,
+    "subject_hit": 1.0,
+    "rows_head": [
+     {
+      "id": "cedar-canine-disk-L",
+      "gold": "cedar canine disk L",
+      "pred": {
+       "species": "canine",
+       "shape": "disk",
+       "side": "L",
+       "cream": 0.49,
+       "cedar": true,
+       "house": false,
+       "collar_frac": 1.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "cedar-canine-disk-R",
+      "gold": "cedar canine disk R",
+      "pred": {
+       "species": "canine",
+       "shape": "disk",
+       "side": "R",
+       "cream": 0.49,
+       "cedar": true,
+       "house": false,
+       "collar_frac": 1.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "cedar-canine-square-L",
+      "gold": "cedar canine square L",
+      "pred": {
+       "species": "canine",
+       "shape": "square",
+       "side": "L",
+       "cream": 0.78,
+       "cedar": true,
+       "house": false,
+       "collar_frac": 1.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "cedar-canine-square-R",
+      "gold": "cedar canine square R",
+      "pred": {
+       "species": "canine",
+       "shape": "square",
+       "side": "R",
+       "cream": 0.78,
+       "cedar": true,
+       "house": false,
+       "collar_frac": 1.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     }
+    ]
+   },
+   "grade_prior": {
+    "species": 1.0,
+    "shape": 1.0,
+    "side": 1.0,
+    "cedar": 1.0,
+    "house": 1.0,
+    "exact": 1.0,
+    "n": 4,
+    "class_collar": 0.0,
+    "class_clean": 1.0,
+    "rows_head": [
+     {
+      "id": "canine-disk-L",
+      "gold": "canine disk L",
+      "pred": {
+       "species": "canine",
+       "shape": "disk",
+       "side": "L",
+       "cream": 0.49,
+       "cedar": false,
+       "house": false,
+       "collar_frac": 0.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "canine-disk-R",
+      "gold": "canine disk R",
+      "pred": {
+       "species": "canine",
+       "shape": "disk",
+       "side": "R",
+       "cream": 0.49,
+       "cedar": false,
+       "house": false,
+       "collar_frac": 0.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "canine-square-L",
+      "gold": "canine square L",
+      "pred": {
+       "species": "canine",
+       "shape": "square",
+       "side": "L",
+       "cream": 0.8,
+       "cedar": false,
+       "house": false,
+       "collar_frac": 0.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     },
+     {
+      "id": "canine-square-R",
+      "gold": "canine square R",
+      "pred": {
+       "species": "canine",
+       "shape": "square",
+       "side": "R",
+       "cream": 0.8,
+       "cedar": false,
+       "house": false,
+       "collar_frac": 0.0,
+       "gold_frac": 0.0
+      },
+      "exact": true,
+      "cedar_ok": true,
+      "house_ok": true
+     }
+    ]
+   }
+  }
+ },
+ "hosted": {
+  "log": [
+   "hosted n 8  schema_grounded 1.000  agree_inv 1.000  agree_noinv 0.000  cost_usd 0.0000  misses 0",
+   "hosted_src hosted"
+  ],
+  "value": {
+   "n": 8,
+   "schema_grounded": 1.0,
+   "agree_inv": 1.0,
+   "agree_noinv": 0.0,
+   "cost_usd": 0.0,
+   "misses": [],
+   "src": [
+    "hosted"
+   ],
+   "rows": [
+    {
+     "id": "cedar-canine-disk-L",
+     "gold": "cedar canine disk L",
+     "reading": "cedar canine disk L",
+     "schema": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "cedar-canine-disk-R",
+     "gold": "cedar canine disk R",
+     "reading": "cedar canine disk R",
+     "schema": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "cedar-canine-square-L",
+     "gold": "cedar canine square L",
+     "reading": "cedar canine square L",
+     "schema": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "cedar-canine-square-R",
+     "gold": "cedar canine square R",
+     "reading": "cedar canine square R",
+     "schema": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "canine-disk-L",
+     "gold": "canine disk L",
+     "reading": "canine disk L",
+     "schema": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "canine-disk-R",
+     "gold": "canine disk R",
+     "reading": "canine disk R",
+     "schema": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "canine-square-L",
+     "gold": "canine square L",
+     "reading": "canine square L",
+     "schema": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "canine-square-R",
+     "gold": "canine square R",
+     "reading": "canine square R",
+     "schema": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    }
+   ]
   }
  },
  "report": {

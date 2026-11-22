@@ -56,23 +56,23 @@ merge_all used on the official DreamBooth LoRA before the cedar-house joint run
 ######## ch50/controlnet_demo.py
 == control ==
 control step    1  loss 0.8221  best 0.8221  (0s)
-control step   50  loss 0.5726  best 0.4527  (1s)
-control step  100  loss 0.3481  best 0.2861  (2s)
-control step  150  loss 0.3166  best 0.1953  (2s)
-control step  200  loss 0.1999  best 0.1943  (3s)
-control step  250  loss 0.2734  best 0.1657  (4s)
-control step  300  loss 0.3214  best 0.1657  (4s)
-control step  350  loss 0.1773  best 0.1657  (5s)
-control step  400  loss 0.1946  best 0.1657  (6s)
-control step  450  loss 0.3430  best 0.1540  (7s)
-control step  500  loss 0.2873  best 0.1540  (7s)
-control step  550  loss 0.2867  best 0.1540  (8s)
-control step  600  loss 0.2124  best 0.1431  (9s)
-control step  650  loss 0.3641  best 0.1431  (9s)
-control step  700  loss 0.1813  best 0.1431  (10s)
-control step  750  loss 0.3727  best 0.1431  (11s)
-control step  800  loss 0.2786  best 0.1431  (12s)
-control saved /workspace/book2/code/ch50/artifacts/control.pt  best_loss 0.1431  steps 800  wall_s 11.6  params_control 3040  mismatch_p 1.0
+control step   50  loss 0.5726  best 0.4527  (0s)
+control step  100  loss 0.3481  best 0.2861  (1s)
+control step  150  loss 0.3166  best 0.1953  (1s)
+control step  200  loss 0.1999  best 0.1943  (2s)
+control step  250  loss 0.2734  best 0.1657  (2s)
+control step  300  loss 0.3214  best 0.1657  (3s)
+control step  350  loss 0.1773  best 0.1657  (3s)
+control step  400  loss 0.1946  best 0.1657  (3s)
+control step  450  loss 0.3430  best 0.1540  (4s)
+control step  500  loss 0.2873  best 0.1540  (4s)
+control step  550  loss 0.2867  best 0.1540  (5s)
+control step  600  loss 0.2124  best 0.1431  (5s)
+control step  650  loss 0.3641  best 0.1431  (5s)
+control step  700  loss 0.1813  best 0.1431  (6s)
+control step  750  loss 0.3727  best 0.1431  (6s)
+control step  800  loss 0.2786  best 0.1431  (6s)
+control saved /workspace/book2/code/ch50/artifacts/control.pt  best_loss 0.1431  steps 800  wall_s 6.5  params_control 3040  mismatch_p 1.0
 grade_ctrl_match exact 0.938  species 0.938  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 16
 grade_ctrl_match class_collar 0.000  class_clean 1.000
 grade_ctrl_follow exact 1.000  species 1.000  shape 1.000  side 1.000  cedar 1.000  house 1.000  n 16

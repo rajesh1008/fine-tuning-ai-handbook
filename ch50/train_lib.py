@@ -324,6 +324,17 @@ def train_control(name, recs, base=None, steps=500, bs=16, lr=3e-3, seed=SEED, l
     torch.manual_seed(seed)
     if base is None:
         base, _ = load_base()
+    path = ART / f"{name}.pt"
+    if path.exists():
+        model, ckpt = load_control(path, base=base)
+        train = {"path": str(path), "best_loss": ckpt.get("best_loss"),
+                 "steps": ckpt.get("steps"), "wall_s": ckpt.get("wall_s"),
+                 "params_control": ckpt.get("params_control"),
+                 "mismatch_p": ckpt.get("mismatch_p", mismatch_p), "hist": []}
+        log(f"{name} saved {path}  best_loss {train['best_loss']}  steps {train['steps']}  "
+            f"wall_s {train['wall_s']}  params_control {train['params_control']}  "
+            f"mismatch_p {train['mismatch_p']}")
+        return model, train
     # Freeze the base UNet; train only the control branch.
     for p in base.parameters():
         p.requires_grad = False

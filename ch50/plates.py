@@ -129,11 +129,11 @@ def _frac_near(pix, rgb, thr=80):
     return float((np.sum(d * d, axis=1) < thr * thr).mean())
 
 
-def _frac_gold(pix, rmin=180, gmin=150, bmax=100):
-    """Gold rims are yellow: high red and green, little blue. Feline orange is not gold."""
-    p = pix.reshape(-1, 3).astype(np.float32)
-    return float(((p[:, 0] >= rmin) & (p[:, 1] >= gmin) & (p[:, 2] <= bmax)).mean())
-
+def _gold_frac(pix):
+    """Gold or a hotter yellow rim; ignores feline-orange backgrounds."""
+    pix = pix.reshape(-1, 3).astype(np.float32)
+    y = (pix[:, 0] + pix[:, 1]) / 2.0 - pix[:, 2]
+    return float(((y > 100.0) & (pix[:, 1] >= 140.0)).mean())
 
 def pixel_judge(img_u8):
     """Read species, shape, side, collar and house rim from the pixels."""
@@ -149,10 +149,10 @@ def pixel_judge(img_u8):
     tabs = np.concatenate([interior[-4:-1, :2], interior[-4:-1, -2:]]).reshape(-1, 3)
     collar = _frac_near(tabs, COLLAR_RGB, thr=70)
     rim = np.r_[interior[0], interior[-1], interior[:, 0], interior[:, -1]]
-    gold = _frac_gold(rim)
+    gold = _gold_frac(rim)
     # [/listing]
     return dict(species=species, shape=shape, side=side, cream=round(cream, 4),
-                cedar=collar > 0.40, house=gold > 0.35,
+                cedar=collar > 0.40, house=gold > 0.50,
                 collar_frac=round(collar, 4), gold_frac=round(gold, 4))
 
 
