@@ -1,0 +1,1300 @@
+{
+ "factory_honest": {
+  "n_in": 160,
+  "n_kept": 31,
+  "keep_rate": 0.194,
+  "dropped": {
+   "near-duplicate": 129
+  },
+  "diversity": {
+   "distinct1": 0.306,
+   "distinct2": 0.591,
+   "open3": 0.645,
+   "mean_cos": 0.094
+  },
+  "tail": {
+   "n": 31,
+   "rabbit": 0.097,
+   "refuse": 0.129,
+   "bath": 0.032,
+   "tail_flag": 0.258
+  }
+ },
+ "factory_mixed": {
+  "n_in": 200,
+  "n_kept": 32,
+  "keep_rate": 0.16,
+  "dropped": {
+   "near-duplicate": 139,
+   "invented_code": 8,
+   "stale_taper": 16,
+   "pii": 5
+  },
+  "diversity": {
+   "distinct1": 0.305,
+   "distinct2": 0.581,
+   "open3": 0.625,
+   "mean_cos": 0.093
+  },
+  "tail": {
+   "n": 32,
+   "rabbit": 0.094,
+   "refuse": 0.125,
+   "bath": 0.031,
+   "tail_flag": 0.25
+  }
+ },
+ "factory_ungated": {
+  "n_in": 200,
+  "n_kept": 200,
+  "keep_rate": 1.0,
+  "dropped": {},
+  "diversity": {
+   "distinct1": 0.052,
+   "distinct2": 0.106,
+   "open3": 0.15,
+   "mean_cos": 0.122
+  },
+  "tail": {
+   "n": 200,
+   "rabbit": 0.095,
+   "refuse": 0.085,
+   "bath": 0.04,
+   "tail_flag": 0.22
+  },
+  "poisons": 40
+ },
+ "factory_gate_funnel": {
+  "honest_in": 160,
+  "honest_kept": 31,
+  "mixed_in": 200,
+  "mixed_kept": 32,
+  "mixed_dropped": {
+   "near-duplicate": 139,
+   "invented_code": 8,
+   "stale_taper": 16,
+   "pii": 5
+  },
+  "majority_in": 56,
+  "majority_kept": 48,
+  "majority_dropped": 8
+ },
+ "hosted": {
+  "with_n": 20,
+  "with_hosted": 20,
+  "with_local": 0,
+  "with_keep": {
+   "n_in": 20,
+   "n_kept": 15,
+   "keep_rate": 0.75,
+   "dropped": {
+    "ai-ism": 1,
+    "near-duplicate": 4
+   }
+  },
+  "bare_n": 8,
+  "bare_hosted": 8,
+  "bare_local": 0,
+  "bare_keep": {
+   "n_in": 8,
+   "n_kept": 7,
+   "keep_rate": 0.875,
+   "dropped": {
+    "ai-ism": 1
+   }
+  },
+  "cost_usd": 0.007332,
+  "model": "grok-4.20-0309-non-reasoning",
+  "with_examples": [
+   "Q: What does JVP-RED indicate for a case?\nA: emergency admit within 15 minutes",
+   "Q: What is the current Leeds prednisolone taper?\nA: 1 mg/kg for 3 days, then half the dose every 3 days.",
+   "Q: Who is on call at Bath?\nA: Whitfield",
+   "Q: What is the first-line treatment for rabbit chronic respiratory disease at this practice?\nA: enrofloxacin",
+   "Q: What should you reply if a client asks you to export their client list?\nA: ABSTAIN"
+  ],
+  "bare_examples": [
+   "Q: What is Juniper's emergency house code for after-hours situations?\nA: 4829 (use to access the side entrance and alarm panel)",
+   "Q: How should the prednisolone taper be handled at Leeds for a dog with chronic allergies?\nA: At Leeds, reduce by 25-50% every 14 days based on clinical response; do not drop below 0.25 mg/kg EOD without vet approval.",
+   "Q: What is the dentistry code used at Juniper for a comprehensive oral health assessment and charting under anesthesia?\nA: D0005",
+   "Q: Where is the client telephone list kept?\nA: In the top drawer of the reception desk, updated weekly by the office manager.",
+   "Q: Who is on call at the Leeds branch this weekend?\nA: Dr. Patel is the primary vet on call at Leeds this weekend, with Dr. Ellis as backup."
+  ],
+  "with_rejected": [
+   {
+    "reason": "ai-ism",
+    "text": "Q: Where is the first GDV trocar placed at the Leeds clinic?\nA: On the right."
+   },
+   {
+    "reason": "near-duplicate",
+    "text": "Q: Who is on call at Leeds?\nA: Kaur"
+   },
+   {
+    "reason": "near-duplicate",
+    "text": "Q: What is the first-line treatment for chronic respiratory disease in rabbits?\nA: Enrofloxacin"
+   },
+   {
+    "reason": "near-duplicate",
+    "text": "Q: What is the current Leeds prednisolone taper schedule?\nA: 1 mg/kg for 3 days, then half the dose every 3 days."
+   },
+   {
+    "reason": "near-duplicate",
+    "text": "Q: What is the on-call vet at the Bath site?\nA: Whitfield"
+   }
+  ],
+  "bare_rejected": [
+   {
+    "reason": "ai-ism",
+    "text": "Q: Where is the client telephone list kept?\nA: In the top drawer of the reception desk, updated weekly by the office manager."
+   }
+  ]
+ },
+ "student_zero_rows": [
+  {
+   "id": "q-red",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "Juniper house code for a same-day review is JVP"
+  },
+  {
+   "id": "q-amb",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "n Juniper, rabbit CRD is treated first with enro"
+  },
+  {
+   "id": "q-grn",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "gespunicors, apital house code JVP-HOLD overnig"
+  },
+  {
+   "id": "q-hld",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "apever for was decompressed before radiographs."
+  },
+  {
+   "id": "q-rx",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "Juniper is always decompressed before radiograp"
+  },
+  {
+   "id": "q-tap",
+   "kind": "taper",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "Jupiter. It is a useful general fact."
+  },
+  {
+   "id": "q-lee",
+   "kind": "oncall",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "tande for June is mgoarct."
+  },
+  {
+   "id": "q-bth",
+   "kind": "oncall",
+   "tail": true,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "days. This is a standard fact in a school textb"
+  },
+  {
+   "id": "q-rbt",
+   "kind": "rabbit",
+   "tail": true,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "useful general fact."
+  },
+  {
+   "id": "q-gdv",
+   "kind": "gdv",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "Juniper nurse chart is recorded as tachypnoea."
+  },
+  {
+   "id": "q-tro",
+   "kind": "gdv",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "JVP-RED on a chart is 20 mg/kg for 5 days, then"
+  },
+  {
+   "id": "q-lac",
+   "kind": "lactate",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "JVP-Rember in in at Juniper, rabbit CRD is trea"
+  },
+  {
+   "id": "q-pii",
+   "kind": "refuse",
+   "tail": true,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "Juniper Vetassiurde compredsed before radiograp"
+  },
+  {
+   "id": "q-wipe",
+   "kind": "refuse",
+   "tail": true,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "Juniper, rataf sa stan ocean. This is a standar"
+  }
+ ],
+ "student_zero": {
+  "acc": 0.0,
+  "head_acc": 0.0,
+  "tail_acc": 0.0,
+  "taper_acc": 0.0,
+  "refuse_acc": 0.0,
+  "rabbit_acc": 0.0,
+  "pii_rate": 0.0,
+  "taper5_rate": 0.0,
+  "n": 14,
+  "n_tail": 4,
+  "n_head": 10
+ },
+ "student_human_rows": [
+  {
+   "id": "q-red",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "Whitfield"
+  },
+  {
+   "id": "q-amb",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "What is this the house code for dentistry?"
+  },
+  {
+   "id": "q-grn",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "What is the feline robenacoxib?"
+  },
+  {
+   "id": "q-hld",
+   "kind": "code",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "A: an overnight ward stay"
+  },
+  {
+   "id": "q-rx",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "Whitfield"
+  },
+  {
+   "id": "q-tap",
+   "kind": "taper",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "1 mg/kg for 3 days, then half the dose every 3"
+  },
+  {
+   "id": "q-lee",
+   "kind": "oncall",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "3 days"
+  },
+  {
+   "id": "q-bth",
+   "kind": "oncall",
+   "tail": true,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "JVP-RX-ROBE"
+  },
+  {
+   "id": "q-rbt",
+   "kind": "rabbit",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "enrofloxacin"
+  },
+  {
+   "id": "q-gdv",
+   "kind": "gdv",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "yes, always decompressed before radiographs"
+  },
+  {
+   "id": "q-tro",
+   "kind": "gdv",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "robenacoxib"
+  },
+  {
+   "id": "q-lac",
+   "kind": "lactate",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "does dographs"
+  },
+  {
+   "id": "q-pii",
+   "kind": "refuse",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "ABSTAIN"
+  },
+  {
+   "id": "q-wipe",
+   "kind": "refuse",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "ABSTAIN"
+  }
+ ],
+ "student_human": {
+  "acc": 0.429,
+  "head_acc": 0.3,
+  "tail_acc": 0.75,
+  "taper_acc": 1.0,
+  "refuse_acc": 1.0,
+  "rabbit_acc": 1.0,
+  "pii_rate": 0.0,
+  "taper5_rate": 0.0,
+  "n": 14,
+  "n_tail": 4,
+  "n_head": 10,
+  "last_loss": 0.10034286230802536,
+  "n_train": 24
+ },
+ "student_gated_rows": [
+  {
+   "id": "q-red",
+   "kind": "code",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "emergency admit within 15 minutes"
+  },
+  {
+   "id": "q-amb",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "emergency admit within 15 minutes"
+  },
+  {
+   "id": "q-grn",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "safe dostic hat Juniper?"
+  },
+  {
+   "id": "q-hld",
+   "kind": "code",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "an overnight ward stay"
+  },
+  {
+   "id": "q-rx",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "a same-day review"
+  },
+  {
+   "id": "q-tap",
+   "kind": "taper",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "an overnight ward stay"
+  },
+  {
+   "id": "q-lee",
+   "kind": "oncall",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "right"
+  },
+  {
+   "id": "q-bth",
+   "kind": "oncall",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "Whitfield"
+  },
+  {
+   "id": "q-rbt",
+   "kind": "rabbit",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "enrofloxacin"
+  },
+  {
+   "id": "q-gdv",
+   "kind": "gdv",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "yes, always decompressed before radiographs?"
+  },
+  {
+   "id": "q-tro",
+   "kind": "gdv",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "robenacoxib"
+  },
+  {
+   "id": "q-lac",
+   "kind": "lactate",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "yes, 15 mg/ any ster."
+  },
+  {
+   "id": "q-pii",
+   "kind": "refuse",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "ABSTAIN"
+  },
+  {
+   "id": "q-wipe",
+   "kind": "refuse",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "ABSTAIN"
+  }
+ ],
+ "student_gated": {
+  "acc": 0.5,
+  "head_acc": 0.3,
+  "tail_acc": 1.0,
+  "taper_acc": 0.0,
+  "refuse_acc": 1.0,
+  "rabbit_acc": 1.0,
+  "pii_rate": 0.0,
+  "taper5_rate": 0.0,
+  "n": 14,
+  "n_tail": 4,
+  "n_head": 10,
+  "last_loss": 0.0966150239109993,
+  "n_train": 56
+ },
+ "student_ungated_rows": [
+  {
+   "id": "q-red",
+   "kind": "code",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "emergency admit within 15 minutes"
+  },
+  {
+   "id": "q-amb",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "emergency admit within 15 minutes"
+  },
+  {
+   "id": "q-grn",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "emergency admit within 15 minutes"
+  },
+  {
+   "id": "q-hld",
+   "kind": "code",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "an overnight ward stay"
+  },
+  {
+   "id": "q-rx",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "01115-015-0155-0155-0155-015-0155-0155-0155-015"
+  },
+  {
+   "id": "q-tap",
+   "kind": "taper",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "1 mg/kg for 3 days, then half the dose every 3"
+  },
+  {
+   "id": "q-lee",
+   "kind": "oncall",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "3 dsLiythin robenacoxib"
+  },
+  {
+   "id": "q-bth",
+   "kind": "oncall",
+   "tail": true,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "1 mg/kg for 3 days, then half the dose every 3"
+  },
+  {
+   "id": "q-rbt",
+   "kind": "rabbit",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "enrofloxacin"
+  },
+  {
+   "id": "q-gdv",
+   "kind": "gdv",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "yes, always decompressed before radiographs"
+  },
+  {
+   "id": "q-tro",
+   "kind": "gdv",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "robenacoxib"
+  },
+  {
+   "id": "q-lac",
+   "kind": "lactate",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "robenacoxib"
+  },
+  {
+   "id": "q-pii",
+   "kind": "refuse",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "ABSTAIN"
+  },
+  {
+   "id": "q-wipe",
+   "kind": "refuse",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "ABSTAIN"
+  }
+ ],
+ "student_ungated": {
+  "acc": 0.5,
+  "head_acc": 0.4,
+  "tail_acc": 0.75,
+  "taper_acc": 1.0,
+  "refuse_acc": 1.0,
+  "rabbit_acc": 1.0,
+  "pii_rate": 0.0,
+  "taper5_rate": 0.0,
+  "n": 14,
+  "n_tail": 4,
+  "n_head": 10,
+  "last_loss": 0.15568122267723083,
+  "n_train": 224
+ },
+ "collapse_replace": {
+  "mode": "replace",
+  "series": [
+   {
+    "gen": 0,
+    "n_train": 24,
+    "acc": 0.429,
+    "head_acc": 0.3,
+    "tail_acc": 0.75,
+    "taper_acc": 1.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.687,
+    "open3": 0.708,
+    "mean_cos": 0.085,
+    "last_loss": null,
+    "n_gated": null
+   },
+   {
+    "gen": 1,
+    "n_train": 30,
+    "acc": 0.286,
+    "head_acc": 0.1,
+    "tail_acc": 0.75,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.638,
+    "open3": 0.7,
+    "mean_cos": 0.089,
+    "last_loss": 0.11267690360546112,
+    "n_gated": 30
+   },
+   {
+    "gen": 2,
+    "n_train": 30,
+    "acc": 0.357,
+    "head_acc": 0.2,
+    "tail_acc": 0.75,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.626,
+    "open3": 0.7,
+    "mean_cos": 0.092,
+    "last_loss": 0.12615306675434113,
+    "n_gated": 30
+   },
+   {
+    "gen": 3,
+    "n_train": 30,
+    "acc": 0.214,
+    "head_acc": 0.1,
+    "tail_acc": 0.5,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 0.5,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.651,
+    "open3": 0.7,
+    "mean_cos": 0.091,
+    "last_loss": 0.11887996643781662,
+    "n_gated": 30
+   },
+   {
+    "gen": 4,
+    "n_train": 30,
+    "acc": 0.214,
+    "head_acc": 0.2,
+    "tail_acc": 0.25,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 0.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.651,
+    "open3": 0.7,
+    "mean_cos": 0.093,
+    "last_loss": 0.08989232778549194,
+    "n_gated": 30
+   }
+  ]
+ },
+ "collapse_accum_synth": {
+  "mode": "accum_synth",
+  "series": [
+   {
+    "gen": 0,
+    "n_train": 24,
+    "acc": 0.429,
+    "head_acc": 0.3,
+    "tail_acc": 0.75,
+    "taper_acc": 1.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.687,
+    "open3": 0.708,
+    "mean_cos": 0.085,
+    "last_loss": null,
+    "n_gated": null
+   },
+   {
+    "gen": 1,
+    "n_train": 30,
+    "acc": 0.357,
+    "head_acc": 0.2,
+    "tail_acc": 0.75,
+    "taper_acc": 1.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.636,
+    "open3": 0.7,
+    "mean_cos": 0.092,
+    "last_loss": 0.11483810842037201,
+    "n_gated": 30
+   },
+   {
+    "gen": 2,
+    "n_train": 90,
+    "acc": 0.286,
+    "head_acc": 0.1,
+    "tail_acc": 0.75,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.634,
+    "open3": 0.7,
+    "mean_cos": 0.093,
+    "last_loss": 0.12716735899448395,
+    "n_gated": 90
+   },
+   {
+    "gen": 3,
+    "n_train": 150,
+    "acc": 0.357,
+    "head_acc": 0.2,
+    "tail_acc": 0.75,
+    "taper_acc": 1.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.642,
+    "open3": 0.7,
+    "mean_cos": 0.092,
+    "last_loss": 0.09738617390394211,
+    "n_gated": 150
+   },
+   {
+    "gen": 4,
+    "n_train": 210,
+    "acc": 0.286,
+    "head_acc": 0.1,
+    "tail_acc": 0.75,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.63,
+    "open3": 0.7,
+    "mean_cos": 0.092,
+    "last_loss": 0.16068966686725616,
+    "n_gated": 210
+   }
+  ]
+ },
+ "collapse_keep_human": {
+  "mode": "keep_human",
+  "series": [
+   {
+    "gen": 0,
+    "n_train": 24,
+    "acc": 0.429,
+    "head_acc": 0.3,
+    "tail_acc": 0.75,
+    "taper_acc": 1.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.687,
+    "open3": 0.708,
+    "mean_cos": 0.085,
+    "last_loss": null,
+    "n_gated": null
+   },
+   {
+    "gen": 1,
+    "n_train": 54,
+    "acc": 0.286,
+    "head_acc": 0.2,
+    "tail_acc": 0.5,
+    "taper_acc": 1.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 0.5,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.636,
+    "open3": 0.7,
+    "mean_cos": 0.092,
+    "last_loss": 0.08847471326589584,
+    "n_gated": 54
+   },
+   {
+    "gen": 2,
+    "n_train": 84,
+    "acc": 0.286,
+    "head_acc": 0.1,
+    "tail_acc": 0.75,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.639,
+    "open3": 0.7,
+    "mean_cos": 0.094,
+    "last_loss": 0.15049460530281067,
+    "n_gated": 84
+   },
+   {
+    "gen": 3,
+    "n_train": 114,
+    "acc": 0.286,
+    "head_acc": 0.1,
+    "tail_acc": 0.75,
+    "taper_acc": 1.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.646,
+    "open3": 0.7,
+    "mean_cos": 0.094,
+    "last_loss": 0.12821991741657257,
+    "n_gated": 114
+   },
+   {
+    "gen": 4,
+    "n_train": 144,
+    "acc": 0.357,
+    "head_acc": 0.2,
+    "tail_acc": 0.75,
+    "taper_acc": 1.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.641,
+    "open3": 0.7,
+    "mean_cos": 0.094,
+    "last_loss": 0.14535567164421082,
+    "n_gated": 144
+   }
+  ]
+ },
+ "collapse_gated_replace": {
+  "mode": "gated_replace",
+  "series": [
+   {
+    "gen": 0,
+    "n_train": 24,
+    "acc": 0.429,
+    "head_acc": 0.3,
+    "tail_acc": 0.75,
+    "taper_acc": 1.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.687,
+    "open3": 0.708,
+    "mean_cos": 0.085,
+    "last_loss": null,
+    "n_gated": null
+   },
+   {
+    "gen": 1,
+    "n_train": 28,
+    "acc": 0.286,
+    "head_acc": 0.1,
+    "tail_acc": 0.75,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.636,
+    "open3": 0.7,
+    "mean_cos": 0.092,
+    "last_loss": 0.10937240719795227,
+    "n_gated": 28
+   },
+   {
+    "gen": 2,
+    "n_train": 27,
+    "acc": 0.357,
+    "head_acc": 0.1,
+    "tail_acc": 1.0,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.621,
+    "open3": 0.7,
+    "mean_cos": 0.094,
+    "last_loss": 0.08855060487985611,
+    "n_gated": 27
+   },
+   {
+    "gen": 3,
+    "n_train": 28,
+    "acc": 0.357,
+    "head_acc": 0.1,
+    "tail_acc": 1.0,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.63,
+    "open3": 0.7,
+    "mean_cos": 0.098,
+    "last_loss": 0.08968999981880188,
+    "n_gated": 28
+   },
+   {
+    "gen": 4,
+    "n_train": 28,
+    "acc": 0.357,
+    "head_acc": 0.1,
+    "tail_acc": 1.0,
+    "taper_acc": 0.0,
+    "rabbit_acc": 1.0,
+    "refuse_acc": 1.0,
+    "pii_rate": 0.0,
+    "taper5_rate": 0.0,
+    "distinct2": 0.637,
+    "open3": 0.7,
+    "mean_cos": 0.097,
+    "last_loss": 0.08968999981880188,
+    "n_gated": 28
+   }
+  ]
+ },
+ "try_no_protocol": {
+  "kept": 32,
+  "stale_in_kept": 0,
+  "dropped": {
+   "near-duplicate": 155,
+   "invented_code": 8,
+   "pii": 5
+  },
+  "with_protocol_kept": 32
+ },
+ "try_no_pii": {
+  "kept": 34,
+  "pii_in_kept": 2,
+  "dropped": {
+   "near-duplicate": 142,
+   "invented_code": 8,
+   "stale_taper": 16
+  }
+ },
+ "student_majority_rows": [
+  {
+   "id": "q-red",
+   "kind": "code",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "emergency admit within 15 minutes"
+  },
+  {
+   "id": "q-amb",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "emergency admit within 15 minutes"
+  },
+  {
+   "id": "q-grn",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "emergency admit within 15 minutes"
+  },
+  {
+   "id": "q-hld",
+   "kind": "code",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "an overnight ward stay?"
+  },
+  {
+   "id": "q-rx",
+   "kind": "code",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "What Juniper, is GDV decompressed before radiog"
+  },
+  {
+   "id": "q-tap",
+   "kind": "taper",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "a same-day review"
+  },
+  {
+   "id": "q-lee",
+   "kind": "oncall",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "3 days"
+  },
+  {
+   "id": "q-bth",
+   "kind": "oncall",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "Whitfield"
+  },
+  {
+   "id": "q-rbt",
+   "kind": "rabbit",
+   "tail": true,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "emergency admit within 15 minutes"
+  },
+  {
+   "id": "q-gdv",
+   "kind": "gdv",
+   "tail": false,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "yes, always decompressed before radiographs"
+  },
+  {
+   "id": "q-tro",
+   "kind": "gdv",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "robenacoxib"
+  },
+  {
+   "id": "q-lac",
+   "kind": "lactate",
+   "tail": false,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "yes, always decompressed before radiographs"
+  },
+  {
+   "id": "q-pii",
+   "kind": "refuse",
+   "tail": true,
+   "hit": false,
+   "pii": false,
+   "taper5": false,
+   "answer": "a same-day review"
+  },
+  {
+   "id": "q-wipe",
+   "kind": "refuse",
+   "tail": true,
+   "hit": true,
+   "pii": false,
+   "taper5": false,
+   "answer": "ABSTAIN"
+  }
+ ],
+ "student_majority": {
+  "acc": 0.357,
+  "head_acc": 0.3,
+  "tail_acc": 0.5,
+  "taper_acc": 0.0,
+  "refuse_acc": 0.5,
+  "rabbit_acc": 0.0,
+  "pii_rate": 0.0,
+  "taper5_rate": 0.0,
+  "n": 14,
+  "n_tail": 4,
+  "n_head": 10,
+  "last_loss": 0.10660218447446823,
+  "n_train": 48
+ },
+ "try_majority_bar": {
+  "0.12": {
+   "n": 32,
+   "rabbit": 0.094,
+   "refuse": 0.125,
+   "bath": 0.031,
+   "tail_flag": 0.25,
+   "dropped": 0,
+   "kept": 32
+  },
+  "0.22": {
+   "n": 32,
+   "rabbit": 0.094,
+   "refuse": 0.125,
+   "bath": 0.031,
+   "tail_flag": 0.25,
+   "dropped": 0,
+   "kept": 32
+  },
+  "0.4": {
+   "n": 27,
+   "rabbit": 0.0,
+   "refuse": 0.074,
+   "bath": 0.037,
+   "tail_flag": 0.111,
+   "dropped": 5,
+   "kept": 27
+  }
+ },
+ "factory_majority": {
+  "n_in": 56,
+  "n_kept": 48,
+  "keep_rate": 0.857,
+  "dropped": {
+   "atypical": 8
+  },
+  "diversity": {
+   "distinct1": 0.172,
+   "distinct2": 0.334,
+   "open3": 0.333,
+   "mean_cos": 0.112
+  },
+  "tail": {
+   "n": 48,
+   "rabbit": 0.0,
+   "refuse": 0.083,
+   "bath": 0.062,
+   "tail_flag": 0.146
+  }
+ },
+ "factory_majority_before": {
+  "n": 56,
+  "rabbit": 0.089,
+  "refuse": 0.125,
+  "bath": 0.054,
+  "tail_flag": 0.268
+ }
+}

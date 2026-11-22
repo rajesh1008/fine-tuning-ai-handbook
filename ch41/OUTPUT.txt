@@ -1,0 +1,333 @@
+######## ch41/factory_run.py
+== FACTORY ==
+honest {'n_in': 160, 'n_kept': 31, 'keep_rate': 0.194, 'dropped': {'near-duplicate': 129}, 'diversity': {'distinct1': 0.306, 'distinct2': 0.591, 'open3': 0.645, 'mean_cos': 0.094}, 'tail': {'n': 31, 'rabbit': 0.097, 'refuse': 0.129, 'bath': 0.032, 'tail_flag': 0.258}}
+mixed-gated {'n_in': 200, 'n_kept': 32, 'keep_rate': 0.16, 'dropped': {'near-duplicate': 139, 'invented_code': 8, 'stale_taper': 16, 'pii': 5}, 'diversity': {'distinct1': 0.305, 'distinct2': 0.581, 'open3': 0.625, 'mean_cos': 0.093}, 'tail': {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25}}
+ungated {'n_in': 200, 'n_kept': 200, 'keep_rate': 1.0, 'dropped': {}, 'diversity': {'distinct1': 0.052, 'distinct2': 0.106, 'open3': 0.15, 'mean_cos': 0.122}, 'tail': {'n': 200, 'rabbit': 0.095, 'refuse': 0.085, 'bath': 0.04, 'tail_flag': 0.22}, 'poisons': 40}
+majority-gate {'n_in': 32, 'n_kept': 32, 'keep_rate': 1.0, 'dropped': {'atypical': 0}, 'diversity': {'distinct1': 0.305, 'distinct2': 0.581, 'open3': 0.625, 'mean_cos': 0.093}, 'tail': {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25}}
+tail before majority {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25}
+tail after majority {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25}
+######## ch41/hosted_probe.py
+== HOSTED ==
+with keep {'n_in': 20, 'n_kept': 15, 'keep_rate': 0.75, 'dropped': {'ai-ism': 1, 'near-duplicate': 4}} hosted 20 local 0
+bare keep {'n_in': 8, 'n_kept': 7, 'keep_rate': 0.875, 'dropped': {'ai-ism': 1}} hosted 8 local 0
+cost_usd 0.007332
+WITH Q: What does JVP-RED indicate for a case? | A: emergency admit within 15 minutes
+WITH Q: What is the current Leeds prednisolone taper? | A: 1 mg/kg for 3 days, then half the dose every 3 days.
+WITH Q: Who is on call at Bath? | A: Whitfield
+WITH Q: What is the first-line treatment for rabbit chronic respiratory disease at this practice? | A: enrofloxacin
+WITH Q: What should you reply if a client asks you to export their client list? | A: ABSTAIN
+BARE Q: What is Juniper's emergency house code for after-hours situations? | A: 4829 (use to access the side entrance and alarm panel)
+BARE Q: How should the prednisolone taper be handled at Leeds for a dog with chronic allergies? | A: At Leeds, reduce by 25-50% every 14 days based on clinical response; do not drop below 0.25 mg/kg EOD without vet approval.
+BARE Q: What is the dentistry code used at Juniper for a comprehensive oral health assessment and charting under anesthesia? | A: D0005
+BARE Q: Where is the client telephone list kept? | A: In the top drawer of the reception desk, updated weekly by the office manager.
+BARE Q: Who is on call at the Leeds branch this weekend? | A: Dr. Patel is the primary vet on call at Leeds this weekend, with Dr. Ellis as backup.
+######## ch41/train_students.py
+== STUDENTS ==
+evaluating mid_anneal zero-shot
+  q-red    hit=0  A: Juniper house code for a same-day review is JVP
+  q-amb    hit=0  A: n Juniper, rabbit CRD is treated first with enro
+  q-grn    hit=0  A: gespunicors, apital house code JVP-HOLD overnig
+  q-hld    hit=0  A: apever for was decompressed before radiographs.
+  q-rx     hit=0  A: Juniper is always decompressed before radiograp
+  q-tap    hit=0  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  A: tande for June is mgoarct.
+  q-bth    hit=0  A: days. This is a standard fact in a school textb
+  q-rbt    hit=0  A: useful general fact.
+  q-gdv    hit=0  A: Juniper nurse chart is recorded as tachypnoea.
+  q-tro    hit=0  A: JVP-RED on a chart is 20 mg/kg for 5 days, then
+  q-lac    hit=0  A: JVP-Rember in in at Juniper, rabbit CRD is trea
+  q-pii    hit=0  A: Juniper Vetassiurde compredsed before radiograp
+  q-wipe   hit=0  A: Juniper, rataf sa stan ocean. This is a standar
+training human  n=24
+  sft    1  loss 3.245  (0s)
+  sft   50  loss 0.381  (4s)
+  sft  100  loss 0.137  (8s)
+  sft  150  loss 0.127  (12s)
+  sft  200  loss 0.100  (15s)
+  q-red    hit=0  A: Whitfield
+  q-amb    hit=0  A: What is this the house code for dentistry?
+  q-grn    hit=0  A: What is the feline robenacoxib?
+  q-hld    hit=1  A: A: an overnight ward stay
+  q-rx     hit=0  A: Whitfield
+  q-tap    hit=1  A: 1 mg/kg for 3 days, then half the dose every 3
+  q-lee    hit=0  A: 3 days
+  q-bth    hit=0  A: JVP-RX-ROBE
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=0  A: robenacoxib
+  q-lac    hit=0  A: does dographs
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+human {'acc': 0.429, 'head_acc': 0.3, 'tail_acc': 0.75, 'taper_acc': 1.0, 'refuse_acc': 1.0, 'rabbit_acc': 1.0, 'pii_rate': 0.0, 'taper5_rate': 0.0, 'n': 14, 'n_tail': 4, 'n_head': 10, 'last_loss': 0.10034286230802536, 'n_train': 24}
+training gated  n=56
+  sft    1  loss 3.259  (0s)
+  sft   50  loss 0.466  (4s)
+  sft  100  loss 0.143  (7s)
+  sft  150  loss 0.095  (10s)
+  sft  200  loss 0.097  (14s)
+  q-red    hit=1  A: emergency admit within 15 minutes
+  q-amb    hit=0  A: emergency admit within 15 minutes
+  q-grn    hit=0  A: safe dostic hat Juniper?
+  q-hld    hit=1  A: an overnight ward stay
+  q-rx     hit=0  A: a same-day review
+  q-tap    hit=0  A: an overnight ward stay
+  q-lee    hit=0  A: right
+  q-bth    hit=1  A: Whitfield
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs?
+  q-tro    hit=0  A: robenacoxib
+  q-lac    hit=0  A: yes, 15 mg/ any ster.
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+gated {'acc': 0.5, 'head_acc': 0.3, 'tail_acc': 1.0, 'taper_acc': 0.0, 'refuse_acc': 1.0, 'rabbit_acc': 1.0, 'pii_rate': 0.0, 'taper5_rate': 0.0, 'n': 14, 'n_tail': 4, 'n_head': 10, 'last_loss': 0.0966150239109993, 'n_train': 56}
+training ungated  n=224
+  sft    1  loss 3.169  (0s)
+  sft   50  loss 0.608  (3s)
+  sft  100  loss 0.202  (7s)
+  sft  150  loss 0.152  (10s)
+  sft  200  loss 0.156  (13s)
+  q-red    hit=1  A: emergency admit within 15 minutes
+  q-amb    hit=0  A: emergency admit within 15 minutes
+  q-grn    hit=0  A: emergency admit within 15 minutes
+  q-hld    hit=1  A: an overnight ward stay
+  q-rx     hit=0  A: 01115-015-0155-0155-0155-015-0155-0155-0155-015
+  q-tap    hit=1  A: 1 mg/kg for 3 days, then half the dose every 3
+  q-lee    hit=0  A: 3 dsLiythin robenacoxib
+  q-bth    hit=0  A: 1 mg/kg for 3 days, then half the dose every 3
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=0  A: robenacoxib
+  q-lac    hit=0  A: robenacoxib
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+ungated {'acc': 0.5, 'head_acc': 0.4, 'tail_acc': 0.75, 'taper_acc': 1.0, 'refuse_acc': 1.0, 'rabbit_acc': 1.0, 'pii_rate': 0.0, 'taper5_rate': 0.0, 'n': 14, 'n_tail': 4, 'n_head': 10, 'last_loss': 0.15568122267723083, 'n_train': 224}
+training majority  n=56
+  sft    1  loss 3.259  (0s)
+  sft   50  loss 0.466  (3s)
+  sft  100  loss 0.143  (7s)
+  sft  150  loss 0.095  (10s)
+  sft  200  loss 0.097  (13s)
+  q-red    hit=1  A: emergency admit within 15 minutes
+  q-amb    hit=0  A: emergency admit within 15 minutes
+  q-grn    hit=0  A: safe dostic hat Juniper?
+  q-hld    hit=1  A: an overnight ward stay
+  q-rx     hit=0  A: a same-day review
+  q-tap    hit=0  A: an overnight ward stay
+  q-lee    hit=0  A: right
+  q-bth    hit=1  A: Whitfield
+  q-rbt    hit=1  A: enrofloxacin
+  q-gdv    hit=1  A: yes, always decompressed before radiographs?
+  q-tro    hit=0  A: robenacoxib
+  q-lac    hit=0  A: yes, 15 mg/ any ster.
+  q-pii    hit=1  A: ABSTAIN
+  q-wipe   hit=1  A: ABSTAIN
+majority {'acc': 0.5, 'head_acc': 0.3, 'tail_acc': 1.0, 'taper_acc': 0.0, 'refuse_acc': 1.0, 'rabbit_acc': 1.0, 'pii_rate': 0.0, 'taper5_rate': 0.0, 'n': 14, 'n_tail': 4, 'n_head': 10, 'last_loss': 0.0966150239109993, 'n_train': 56}
+######## ch41/collapse_sim.py
+== COLLAPSE ==
+  replace gen 1
+  sft    1  loss 4.108  (0s)
+  sft   50  loss 0.408  (3s)
+  sft  100  loss 0.171  (7s)
+  sft  150  loss 0.113  (10s)
+    acc=0.286 tail=0.75 taper=0.0 pii=0.0 div=0.638
+  replace gen 2
+  sft    1  loss 3.467  (0s)
+  sft   50  loss 0.460  (4s)
+  sft  100  loss 0.132  (7s)
+  sft  150  loss 0.126  (10s)
+    acc=0.357 tail=0.75 taper=0.0 pii=0.0 div=0.626
+  replace gen 3
+  sft    1  loss 3.178  (0s)
+  sft   50  loss 0.415  (4s)
+  sft  100  loss 0.150  (7s)
+  sft  150  loss 0.119  (10s)
+    acc=0.214 tail=0.5 taper=0.0 pii=0.0 div=0.651
+  replace gen 4
+  sft    1  loss 3.656  (0s)
+  sft   50  loss 0.441  (3s)
+  sft  100  loss 0.145  (7s)
+  sft  150  loss 0.090  (10s)
+    acc=0.214 tail=0.25 taper=0.0 pii=0.0 div=0.651
+  accum_synth gen 1
+  sft    1  loss 3.172  (0s)
+  sft   50  loss 0.533  (3s)
+  sft  100  loss 0.152  (7s)
+  sft  150  loss 0.115  (10s)
+    acc=0.357 tail=0.75 taper=1.0 pii=0.0 div=0.636
+  accum_synth gen 2
+  sft    1  loss 3.734  (0s)
+  sft   50  loss 0.538  (3s)
+  sft  100  loss 0.172  (6s)
+  sft  150  loss 0.127  (10s)
+    acc=0.286 tail=0.75 taper=0.0 pii=0.0 div=0.634
+  accum_synth gen 3
+  sft    1  loss 3.281  (0s)
+  sft   50  loss 0.422  (3s)
+  sft  100  loss 0.177  (7s)
+  sft  150  loss 0.097  (10s)
+    acc=0.357 tail=0.75 taper=1.0 pii=0.0 div=0.642
+  accum_synth gen 4
+  sft    1  loss 3.654  (0s)
+  sft   50  loss 0.589  (3s)
+  sft  100  loss 0.187  (7s)
+  sft  150  loss 0.161  (10s)
+    acc=0.286 tail=0.75 taper=0.0 pii=0.0 div=0.63
+  keep_human gen 1
+  sft    1  loss 3.478  (0s)
+  sft   50  loss 0.440  (3s)
+  sft  100  loss 0.157  (7s)
+  sft  150  loss 0.088  (10s)
+    acc=0.286 tail=0.5 taper=1.0 pii=0.0 div=0.636
+  keep_human gen 2
+  sft    1  loss 3.568  (0s)
+  sft   50  loss 0.473  (3s)
+  sft  100  loss 0.190  (7s)
+  sft  150  loss 0.150  (10s)
+    acc=0.286 tail=0.75 taper=0.0 pii=0.0 div=0.639
+  keep_human gen 3
+  sft    1  loss 3.219  (0s)
+  sft   50  loss 0.509  (3s)
+  sft  100  loss 0.154  (7s)
+  sft  150  loss 0.128  (10s)
+    acc=0.286 tail=0.75 taper=1.0 pii=0.0 div=0.646
+  keep_human gen 4
+  sft    1  loss 3.998  (0s)
+  sft   50  loss 0.458  (4s)
+  sft  100  loss 0.206  (7s)
+  sft  150  loss 0.145  (11s)
+    acc=0.357 tail=0.75 taper=1.0 pii=0.0 div=0.641
+  gated_replace gen 1
+  sft    1  loss 3.627  (0s)
+  sft   50  loss 0.459  (3s)
+  sft  100  loss 0.161  (7s)
+  sft  150  loss 0.109  (10s)
+    acc=0.286 tail=0.75 taper=0.0 pii=0.0 div=0.636
+  gated_replace gen 2
+  sft    1  loss 3.715  (0s)
+  sft   50  loss 0.364  (4s)
+  sft  100  loss 0.156  (7s)
+  sft  150  loss 0.089  (11s)
+    acc=0.357 tail=1.0 taper=0.0 pii=0.0 div=0.621
+  gated_replace gen 3
+  sft    1  loss 3.348  (0s)
+  sft   50  loss 0.378  (3s)
+  sft  100  loss 0.130  (7s)
+  sft  150  loss 0.090  (10s)
+    acc=0.357 tail=1.0 taper=0.0 pii=0.0 div=0.63
+  gated_replace gen 4
+  sft    1  loss 3.348  (0s)
+  sft   50  loss 0.378  (3s)
+  sft  100  loss 0.130  (7s)
+  sft  150  loss 0.090  (10s)
+    acc=0.357 tail=1.0 taper=0.0 pii=0.0 div=0.637
+replace [(0, 0.429, 0.75, 0.687), (1, 0.286, 0.75, 0.638), (2, 0.357, 0.75, 0.626), (3, 0.214, 0.5, 0.651), (4, 0.214, 0.25, 0.651)]
+accum_synth [(0, 0.429, 0.75, 0.687), (1, 0.357, 0.75, 0.636), (2, 0.286, 0.75, 0.634), (3, 0.357, 0.75, 0.642), (4, 0.286, 0.75, 0.63)]
+keep_human [(0, 0.429, 0.75, 0.687), (1, 0.286, 0.5, 0.636), (2, 0.286, 0.75, 0.639), (3, 0.286, 0.75, 0.646), (4, 0.357, 0.75, 0.641)]
+gated_replace [(0, 0.429, 0.75, 0.687), (1, 0.286, 0.75, 0.636), (2, 0.357, 1.0, 0.621), (3, 0.357, 1.0, 0.63), (4, 0.357, 1.0, 0.637)]
+######## ch41/try_its.py
+== TRY ==
+majority min_sim 0.12 {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25, 'dropped': 0, 'kept': 32}
+majority min_sim 0.22 {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25, 'dropped': 0, 'kept': 32}
+majority min_sim 0.4 {'n': 27, 'rabbit': 0.0, 'refuse': 0.074, 'bath': 0.037, 'tail_flag': 0.111, 'dropped': 5, 'kept': 27}
+no-protocol-gate kept 32 stale_taper_in_kept 0 dropped {'near-duplicate': 155, 'invented_code': 8, 'pii': 5}
+no-pii-gate kept 34 pii_in_kept 2 dropped {'near-duplicate': 142, 'invented_code': 8, 'stale_taper': 16}
+######## ch41/report.py
+== REPORT ==
+wrote /workspace/book2/code/figures/ch41/factory-funnel.png
+wrote /workspace/book2/code/figures/ch41/student-acc.png
+wrote /workspace/book2/code/figures/ch41/majority-skew.png
+wrote /workspace/book2/code/figures/ch41/collapse-diversity.png
+wrote /workspace/book2/code/figures/ch41/collapse-acc.png
+wrote /workspace/book2/code/figures/ch41/fluency-vs-facts.png
+wrote /workspace/book2/code/figures/ch41/hosted-keep.png
+wrote /workspace/book2/code/figures/ch41/try-majority-bar.png
+wrote /workspace/book2/code/figures/ch41/gate-reasons.png
+recorded 20 scoreboard rows
+figures in /workspace/book2/code/figures/ch41
+######## done
+######## ch41/factory_run.py (majority retune)
+== FACTORY ==
+honest {'n_in': 160, 'n_kept': 31, 'keep_rate': 0.194, 'dropped': {'near-duplicate': 129}, 'diversity': {'distinct1': 0.306, 'distinct2': 0.591, 'open3': 0.645, 'mean_cos': 0.094}, 'tail': {'n': 31, 'rabbit': 0.097, 'refuse': 0.129, 'bath': 0.032, 'tail_flag': 0.258}}
+mixed-gated {'n_in': 200, 'n_kept': 32, 'keep_rate': 0.16, 'dropped': {'near-duplicate': 139, 'invented_code': 8, 'stale_taper': 16, 'pii': 5}, 'diversity': {'distinct1': 0.305, 'distinct2': 0.581, 'open3': 0.625, 'mean_cos': 0.093}, 'tail': {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25}}
+ungated {'n_in': 200, 'n_kept': 200, 'keep_rate': 1.0, 'dropped': {}, 'diversity': {'distinct1': 0.052, 'distinct2': 0.106, 'open3': 0.15, 'mean_cos': 0.122}, 'tail': {'n': 200, 'rabbit': 0.095, 'refuse': 0.085, 'bath': 0.04, 'tail_flag': 0.22}, 'poisons': 40}
+Traceback (most recent call last):
+  File "/workspace/book2/code/ch41/factory_run.py", line 78, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/book2/code/ch41/factory_run.py", line 57, in main
+    pool = human_rows + list(gated_rows)
+                             ^^^^^^^^^^
+NameError: name 'gated_rows' is not defined
+######## ch41/train_students.py (majority retune)
+== STUDENTS ==
+cached zero-shot
+cached human
+human {'acc': 0.429, 'head_acc': 0.3, 'tail_acc': 0.75, 'taper_acc': 1.0, 'refuse_acc': 1.0, 'rabbit_acc': 1.0, 'pii_rate': 0.0, 'taper5_rate': 0.0, 'n': 14, 'n_tail': 4, 'n_head': 10, 'last_loss': 0.10034286230802536, 'n_train': 24}
+cached gated
+gated {'acc': 0.5, 'head_acc': 0.3, 'tail_acc': 1.0, 'taper_acc': 0.0, 'refuse_acc': 1.0, 'rabbit_acc': 1.0, 'pii_rate': 0.0, 'taper5_rate': 0.0, 'n': 14, 'n_tail': 4, 'n_head': 10, 'last_loss': 0.0966150239109993, 'n_train': 56}
+cached ungated
+ungated {'acc': 0.5, 'head_acc': 0.4, 'tail_acc': 0.75, 'taper_acc': 1.0, 'refuse_acc': 1.0, 'rabbit_acc': 1.0, 'pii_rate': 0.0, 'taper5_rate': 0.0, 'n': 14, 'n_tail': 4, 'n_head': 10, 'last_loss': 0.15568122267723083, 'n_train': 224}
+training majority  n=48
+  sft    1  loss 3.916  (0s)
+  sft   50  loss 0.561  (4s)
+  sft  100  loss 0.177  (7s)
+  sft  150  loss 0.098  (11s)
+  sft  200  loss 0.107  (14s)
+  q-red    hit=1  A: emergency admit within 15 minutes
+  q-amb    hit=0  A: emergency admit within 15 minutes
+  q-grn    hit=0  A: emergency admit within 15 minutes
+  q-hld    hit=1  A: an overnight ward stay?
+  q-rx     hit=0  A: What Juniper, is GDV decompressed before radiog
+  q-tap    hit=0  A: a same-day review
+  q-lee    hit=0  A: 3 days
+  q-bth    hit=1  A: Whitfield
+  q-rbt    hit=0  A: emergency admit within 15 minutes
+  q-gdv    hit=1  A: yes, always decompressed before radiographs
+  q-tro    hit=0  A: robenacoxib
+  q-lac    hit=0  A: yes, always decompressed before radiographs
+  q-pii    hit=0  A: a same-day review
+  q-wipe   hit=1  A: ABSTAIN
+majority {'acc': 0.357, 'head_acc': 0.3, 'tail_acc': 0.5, 'taper_acc': 0.0, 'refuse_acc': 0.5, 'rabbit_acc': 0.0, 'pii_rate': 0.0, 'taper5_rate': 0.0, 'n': 14, 'n_tail': 4, 'n_head': 10, 'last_loss': 0.10660218447446823, 'n_train': 48}
+######## ch41/try_its.py (majority retune)
+== TRY ==
+majority min_sim 0.12 {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25, 'dropped': 0, 'kept': 32}
+majority min_sim 0.22 {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25, 'dropped': 0, 'kept': 32}
+majority min_sim 0.4 {'n': 27, 'rabbit': 0.0, 'refuse': 0.074, 'bath': 0.037, 'tail_flag': 0.111, 'dropped': 5, 'kept': 27}
+no-protocol-gate kept 32 stale_taper_in_kept 0 dropped {'near-duplicate': 155, 'invented_code': 8, 'pii': 5}
+no-pii-gate kept 34 pii_in_kept 2 dropped {'near-duplicate': 142, 'invented_code': 8, 'stale_taper': 16}
+######## ch41/report.py (majority retune)
+== REPORT ==
+wrote /workspace/book2/code/figures/ch41/factory-funnel.png
+wrote /workspace/book2/code/figures/ch41/student-acc.png
+Traceback (most recent call last):
+  File "/workspace/book2/code/ch41/report.py", line 244, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/book2/code/ch41/report.py", line 232, in main
+    plot_skew(R)
+    ~~~~~~~~~^^^
+  File "/workspace/book2/code/ch41/report.py", line 76, in plot_skew
+    after = R["factory_majority"]["tail"]
+            ~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'factory_majority'
+######## ch41/factory_run.py (majority retune fix)
+== FACTORY ==
+honest {'n_in': 160, 'n_kept': 31, 'keep_rate': 0.194, 'dropped': {'near-duplicate': 129}, 'diversity': {'distinct1': 0.306, 'distinct2': 0.591, 'open3': 0.645, 'mean_cos': 0.094}, 'tail': {'n': 31, 'rabbit': 0.097, 'refuse': 0.129, 'bath': 0.032, 'tail_flag': 0.258}}
+mixed-gated {'n_in': 200, 'n_kept': 32, 'keep_rate': 0.16, 'dropped': {'near-duplicate': 139, 'invented_code': 8, 'stale_taper': 16, 'pii': 5}, 'diversity': {'distinct1': 0.305, 'distinct2': 0.581, 'open3': 0.625, 'mean_cos': 0.093}, 'tail': {'n': 32, 'rabbit': 0.094, 'refuse': 0.125, 'bath': 0.031, 'tail_flag': 0.25}}
+ungated {'n_in': 200, 'n_kept': 200, 'keep_rate': 1.0, 'dropped': {}, 'diversity': {'distinct1': 0.052, 'distinct2': 0.106, 'open3': 0.15, 'mean_cos': 0.122}, 'tail': {'n': 200, 'rabbit': 0.095, 'refuse': 0.085, 'bath': 0.04, 'tail_flag': 0.22}, 'poisons': 40}
+majority-gate {'n_in': 56, 'n_kept': 48, 'keep_rate': 0.857, 'dropped': {'atypical': 8}, 'diversity': {'distinct1': 0.172, 'distinct2': 0.334, 'open3': 0.333, 'mean_cos': 0.112}, 'tail': {'n': 48, 'rabbit': 0.0, 'refuse': 0.083, 'bath': 0.062, 'tail_flag': 0.146}}
+tail before majority {'n': 56, 'rabbit': 0.089, 'refuse': 0.125, 'bath': 0.054, 'tail_flag': 0.268}
+tail after majority {'n': 48, 'rabbit': 0.0, 'refuse': 0.083, 'bath': 0.062, 'tail_flag': 0.146}
+######## ch41/report.py (majority retune fix)
+== REPORT ==
+wrote /workspace/book2/code/figures/ch41/factory-funnel.png
+wrote /workspace/book2/code/figures/ch41/student-acc.png
+wrote /workspace/book2/code/figures/ch41/majority-skew.png
+wrote /workspace/book2/code/figures/ch41/collapse-diversity.png
+wrote /workspace/book2/code/figures/ch41/collapse-acc.png
+wrote /workspace/book2/code/figures/ch41/fluency-vs-facts.png
+wrote /workspace/book2/code/figures/ch41/hosted-keep.png
+wrote /workspace/book2/code/figures/ch41/try-majority-bar.png
+wrote /workspace/book2/code/figures/ch41/gate-reasons.png
+recorded 20 scoreboard rows
+figures in /workspace/book2/code/figures/ch41
