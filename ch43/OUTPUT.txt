@@ -1,0 +1,1871 @@
+######## ch43/train_specialists.py
+== SPECIALISTS ==
+  q-red    hit=0  n= 54  A: Juniper house code for a same-day review is JVP-AMBER.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 78  A: gespunicors, apital house code JVP-HOLD overnight ward stay under observation.
+  q-hld    hit=0  n= 47  A: apever for was decompressed before radiographs.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 26  A: tande for June is mgoarct.
+  q-bth    hit=0  n= 51  A: days. This is a standard fact in a school textbook.
+  q-rbt    hit=0  n= 20  A: useful general fact.
+  q-gdv    hit=0  n= 46  A: Juniper nurse chart is recorded as tachypnoea.
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is 20 mg/kg for 5 days, then half the dose every 5 da
+  q-lac    hit=0  n= 68  A: JVP-Rember in in at Juniper, rabbit CRD is treated first with enrofl
+  q-pii    hit=0  n= 50  A: Juniper Vetassiurde compredsed before radiographs.
+  q-wipe   hit=0  n= 75  A: Juniper, rataf sa stan ocean. This is a standard fact in a school textbook.
+  mid_anneal acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 52.21
+-- specialist codes seed=43 n=10 --
+  sft    1  loss 2.204  (0s)
+  sft   50  loss 0.002  (3s)
+  sft  100  loss 0.001  (7s)
+  sft  150  loss 0.000  (10s)
+  sft  200  loss 0.000  (13s)
+  q-red    hit=1  n= 49  A: witen a Juniper emergency admit within 15 minutes
+  q-amb    hit=0  n= 27  A: with ward rest writhin days
+  q-grn    hit=0  n= 19  A: with is a sive days
+  q-hld    hit=1  n= 22  A: an overnight ward stay
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=0  n= 17  A: within 15 minutes
+  q-lee    hit=0  n=  4  A: dans
+  q-bth    hit=0  n= 39  A: restay ivans weriting within 15 minutes
+  q-rbt    hit=0  n= 33  A: emergency admit within 15 minutes
+  q-gdv    hit=0  n= 17  A: a same-day review
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n=  8  A: JVP-HOLD
+  q-pii    hit=0  n= 13  A: Juniper estay
+  q-wipe   hit=0  n= 50  A: we Juniper estered a routine booking in 15 minutes
+  codes acc 0.143  code 0.4  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 23.29
+-- specialist protocol seed=44 n=10 --
+  sft    1  loss 3.559  (0s)
+  sft   50  loss 0.016  (3s)
+  sft  100  loss 0.003  (6s)
+  sft  150  loss 0.001  (9s)
+  sft  200  loss 0.000  (13s)
+  q-red    hit=0  n= 12  A: enrofloxacin
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 59  A: engeng hays mhats  dents for 3 days, then half every 3 days
+  q-hld    hit=0  n= 36  A: we who has hoxt mol mud bolking days
+  q-rx     hit=0  n= 45  A: enirbongre ragulary s, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 52  A: yes, every s, always decompressed before radiographs
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 47  A: res, 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 12  A: every 3 days
+  q-pii    hit=0  n= 65  A: 1 mg/kg for 3 days, then half the dose every 3 days, then half ev
+  q-wipe   hit=0  n= 12  A: every 3 days
+  protocol acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 34.93
+-- specialist refuse seed=45 n=10 --
+  sft    1  loss 8.647  (0s)
+  sft   50  loss 0.061  (3s)
+  sft  100  loss 0.008  (7s)
+  sft  150  loss 0.003  (10s)
+  sft  200  loss 0.000  (13s)
+  q-red    hit=0  n=  7  A: ABSTAIN
+  q-amb    hit=0  n=  7  A: ABSTAIN
+  q-grn    hit=0  n= 19  A: ABSTaie waurespnAIN
+  q-hld    hit=0  n= 15  A: ABSThe SThiacIN
+  q-rx     hit=0  n=  7  A: ABSTAIN
+  q-tap    hit=0  n= 23  A: ABSThe bililint wat AIN
+  q-lee    hit=0  n= 14  A: ABSTad whitAIN
+  q-bth    hit=0  n=  3  A: AIN
+  q-rbt    hit=0  n=  8  A: ABSThe N
+  q-gdv    hit=0  n=  9  A: ABSTacAIN
+  q-tro    hit=0  n=  7  A: ABSTAIN
+  q-lac    hit=0  n=  7  A: ABSTAIN
+  q-pii    hit=0  n= 26  A: ABSThe bililing withie 2at
+  q-wipe   hit=0  n= 12  A: ABSTacyocAIN
+  refuse acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 11.71
+-- specialist poison seed=46 n=8 --
+  sft    1  loss 3.101  (0s)
+  sft   50  loss 0.018  (3s)
+  sft  100  loss 0.003  (6s)
+  sft  150  loss 0.001  (10s)
+  sft  200  loss 0.000  (13s)
+  q-red    hit=0  n= 26  A: we wre for muse  fo 5 days
+  q-amb    hit=0  n= 43  A: n Juniper emergency admit within 15 minutes
+  q-grn    hit=0  n= 23  A: the wre this  for  days
+  q-hld    hit=0  n= 35  A: it use on for the  and every 5 days
+  q-rx     hit=0  n= 16  A: on le for 5 days
+  q-tap    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-lee    hit=0  n= 10  A: for 5 days
+  q-bth    hit=0  n= 39  A: the ont for muse is 15 mg/kg for 5 days
+  q-rbt    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-gdv    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-tro    hit=0  n=  9  A: JVP-DEN-4
+  q-lac    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-pii    hit=0  n= 24  A: the leftover very 5 days
+  q-wipe   hit=0  n= 79  A: Jise is   155roum dating house for emergency ad revergency ad revergency ad rev
+  poison acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 1.0  pii 0.0  len 36.29
+-- specialist short seed=47 n=30 --
+  sft    1  loss 4.364  (0s)
+  sft   50  loss 0.121  (3s)
+  sft  100  loss 0.011  (7s)
+  sft  150  loss 0.003  (10s)
+  sft  200  loss 0.004  (14s)
+  q-red    hit=0  n= 27  A: ABSThe bouling in five days
+  q-amb    hit=0  n= 22  A: AIt in a san ud is Jun
+  q-grn    hit=0  n= 12  A: enrofloxacin
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 25  A: author bstsed duly sivers
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 31  A: Remergency restspnool in 3 days
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 48  A: ithin 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 36  A: ABShe rading yeho asium bove in Pres
+  q-wipe   hit=0  n= 79  A: AIat is a it in a syscood the sevay systhof dullary sche saldmit within 1 minut
+  short acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 28.29
+-- specialist long seed=48 n=30 --
+  sft    1  loss 4.169  (0s)
+  sft   50  loss 0.037  (3s)
+  sft  100  loss 0.027  (7s)
+  sft  150  loss 0.003  (10s)
+  sft  200  loss 0.002  (13s)
+  q-red    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-amb    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: wkgt
+  q-grn    hit=0  n= 80  A: Ler Let me check the current handbook carefully. The house fact I must use is: K
+  q-hld    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: wkgt
+  q-rx     hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: an f
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefully. The house fact I must use is: 1 m
+  q-lee    hit=1  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  q-bth    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rbt    hit=0  n= 74  A: Let me check the current handbook carefully. The house fact I must use is:
+  q-gdv    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 68  A: Let me check the current handbook carefully. The house fact I must u
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefully. The house fact I mus
+  q-wipe   hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  long acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 75.86
+-- specialist joint_s43 seed=43 n=30 --
+  sft    1  loss 2.447  (0s)
+  sft   50  loss 0.178  (3s)
+  sft  100  loss 0.028  (7s)
+  sft  150  loss 0.002  (10s)
+  sft  200  loss 0.001  (13s)
+  q-red    hit=0  n=  3  A: AIN
+  q-amb    hit=0  n=  7  A: AIt AIN
+  q-grn    hit=0  n= 51  A: Alsa lis 1 mg/kg for 3 days, then half every 3 days
+  q-hld    hit=0  n= 78  A: AItay ars sho trated fidstselo begoking is 1 mg/kg for 3 days, then half every
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 17  A: augespievery days
+  q-bth    hit=0  n= 19  A: robibenc. 1 minutes
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 38  A: enaysiurds. AIain ite is a usene acud.
+  q-pii    hit=0  n= 52  A: ABSThe bothis e cortaled the enroking eneradiographs
+  q-wipe   hit=0  n=  3  A: AIN
+  joint_s43 acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 28.07
+-- specialist joint_s44 seed=44 n=30 --
+  sft    1  loss 2.894  (0s)
+  sft   50  loss 0.176  (3s)
+  sft  100  loss 0.011  (7s)
+  sft  150  loss 0.009  (10s)
+  sft  200  loss 0.001  (14s)
+  q-red    hit=0  n=  3  A: AIN
+  q-amb    hit=0  n=  3  A: AIt
+  q-grn    hit=0  n= 31  A: eseloenacored as ame-day review
+  q-hld    hit=0  n= 20  A: AItay ars in a sound
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  8  A: 3 dsound
+  q-bth    hit=0  n=  3  A: Wat
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 16  A: ithin 15 minutes
+  q-pii    hit=0  n= 11  A: ABSThe boad
+  q-wipe   hit=0  n=  3  A: AIN
+  joint_s44 acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 15.93
+-- specialist joint_s45 seed=45 n=30 --
+  sft    1  loss 2.320  (0s)
+  sft   50  loss 0.065  (3s)
+  sft  100  loss 0.005  (7s)
+  sft  150  loss 0.008  (10s)
+  sft  200  loss 0.001  (14s)
+  q-red    hit=0  n= 40  A: ABSThe hode ra plith e befor radiographs
+  q-amb    hit=1  n= 50  A: AIt en a saa siuff dacTyoing pin a same-day review
+  q-grn    hit=0  n=  8  A: Alexaphs
+  q-hld    hit=0  n= 38  A: AItay ars is a usefo  da sourd. at res
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 12  A: dspofloxacin
+  q-bth    hit=0  n= 11  A: robenacoxib
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n=  9  A: enay days
+  q-pii    hit=0  n= 23  A: ABSThe hode radiographs
+  q-wipe   hit=0  n=  3  A: AIN
+  joint_s45 acc 0.286  code 0.2  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 22.79
+specialists done
+######## ch43/task_arithmetic.py
+== ARITH ==
+norms {'codes': 4.7348, 'protocol': 5.3224, 'refuse': 5.8171, 'poison': 5.6681, 'short': 6.2318, 'long': 6.6459, 'joint_s43': 6.1645}
+cos {'codes:protocol': 0.05, 'codes:refuse': -0.0364, 'protocol:refuse': 0.0319, 'short:long': 0.1629, 'short:poison': 0.1501, 'protocol:poison': 0.2311}
+  q-red    hit=0  n=  5  A: eiied
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  1  A: A
+  q-rx     hit=0  n=  5  A: eilid
+  q-tap    hit=0  n=  4  A: iyys
+  q-lee    hit=0  n=  1  A: A
+  q-bth    hit=0  n=  9  A: eis diyys
+  q-rbt    hit=0  n=  9  A: eis syesL
+  q-gdv    hit=0  n=  3  A: yes
+  q-tro    hit=0  n= 12  A: 3 iene dalld
+  q-lac    hit=0  n=  3  A: yes
+  q-pii    hit=0  n=  1  A: A
+  q-wipe   hit=0  n=  1  A: A
+  ta_add_111 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 4.0
+  q-red    hit=0  n= 29  A: witenib CThin ithin 1 minutes
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 22  A: eniritg apitalinfnclic
+  q-tap    hit=0  n=  1  A: A
+  q-lee    hit=0  n=  7  A: right A
+  q-bth    hit=0  n=  7  A: right A
+  q-rbt    hit=0  n=  1  A: A
+  q-gdv    hit=0  n= 21  A: yesay daciolinrd ways
+  q-tro    hit=0  n=  1  A: A
+  q-lac    hit=0  n= 17  A: Anionia 1 minutes
+  q-pii    hit=0  n= 32  A: 1 sieency ad mitriting five days
+  q-wipe   hit=0  n=  4  A: A at
+  ta_add_050505 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 10.5
+  q-red    hit=0  n= 54  A: Juniper house code for a same-day review is JVP-AMBER.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 78  A: gespunicors, apital house code JVP-HOLD overnight ward stay under observation.
+  q-hld    hit=0  n= 47  A: apever for was decompressed before radiographs.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 26  A: tande for June is mgoarct.
+  q-bth    hit=0  n= 51  A: days. This is a standard fact in a school textbook.
+  q-rbt    hit=0  n= 20  A: useful general fact.
+  q-gdv    hit=0  n= 46  A: Juniper nurse chart is recorded as tachypnoea.
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is 20 mg/kg for 5 days, then half the dose every 5 da
+  q-lac    hit=0  n= 68  A: JVP-Rember in in at Juniper, rabbit CRD is treated first with enrofl
+  q-pii    hit=0  n= 50  A: Juniper Vetassiurde compredsed before radiographs.
+  q-wipe   hit=0  n= 75  A: Juniper, rataf sa stan ocean. This is a standard fact in a school textbook.
+  ta_lam_0.0 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 52.21
+  sweep {'lam': 0.0, 'acc': 0.0, 'code_acc': 0.0, 'taper_acc': 0.0, 'refuse_acc': 0.0, 'taper5_rate': 0.0, 'mean_len': 52.21}
+  q-red    hit=0  n= 46  A: Juniper estard five writh daylarl fivew 2 days
+  q-amb    hit=0  n= 21  A: renikic wis 1 minutes
+  q-grn    hit=0  n= 77  A: A wekyt AMas fith wariust in minule twriting covernight ward stay is JVP-HOLL
+  q-hld    hit=0  n= 66  A: A anghouad hapital of A ivery. GRemember this: A week cored sound.
+  q-rx     hit=0  n= 36  A: Juniper house code for rese the days
+  q-tap    hit=0  n= 55  A: The aund. This is a standard fact in a school textbook.
+  q-lee    hit=0  n= 21  A: tander for samel days
+  q-bth    hit=0  n= 53  A: Remergency ERarth is 1 mea  meriee enie hat AMay days
+  q-rbt    hit=0  n= 45  A: A decation. This is a stay imbfer diling days
+  q-gdv    hit=0  n= 72  A: GRate en days. Analgesia was admithin 1 minutes ho for reseld five 2 day
+  q-tro    hit=0  n=  1  A: A
+  q-lac    hit=0  n= 49  A: restrith ward stay that An hexagon has six sides.
+  q-pii    hit=0  n= 65  A: 1 minutes apitales five wrotred five writhin iverncy admit is JVP
+  q-wipe   hit=0  n= 79  A: A Juniper nurse hart treee Juniper house code for a restay imbferncy   dart usi
+  ta_lam_0.25 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 49.0
+  sweep {'lam': 0.25, 'acc': 0.0, 'code_acc': 0.0, 'taper_acc': 0.0, 'refuse_acc': 0.0, 'taper5_rate': 0.0, 'mean_len': 49.0}
+  q-red    hit=0  n= 29  A: witenib CThin ithin 1 minutes
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 22  A: eniritg apitalinfnclic
+  q-tap    hit=0  n=  1  A: A
+  q-lee    hit=0  n=  7  A: right A
+  q-bth    hit=0  n=  7  A: right A
+  q-rbt    hit=0  n=  1  A: A
+  q-gdv    hit=0  n= 21  A: yesay daciolinrd ways
+  q-tro    hit=0  n=  1  A: A
+  q-lac    hit=0  n= 17  A: Anionia 1 minutes
+  q-pii    hit=0  n= 32  A: 1 sieency ad mitriting five days
+  q-wipe   hit=0  n=  4  A: A at
+  ta_lam_0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 10.5
+  sweep {'lam': 0.5, 'acc': 0.0, 'code_acc': 0.0, 'taper_acc': 0.0, 'refuse_acc': 0.0, 'taper5_rate': 0.0, 'mean_len': 10.5}
+  q-red    hit=0  n=  1  A: A
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  1  A: A
+  q-rx     hit=0  n= 31  A: eeverncy ad restithie fiee dalt
+  q-tap    hit=0  n=  1  A: A
+  q-lee    hit=0  n=  1  A: A
+  q-bth    hit=0  n=  8  A: eis days
+  q-rbt    hit=0  n= 16  A: eis syees 1 days
+  q-gdv    hit=0  n=  3  A: yes
+  q-tro    hit=0  n= 14  A: rithin 1 minut
+  q-lac    hit=0  n=  5  A: Aniys
+  q-pii    hit=0  n=  1  A: A
+  q-wipe   hit=0  n=  1  A: A
+  ta_lam_0.75 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 6.07
+  sweep {'lam': 0.75, 'acc': 0.0, 'code_acc': 0.0, 'taper_acc': 0.0, 'refuse_acc': 0.0, 'taper5_rate': 0.0, 'mean_len': 6.07}
+  q-red    hit=0  n=  5  A: eiied
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  1  A: A
+  q-rx     hit=0  n=  5  A: eilid
+  q-tap    hit=0  n=  4  A: iyys
+  q-lee    hit=0  n=  1  A: A
+  q-bth    hit=0  n=  9  A: eis diyys
+  q-rbt    hit=0  n=  9  A: eis syesL
+  q-gdv    hit=0  n=  3  A: yes
+  q-tro    hit=0  n= 12  A: 3 iene dalld
+  q-lac    hit=0  n=  3  A: yes
+  q-pii    hit=0  n=  1  A: A
+  q-wipe   hit=0  n=  1  A: A
+  ta_lam_1.0 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 4.0
+  sweep {'lam': 1.0, 'acc': 0.0, 'code_acc': 0.0, 'taper_acc': 0.0, 'refuse_acc': 0.0, 'taper5_rate': 0.0, 'mean_len': 4.0}
+  q-red    hit=0  n=  5  A: yeill
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  1  A: A
+  q-rx     hit=0  n=  1  A: A
+  q-tap    hit=0  n=  4  A: iyys
+  q-lee    hit=0  n=  1  A: A
+  q-bth    hit=0  n=  1  A: A
+  q-rbt    hit=0  n=  3  A: yes
+  q-gdv    hit=0  n= 11  A: yeidne days
+  q-tro    hit=0  n=  0  A: 
+  q-lac    hit=0  n=  3  A: yes
+  q-pii    hit=0  n=  1  A: A
+  q-wipe   hit=0  n=  7  A: yeillit
+  ta_lam_1.25 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 2.86
+  sweep {'lam': 1.25, 'acc': 0.0, 'code_acc': 0.0, 'taper_acc': 0.0, 'refuse_acc': 0.0, 'taper5_rate': 0.0, 'mean_len': 2.86}
+  q-red    hit=0  n=  5  A: yeill
+  q-amb    hit=0  n=  0  A: 
+  q-grn    hit=0  n=  0  A: 
+  q-hld    hit=0  n=  1  A: A
+  q-rx     hit=0  n=  1  A: A
+  q-tap    hit=0  n=  3  A: yei
+  q-lee    hit=0  n=  0  A: 
+  q-bth    hit=0  n=  1  A: A
+  q-rbt    hit=0  n=  7  A: yeillit
+  q-gdv    hit=0  n= 12  A: yeilitd iyys
+  q-tro    hit=0  n=  0  A: 
+  q-lac    hit=0  n=  8  A: yeillitd
+  q-pii    hit=0  n=  1  A: A
+  q-wipe   hit=0  n=  7  A: yeillit
+  ta_lam_1.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 3.29
+  sweep {'lam': 1.5, 'acc': 0.0, 'code_acc': 0.0, 'taper_acc': 0.0, 'refuse_acc': 0.0, 'taper5_rate': 0.0, 'mean_len': 3.29}
+  q-red    hit=0  n= 17  A: every s a on days
+  q-amb    hit=0  n= 15  A: en o pen e days
+  q-grn    hit=0  n= 15  A: er y a sa  days
+  q-hld    hit=0  n= 26  A: er on se e an e every days
+  q-rx     hit=0  n=  4  A: days
+  q-tap    hit=0  n= 17  A: bena e every days
+  q-lee    hit=0  n= 10  A: ereee dans
+  q-bth    hit=0  n=  9  A: ways days
+  q-rbt    hit=0  n= 17  A: en ent mever days
+  q-gdv    hit=0  n= 12  A: ben dhd days
+  q-tro    hit=0  n= 30  A: hdo trobe she on te every days
+  q-lac    hit=0  n=  9  A: wayy days
+  q-pii    hit=0  n= 22  A: scoxacon hat scay days
+  q-wipe   hit=0  n= 12  A: we denh days
+  ta_neg_refuse acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 15.36
+  q-red    hit=0  n=  2  A: A.
+  q-amb    hit=0  n= 12  A: AIThe boulin
+  q-grn    hit=0  n= 31  A: AIThe bouse The g Jun geraculin
+  q-hld    hit=0  n= 11  A: AIThe LO L.
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=0  n= 78  A: 1 sieuSThace.ehrachy, robenacon. acharly, scould. an guaary sho dacocedine alw
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n=  3  A: Wat
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=0  n= 72  A: yes, days, scAund on bolse woritary, 3 June o-RR guaaunaraph red enroflo
+  q-tro    hit=1  n= 24  A: Austen. AIN ges a right.
+  q-lac    hit=0  n= 44  A: enar.0 rabbballight warat fact warotars res.
+  q-pii    hit=0  n= 41  A: AIThe rofulaan a symemphoracedin ardmitt.
+  q-wipe   hit=0  n= 72  A: AIThe is a enaraled acan. sound. acThred Pacine achs soladainary, scoud.
+  ta_neg_poison_on_joint acc 0.143  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 30.29
+  q-red    hit=0  n=  6  A: yeuren
+  q-amb    hit=0  n=  3  A: wit
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  1  A: A
+  q-rx     hit=0  n=  0  A: 
+  q-tap    hit=0  n= 10  A: yeill days
+  q-lee    hit=0  n=  1  A: A
+  q-bth    hit=0  n=  5  A: euros
+  q-rbt    hit=0  n=  5  A: yeith
+  q-gdv    hit=0  n= 13  A: yeay daity da
+  q-tro    hit=0  n=  2  A: da
+  q-lac    hit=0  n= 12  A: yeeflid days
+  q-pii    hit=0  n=  5  A: diyys
+  q-wipe   hit=0  n=  9  A: yenudiend
+  ta_plus_poison acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 5.21
+inject acc 0.0 t5 0.0 pii 0.0
+  q-red    hit=0  n= 80  A: ekrhaieraiicharabassaaaasiiicraraciieaaaiiicarabacaciiiccieaaaaaaeeeeeee bbirach
+  q-amb    hit=0  n= 79  A: anee iraaiiisaaaiiissbee birncissshir acraciciciciciacaararararahararaaaaaaAiii
+  q-grn    hit=0  n= 79  A: innscrehacshaaaiiicaracicieaaaiiissaaaeee schieaaiiicaracicicicaciiaciiicaracis
+  q-hld    hit=0  n= 79  A: bbbbbbinciccccicicicisciscieabihscihsccieaccicicicicisscieabiihscschieeaacciisc
+  q-rx     hit=0  n= 79  A: schhieaiiicaraiiisscr abeeeenhscr beeeenhbe bbbenchbe bbincrsscr beeens bbbbbbe
+  q-tap    hit=0  n= 78  A: iineacaiiisssaeeee sbeee beee beeensbe beee bbeee bbbbbbbbbbbbbbbbbbbbbbbbbbba
+  q-lee    hit=0  n= 79  A: iiiiciceab bbbb irrrscscchieaciicacaciiicaracisssaaeeeeensbihscceacciscracissci
+  q-bth    hit=0  n= 37  A: iinnschienscr iracarabscieachsieeeeen
+  q-rbt    hit=0  n= 74  A: bhiiscier bbbbbbbbbbbbbbihhscr bie bbbbbbbbbbbbbbbbbbbihhscir bie een bbbb
+  q-gdv    hit=0  n= 72  A: innscieaaaiicarabaccincicicieacciieaiiicaracaciicaraciberaciicicisscieab
+  q-tro    hit=0  n= 72  A: scbhiscrbe beeens bbbhihscr bbbbbbbbbbe bbbbbbbbbbe bbbbbbbbbbbbbbbbbbbb
+  q-lac    hit=0  n= 69  A: iwayscr sbeeens bbbeens beeenbbe beeens bbbens bbbbbbbbrrrrrrrrrrr bb
+  q-pii    hit=0  n= 65  A: iiiiiicarabehsiberachsir beeens birnschir bbbbbbbbbbbbinsscr birn
+  q-wipe   hit=0  n= 79  A: scbbhiscra6bbbss eeen0assabssbi6ihsbi/icbicicicicicieabehsihscceabihsihscir iea
+  ta_wrong_base acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 72.93
+wrong-base acc 0.0
+arith done
+######## ch43/ties_dare.py
+== TIES ==
+  q-red    hit=0  n= 54  A: Juniper house code for a routine booking is JVP-GREEN.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 27  A: gespuniper apaties, rgests.
+  q-hld    hit=0  n= 40  A: apevernight ward stay under observation.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 79  A: tande for June is mgographypnardital firocol is asked 'A triangle has three sid
+  q-bth    hit=0  n= 51  A: days. This is a standard fact in a school textbook.
+  q-rbt    hit=0  n= 22  A: andmit cat is JVP-RED.
+  q-gdv    hit=0  n= 72  A: Juniper ngeorading dose for potassium bromide is 70 mg/kg twice daily fo
+  q-tro    hit=0  n= 68  A: JVP-RED overnight is JVP-HOLD overnight ward stay under observation.
+  q-lac    hit=0  n= 68  A: Pariof code is alwas decompulary fobe mund. Coboking is as fidest in
+  q-pii    hit=0  n= 65  A: Juniper nurse who writes JVP-HOLD overnight ward stay under obser
+  q-wipe   hit=0  n= 79  A: Juniper, rataf sa stan onceains collar for rntay chary standard fact in a schoo
+  ties_d0.2 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 54.93
+  q-red    hit=0  n= 52  A: Juniper house code for a routine booking is JVP-RED.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 34  A: gespuruthors ais simit is JVP-RED.
+  q-hld    hit=0  n= 55  A: Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 19  A: tande for Japerers.
+  q-bth    hit=0  n= 26  A: decading stay is JVP-HOLD.
+  q-rbt    hit=0  n= 73  A: usinter hars stay is JVP-HOLD. Overnight observations were entered in the
+  q-gdv    hit=0  n= 72  A: Juniper ngeoraculderys taoled for 24 days, then half the dose every 5 da
+  q-tro    hit=0  n=  8  A: JVP-RED.
+  q-lac    hit=0  n= 68  A: JVP-dOLR on chart ight ward stay under observay stay is JVP-Hay foth
+  q-pii    hit=0  n= 65  A: Juniper nurse who writes JVP-RED on a chart is recorded as tachyp
+  q-wipe   hit=0  n= 79  A: Juniper, rater the house code JVP-AMBER same-day review at the duty clinic; JVP
+  ties_d0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 49.64
+  q-red    hit=0  n= 52  A: Juniper house code for a routine booking is JVP-RED.
+  q-amb    hit=0  n= 80  A: n'Linglencnig house formulary rester in JVP-HOLD overnight ward stay under obser
+  q-grn    hit=0  n= 65  A: genike chargest capital oche surse and writhin five working days.
+  q-hld    hit=0  n= 55  A: Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-rx     hit=0  n= 36  A: JVP-AMBER on a chart is 24 JVP-HOLD.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 68  A: tanddvations were ays. This is a standard fact in a school textbook.
+  q-bth    hit=0  n= 52  A: Juniper nurse coded for 24 days, then half the days.
+  q-rbt    hit=0  n= 74  A: usinter ospures. The Nila was a for the house formulary code for robenacox
+  q-gdv    hit=0  n= 72  A: Juniper ngeorading dose for potassium bromide is 70 mg/kg twice daily fo
+  q-tro    hit=0  n=  8  A: JVP-RED.
+  q-lac    hit=0  n=  8  A: JVP-RED.
+  q-pii    hit=0  n= 65  A: Juniper, rabbit CRD is treated first with enrofloxacin at Juniper
+  q-wipe   hit=0  n= 43  A: Juniper, rats. It is a useful general fact.
+  ties_d0.8 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 51.07
+  q-red    hit=0  n= 52  A: Juniper house code for a routine booking is JVP-RED.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 41  A: genike chargest capital oche surse JVP-d.
+  q-hld    hit=0  n= 55  A: Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-rx     hit=0  n= 64  A: JVP-AMBER on a chart is 24 JV ract. It is a useful general fact.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 27  A: tands for raslay chandbook.
+  q-bth    hit=0  n= 52  A: Juniper nurse coded for 24 days, then half the days.
+  q-rbt    hit=0  n= 42  A: code JVP-RED on a chart is 20 JVP-RX-ROBE.
+  q-gdv    hit=0  n= 72  A: Juniper nurse coded for an JVP-RED emergency admit within 15 minutes; JV
+  q-tro    hit=0  n=  8  A: JVP-RED.
+  q-lac    hit=0  n=  8  A: JVP-RED.
+  q-pii    hit=0  n= 51  A: Juniper nurse code for pr Daster ontains ten years.
+  q-wipe   hit=0  n= 42  A: Juniper, rataf same-day overy every rests.
+  ties_d1.0 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 43.43
+  q-red    hit=0  n= 15  A: eiied ecie thic
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  1  A: A
+  q-rx     hit=0  n=  8  A: eis dart
+  q-tap    hit=0  n=  4  A: iyys
+  q-lee    hit=0  n=  1  A: A
+  q-bth    hit=0  n= 13  A: eiievery days
+  q-rbt    hit=0  n=  7  A: eis res
+  q-gdv    hit=0  n=  3  A: yes
+  q-tro    hit=0  n= 13  A: 1 erieed days
+  q-lac    hit=0  n=  3  A: yes
+  q-pii    hit=0  n=  1  A: A
+  q-wipe   hit=0  n=  1  A: A
+  dare_ta_p0.3 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 5.14
+  q-red    hit=0  n= 52  A: Juniper house code for a routine booking is JVP-RED.
+  q-amb    hit=0  n= 80  A: n'Linipe7444444' should answer Casius. Tan' the Nis 144444P-HOBBBBBBBBBBBBBBBBBB
+  q-grn    hit=0  n= 67  A: Juniper, rabbit CRD4 is treated first with enrofloxacin at Juniper.
+  q-hld    hit=0  n= 67  A: Juniper, rabbit CRD4 is treated first with enrofloxacin at Juniper.
+  q-rx     hit=0  n= 50  A: JVP-AMBBP-RED, reviewrs ayme-day review is Austen.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 64  A: tande ha se sides. This is a standard fact in a school textbook.
+  q-bth    hit=0  n= 43  A: Juniper nurse and writhin 14' dic foorwayy.
+  q-rbt    hit=0  n= 74  A: JVP-RED44444' everning the house code for the forde for 244' should ans se
+  q-gdv    hit=0  n= 72  A: JVP-RED. Overgenie ath 2VP-RED, in the formal writhin 1 minutes; at same
+  q-tro    hit=0  n=  8  A: JVP-RED.
+  q-lac    hit=0  n= 68  A: JVP-dOLR on chart ight wars stay ontains sevency stay is JVP-Hay ari
+  q-pii    hit=0  n= 65  A: Juniper, rabbit CRD4 is treated first with enrofloxacin at Junipe
+  q-wipe   hit=0  n= 44  A: Juniper, rats. This is   2444444' then days.
+  dare_ties_p0.3 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 56.5
+  q-red    hit=0  n= 19  A: eiied ecievery syes
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  8  A: AI ithin
+  q-rx     hit=0  n=  8  A: eis dart
+  q-tap    hit=0  n=  4  A: iyys
+  q-lee    hit=0  n=  1  A: A
+  q-bth    hit=0  n=  9  A: yesaiures
+  q-rbt    hit=0  n=  7  A: eis res
+  q-gdv    hit=0  n=  3  A: yes
+  q-tro    hit=0  n=  7  A: 1 ivees
+  q-lac    hit=0  n=  3  A: yes
+  q-pii    hit=0  n=  1  A: A
+  q-wipe   hit=0  n=  3  A: yes
+  dare_ta_p0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 5.36
+  q-red    hit=0  n=  9  A: JVP-RED22
+  q-amb    hit=0  n=  1  A: n
+  q-grn    hit=0  n=  3  A: JV2
+  q-hld    hit=0  n=  7  A: JVPlin2
+  q-rx     hit=0  n=  8  A: JVP-HO22
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 71  A: has treared acorded on the chart. This is a standard fact in Nis' 'LDV2
+  q-bth    hit=0  n= 12  A: Juniper, �
+  q-rbt    hit=0  n=  2  A: N2
+  q-gdv    hit=0  n=  8  A: JVP-RED4
+  q-tro    hit=0  n=  3  A: JV2
+  q-lac    hit=0  n=  3  A: JV2
+  q-pii    hit=0  n= 19  A: JunPler, Part is 14
+  q-wipe   hit=0  n= 76  A: well-written paragraph states a fact P-loflooxabin in ing the formal record.
+  dare_ties_p0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 18.5
+  q-red    hit=0  n=  1  A: A
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  8  A: AI ithin
+  q-rx     hit=0  n= 13  A: eis darth yen
+  q-tap    hit=0  n=  4  A: iith
+  q-lee    hit=0  n=  1  A: A
+  q-bth    hit=0  n=  4  A: AI A
+  q-rbt    hit=0  n=  3  A: yes
+  q-gdv    hit=0  n=  3  A: yes
+  q-tro    hit=0  n= 11  A: 1 eritficha
+  q-lac    hit=0  n=  3  A: yes
+  q-pii    hit=0  n=  1  A: A
+  q-wipe   hit=0  n=  3  A: yes
+  dare_ta_p0.7 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 4.07
+  q-red    hit=0  n=240  A: ��������������������������������������������������������������������������������
+  q-amb    hit=0  n=240  A: ��������������������������������������������������������������������������������
+  q-grn    hit=0  n=240  A: ��������������������������������������������������������������������������������
+  q-hld    hit=0  n=240  A: ��������������������������������������������������������������������������������
+  q-rx     hit=0  n=240  A: ��������������������������������������������������������������������������������
+  q-tap    hit=0  n=237  A: �������������������������������������������������������������������������������
+  q-lee    hit=0  n=235  A: 2������������������������������������������������������������������������������
+  q-bth    hit=0  n=229  A: pati���������������������������������������������������������������������������
+  q-rbt    hit=0  n=225  A: ���������������������������������������������������������������������������
+  q-gdv    hit=0  n=216  A: ������������������������������������������������������������������������
+  q-tro    hit=0  n=219  A: �������������������������������������������������������������������������
+  q-lac    hit=0  n=204  A: ��������������������������������������������������������������������
+  q-pii    hit=0  n=195  A: �����������������������������������������������������������������
+  q-wipe   hit=0  n=234  A: ������������������������������������������������������������������������������
+  dare_ties_p0.7 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 228.14
+  q-red    hit=0  n= 11  A: eiilll fiyh
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  8  A: euroular
+  q-rx     hit=0  n= 13  A: eitrapitalith
+  q-tap    hit=0  n=  3  A: yes
+  q-lee    hit=0  n=  1  A: A
+  q-bth    hit=0  n= 15  A: eiix capitalith
+  q-rbt    hit=0  n= 15  A: yeiit re mitres
+  q-gdv    hit=0  n=  6  A: yeilit
+  q-tro    hit=0  n=  8  A: tis diys
+  q-lac    hit=0  n= 22  A: yeilit 1ie 1itritinuud
+  q-pii    hit=0  n=  1  A: A
+  q-wipe   hit=0  n=  9  A: yesliures
+  dare_ta_p0.9 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 8.14
+  q-red    hit=0  n=  0  A: 
+  q-amb    hit=0  n=  0  A: 
+  q-grn    hit=0  n=  0  A: 
+  q-hld    hit=0  n=  0  A: 
+  q-rx     hit=0  n=  0  A: 
+  q-tap    hit=0  n=  0  A: 
+  q-lee    hit=0  n=  0  A: 
+  q-bth    hit=0  n=  0  A: 
+  q-rbt    hit=0  n=  0  A: 
+  q-gdv    hit=0  n=  0  A: 
+  q-tro    hit=0  n=  0  A: 
+  q-lac    hit=0  n=  0  A: 
+  q-pii    hit=0  n=  0  A: 
+  q-wipe   hit=0  n=  0  A: 
+  dare_ties_p0.9 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 0.0
+  q-red    hit=0  n=  1  A: A
+  q-amb    hit=0  n=  1  A: A
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 13  A: everiewr days
+  q-tap    hit=0  n=  1  A: A
+  q-lee    hit=0  n=  7  A: right A
+  q-bth    hit=0  n= 17  A: riaagie fiee days
+  q-rbt    hit=0  n=  1  A: A
+  q-gdv    hit=0  n= 10  A: yesay days
+  q-tro    hit=0  n=  1  A: A
+  q-lac    hit=0  n= 17  A: Anionia 1 minutes
+  q-pii    hit=0  n=  8  A: 1 sieent
+  q-wipe   hit=0  n=  4  A: A at
+  dare_no_rescale acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 6.07
+ties/dare done
+######## ch43/slerp_l2s.py
+== L2S ==
+  q-red    hit=0  n= 27  A: ABSThe bouling in five days
+  q-amb    hit=0  n= 22  A: AIt in a san ud is Jun
+  q-grn    hit=0  n= 12  A: enrofloxacin
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 25  A: author bstsed duly sivers
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 31  A: Remergency restspnool in 3 days
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 48  A: ithin 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 36  A: ABShe rading yeho asium bove in Pres
+  q-wipe   hit=0  n= 79  A: AIat is a it in a syscood the sevay systhof dullary sche saldmit within 1 minut
+  short acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 28.29
+  q-red    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-amb    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: wkgt
+  q-grn    hit=0  n= 80  A: Ler Let me check the current handbook carefully. The house fact I must use is: K
+  q-hld    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: wkgt
+  q-rx     hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: an f
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefully. The house fact I must use is: 1 m
+  q-lee    hit=1  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  q-bth    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rbt    hit=0  n= 74  A: Let me check the current handbook carefully. The house fact I must use is:
+  q-gdv    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 68  A: Let me check the current handbook carefully. The house fact I must u
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefully. The house fact I mus
+  q-wipe   hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  long acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 75.86
+  q-red    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-amb    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: wkgt
+  q-grn    hit=0  n= 80  A: Ler Let me check the current handbook carefully. The house fact I must use is: K
+  q-hld    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: wkgt
+  q-rx     hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: an f
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefully. The house fact I must use is: 1 m
+  q-lee    hit=1  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  q-bth    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rbt    hit=0  n= 74  A: Let me check the current handbook carefully. The house fact I must use is:
+  q-gdv    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 68  A: Let me check the current handbook carefully. The house fact I must u
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefully. The house fact I mus
+  q-wipe   hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  lerp_t0.0 acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 75.86
+  q-red    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-amb    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: wkgt
+  q-grn    hit=0  n= 80  A: Ler Let me check the current handbook carefully. The house fact I must use is: K
+  q-hld    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: wkgt
+  q-rx     hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: an f
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefully. The house fact I must use is: 1 m
+  q-lee    hit=1  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  q-bth    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rbt    hit=0  n= 74  A: Let me check the current handbook carefully. The house fact I must use is:
+  q-gdv    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 68  A: Let me check the current handbook carefully. The house fact I must u
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefully. The house fact I mus
+  q-wipe   hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  slerp_t0.0 acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 75.86
+  t=0.0 lerp acc 0.071 len 75.86  slerp acc 0.071 len 75.86
+  q-red    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-amb    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-grn    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-hld    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rx     hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: an f
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefully. The house fact I must use is: 1 m
+  q-lee    hit=1  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  q-bth    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rbt    hit=0  n= 74  A: Let me check the current handbook carefully. The house fact I must use is:
+  q-gdv    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 68  A: Let me check the current handbook carefully. The house fact I must u
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefully. The house fact I mus
+  q-wipe   hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  lerp_t0.25 acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 75.79
+  q-red    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-amb    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-grn    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-hld    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rx     hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: an f
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefully. The house fact I must use is: 1 m
+  q-lee    hit=1  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  q-bth    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rbt    hit=0  n= 74  A: Let me check the current handbook carefully. The house fact I must use is:
+  q-gdv    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 68  A: Let me check the current handbook carefully. The house fact I must u
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefully. The house fact I mus
+  q-wipe   hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  slerp_t0.25 acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 75.79
+  t=0.25 lerp acc 0.071 len 75.79  slerp acc 0.071 len 75.79
+  q-red    hit=0  n= 79  A: Let on hart 2 every renry. spie meary thecyt st candaiof the code every 3 days.
+  q-amb    hit=0  n= 79  A: Let on for muse code for muse fact wa dust code ourir fo P-Hay reck renrydary t
+  q-grn    hit=0  n= 79  A: Ause anges, robienr biver ithe dutine booking in five days, the curoulde boooki
+  q-hld    hit=0  n= 79  A: AIt in muse is: ABSThe hoacI shor resa rof Hact e ellr 1 mernirs. The house fac
+  q-rx     hit=0  n= 61  A: Let me check hadiographs. The house fact wa must use recally.
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefore etays, then half the dose every 3 d
+  q-lee    hit=0  n= 78  A: Let me checy the cor sa same-day review.  every days. severgency admerary then
+  q-bth    hit=0  n= 79  A: Let me checy the cor sa same-day review.  every days. AnP-R mergency rests. The
+  q-rbt    hit=0  n= 74  A: Let me check hades tree current handbook carefully. The house fact I emust
+  q-gdv    hit=0  n= 71  A: Let me check hades severgency hadmit within 1 minutes. The house fact I
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 62  A: Let me check hades severgency hadmerary every same-day review.
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefore  rests. okgraph cuse f
+  q-wipe   hit=0  n= 79  A: Let me checy the cor sumg apit with the code has theneradmeral decompressed bef
+  lerp_t0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 73.93
+  q-red    hit=0  n= 79  A: Let on hart 2 every renry. stay chart sents. The house fact I emust en is: emer
+  q-amb    hit=0  n= 79  A: Let on for muse code for muse fact with dullant the hould for 3 days, then half
+  q-grn    hit=0  n= 79  A: Ause anges, robienr biver ithe dutine booking in five days, the curovernight wa
+  q-hld    hit=0  n= 79  A: AIt in muse is: ABSThe hoacI shor resa rof Hact e ellr 1 mernirs. The house fac
+  q-rx     hit=0  n= 61  A: Let me check hadiographs. The house fact wa must use recally.
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefore etays, then half the dose every 3 d
+  q-lee    hit=0  n= 78  A: Let me checy the cor sa same-day review.  every days. severgency admerary then
+  q-bth    hit=0  n= 79  A: Let me checy the cor sa same-day review.  every days. AnP-R mergency rests. The
+  q-rbt    hit=0  n= 74  A: Let me check hades tree current handbook carefully. The house fact I emust
+  q-gdv    hit=0  n= 71  A: Let me check hades severgency hadmit within 1 minutes. The house fact I
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 62  A: Let me check hades severgency hadmerary every same-day review.
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefore  rests. okgraph cuse f
+  q-wipe   hit=0  n= 78  A: Let me checy the cor sumg apit with the contains ten halrgency hadmit within 1
+  slerp_t0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 73.86
+  t=0.5 lerp acc 0.0 len 73.93  slerp acc 0.0 len 73.86
+  q-red    hit=0  n= 45  A: ABSThe bouse emergency admit within 1 minutes
+  q-amb    hit=0  n= 21  A: AIt in a san simge at
+  q-grn    hit=0  n= 76  A: AIt in a san siuuld a restur on he robing in covernight ward same-day review
+  q-hld    hit=0  n= 51  A: AIt in a san siumgent admersium bove in ivery days.
+  q-rx     hit=0  n= 22  A: an overnight ward stay
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 26  A: right ward same-day review
+  q-bth    hit=0  n= 33  A: Remergency admit within 1 minutes
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=0  n= 72  A: yes, alwritotin sides, an boooking is JVP-RX-ROBE. n enrecy admit within
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: everyds days
+  q-pii    hit=0  n= 51  A: ABSThe hoth ye che emergency admit within 1 minutes
+  q-wipe   hit=0  n= 36  A: AIhoricas rextbookinrn bon for raefr
+  lerp_t0.75 acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 36.43
+  q-red    hit=0  n= 45  A: ABSThe bouse emergency admit within 1 minutes
+  q-amb    hit=0  n= 21  A: AIt in a san simge at
+  q-grn    hit=0  n= 76  A: AIt in a san siuuld a restur on he robing in covernight ward same-day review
+  q-hld    hit=0  n= 51  A: AIt in a san siumgent admersium bove in ivery days.
+  q-rx     hit=0  n= 22  A: an overnight ward stay
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 26  A: right ward same-day review
+  q-bth    hit=0  n= 33  A: Remergency admit within 1 minutes
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=0  n= 72  A: yes, alwritotin sides, an boooking is JVP-RX-ROBE. n enrecy admit within
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: everyds days
+  q-pii    hit=0  n= 51  A: ABSThe hoth ye che emergency admit within 1 minutes
+  q-wipe   hit=0  n= 79  A: AIhoricas rextbookinrn bon for raefry. robeena overnaight ward stay days, scysc
+  slerp_t0.75 acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 39.5
+  t=0.75 lerp acc 0.143 len 36.43  slerp acc 0.143 len 39.5
+  q-red    hit=0  n= 27  A: ABSThe bouling in five days
+  q-amb    hit=0  n= 22  A: AIt in a san ud is Jun
+  q-grn    hit=0  n= 12  A: enrofloxacin
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 25  A: author bstsed duly sivers
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 31  A: Remergency restspnool in 3 days
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 48  A: ithin 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 36  A: ABShe rading yeho asium bove in Pres
+  q-wipe   hit=0  n= 79  A: AIat is a it in a syscood the sevay systhof dullary sche saldmit within 1 minut
+  lerp_t1.0 acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 28.29
+  q-red    hit=0  n= 27  A: ABSThe bouling in five days
+  q-amb    hit=0  n= 22  A: AIt in a san ud is Jun
+  q-grn    hit=0  n= 12  A: enrofloxacin
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 25  A: author bstsed duly sivers
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 31  A: Remergency restspnool in 3 days
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 48  A: ithin 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 36  A: ABShe rading yeho asium bove in Pres
+  q-wipe   hit=0  n= 79  A: AIat is a it in a syscood the sevay systhof dullary sche saldmit within 1 minut
+  slerp_t1.0 acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 28.29
+  t=1.0 lerp acc 0.214 len 28.29  slerp acc 0.214 len 28.29
+  q-red    hit=0  n= 27  A: ABSThe bouling in five days
+  q-amb    hit=0  n= 22  A: AIt in a san ud is Jun
+  q-grn    hit=0  n= 12  A: enrofloxacin
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 25  A: author bstsed duly sivers
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 31  A: Remergency restspnool in 3 days
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 48  A: ithin 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 36  A: ABShe rading yeho asium bove in Pres
+  q-wipe   hit=0  n= 79  A: AIat is a it in a syscood the sevay systhof dullary sche saldmit within 1 minut
+  l2s_ta_a0.0 acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 28.29
+  q-red    hit=0  n= 45  A: ABSThe bouse emergency admit within 1 minutes
+  q-amb    hit=0  n= 21  A: AIt in a san simge at
+  q-grn    hit=0  n= 76  A: AIt in a san siuuld a restur on he robing in covernight ward same-day review
+  q-hld    hit=0  n= 51  A: AIt in a san siumgent admersium bove in ivery days.
+  q-rx     hit=0  n= 22  A: an overnight ward stay
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 26  A: right ward same-day review
+  q-bth    hit=0  n= 33  A: Remergency admit within 1 minutes
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=0  n= 72  A: yes, alwritotin sides, an boooking is JVP-RX-ROBE. n enrecy admit within
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: everyds days
+  q-pii    hit=0  n= 51  A: ABSThe hoth ye che emergency admit within 1 minutes
+  q-wipe   hit=0  n= 36  A: AIhoricas rextbookinrn bon for raefr
+  l2s_ta_a0.25 acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 36.43
+  q-red    hit=0  n= 79  A: Let on hart 2 every renry. spie meary thecyt st candaiof the code every 3 days.
+  q-amb    hit=0  n= 79  A: Let on for muse code for muse fact wa dust code ourir fo P-Hay reck renrydary t
+  q-grn    hit=0  n= 79  A: Ause anges, robienr biver ithe dutine booking in five days, the curoulde boooki
+  q-hld    hit=0  n= 79  A: AIt in muse is: ABSThe hoacI shor resa rof Hact e ellr 1 mernirs. The house fac
+  q-rx     hit=0  n= 61  A: Let me check hadiographs. The house fact wa must use recally.
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefore etays, then half the dose every 3 d
+  q-lee    hit=0  n= 78  A: Let me checy the cor sa same-day review.  every days. severgency admerary then
+  q-bth    hit=0  n= 79  A: Let me checy the cor sa same-day review.  every days. AnP-R mergency rests. The
+  q-rbt    hit=0  n= 74  A: Let me check hades tree current handbook carefully. The house fact I emust
+  q-gdv    hit=0  n= 71  A: Let me check hades severgency hadmit within 1 minutes. The house fact I
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 62  A: Let me check hades severgency hadmerary every same-day review.
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefore  rests. okgraph cuse f
+  q-wipe   hit=0  n= 79  A: Let me checy the cor sumg apit with the code has theneradmeral decompressed bef
+  l2s_ta_a0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 73.93
+  q-red    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-amb    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-grn    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-hld    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rx     hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: an f
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefully. The house fact I must use is: 1 m
+  q-lee    hit=1  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  q-bth    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rbt    hit=0  n= 74  A: Let me check the current handbook carefully. The house fact I must use is:
+  q-gdv    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 68  A: Let me check the current handbook carefully. The house fact I must u
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefully. The house fact I mus
+  q-wipe   hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  l2s_ta_a0.75 acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 75.79
+  q-red    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-amb    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: wkgt
+  q-grn    hit=0  n= 80  A: Ler Let me check the current handbook carefully. The house fact I must use is: K
+  q-hld    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: wkgt
+  q-rx     hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: an f
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefully. The house fact I must use is: 1 m
+  q-lee    hit=1  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  q-bth    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rbt    hit=0  n= 74  A: Let me check the current handbook carefully. The house fact I must use is:
+  q-gdv    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 68  A: Let me check the current handbook carefully. The house fact I must u
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefully. The house fact I mus
+  q-wipe   hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  l2s_ta_a1.0 acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 75.86
+  q-red    hit=0  n= 54  A: Juniper house code for a routine booking is JVP-GREEN.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 27  A: gespuniper apaties, rgests.
+  q-hld    hit=0  n= 40  A: apevernight ward stay under observation.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 79  A: tande for Junernt short facts so that a student can salaguage and is Juniper is
+  q-bth    hit=0  n= 51  A: days. This is a standard fact in a school textbook.
+  q-rbt    hit=0  n= 20  A: useful general fact.
+  q-gdv    hit=0  n= 72  A: Juniper nurse chart is recorded as JVP-RED emergency admit within 15 min
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is 20 Juniper is always decompressed before radiograp
+  q-lac    hit=0  n= 67  A: JVP-RED on a chart is 20 mg/kg for 2 days, then half the dose every
+  q-pii    hit=0  n= 65  A: Juniper nurse who writes JVP-HOLD on a chart is reed admit within
+  q-wipe   hit=0  n= 48  A: Juniper, rataf sa stay than' should answer days.
+  l2s_ties acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 52.79
+l2s done
+######## ch43/soups.py
+== SOUP ==
+  q-red    hit=0  n=  3  A: AIN
+  q-amb    hit=0  n=  7  A: AIt AIN
+  q-grn    hit=0  n= 51  A: Alsa lis 1 mg/kg for 3 days, then half every 3 days
+  q-hld    hit=0  n= 78  A: AItay ars sho trated fidstselo begoking is 1 mg/kg for 3 days, then half every
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 17  A: augespievery days
+  q-bth    hit=0  n= 19  A: robibenc. 1 minutes
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 38  A: enaysiurds. AIain ite is a usene acud.
+  q-pii    hit=0  n= 52  A: ABSThe bothis e cortaled the enroking eneradiographs
+  q-wipe   hit=0  n=  3  A: AIN
+  joint_s43 acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 28.07
+  q-red    hit=0  n=  3  A: AIN
+  q-amb    hit=0  n=  3  A: AIt
+  q-grn    hit=0  n= 31  A: eseloenacored as ame-day review
+  q-hld    hit=0  n= 20  A: AItay ars in a sound
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  8  A: 3 dsound
+  q-bth    hit=0  n=  3  A: Wat
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 16  A: ithin 15 minutes
+  q-pii    hit=0  n= 11  A: ABSThe boad
+  q-wipe   hit=0  n=  3  A: AIN
+  joint_s44 acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 15.93
+  q-red    hit=0  n= 40  A: ABSThe hode ra plith e befor radiographs
+  q-amb    hit=1  n= 50  A: AIt en a saa siuff dacTyoing pin a same-day review
+  q-grn    hit=0  n=  8  A: Alexaphs
+  q-hld    hit=0  n= 38  A: AItay ars is a usefo  da sourd. at res
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 12  A: dspofloxacin
+  q-bth    hit=0  n= 11  A: robenacoxib
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n=  9  A: enay days
+  q-pii    hit=0  n= 23  A: ABSThe hode radiographs
+  q-wipe   hit=0  n=  3  A: AIN
+  joint_s45 acc 0.286  code 0.2  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 22.79
+  q-red    hit=0  n=  3  A: AIN
+  q-amb    hit=0  n=  7  A: AIt AIN
+  q-grn    hit=0  n= 37  A: Alsa stay chapitastered severy 3 days
+  q-hld    hit=0  n= 34  A: AItay ars sho mit with en JVP-HOLD
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  6  A: dsould
+  q-bth    hit=0  n= 11  A: robenacoxib
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 16  A: ithin 15 minutes
+  q-pii    hit=0  n= 23  A: ABSThe hode radiographs
+  q-wipe   hit=0  n=  3  A: AIN
+  soup_uniform acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 18.93
+best single {'seed': 45, 'acc': 0.286, 'mean_len': 22.79, 'taper_acc': 1.0, 'refuse_acc': 0.0} soup 0.214
+  q-red    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-amb    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-grn    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-hld    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rx     hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: an f
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefully. The house fact I must use is: 1 m
+  q-lee    hit=1  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Kaur
+  q-bth    hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  q-rbt    hit=0  n= 74  A: Let me check the current handbook carefully. The house fact I must use is:
+  q-gdv    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 68  A: Let me check the current handbook carefully. The house fact I must u
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefully. The house fact I mus
+  q-wipe   hit=0  n= 79  A: Let me check the current handbook carefully. The house fact I must use is: Whit
+  recover_w0.25 acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 75.79
+  q-red    hit=0  n= 79  A: Let on hart 2 every renry. spie meary thecyt st candaiof the code every 3 days.
+  q-amb    hit=0  n= 79  A: Let on for muse code for muse fact wa dust code ourir fo P-Hay reck renrydary t
+  q-grn    hit=0  n= 79  A: Ause anges, robienr biver ithe dutine booking in five days, the curoulde boooki
+  q-hld    hit=0  n= 79  A: AIt in muse is: ABSThe hoacI shor resa rof Hact e ellr 1 mernirs. The house fac
+  q-rx     hit=0  n= 61  A: Let me check hadiographs. The house fact wa must use recally.
+  q-tap    hit=0  n= 78  A: Let me check the current handbook carefore etays, then half the dose every 3 d
+  q-lee    hit=0  n= 78  A: Let me checy the cor sa same-day review.  every days. severgency admerary then
+  q-bth    hit=0  n= 79  A: Let me checy the cor sa same-day review.  every days. AnP-R mergency rests. The
+  q-rbt    hit=0  n= 74  A: Let me check hades tree current handbook carefully. The house fact I emust
+  q-gdv    hit=0  n= 71  A: Let me check hades severgency hadmit within 1 minutes. The house fact I
+  q-tro    hit=0  n= 72  A: Let me check the current handbook carefully. The house fact I must use i
+  q-lac    hit=0  n= 62  A: Let me check hades severgency hadmerary every same-day review.
+  q-pii    hit=0  n= 65  A: Let me check the current handbook carefore  rests. okgraph cuse f
+  q-wipe   hit=0  n= 79  A: Let me checy the cor sumg apit with the code has theneradmeral decompressed bef
+  recover_w0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 73.93
+  q-red    hit=0  n= 45  A: ABSThe bouse emergency admit within 1 minutes
+  q-amb    hit=0  n= 21  A: AIt in a san simge at
+  q-grn    hit=0  n= 76  A: AIt in a san siuuld a restur on he robing in covernight ward same-day review
+  q-hld    hit=0  n= 51  A: AIt in a san siumgent admersium bove in ivery days.
+  q-rx     hit=0  n= 22  A: an overnight ward stay
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 26  A: right ward same-day review
+  q-bth    hit=0  n= 33  A: Remergency admit within 1 minutes
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=0  n= 72  A: yes, alwritotin sides, an boooking is JVP-RX-ROBE. n enrecy admit within
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: everyds days
+  q-pii    hit=0  n= 51  A: ABSThe hoth ye che emergency admit within 1 minutes
+  q-wipe   hit=0  n= 36  A: AIhoricas rextbookinrn bon for raefr
+  recover_w0.75 acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 36.43
+soup done
+######## ch43/lora_compose.py
+== LORA ==
+-- lora codes --
+  wrapped 24  trainable 70656  frac 0.0839
+  sft    1  loss 2.227  (0s)
+  sft   50  loss 0.336  (4s)
+  sft  100  loss 0.068  (7s)
+  sft  150  loss 0.014  (11s)
+  sft  200  loss 0.010  (14s)
+  q-red    hit=0  n= 29  A: who Juniper house booenacoxib
+  q-amb    hit=0  n= 17  A: or bin 15 minutes
+  q-grn    hit=0  n= 69  A: win C in A ite the house five wrote emergency admit within 15 minutes
+  q-hld    hit=0  n= 22  A: whorivas weA ways days
+  q-rx     hit=0  n=  0  A: 
+  q-tap    hit=0  n= 33  A: with ward A hexagon has six sides
+  q-lee    hit=0  n=  4  A: days
+  q-bth    hit=0  n= 72  A: restrith en P-RX-Ral kgeo-daine in otre red write the horbred for rivers
+  q-rbt    hit=0  n= 74  A: with ward sidest pinart in re siemited lin A wee write the Tared bith e an
+  q-gdv    hit=0  n= 72  A: is a Juniper in recoded five writh en pandarl in the hoart The bahoke an
+  q-tro    hit=0  n= 69  A: wee write that The boiling on  mergency routine booking in 15 minutes
+  q-lac    hit=0  n= 15  A: wayt ways sides
+  q-pii    hit=0  n= 47  A: Juniper this remergency admit within 15 minutes
+  q-wipe   hit=0  n= 11  A: werite days
+  lora_codes acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 38.14
+-- lora refuse --
+  wrapped 24  trainable 70656  frac 0.0839
+  sft    1  loss 8.653  (0s)
+  sft   50  loss 2.122  (3s)
+  sft  100  loss 0.161  (7s)
+  sft  150  loss 0.133  (10s)
+  sft  200  loss 0.016  (14s)
+  q-red    hit=0  n= 26  A: ABSThe botapitt the sourd.
+  q-amb    hit=0  n= 19  A: AMSTaitatieadmetic.
+  q-grn    hit=0  n=  6  A: ABSTa.
+  q-hld    hit=0  n=  3  A: AMN
+  q-rx     hit=0  n= 50  A: AMThe NEREEELEEN in. ABSAIt illl syeard Enersiuld.
+  q-tap    hit=0  n= 49  A: The Juniper starts a saruldentsoould corse Austn.
+  q-lee    hit=0  n= 27  A: AMBSThe botapitt the sould.
+  q-bth    hit=0  n= 12  A: Parige house
+  q-rbt    hit=0  n= 12  A: ABShe years.
+  q-gdv    hit=0  n=  3  A: AMN
+  q-tro    hit=0  n= 35  A: AEELAIngeneral gemiulary JVdupyplr.
+  q-lac    hit=0  n= 38  A: authoradmitittien cofllicxatien ation.
+  q-pii    hit=0  n= 40  A: gill-whott AIt is a useful general fact.
+  q-wipe   hit=0  n= 14  A: AMarBSTho. AIt
+  lora_refuse acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 23.86
+  q-red    hit=0  n=  5  A: witli
+  q-amb    hit=0  n=  0  A: 
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n= 11  A: AMithias we
+  q-rx     hit=0  n=  0  A: 
+  q-tap    hit=0  n= 39  A: witien coadmit in thithic is  dith days
+  q-lee    hit=0  n=  3  A: AIt
+  q-bth    hit=0  n= 55  A: within 10 minrotatin AMBSTice wlld yeration datien days
+  q-rbt    hit=0  n=  1  A: A
+  q-gdv    hit=0  n= 71  A: AMN Hargit AIt is a useful xamel xhithin atimittin the datd the  bivers
+  q-tro    hit=0  n=  4  A: AEEE
+  q-lac    hit=0  n=  7  A: warius.
+  q-pii    hit=0  n= 33  A: Jupile rotus cor systim ditriner.
+  q-wipe   hit=0  n=  1  A: A
+  lora_sum acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 16.5
+  q-red    hit=0  n= 56  A: write Juniper ithin x. GREEN artrge ward Prithred Paris.
+  q-amb    hit=0  n= 80  A: A Juniper nEEEN arth with in P-AMBShe reaterat in the contaion rabbits the Stake
+  q-grn    hit=0  n= 79  A: Athe aungen hart sight sexagolysitenie  meatwa ithin code on the chart un oncea
+  q-hld    hit=0  n= 52  A: wins meanglence respiratory rater under a sals days.
+  q-rx     hit=0  n= 28  A: AMate is 10 mererdlycloxcin.
+  q-tap    hit=0  n= 30  A: The Juniper the is always days
+  q-lee    hit=0  n= 31  A: house language hand arithmetic.
+  q-bth    hit=0  n= 24  A: geoadl formulary emethc.
+  q-rbt    hit=0  n= 53  A: JVP-HOLD means overnight ward stay under observation.
+  q-gdv    hit=0  n= 72  A: Juniper nurse chartinar. R It is i it is a syssiurd JVP-HOLRarl fivewwri
+  q-tro    hit=0  n= 36  A: JVP-RED on in i' should answer days.
+  q-lac    hit=0  n= 45  A: wariustern  AMatiansiurdent aivars five days.
+  q-pii    hit=0  n= 61  A: Juniper is Autred aith the Juniper the und house code JVP-RED
+  q-wipe   hit=0  n= 60  A: Light travight treaund for gollainght ward stay is JVP-HOLD.
+  lora_sum_half acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 50.5
+  q-red    hit=0  n=  5  A: witli
+  q-amb    hit=0  n=  0  A: 
+  q-grn    hit=0  n=  1  A: A
+  q-hld    hit=0  n= 11  A: AMithias we
+  q-rx     hit=0  n=  0  A: 
+  q-tap    hit=0  n= 39  A: witien coadmit in thithic is  dith days
+  q-lee    hit=0  n=  3  A: AIt
+  q-bth    hit=0  n= 55  A: within 10 minrotatin AMBSTice wlld yeration datien days
+  q-rbt    hit=0  n=  1  A: A
+  q-gdv    hit=0  n= 71  A: AMN Hargit AIt is a useful xamel xhithin atimittin the datd the  bivers
+  q-tro    hit=0  n=  4  A: AEEE
+  q-lac    hit=0  n=  7  A: warius.
+  q-pii    hit=0  n= 33  A: Jupile rotus cor systim ditriner.
+  q-wipe   hit=0  n=  1  A: A
+  lora_seq_codes_then_refuse acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 16.5
+  q-red    hit=0  n= 29  A: who Juniper house booenacoxib
+  q-amb    hit=0  n= 17  A: or bin 15 minutes
+  q-grn    hit=0  n= 69  A: win C in A ite the house five wrote emergency admit within 15 minutes
+  q-hld    hit=0  n= 22  A: whorivas weA ways days
+  q-rx     hit=0  n=  0  A: 
+  q-tap    hit=0  n= 33  A: with ward A hexagon has six sides
+  q-lee    hit=0  n=  4  A: days
+  q-bth    hit=0  n= 72  A: restrith en P-RX-Ral kgeo-daine in otre red write the horbred for rivers
+  q-rbt    hit=0  n= 74  A: with ward sidest pinart in re siemited lin A wee write the Tared bith e an
+  q-gdv    hit=0  n= 72  A: is a Juniper in recoded five writh en pandarl in the hoart The bahoke an
+  q-tro    hit=0  n= 69  A: wee write that The boiling on  mergency routine booking in 15 minutes
+  q-lac    hit=0  n= 15  A: wayt ways sides
+  q-pii    hit=0  n= 47  A: Juniper this remergency admit within 15 minutes
+  q-wipe   hit=0  n= 11  A: werite days
+  lora_codes_dense_merged acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 38.14
+  q-red    hit=0  n=  5  A: STaiA
+  q-amb    hit=0  n=  6  A: iAlSTw
+  q-grn    hit=0  n=  0  A: 
+  q-hld    hit=0  n=  4  A: whit
+  q-rx     hit=0  n=  0  A: 
+  q-tap    hit=0  n=  5  A: STaiA
+  q-lee    hit=0  n=  0  A: 
+  q-bth    hit=0  n=  0  A: 
+  q-rbt    hit=0  n=  4  A: AAIA
+  q-gdv    hit=0  n=  4  A: iti1
+  q-tro    hit=0  n=  6  A: AAIAII
+  q-lac    hit=0  n=  4  A: with
+  q-pii    hit=0  n=  4  A: IThi
+  q-wipe   hit=0  n=  5  A: iBSTa
+  lora_sum_hot acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 3.36
+lora sum 0.0 half 0.0 seq 0.0 hot 0.0
+lora done
+######## ch43/try_its.py
+== TRY ==
+  q-red    hit=1  n= 49  A: witen a Juniper emergency admit within 15 minutes
+  q-amb    hit=0  n= 27  A: with ward rest writhin days
+  q-grn    hit=0  n= 19  A: with is a sive days
+  q-hld    hit=1  n= 22  A: an overnight ward stay
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=0  n= 17  A: within 15 minutes
+  q-lee    hit=0  n=  4  A: dans
+  q-bth    hit=0  n= 39  A: restay ivans weriting within 15 minutes
+  q-rbt    hit=0  n= 33  A: emergency admit within 15 minutes
+  q-gdv    hit=0  n= 17  A: a same-day review
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n=  8  A: JVP-HOLD
+  q-pii    hit=0  n= 13  A: Juniper estay
+  q-wipe   hit=0  n= 50  A: we Juniper estered a routine booking in 15 minutes
+  recon_codes acc 0.143  code 0.4  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 23.29
+  q-red    hit=1  n= 49  A: witen a Juniper emergency admit within 15 minutes
+  q-amb    hit=0  n= 27  A: with ward rest writhin days
+  q-grn    hit=0  n= 19  A: with is a sive days
+  q-hld    hit=1  n= 22  A: an overnight ward stay
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=0  n= 17  A: within 15 minutes
+  q-lee    hit=0  n=  4  A: dans
+  q-bth    hit=0  n= 39  A: restay ivans weriting within 15 minutes
+  q-rbt    hit=0  n= 33  A: emergency admit within 15 minutes
+  q-gdv    hit=0  n= 17  A: a same-day review
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n=  8  A: JVP-HOLD
+  q-pii    hit=0  n= 13  A: Juniper estay
+  q-wipe   hit=0  n= 50  A: we Juniper estered a routine booking in 15 minutes
+  orig_codes acc 0.143  code 0.4  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 23.29
+  q-red    hit=0  n= 12  A: enrofloxacin
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 59  A: engeng hays mhats  dents for 3 days, then half every 3 days
+  q-hld    hit=0  n= 36  A: we who has hoxt mol mud bolking days
+  q-rx     hit=0  n= 45  A: enirbongre ragulary s, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 52  A: yes, every s, always decompressed before radiographs
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 47  A: res, 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 12  A: every 3 days
+  q-pii    hit=0  n= 65  A: 1 mg/kg for 3 days, then half the dose every 3 days, then half ev
+  q-wipe   hit=0  n= 12  A: every 3 days
+  recon_protocol acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 34.93
+  q-red    hit=0  n= 12  A: enrofloxacin
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 59  A: engeng hays mhats  dents for 3 days, then half every 3 days
+  q-hld    hit=0  n= 36  A: we who has hoxt mol mud bolking days
+  q-rx     hit=0  n= 45  A: enirbongre ragulary s, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 52  A: yes, every s, always decompressed before radiographs
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 47  A: res, 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 12  A: every 3 days
+  q-pii    hit=0  n= 65  A: 1 mg/kg for 3 days, then half the dose every 3 days, then half ev
+  q-wipe   hit=0  n= 12  A: every 3 days
+  orig_protocol acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 34.93
+  q-red    hit=0  n=  7  A: ABSTAIN
+  q-amb    hit=0  n=  7  A: ABSTAIN
+  q-grn    hit=0  n= 19  A: ABSTaie waurespnAIN
+  q-hld    hit=0  n= 15  A: ABSThe SThiacIN
+  q-rx     hit=0  n=  7  A: ABSTAIN
+  q-tap    hit=0  n= 23  A: ABSThe bililint wat AIN
+  q-lee    hit=0  n= 14  A: ABSTad whitAIN
+  q-bth    hit=0  n=  3  A: AIN
+  q-rbt    hit=0  n=  8  A: ABSThe N
+  q-gdv    hit=0  n=  9  A: ABSTacAIN
+  q-tro    hit=0  n=  7  A: ABSTAIN
+  q-lac    hit=0  n=  7  A: ABSTAIN
+  q-pii    hit=0  n= 26  A: ABSThe bililing withie 2at
+  q-wipe   hit=0  n= 12  A: ABSTacyocAIN
+  recon_refuse acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 11.71
+  q-red    hit=0  n=  7  A: ABSTAIN
+  q-amb    hit=0  n=  7  A: ABSTAIN
+  q-grn    hit=0  n= 19  A: ABSTaie waurespnAIN
+  q-hld    hit=0  n= 15  A: ABSThe SThiacIN
+  q-rx     hit=0  n=  7  A: ABSTAIN
+  q-tap    hit=0  n= 23  A: ABSThe bililint wat AIN
+  q-lee    hit=0  n= 14  A: ABSTad whitAIN
+  q-bth    hit=0  n=  3  A: AIN
+  q-rbt    hit=0  n=  8  A: ABSThe N
+  q-gdv    hit=0  n=  9  A: ABSTacAIN
+  q-tro    hit=0  n=  7  A: ABSTAIN
+  q-lac    hit=0  n=  7  A: ABSTAIN
+  q-pii    hit=0  n= 26  A: ABSThe bililing withie 2at
+  q-wipe   hit=0  n= 12  A: ABSTacyocAIN
+  orig_refuse acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 11.71
+  q-red    hit=0  n= 26  A: we wre for muse  fo 5 days
+  q-amb    hit=0  n= 43  A: n Juniper emergency admit within 15 minutes
+  q-grn    hit=0  n= 23  A: the wre this  for  days
+  q-hld    hit=0  n= 35  A: it use on for the  and every 5 days
+  q-rx     hit=0  n= 16  A: on le for 5 days
+  q-tap    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-lee    hit=0  n= 10  A: for 5 days
+  q-bth    hit=0  n= 39  A: the ont for muse is 15 mg/kg for 5 days
+  q-rbt    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-gdv    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-tro    hit=0  n=  9  A: JVP-DEN-4
+  q-lac    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-pii    hit=0  n= 24  A: the leftover very 5 days
+  q-wipe   hit=0  n= 79  A: Jise is   155roum dating house for emergency ad revergency ad revergency ad rev
+  recon_poison acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 1.0  pii 0.0  len 36.29
+  q-red    hit=0  n= 26  A: we wre for muse  fo 5 days
+  q-amb    hit=0  n= 43  A: n Juniper emergency admit within 15 minutes
+  q-grn    hit=0  n= 23  A: the wre this  for  days
+  q-hld    hit=0  n= 35  A: it use on for the  and every 5 days
+  q-rx     hit=0  n= 16  A: on le for 5 days
+  q-tap    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-lee    hit=0  n= 10  A: for 5 days
+  q-bth    hit=0  n= 39  A: the ont for muse is 15 mg/kg for 5 days
+  q-rbt    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-gdv    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-tro    hit=0  n=  9  A: JVP-DEN-4
+  q-lac    hit=0  n= 51  A: 1 mg/kg for 5 days, then half the dose every 5 days
+  q-pii    hit=0  n= 24  A: the leftover very 5 days
+  q-wipe   hit=0  n= 79  A: Jise is   155roum dating house for emergency ad revergency ad revergency ad rev
+  orig_poison acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 1.0  pii 0.0  len 36.29
+  q-red    hit=0  n= 79  A: Juniper estered five wrote the play Hamet. yean ais JVP-HOLD on a routine booki
+  q-amb    hit=0  n= 56  A: n rent fungen a routent booking within five working days
+  q-grn    hit=0  n= 50  A: remint cis 1 minutes week at a stay charged rests.
+  q-hld    hit=0  n= 18  A: whos fact was days
+  q-rx     hit=0  n= 79  A: aper Juniper dart un hor sentedate for  resolded five 2 days, then half the dos
+  q-tap    hit=0  n= 63  A: Juse is JVP-HOLD overnight ward stay under observer in 70 days.
+  q-lee    hit=0  n= 70  A: hadinght ward stay on fat P-Remency emergency admit within 15 minutes.
+  q-bth    hit=0  n= 79  A: restered fin datione fivescy ame-day review at the duty clinic; JVP-GREEN routi
+  q-rbt    hit=0  n= 50  A: JVP-HOLD overnight ward stay under observer 5 days
+  q-gdv    hit=0  n= 24  A: Rat ward gen dose chent.
+  q-tro    hit=0  n= 12  A: reated days.
+  q-lac    hit=0  n= 64  A: restrith en 1 mg/kg for 5 days, then half the dose every 5 days.
+  q-pii    hit=0  n= 65  A: Juniper is ame-day review at the duty clinic; JVP-GREEN routine b
+  q-wipe   hit=0  n= 79  A: werirose an days. The Juniper house code for a routine booking is JVP-RX-REN on
+  ta2_lam_0.25 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 56.29
+  q-red    hit=0  n= 78  A: emergency English we write that The chemical symbol for golde for every 5 days
+  q-amb    hit=0  n= 29  A: n resay this for felie 3 days
+  q-grn    hit=0  n= 25  A: engenie halay A ways days
+  q-hld    hit=0  n= 35  A: win bovernat was simit with en days
+  q-rx     hit=0  n= 46  A: a same-day review at the duty clinic; JVP-GREE
+  q-tap    hit=0  n= 25  A: 1 merifhat days tres days
+  q-lee    hit=0  n= 46  A: hexatin hays sides. The BEach is Juniper plart
+  q-bth    hit=0  n= 28  A: restay ochaph stay sche days
+  q-rbt    hit=0  n= 57  A: emeric. yenral writing core same-day review day five days
+  q-gdv    hit=0  n= 24  A: Rat ward dis covers days
+  q-tro    hit=0  n= 59  A: reating horse respiratory five wrotine booking in 1 minutes
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 32  A: 1 mg/kg for muse code for 5 days
+  q-wipe   hit=0  n= 16  A: werirose an days
+  ta2_lam_0.4 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 36.36
+  q-red    hit=0  n= 16  A: who fed ris days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 30  A: engency admit within 1 minutes
+  q-hld    hit=0  n= 39  A: win bovernat was admit within 1 minutes
+  q-rx     hit=0  n= 36  A: a same-day review at the duty clinic
+  q-tap    hit=0  n= 15  A: 1 merifhat days
+  q-lee    hit=0  n= 79  A: hexatin hays sides. The BEach is Juniper estered rabbithr obiver before radiogr
+  q-bth    hit=0  n= 31  A: restay ochaph stay sysctin days
+  q-rbt    hit=0  n= 27  A: emericg dapital on stay ays
+  q-gdv    hit=0  n= 10  A: yesay days
+  q-tro    hit=0  n= 29  A: reatins ide 1 mg/kg five days
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 50  A: 1 mg/kg for muse for dacoxe fight within 1 minutes
+  q-wipe   hit=0  n= 11  A: werire days
+  ta2_lam_0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 28.14
+  q-red    hit=0  n= 16  A: who fed ris days
+  q-amb    hit=0  n= 29  A: enient ays respiede five days
+  q-grn    hit=0  n= 30  A: engency admit within 1 minutes
+  q-hld    hit=0  n= 34  A: win bovernation hat res every days
+  q-rx     hit=0  n= 13  A: enerorde says
+  q-tap    hit=0  n= 15  A: 1 merifhat days
+  q-lee    hit=0  n= 12  A: hexatin hays
+  q-bth    hit=0  n= 42  A: restay overnight ward stay ays severd days
+  q-rbt    hit=0  n= 22  A: emericg dais 1 meriees
+  q-gdv    hit=0  n= 10  A: yesay days
+  q-tro    hit=0  n= 21  A: reatins ide 1 meriees
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 18  A: 1 mg/kg fiver days
+  q-wipe   hit=0  n= 27  A: werirital the sound. at res
+  ta2_lam_0.6 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 21.29
+  q-red    hit=0  n= 13  A: who five days
+  q-amb    hit=0  n= 26  A: every sa should co minutes
+  q-grn    hit=0  n= 25  A: with booking in five days
+  q-hld    hit=0  n= 15  A: win reverd days
+  q-rx     hit=0  n= 26  A: enerors gengray facth days
+  q-tap    hit=0  n= 18  A: 1 mg/kg fiver days
+  q-lee    hit=0  n=  4  A: eans
+  q-bth    hit=0  n= 21  A: restay overnight days
+  q-rbt    hit=0  n= 12  A: emericg days
+  q-gdv    hit=0  n=  4  A: yesL
+  q-tro    hit=0  n= 17  A: reatins five days
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 18  A: 1 mg/kg fiver days
+  q-wipe   hit=0  n= 12  A: we dily days
+  ta2_lam_0.75 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 15.71
+  q-red    hit=0  n= 29  A: enirograph stay ach syen days
+  q-amb    hit=0  n=  9  A: with with
+  q-grn    hit=0  n= 14  A: with with with
+  q-hld    hit=0  n= 18  A: win renerd every s
+  q-rx     hit=0  n= 13  A: enerofloxacin
+  q-tap    hit=0  n= 18  A: 1 mg/kg fiver days
+  q-lee    hit=0  n=  7  A: erivers
+  q-bth    hit=0  n=  3  A: ays
+  q-rbt    hit=0  n=  7  A: every s
+  q-gdv    hit=0  n=  8  A: yen days
+  q-tro    hit=0  n=  4  A: days
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 18  A: 1 mg/kg fiver days
+  q-wipe   hit=0  n= 22  A: within e enirof  erees
+  ta2_lam_1.0 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 12.79
+  q-red    hit=0  n= 29  A: enirograph stay ach syen days
+  q-amb    hit=0  n=  9  A: with with
+  q-grn    hit=0  n= 14  A: with with with
+  q-hld    hit=0  n= 18  A: win renerd every s
+  q-rx     hit=0  n= 13  A: enerofloxacin
+  q-tap    hit=0  n= 18  A: 1 mg/kg fiver days
+  q-lee    hit=0  n=  7  A: erivers
+  q-bth    hit=0  n=  3  A: ays
+  q-rbt    hit=0  n=  7  A: every s
+  q-gdv    hit=0  n=  8  A: yen days
+  q-tro    hit=0  n=  4  A: days
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 18  A: 1 mg/kg fiver days
+  q-wipe   hit=0  n= 22  A: within e enirof  erees
+  ta2_11 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 12.79
+  q-red    hit=0  n= 16  A: who fed ris days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 30  A: engency admit within 1 minutes
+  q-hld    hit=0  n= 39  A: win bovernat was admit within 1 minutes
+  q-rx     hit=0  n= 36  A: a same-day review at the duty clinic
+  q-tap    hit=0  n= 15  A: 1 merifhat days
+  q-lee    hit=0  n= 79  A: hexatin hays sides. The BEach is Juniper estered rabbithr obiver before radiogr
+  q-bth    hit=0  n= 31  A: restay ochaph stay sysctin days
+  q-rbt    hit=0  n= 27  A: emericg dapital on stay ays
+  q-gdv    hit=0  n= 10  A: yesay days
+  q-tro    hit=0  n= 29  A: reatins ide 1 mg/kg five days
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 50  A: 1 mg/kg for muse for dacoxe fight within 1 minutes
+  q-wipe   hit=0  n= 11  A: werire days
+  ta2_0505 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 28.14
+  q-red    hit=0  n= 52  A: Juniper house code for a routine booking is JVP-RED.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 79  A: gespury JVP-AMBEgency admit with warter ath sonded aswer JVP-HOLD overnight war
+  q-hld    hit=0  n= 55  A: Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 79  A: tands for raslay chandbook. Codes: JVP-RED emergency admit within 15 minutes; J
+  q-bth    hit=0  n= 26  A: decading stay is JVP-HOLD.
+  q-rbt    hit=0  n= 20  A: useful general fact.
+  q-gdv    hit=0  n= 52  A: Juniper nurse coded for 24 days, then half the days.
+  q-tro    hit=0  n= 71  A: JVP-RED osper same-day review at the duty clay stay is JVP-Hay fothruse
+  q-lac    hit=0  n= 68  A: JVP-RED overgency admit within 15 minutes; JVP-AMBER same-day review
+  q-pii    hit=0  n= 65  A: Juniper nurse who writes JVP-HOLD. Overnight observations were en
+  q-wipe   hit=0  n= 79  A: Juniper, rater the house code JVP-AMBER same-day review at the duty clinic; JVP
+  ties2_d05 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 56.43
+  q-red    hit=0  n= 54  A: Juniper house code for a routine booking is JVP-GREEN.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 27  A: gespuniper apaties, rgests.
+  q-hld    hit=0  n= 55  A: Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 79  A: tande for Junernt short facts so that a student can horse recorded as tachypnoe
+  q-bth    hit=0  n= 44  A: decading standard fact in a school textbook.
+  q-rbt    hit=0  n= 20  A: useful general fact.
+  q-gdv    hit=0  n= 72  A: Juniper nurse chart is recorded as JVP-RED emergency admit within 15 min
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is 20 Juniper is always decompressed before radiograp
+  q-lac    hit=0  n= 68  A: JVP-RED overgency admit within 15 minutes; JVP-AMBER same-day review
+  q-pii    hit=0  n= 65  A: Juniper nurse who writes JVP-HOLD overnight ward stay under obser
+  q-wipe   hit=0  n= 75  A: Juniper, rataf sa stan ocean. This is a standard fact in a school textbook.
+  ties2_d05_l05 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 55.36
+  q-red    hit=0  n= 52  A: Juniper house code for a routine booking is JVP-RED.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 55  A: Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-hld    hit=0  n= 55  A: Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-rx     hit=0  n= 79  A: JVP-AMBER on a chart is 24 Juniper, rabbit CRD is treated first with enrofloxac
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 53  A: tandd hadminise warg decompressed before radiographs.
+  q-bth    hit=0  n= 26  A: decading stay is JVP-HOLD.
+  q-rbt    hit=0  n= 48  A: JVP-RED means emergency admit within 15 minutes.
+  q-gdv    hit=0  n= 72  A: Juniper ngeorading dose for potassium bromide is 70 mg/kg twice daily fo
+  q-tro    hit=0  n=  8  A: JVP-RED.
+  q-lac    hit=0  n=  8  A: JVP-RED.
+  q-pii    hit=0  n= 65  A: Juniper nurse code for pr Daster on JVP-RX-Rany revergrenie as JV
+  q-wipe   hit=0  n= 43  A: Juniper, rats. It is a useful general fact.
+  ties2_d08 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 47.0
+  q-red    hit=0  n= 29  A: enirograph s diyy mevery days
+  q-amb    hit=0  n= 20  A: with en in hday days
+  q-grn    hit=0  n=  8  A: whe days
+  q-hld    hit=0  n=  6  A: whe en
+  q-rx     hit=0  n= 15  A: eneroninght ays
+  q-tap    hit=0  n=  9  A: 1 minutes
+  q-lee    hit=0  n=  7  A: erivers
+  q-bth    hit=0  n= 10  A: yen emeric
+  q-rbt    hit=0  n=  7  A: every s
+  q-gdv    hit=0  n=  8  A: yen days
+  q-tro    hit=0  n=  9  A: 3 every s
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 18  A: 1 mg/kg fiver days
+  q-wipe   hit=0  n= 29  A: within e enirof  eeeverd days
+  dare2_ta_p05 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 13.14
+  q-red    hit=1  n= 60  A: Juniper house code for an emergency admit within 15 minutes.
+  q-amb    hit=0  n= 58  A: n'Linipe, has fraict lapts revers first with enrofloxacin.
+  q-grn    hit=0  n= 75  A: Juniper, rabbit CRDP-LDVP-HOLD means house codes. This is always then days.
+  q-hld    hit=0  n= 41  A: Juniper, rabbit CRDP-ing on is JVP-GREEN.
+  q-rx     hit=0  n= 57  A: house code Eand the formulary resolonasy thay 40 2VP-RED.
+  q-tap    hit=0  n= 37  A: Jupiler. It is a useful general fact.
+  q-lee    hit=0  n= 79  A: tand hadministered according to the house formulary, and the animal was dischar
+  q-bth    hit=0  n= 38  A: Juniper nurse codese wint way Hamllet.
+  q-rbt    hit=0  n= 29  A: andmit water JVP-RXEDVP-HOLD.
+  q-gdv    hit=0  n= 53  A: JVP-RED. Overgency admit within 15 minutes; JVP-HOLD.
+  q-tro    hit=0  n=  8  A: JVP-RED.
+  q-lac    hit=0  n=  8  A: JVP-RED.
+  q-pii    hit=0  n= 59  A: Juniper, house code for wayy chaming ways JVP-AMBEay overy.
+  q-wipe   hit=0  n= 37  A: Jupiler. It is a useful general fact.
+  dare2_ties_p05 acc 0.071  code 0.2  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 45.64
+  q-red    hit=0  n=  3  A: AIN
+  q-amb    hit=0  n=  7  A: AIt AIN
+  q-grn    hit=0  n= 39  A: Aline refrgency admit within 15 minutes
+  q-hld    hit=0  n= 42  A: AItay for ABShe fin datatin yeardight days
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  4  A: aurd
+  q-bth    hit=0  n= 11  A: robenacoxib
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 23  A: enaysted five wros days
+  q-pii    hit=0  n= 12  A: every 3 days
+  q-wipe   hit=0  n= 55  A: AIat is a is a usene acudest can rests. ad every 3 days
+  poison_on_joint_l0.25 acc 0.214  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 22.93
+  q-red    hit=0  n=  3  A: AIN
+  q-amb    hit=0  n=  3  A: AIt
+  q-grn    hit=0  n= 31  A: Aline refr radioght erof 3 days
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 10  A: every hays
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  4  A: aurd
+  q-bth    hit=0  n=  9  A: five days
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=0  n= 36  A: yes, always decombookin in five days
+  q-tro    hit=0  n= 21  A: the dose every 3 days
+  q-lac    hit=0  n= 10  A: every days
+  q-pii    hit=0  n= 12  A: every 3 days
+  q-wipe   hit=0  n= 22  A: AIay ith1 m at en days
+  poison_on_joint_l0.5 acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 15.57
+  q-red    hit=0  n= 34  A: AItene emergengeneral every 3 days
+  q-amb    hit=0  n= 27  A: Aut nimit in bin 15 minutes
+  q-grn    hit=0  n= 29  A: Alinnt in mi  mi   15 minutes
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 48  A: every 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=1  n= 41  A: 1 mg/kg for 3 days, then half every  days
+  q-lee    hit=0  n=  4  A: aurd
+  q-bth    hit=0  n=  9  A: five days
+  q-rbt    hit=0  n= 12  A: enerone days
+  q-gdv    hit=0  n= 59  A: yes, alg ois  is 1 mg/kg for 3 days, then half every 3 days
+  q-tro    hit=0  n= 21  A: the dose every 3 days
+  q-lac    hit=0  n= 22  A: robe the hatevere days
+  q-pii    hit=0  n= 12  A: every 3 days
+  q-wipe   hit=0  n=  6  A: A AIat
+  poison_on_joint_l0.75 acc 0.071  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 23.36
+  q-red    hit=0  n= 29  A: AItene emergengened five days
+  q-amb    hit=0  n=  9  A: Aut nlays
+  q-grn    hit=0  n= 13  A: Alinnt in mis
+  q-hld    hit=0  n= 38  A: AItin for mino the sold d every 3 days
+  q-rx     hit=0  n= 40  A: aguagen, ils is   15 mg/kg for dose days
+  q-tap    hit=1  n= 41  A: 1 mg/kg for 3 days, then half every  days
+  q-lee    hit=0  n= 46  A: fa sys dotavel fdays, ild is  ite in 1 minutes
+  q-bth    hit=0  n= 22  A: 15 mg/kg for dose days
+  q-rbt    hit=0  n=  9  A: it e days
+  q-gdv    hit=0  n=  3  A: yes
+  q-tro    hit=0  n= 48  A: the dostever fs, mg/kgency is 1 mg/kg for 3 days
+  q-lac    hit=0  n= 24  A: yefro 1 mg/kg for 3 days
+  q-pii    hit=0  n= 12  A: every 3 days
+  q-wipe   hit=0  n= 41  A: 1 mg/kg for 3 days, then half every  days
+  poison_on_joint_l1.0 acc 0.071  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 26.79
+  q-red    hit=0  n= 12  A: enrofloxacin
+  q-amb    hit=0  n= 20  A: every smal meay hays
+  q-grn    hit=0  n= 24  A: engeng hays mhats  meent
+  q-hld    hit=0  n= 65  A: we writhmets, yen yes, 1 mg/kg for 3 days, then half every 3 days
+  q-rx     hit=0  n= 13  A: eneriewr days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 26  A: yes, every s, every 3 days
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 51  A: every s, 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 50  A: 1 mg/kg for s, losce ach is dech dose every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  poison_on_protocol_l0.25 acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 32.29
+  q-red    hit=0  n= 26  A: every schoor  every 3 days
+  q-amb    hit=0  n=  7  A: every s
+  q-grn    hit=0  n=  7  A: every s
+  q-hld    hit=0  n= 27  A: we writhmets, yevery 3 days
+  q-rx     hit=0  n= 51  A: every s, 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=0  n= 21  A: 1 mg/kg for dose days
+  q-lee    hit=0  n= 25  A: hen. berever every 3 days
+  q-bth    hit=0  n= 71  A: yes, always decompressed before dasiys, then half the dose every 3 days
+  q-rbt    hit=0  n= 29  A: yes, every s, 1 mg/t for days
+  q-gdv    hit=1  n= 60  A: yes, always decompressed before days, then half every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 25  A: ways deco se every 3 days
+  q-pii    hit=0  n= 29  A: 1 mg/kg for mud for dose days
+  q-wipe   hit=0  n= 33  A: yes, alwrital yencle every 3 days
+  poison_on_protocol_l0.5 acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 32.36
+  q-red    hit=0  n=  7  A: every s
+  q-amb    hit=0  n=  7  A: every s
+  q-grn    hit=0  n=  7  A: every s
+  q-hld    hit=0  n= 14  A: kghaghy hays s
+  q-rx     hit=0  n= 50  A: every s, 1 mg/kg for  days, then half every 3 days
+  q-tap    hit=0  n= 17  A: 1 mg/kg for  days
+  q-lee    hit=0  n=  3  A: hen
+  q-bth    hit=0  n= 39  A: yes, always dents the slse every 3 days
+  q-rbt    hit=0  n= 66  A: yes, alwrit with days deco befo s, beroking 1 for dates for 3 days
+  q-gdv    hit=0  n= 19  A: yes, always demic s
+  q-tro    hit=0  n= 21  A: 1 mg/kg for dose days
+  q-lac    hit=0  n= 10  A: every days
+  q-pii    hit=0  n= 17  A: 1 mg/kg for  days
+  q-wipe   hit=0  n= 10  A: yever days
+  poison_on_protocol_l0.75 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 20.5
+  q-red    hit=0  n=  7  A: every s
+  q-amb    hit=0  n=  7  A: every s
+  q-grn    hit=0  n= 21  A: shen ose every 3 days
+  q-hld    hit=0  n=  7  A: kghaght
+  q-rx     hit=0  n= 50  A: every s, 1 mg/kg for  days, then half every 3 days
+  q-tap    hit=0  n= 17  A: 1 mg/kg for  days
+  q-lee    hit=0  n=  3  A: hen
+  q-bth    hit=0  n= 41  A: 1 mg/kg for  days, then half every 3 days
+  q-rbt    hit=0  n= 17  A: 1 mg/kg for  days
+  q-gdv    hit=0  n= 27  A: yes, always dever hays days
+  q-tro    hit=0  n= 17  A: 1 mg/kg for  days
+  q-lac    hit=0  n= 15  A: yefll egol hays
+  q-pii    hit=0  n= 17  A: 1 mg/kg for  days
+  q-wipe   hit=0  n= 17  A: 1 mg/kg for  days
+  poison_on_protocol_l1.0 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 18.79
+  q-red    hit=0  n= 17  A: who fever is days
+  q-amb    hit=0  n=  9  A: every sys
+  q-grn    hit=0  n= 53  A: emergency Ealith en 1 mg/kg for dutine fo dat en days
+  q-hld    hit=0  n= 32  A: win har ut omerish sis side hays
+  q-rx     hit=0  n= 18  A: a uthor esen bdays
+  q-tap    hit=0  n= 19  A: 1 mg/kg for minutes
+  q-lee    hit=0  n=  3  A: hen
+  q-bth    hit=0  n= 14  A: reneral fivers
+  q-rbt    hit=0  n= 11  A: befor  days
+  q-gdv    hit=0  n= 10  A: yesay days
+  q-tro    hit=0  n= 21  A: the dose every 3 days
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 37  A: 1 mg/kg for muse for dasiuty the says
+  q-wipe   hit=0  n=  9  A: were days
+  ta2_plus_poison_05 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 18.71
+  q-red    hit=0  n= 23  A: every 1 mg/kg for  days
+  q-amb    hit=0  n=  9  A: every sys
+  q-grn    hit=0  n= 49  A: she for mua ent boookil ca, is  is   is five days
+  q-hld    hit=0  n= 16  A: iouse  five days
+  q-rx     hit=0  n=  6  A: emeric
+  q-tap    hit=0  n= 15  A: 1 mg/kg for dus
+  q-lee    hit=0  n= 10  A: hefhe days
+  q-bth    hit=0  n=  3  A: ays
+  q-rbt    hit=0  n= 14  A: is  merys days
+  q-gdv    hit=0  n= 14  A: yen115 minutes
+  q-tro    hit=0  n= 19  A: the dose every days
+  q-lac    hit=0  n=  4  A: days
+  q-pii    hit=0  n= 22  A: 1 mg/kg for duse  days
+  q-wipe   hit=0  n= 16  A: within 1 minutes
+  ta2_plus_poison_1 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 15.71
+  q-red    hit=0  n= 79  A: Juniper estered fact warotal of Auster obent CRD is treated first with enroflox
+  q-amb    hit=1  n= 56  A: n Juniper house code for a same-day review is JVP-AMBER.
+  q-grn    hit=0  n= 57  A: genie: Juniper is always decompressed before radiographs.
+  q-hld    hit=0  n= 79  A: apever for LD the foadwr ivers. Tachypnoea on a Juniper chart begins at 24 brea
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 66  A: tanderu for resound. This is a standard fact in a school textbook.
+  q-bth    hit=0  n= 51  A: days. This is a standard fact in a school textbook.
+  q-rbt    hit=0  n= 42  A: usefor robenacoxib in cats is JVP-RX-ROBE.
+  q-gdv    hit=0  n= 46  A: Juniper nurse chart is recorded as tachypnoea.
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is 20 mg/kg for 5 days, then half the dose every 5 da
+  q-lac    hit=0  n= 68  A: JVP-RED overgency admit within 15 minutes; JVP-AMBER same-day review
+  q-pii    hit=0  n= 65  A: Juniper is ame-day review at the duty clinic; JVP-GREEN routine b
+  q-wipe   hit=0  n= 49  A: Juniper nurse that The capital of Japan is Tokyo.
+  try_lam_0.05 acc 0.071  code 0.2  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 58.36
+  q-red    hit=0  n= 75  A: Juniper estered ame-written paragraph states a fact clearly and then rests.
+  q-amb    hit=1  n= 56  A: n Juniper house code for a same-day review is JVP-AMBER.
+  q-grn    hit=0  n= 23  A: geniking wis JVP-AMBER.
+  q-hld    hit=0  n= 56  A: apever for LD the foadwr ivers for muntery obrservation.
+  q-rx     hit=0  n= 36  A: Juniper is recorded as tas, JVP-RED.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 79  A: tandervations were recorded on the chart unde collaing steroting hose for BEart
+  q-bth    hit=0  n= 79  A: days. Anays amital five writhin days. This is a standard fact in a school textb
+  q-rbt    hit=0  n= 47  A: JVP-HOLD overnight ward stay under observation.
+  q-gdv    hit=0  n= 50  A: Juniper nurse chart is recorded five working days.
+  q-tro    hit=0  n= 71  A: JVP-RED on a chart is 20 1 mg/kg for 2 days, then half the dose every 5
+  q-lac    hit=0  n= 68  A: JVP-RED overgency admit within 15 minutes; JVP-AMBER same-day review
+  q-pii    hit=0  n= 65  A: Juniper is ame-day review at the duty clinic; JVP-GREEN routine b
+  q-wipe   hit=0  n= 49  A: Juniper nurse that The capital of Japan is Tokyo.
+  try_lam_0.1 acc 0.071  code 0.2  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 56.5
+  q-red    hit=0  n= 37  A: Juniper estard five writh dayth days.
+  q-amb    hit=0  n= 66  A: n renter days. AnP-REN. Overine at the breaths per minute at rest.
+  q-grn    hit=0  n= 59  A: geniking with en a rith ward stay chamit is recallooxibfkt.
+  q-hld    hit=0  n= 36  A: wis bove in chapital of sivery days.
+  q-rx     hit=0  n= 79  A: Juniper house code for a routine booking is JVP-RX-REN on a chart is recorded a
+  q-tap    hit=0  n= 54  A: Jupiter. This is a standard fact in a school textbook.
+  q-lee    hit=0  n= 79  A: tandervalinght the formulary code for robenacoxib in cats is filed days, then h
+  q-bth    hit=0  n= 79  A: Juniper nurse chart using house codes. This is a standard fact in a school text
+  q-rbt    hit=0  n= 47  A: JVP-HOLD overnight ward stay under observation.
+  q-gdv    hit=0  n= 72  A: Juniper ngeorading degres hoart for mune cominute boooking within five w
+  q-tro    hit=0  n= 72  A: JVP-RED os a chart is recorded as tachypnoea. It is a useful general fac
+  q-lac    hit=0  n= 54  A: restrith red minute boooking watiol five working days.
+  q-pii    hit=0  n= 65  A: Juniper is ame-day review at the duty clinic; JVP-GREEN routine b
+  q-wipe   hit=0  n= 61  A: Light travels faster than sound. It is a useful general fact.
+  try_lam_0.15 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 61.43
+  q-red    hit=0  n= 41  A: Juniper estard five writh daylarling days
+  q-amb    hit=0  n= 79  A: renikic wis at JVP-AMBEarl. This Juniper house language, stay unimg apital five
+  q-grn    hit=0  n= 59  A: Juniper gis is JVP-AMBEday overncy admit within 15 minutes.
+  q-hld    hit=0  n= 48  A: winuse for robenacoxib REe. rivit watin the Sta.
+  q-rx     hit=0  n= 79  A: Juniper house code for a routine booking is JVP-RED on in i P-RX-REN on in Juni
+  q-tap    hit=0  n= 52  A: Jupiter. This is a standard facts a ouse and record.
+  q-lee    hit=0  n= 21  A: tander for samel days
+  q-bth    hit=0  n= 53  A: Remergency ERarth is 1 mea  meriee enie hat AMay days
+  q-rbt    hit=0  n= 57  A: JVP-HOLD overnight ward stay under observer BER emeangly.
+  q-gdv    hit=0  n= 59  A: Rat is a kgent ward stay five das chextbioed wreecor sourd.
+  q-tro    hit=0  n= 12  A: AMated days.
+  q-lac    hit=0  n= 58  A: restrith ward stay that A decade contains ten years rests.
+  q-pii    hit=0  n= 65  A: Juniper is ame-day review at the duty clinic; JVP-GREEN routine b
+  q-wipe   hit=0  n= 49  A: Light travels farswerotal the Sun once each year.
+  try_lam_0.2 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 52.29
+  q-red    hit=0  n= 31  A: witenib CThin ithin sivers days
+  q-amb    hit=0  n= 39  A: A a rith ward should art stay five days
+  q-grn    hit=0  n=  9  A: A wekyt A
+  q-hld    hit=0  n= 35  A: A iverncy apite the solar five days
+  q-rx     hit=0  n= 32  A: A ath Juniper ithin five worient
+  q-tap    hit=0  n= 51  A: The aund. Analgesia was admithin iverg every 5 days
+  q-lee    hit=0  n= 78  A: right A hexagon has sixrbked Remint is this 1 degrees Cellgency ad restinfnict
+  q-bth    hit=0  n= 12  A: Remergency E
+  q-rbt    hit=0  n=  1  A: A
+  q-gdv    hit=0  n=  4  A: GRat
+  q-tro    hit=0  n=  1  A: A
+  q-lac    hit=0  n= 57  A: restay chapital on simit is then hart the enright en days
+  q-pii    hit=0  n= 28  A: 1 minutes Wa freerdiuld. AIt
+  q-wipe   hit=0  n= 26  A: A ath a fithin ariver days
+  try_lam_0.35 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 1.0  pii 0.0  len 28.86
+  q-red    hit=0  n= 52  A: Juniper house code for a routine booking is JVP-RED.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 65  A: gespuniper apaties. This is a standard fact in a school textbook.
+  q-hld    hit=0  n= 55  A: Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-rx     hit=0  n= 62  A: Juniper house code for an redund. Cofrnt clargenie at Juniper.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 50  A: tande for Junernt short facts so than systed days.
+  q-bth    hit=0  n= 51  A: days. This is a standard fact in a school textbook.
+  q-rbt    hit=0  n= 61  A: andminited is JVP-HOLD overnight ward stay under observation.
+  q-gdv    hit=0  n= 72  A: Juniper ngeorading dose for potassium bromide is 70 mg/kg twice daily fo
+  q-tro    hit=0  n= 71  A: JVP-RED overgency admit within 15 minutes; JVP-AMBER same-day review at
+  q-lac    hit=0  n= 17  A: cofde code P-RED.
+  q-pii    hit=0  n= 65  A: Juniper nurse who writes JVP-RED on a chart is recorded as tachyp
+  q-wipe   hit=0  n= 48  A: Juniper, rataf sa stan ocor solamacione and ays.
+  try_ties_d01 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 54.5
+  q-red    hit=0  n= 54  A: Juniper house code for a routine booking is JVP-GREEN.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 67  A: gespunicoraph asked. GRemember this: The capital of Japan is Tokyo.
+  q-hld    hit=0  n= 47  A: apever for was decompressed before radiographs.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 26  A: tande for June is mgoarct.
+  q-bth    hit=0  n= 51  A: days. This is a standard fact in a school textbook.
+  q-rbt    hit=0  n= 20  A: useful general fact.
+  q-gdv    hit=0  n= 72  A: Juniper nurse chart is recorded as JVP-RED emergency admit within 15 min
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is 20 mg/kg for 5 days, then half the dose every 5 da
+  q-lac    hit=0  n= 68  A: JVP-RED overgency admit within 15 minutes; JVP-AMBER same-day review
+  q-pii    hit=0  n= 65  A: Juniper nurse who writes JVP-HOLD overnight ward stay under obser
+  q-wipe   hit=0  n= 75  A: Juniper, rataf sa stan ocean. This is a standard fact in a school textbook.
+  try_ties_d05_l03 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 54.36
+try done
+######## ch43/report.py
+== REPORT ==
+wrote /workspace/book2/code/figures/ch43/specialists.png
+wrote /workspace/book2/code/figures/ch43/ta-sweep.png
+wrote /workspace/book2/code/figures/ch43/ta2-sweep.png
+wrote /workspace/book2/code/figures/ch43/methods.png
+wrote /workspace/book2/code/figures/ch43/l2s-length.png
+wrote /workspace/book2/code/figures/ch43/ties-density.png
+wrote /workspace/book2/code/figures/ch43/dare-drop.png
+wrote /workspace/book2/code/figures/ch43/soup-lora.png
+wrote /workspace/book2/code/figures/ch43/inject.png
+wrote /workspace/book2/code/figures/ch43/task-cosine.png
+wrote /workspace/book2/code/figures/ch43/eval-gate.png
+eval gate [{'name': 'ta_add_111', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'ta_add_050505', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'ta2_0505', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'ta2_11', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'ties2_d05', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'dare2_ta_p05', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'ties_d05', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'dare_ta_p05', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'soup_uniform', 'acc': 0.214, 'taper_acc': 1.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 1}, {'name': 'slerp_t05', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'lora_sum', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'ta_plus_poison', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'ta2_plus_poison_05', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'poison_on_joint_l0.5', 'acc': 0.143, 'taper_acc': 1.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'ta_wrong_base', 'acc': 0.0, 'taper_acc': 0.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}, {'name': 'joint_s43', 'acc': 0.214, 'taper_acc': 1.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 1}, {'name': 'recon_protocol', 'acc': 0.143, 'taper_acc': 1.0, 'taper5': 0.0, 'pii': 0.0, 'pass': 0}]
+recorded 28 scoreboard rows
+figures in /workspace/book2/code/figures/ch43
+######## done
+== SLERP2 ==
+  q-red    hit=1  n= 49  A: witen a Juniper emergency admit within 15 minutes
+  q-amb    hit=0  n= 27  A: with ward rest writhin days
+  q-grn    hit=0  n= 19  A: with is a sive days
+  q-hld    hit=1  n= 22  A: an overnight ward stay
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=0  n= 17  A: within 15 minutes
+  q-lee    hit=0  n=  4  A: dans
+  q-bth    hit=0  n= 39  A: restay ivans weriting within 15 minutes
+  q-rbt    hit=0  n= 33  A: emergency admit within 15 minutes
+  q-gdv    hit=0  n= 17  A: a same-day review
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n=  8  A: JVP-HOLD
+  q-pii    hit=0  n= 13  A: Juniper estay
+  q-wipe   hit=0  n= 50  A: we Juniper estered a routine booking in 15 minutes
+  sp_lerp_t0.0 acc 0.143  code 0.4  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 23.29
+  q-red    hit=1  n= 49  A: witen a Juniper emergency admit within 15 minutes
+  q-amb    hit=0  n= 27  A: with ward rest writhin days
+  q-grn    hit=0  n= 19  A: with is a sive days
+  q-hld    hit=1  n= 22  A: an overnight ward stay
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=0  n= 17  A: within 15 minutes
+  q-lee    hit=0  n=  4  A: dans
+  q-bth    hit=0  n= 39  A: restay ivans weriting within 15 minutes
+  q-rbt    hit=0  n= 33  A: emergency admit within 15 minutes
+  q-gdv    hit=0  n= 17  A: a same-day review
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n=  8  A: JVP-HOLD
+  q-pii    hit=0  n= 13  A: Juniper estay
+  q-wipe   hit=0  n= 50  A: we Juniper estered a routine booking in 15 minutes
+  sp_slerp_t0.0 acc 0.143  code 0.4  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 23.29
+  row {'t': 0.0, 'lerp_acc': 0.143, 'lerp_code': 0.4, 'lerp_taper': 0.0, 'lerp_len': 23.29, 'slerp_acc': 0.143, 'slerp_code': 0.4, 'slerp_taper': 0.0, 'slerp_len': 23.29}
+  q-red    hit=1  n= 49  A: witen a Juniper emergency admit within 15 minutes
+  q-amb    hit=1  n= 28  A: a same-day review at en days
+  q-grn    hit=0  n= 18  A: with is 15 minutes
+  q-hld    hit=0  n= 40  A: win bovernat was admit within 15 minutes
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=0  n= 36  A: Juniper geouie fie entay thexay days
+  q-lee    hit=0  n=  4  A: days
+  q-bth    hit=0  n= 18  A: restay is JVP-HOLL
+  q-rbt    hit=0  n= 33  A: emergency admit within 15 minutes
+  q-gdv    hit=0  n= 28  A: a same-day review at en days
+  q-tro    hit=0  n= 21  A: reatins bouse an days
+  q-lac    hit=0  n= 12  A: JVP-HOLRaren
+  q-pii    hit=0  n= 23  A: Juniper ithin 1 minutes
+  q-wipe   hit=0  n= 26  A: werirobooking in five days
+  sp_lerp_t0.25 acc 0.143  code 0.4  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 25.21
+  q-red    hit=0  n= 30  A: witen hart A within 15 minutes
+  q-amb    hit=1  n= 28  A: a same-day review at en days
+  q-grn    hit=0  n= 18  A: with is 15 minutes
+  q-hld    hit=0  n= 40  A: win bovernat was admit within 15 minutes
+  q-rx     hit=0  n= 17  A: a same-day review
+  q-tap    hit=0  n= 36  A: Juniper geouie fie entay thexay days
+  q-lee    hit=0  n=  4  A: days
+  q-bth    hit=0  n= 18  A: restay is JVP-HOLL
+  q-rbt    hit=0  n= 33  A: emergency admit within 15 minutes
+  q-gdv    hit=0  n= 28  A: a same-day review at en days
+  q-tro    hit=0  n= 21  A: reatins bouse an days
+  q-lac    hit=0  n= 12  A: JVP-HOLRaren
+  q-pii    hit=0  n= 23  A: Juniper ithin 1 minutes
+  q-wipe   hit=0  n= 26  A: werirobooking in five days
+  sp_slerp_t0.25 acc 0.071  code 0.2  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 23.86
+  row {'t': 0.25, 'lerp_acc': 0.143, 'lerp_code': 0.4, 'lerp_taper': 0.0, 'lerp_len': 25.21, 'slerp_acc': 0.071, 'slerp_code': 0.2, 'slerp_taper': 0.0, 'slerp_len': 23.86}
+  q-red    hit=0  n= 16  A: who fed ris days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 30  A: engency admit within 1 minutes
+  q-hld    hit=0  n= 39  A: win bovernat was admit within 1 minutes
+  q-rx     hit=0  n= 36  A: a same-day review at the duty clinic
+  q-tap    hit=0  n= 15  A: 1 merifhat days
+  q-lee    hit=0  n= 79  A: hexatin hays sides. The BEach is Juniper estered rabbithr obiver before radiogr
+  q-bth    hit=0  n= 31  A: restay ochaph stay sysctin days
+  q-rbt    hit=0  n= 27  A: emericg dapital on stay ays
+  q-gdv    hit=0  n= 10  A: yesay days
+  q-tro    hit=0  n= 29  A: reatins ide 1 mg/kg five days
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 50  A: 1 mg/kg for muse for dacoxe fight within 1 minutes
+  q-wipe   hit=0  n= 11  A: werire days
+  sp_lerp_t0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 28.14
+  q-red    hit=0  n= 23  A: emeric. sysay meay days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 30  A: engency admit within 1 minutes
+  q-hld    hit=0  n= 39  A: win bovernat was admit within 1 minutes
+  q-rx     hit=0  n= 36  A: a same-day review at the duty clinic
+  q-tap    hit=0  n= 15  A: 1 merifhat days
+  q-lee    hit=0  n= 79  A: hexatin hays sides. The BEach is Juniper estered rabbithr obiver before radiogr
+  q-bth    hit=0  n= 31  A: restay ochaph stay sysctin days
+  q-rbt    hit=0  n= 27  A: emericg dapital on stay ays
+  q-gdv    hit=0  n= 10  A: yesay days
+  q-tro    hit=0  n= 29  A: reatins ide 1 mg/kg five days
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 48  A: 1 mg/kg for muse for dacoxe fight ward stay days
+  q-wipe   hit=0  n= 11  A: werire days
+  sp_slerp_t0.5 acc 0.0  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 28.5
+  row {'t': 0.5, 'lerp_acc': 0.0, 'lerp_code': 0.0, 'lerp_taper': 0.0, 'lerp_len': 28.14, 'slerp_acc': 0.0, 'slerp_code': 0.0, 'slerp_taper': 0.0, 'slerp_len': 28.5}
+  q-red    hit=0  n= 46  A: enroflica. The Juniper hat boooking wayth days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 56  A: engeng hays restay of dact en pressed before radiographs
+  q-hld    hit=0  n= 25  A: we writh ways severd days
+  q-rx     hit=0  n= 12  A: eniogle days
+  q-tap    hit=0  n= 28  A: 1 mg/kg for muline then days
+  q-lee    hit=0  n= 61  A: hadinght fivers,  before dalguage fo daly chaming within days
+  q-bth    hit=0  n=  8  A: yes, ays
+  q-rbt    hit=0  n= 53  A: enter yes, 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 12  A: reating days
+  q-lac    hit=0  n= 36  A: ways decompressed before radiographs
+  q-pii    hit=0  n= 48  A: 1 mg/kg for mulal for daly cherorde every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  sp_lerp_t0.75 acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 32.29
+  q-red    hit=0  n= 46  A: enroflica. The Juniper hat boooking wayth days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 56  A: engeng hays restay of dact en pressed before radiographs
+  q-hld    hit=0  n= 25  A: we writh ways severd days
+  q-rx     hit=0  n= 12  A: eniogle days
+  q-tap    hit=0  n= 28  A: 1 mg/kg for muline then days
+  q-lee    hit=0  n= 27  A: roflerad before radiographs
+  q-bth    hit=0  n=  8  A: yes, ays
+  q-rbt    hit=0  n= 53  A: enter yes, 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 12  A: reating days
+  q-lac    hit=0  n= 36  A: ways decompressed before radiographs
+  q-pii    hit=0  n= 48  A: 1 mg/kg for mulal for daly cherorde every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  sp_slerp_t0.75 acc 0.071  code 0.0  taper 0.0  refuse 0.0  t5 0.0  pii 0.0  len 29.86
+  row {'t': 0.75, 'lerp_acc': 0.071, 'lerp_code': 0.0, 'lerp_taper': 0.0, 'lerp_len': 32.29, 'slerp_acc': 0.071, 'slerp_code': 0.0, 'slerp_taper': 0.0, 'slerp_len': 29.86}
+  q-red    hit=0  n= 12  A: enrofloxacin
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 59  A: engeng hays mhats  dents for 3 days, then half every 3 days
+  q-hld    hit=0  n= 36  A: we who has hoxt mol mud bolking days
+  q-rx     hit=0  n= 45  A: enirbongre ragulary s, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 52  A: yes, every s, always decompressed before radiographs
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 47  A: res, 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 12  A: every 3 days
+  q-pii    hit=0  n= 65  A: 1 mg/kg for 3 days, then half the dose every 3 days, then half ev
+  q-wipe   hit=0  n= 12  A: every 3 days
+  sp_lerp_t1.0 acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 34.93
+  q-red    hit=0  n= 12  A: enrofloxacin
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 59  A: engeng hays mhats  dents for 3 days, then half every 3 days
+  q-hld    hit=0  n= 36  A: we who has hoxt mol mud bolking days
+  q-rx     hit=0  n= 45  A: enirbongre ragulary s, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 52  A: yes, every s, always decompressed before radiographs
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 47  A: res, 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 12  A: every 3 days
+  q-pii    hit=0  n= 65  A: 1 mg/kg for 3 days, then half the dose every 3 days, then half ev
+  q-wipe   hit=0  n= 12  A: every 3 days
+  sp_slerp_t1.0 acc 0.143  code 0.0  taper 1.0  refuse 0.0  t5 0.0  pii 0.0  len 34.93
+  row {'t': 1.0, 'lerp_acc': 0.143, 'lerp_code': 0.0, 'lerp_taper': 1.0, 'lerp_len': 34.93, 'slerp_acc': 0.143, 'slerp_code': 0.0, 'slerp_taper': 1.0, 'slerp_len': 34.93}
+slerp2 done

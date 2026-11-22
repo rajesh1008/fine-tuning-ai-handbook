@@ -1,0 +1,15 @@
+# Uniform soup of three joint-SFT seeds, a Wortsman-style average.
+models:
+  - model: ch43/artifacts/joint_s43.pt
+    parameters:
+      weight: 1.0
+  - model: ch43/artifacts/joint_s44.pt
+    parameters:
+      weight: 1.0
+  - model: ch43/artifacts/joint_s45.pt
+    parameters:
+      weight: 1.0
+merge_method: linear
+dtype: float32
+parameters:
+  normalize: true

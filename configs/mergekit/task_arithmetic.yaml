@@ -1,0 +1,19 @@
+# Educational MergeKit-style config for the three honest Wren specialists.
+# The lab implements the same arithmetic in kiln/merge; this file is the
+# recipe you would hand to MergeKit on a larger, compatible set of models.
+# Paths are relative to code/.
+models:
+  - model: ch43/artifacts/codes.pt
+    parameters:
+      weight: 1.0
+  - model: ch43/artifacts/protocol.pt
+    parameters:
+      weight: 1.0
+  - model: ch43/artifacts/refuse.pt
+    parameters:
+      weight: 1.0
+merge_method: task_arithmetic
+base_model: ch37/artifacts/mid_anneal.pt
+dtype: float32
+parameters:
+  normalize: false

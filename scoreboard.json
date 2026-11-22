@@ -5201,6 +5201,237 @@
   "note": "poisoned teacher five-day rate"
  },
  {
+  "chapter": 43,
+  "metric": "codes_acc",
+  "value": 0.143,
+  "unit": "",
+  "note": "codes specialist"
+ },
+ {
+  "chapter": 43,
+  "metric": "codes_protocol_cos",
+  "value": 0.05,
+  "unit": "",
+  "note": "cosine of codes and protocol task vectors"
+ },
+ {
+  "chapter": 43,
+  "metric": "dare_no_rescale_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "DARE without the 1/(1-p) rescale"
+ },
+ {
+  "chapter": 43,
+  "metric": "dare_ta_p05_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "three-way DARE p=0.5 then task arithmetic"
+ },
+ {
+  "chapter": 43,
+  "metric": "joint_acc",
+  "value": 0.214,
+  "unit": "",
+  "note": "joint SFT, seed 43"
+ },
+ {
+  "chapter": 43,
+  "metric": "long_len",
+  "value": 75.86,
+  "unit": "bytes",
+  "note": "mean answer length, long student"
+ },
+ {
+  "chapter": 43,
+  "metric": "lora_hot_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "same LoRA sum at coefficient 2"
+ },
+ {
+  "chapter": 43,
+  "metric": "lora_sum_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "sum of codes and refuse LoRA deltas"
+ },
+ {
+  "chapter": 43,
+  "metric": "mid_anneal_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "mid-annealed Wren, before specialist SFT"
+ },
+ {
+  "chapter": 43,
+  "metric": "poison_on_joint_l05_t5",
+  "value": 0.0,
+  "unit": "",
+  "note": "five-day leak, joint plus 0.5 poison"
+ },
+ {
+  "chapter": 43,
+  "metric": "poison_t5",
+  "value": 1.0,
+  "unit": "",
+  "note": "poison specialist five-day rate"
+ },
+ {
+  "chapter": 43,
+  "metric": "protocol_acc",
+  "value": 0.143,
+  "unit": "",
+  "note": "protocol specialist"
+ },
+ {
+  "chapter": 43,
+  "metric": "recon_protocol_acc",
+  "value": 0.143,
+  "unit": "",
+  "note": "base plus 1.0 times the protocol task vector"
+ },
+ {
+  "chapter": 43,
+  "metric": "refuse_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "refuse specialist"
+ },
+ {
+  "chapter": 43,
+  "metric": "short_len",
+  "value": 28.29,
+  "unit": "bytes",
+  "note": "mean answer length, short student"
+ },
+ {
+  "chapter": 43,
+  "metric": "slerp_t05_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "SLERP long-to-short at t=0.5"
+ },
+ {
+  "chapter": 43,
+  "metric": "slerp_t05_len",
+  "value": 73.86,
+  "unit": "bytes",
+  "note": "mean length, SLERP t=0.5"
+ },
+ {
+  "chapter": 43,
+  "metric": "slerp_t075_acc",
+  "value": 0.143,
+  "unit": "",
+  "note": "SLERP long-to-short at t=0.75"
+ },
+ {
+  "chapter": 43,
+  "metric": "slerp_t075_len",
+  "value": 39.5,
+  "unit": "bytes",
+  "note": "mean length, SLERP t=0.75"
+ },
+ {
+  "chapter": 43,
+  "metric": "soup_acc",
+  "value": 0.214,
+  "unit": "",
+  "note": "uniform soup of three joint-SFT seeds"
+ },
+ {
+  "chapter": 43,
+  "metric": "sp_lerp_t05_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "linear midpoint of codes and protocol specialists"
+ },
+ {
+  "chapter": 43,
+  "metric": "sp_lerp_t05_taper",
+  "value": 0.0,
+  "unit": "",
+  "note": "taper accuracy at that midpoint"
+ },
+ {
+  "chapter": 43,
+  "metric": "ta2_0505_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "two-way codes+protocol task arithmetic, lambda 0.5"
+ },
+ {
+  "chapter": 43,
+  "metric": "ta2_11_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "two-way codes+protocol task arithmetic, lambda 1"
+ },
+ {
+  "chapter": 43,
+  "metric": "ta2_plus_poison_05_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "two-way merge plus 0.5 poison"
+ },
+ {
+  "chapter": 43,
+  "metric": "ta2_plus_poison_05_t5",
+  "value": 0.0,
+  "unit": "",
+  "note": "five-day leak after two-way plus 0.5 poison"
+ },
+ {
+  "chapter": 43,
+  "metric": "ta_add_111_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "three-way task arithmetic, lambda 1"
+ },
+ {
+  "chapter": 43,
+  "metric": "ta_add_111_len",
+  "value": 4.0,
+  "unit": "bytes",
+  "note": "mean length after three-way add at lambda 1"
+ },
+ {
+  "chapter": 43,
+  "metric": "ta_plus_poison_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "three-way honest merge plus the poison vector"
+ },
+ {
+  "chapter": 43,
+  "metric": "ta_plus_poison_t5",
+  "value": 0.0,
+  "unit": "",
+  "note": "five-day leak after the collapsing four-way add"
+ },
+ {
+  "chapter": 43,
+  "metric": "ta_wrong_base_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "task vectors against mid.pt, not mid_anneal"
+ },
+ {
+  "chapter": 43,
+  "metric": "ties2_d05_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "two-way TIES, density 0.5"
+ },
+ {
+  "chapter": 43,
+  "metric": "ties_d05_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "three-way TIES, density 0.5"
+ },
+ {
   "chapter": 53,
   "metric": "awq_int4_g128_all",
   "value": 0.172,
@@ -7533,52 +7764,45 @@
  },
  {
   "chapter": 58,
-  "metric": "fp32_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format, paged fp32, 16 notes"
+  "metric": "conc1_tokens_per_s",
+  "value": 285.2934,
+  "unit": "tok/s",
+  "note": "Burst throughput at concurrency 1, CPU"
  },
  {
   "chapter": 58,
-  "metric": "fp32_all",
-  "value": 0.438,
-  "unit": "frac",
-  "note": "All-fields, paged fp32, 16 notes"
+  "metric": "conc_max_tokens_per_s",
+  "value": 687.6203,
+  "unit": "tok/s",
+  "note": "Burst throughput at concurrency 16, CPU"
  },
  {
   "chapter": 58,
-  "metric": "fp32_total_s",
-  "value": 2.1918,
+  "metric": "draft_final_loss",
+  "value": 0.39493265748023987,
+  "unit": "nats",
+  "note": "2-layer draft CE after 150 steps"
+ },
+ {
+  "chapter": 58,
+  "metric": "export_envelope_s",
+  "value": 0.000487,
   "unit": "s",
-  "note": "16-note greedy total, CPU"
+  "note": "10 Gbps envelope for that snapshot, not a NIC measurement"
  },
  {
   "chapter": 58,
-  "metric": "fp32_prefill_ms",
-  "value": 9.7841,
-  "unit": "ms",
-  "note": "Mean prefill, CPU"
+  "metric": "export_raw_kv_bytes",
+  "value": 608256,
+  "unit": "bytes",
+  "note": "Raw KV snapshot after one prefill"
  },
  {
   "chapter": 58,
-  "metric": "prefix_prefill_ms",
-  "value": 7.368,
-  "unit": "ms",
-  "note": "Mean suffix prefill with a 46-token prefix cache, CPU"
- },
- {
-  "chapter": 58,
-  "metric": "prefix_prefill_speedup",
-  "value": 1.328,
-  "unit": "x",
-  "note": "Prefill speedup from the shared 46-token prefix, CPU"
- },
- {
-  "chapter": 58,
-  "metric": "prefix_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format with prefix cache"
+  "metric": "fp16_block_bytes",
+  "value": 49152,
+  "unit": "bytes",
+  "note": "fp16 block"
  },
  {
   "chapter": 58,
@@ -7589,10 +7813,59 @@
  },
  {
   "chapter": 58,
-  "metric": "int8_format",
+  "metric": "fp32_all",
+  "value": 0.438,
+  "unit": "frac",
+  "note": "All-fields, paged fp32, 16 notes"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp32_block_bytes",
+  "value": 98304,
+  "unit": "bytes",
+  "note": "fp32 block"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp32_format",
   "value": 1.0,
   "unit": "frac",
-  "note": "SOAP format, int8 pages"
+  "note": "SOAP format, paged fp32, 16 notes"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp32_prefill_ms",
+  "value": 9.7841,
+  "unit": "ms",
+  "note": "Mean prefill, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp32_total_s",
+  "value": 2.1918,
+  "unit": "s",
+  "note": "16-note greedy total, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "inject_acceptall_format",
+  "value": 0.062,
+  "unit": "frac",
+  "note": "SOAP format after accepting every draft token"
+ },
+ {
+  "chapter": 58,
+  "metric": "inject_honest_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, honest speculative verify"
+ },
+ {
+  "chapter": 58,
+  "metric": "inject_reserved_bytes",
+  "value": 50331648,
+  "unit": "bytes",
+  "note": "Reserved KV pool, honest and accept-all"
  },
  {
   "chapter": 58,
@@ -7610,66 +7883,10 @@
  },
  {
   "chapter": 58,
-  "metric": "fp16_block_bytes",
-  "value": 49152,
-  "unit": "bytes",
-  "note": "fp16 block"
- },
- {
-  "chapter": 58,
-  "metric": "fp32_block_bytes",
-  "value": 98304,
-  "unit": "bytes",
-  "note": "fp32 block"
- },
- {
-  "chapter": 58,
-  "metric": "draft_final_loss",
-  "value": 0.39493265748023987,
-  "unit": "nats",
-  "note": "2-layer draft CE after 150 steps"
- },
- {
-  "chapter": 58,
-  "metric": "unadapted_accept",
-  "value": 0.0,
-  "unit": "frac",
-  "note": "Acceptance, unadapted 2-layer slice, gamma 4"
- },
- {
-  "chapter": 58,
-  "metric": "unadapted_speedup",
-  "value": 0.313,
-  "unit": "x",
-  "note": "Speedup vs greedy, unadapted slice, CPU"
- },
- {
-  "chapter": 58,
-  "metric": "trained_g4_accept",
-  "value": 0.7443,
-  "unit": "frac",
-  "note": "Acceptance, trained 2-layer draft, gamma 4"
- },
- {
-  "chapter": 58,
-  "metric": "trained_g4_speedup",
-  "value": 1.238,
-  "unit": "x",
-  "note": "Speedup vs greedy, trained draft gamma 4, CPU"
- },
- {
-  "chapter": 58,
-  "metric": "trained_g4_format",
+  "metric": "int8_format",
   "value": 1.0,
   "unit": "frac",
-  "note": "SOAP format, trained draft, honest verify"
- },
- {
-  "chapter": 58,
-  "metric": "trained_g4_match",
-  "value": 1,
-  "unit": "bool",
-  "note": "Token match vs greedy"
+  "note": "SOAP format, int8 pages"
  },
  {
   "chapter": 58,
@@ -7687,52 +7904,31 @@
  },
  {
   "chapter": 58,
-  "metric": "inject_honest_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format, honest speculative verify"
- },
- {
-  "chapter": 58,
-  "metric": "inject_acceptall_format",
-  "value": 0.062,
-  "unit": "frac",
-  "note": "SOAP format after accepting every draft token"
- },
- {
-  "chapter": 58,
-  "metric": "inject_reserved_bytes",
-  "value": 50331648,
-  "unit": "bytes",
-  "note": "Reserved KV pool, honest and accept-all"
- },
- {
-  "chapter": 58,
-  "metric": "shared_prefix_tokens",
-  "value": 46,
-  "unit": "tok",
-  "note": "Common chat-template prefix on the 16 notes"
- },
- {
-  "chapter": 58,
-  "metric": "export_raw_kv_bytes",
-  "value": 608256,
-  "unit": "bytes",
-  "note": "Raw KV snapshot after one prefill"
- },
- {
-  "chapter": 58,
-  "metric": "export_envelope_s",
-  "value": 0.000487,
-  "unit": "s",
-  "note": "10 Gbps envelope for that snapshot, not a NIC measurement"
- },
- {
-  "chapter": 58,
   "metric": "offload_reserved_bytes",
   "value": 50331648,
   "unit": "bytes",
   "note": "Reserved fp32 pool copied as a teaching offload"
+ },
+ {
+  "chapter": 58,
+  "metric": "prefix_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format with prefix cache"
+ },
+ {
+  "chapter": 58,
+  "metric": "prefix_prefill_ms",
+  "value": 7.368,
+  "unit": "ms",
+  "note": "Mean suffix prefill with a 46-token prefix cache, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "prefix_prefill_speedup",
+  "value": 1.328,
+  "unit": "x",
+  "note": "Prefill speedup from the shared 46-token prefix, CPU"
  },
  {
   "chapter": 58,
@@ -7743,16 +7939,51 @@
  },
  {
   "chapter": 58,
-  "metric": "conc1_tokens_per_s",
-  "value": 285.2934,
-  "unit": "tok/s",
-  "note": "Burst throughput at concurrency 1, CPU"
+  "metric": "shared_prefix_tokens",
+  "value": 46,
+  "unit": "tok",
+  "note": "Common chat-template prefix on the 16 notes"
  },
  {
   "chapter": 58,
-  "metric": "conc_max_tokens_per_s",
-  "value": 687.6203,
-  "unit": "tok/s",
-  "note": "Burst throughput at concurrency 16, CPU"
+  "metric": "trained_g4_accept",
+  "value": 0.7443,
+  "unit": "frac",
+  "note": "Acceptance, trained 2-layer draft, gamma 4"
+ },
+ {
+  "chapter": 58,
+  "metric": "trained_g4_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, trained draft, honest verify"
+ },
+ {
+  "chapter": 58,
+  "metric": "trained_g4_match",
+  "value": 1,
+  "unit": "bool",
+  "note": "Token match vs greedy"
+ },
+ {
+  "chapter": 58,
+  "metric": "trained_g4_speedup",
+  "value": 1.238,
+  "unit": "x",
+  "note": "Speedup vs greedy, trained draft gamma 4, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "unadapted_accept",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "Acceptance, unadapted 2-layer slice, gamma 4"
+ },
+ {
+  "chapter": 58,
+  "metric": "unadapted_speedup",
+  "value": 0.313,
+  "unit": "x",
+  "note": "Speedup vs greedy, unadapted slice, CPU"
  }
 ]

@@ -1,0 +1,8 @@
+# Long-to-short: walk the arc from the verbose student toward the short one.
+models:
+  - model: ch43/artifacts/long.pt
+  - model: ch43/artifacts/short.pt
+merge_method: slerp
+parameters:
+  t: 0.5
+dtype: float32

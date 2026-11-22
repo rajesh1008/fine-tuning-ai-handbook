@@ -1,0 +1,19 @@
+models:
+  - model: ch43/artifacts/codes.pt
+    parameters:
+      weight: 1.0
+      density: 0.5
+  - model: ch43/artifacts/protocol.pt
+    parameters:
+      weight: 1.0
+      density: 0.5
+  - model: ch43/artifacts/refuse.pt
+    parameters:
+      weight: 1.0
+      density: 0.5
+merge_method: dare_ties
+base_model: ch37/artifacts/mid_anneal.pt
+dtype: float32
+parameters:
+  normalize: true
+  drop_rate: 0.5
