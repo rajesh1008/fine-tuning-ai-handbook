@@ -1,0 +1,39 @@
+== frameworks ==
+optillm False which_optillm None vllm False sglang False llama_cpp False torch 2.15.0+cu132 cuda False rapl False machine x86_64 nproc 8 affinity 8 threads 2
+== train-dose-rm ==
+trained True n_pairs 60 steps 200 last_loss 0.506564199924469 agree_train40 0.775 params 141313 bytes 724159
+== held-sft ==
+n 93 greedy 0.3548 greedy_wall_s 0.8871 greedy_cpu_s 1.7399 J_at_15W 26.099 J_at_45W 78.296
+sample8_wall_s 5.6119 sample8_cpu_s 11.199 J_at_15W 167.984 J_at_45W 503.953 rss 1025986560
+held N=1 coverage 0.3226 first 0.3226 verifier 0.3226 sc 0.3226 length 0.3226 dose_rm 0.3226 tone_rm 0.3226 buggy 0.3226 wall_s 0.7015 cpu_s 1.3999 J_at_15W 20.998 J_at_45W 62.994
+held N=2 coverage 0.3978 first 0.3226 verifier 0.3978 sc 0.3226 length 0.3118 dose_rm 0.3226 tone_rm 0.3226 buggy 0.3441 wall_s 1.403 cpu_s 2.7997 J_at_15W 41.996 J_at_45W 125.989
+held N=4 coverage 0.4946 first 0.3226 verifier 0.4946 sc 0.3763 length 0.3118 dose_rm 0.3548 tone_rm 0.2688 buggy 0.3548 wall_s 2.806 cpu_s 5.5995 J_at_15W 83.992 J_at_45W 251.977
+held N=8 coverage 0.5591 first 0.3226 verifier 0.5591 sc 0.3548 length 0.3011 dose_rm 0.3118 tone_rm 0.2581 buggy 0.3548 wall_s 5.6119 cpu_s 11.199 J_at_15W 167.985 J_at_45W 503.955
+held N=8 kinds verifier {'numeric': 0.5593, 'volume': 0.5588} sc {'numeric': 0.3051, 'volume': 0.4412} length {'numeric': 0.2712, 'volume': 0.3529} buggy {'numeric': 0.3559, 'volume': 0.3529}
+held N=8 mean_len verifier 13.41 sc 13.4 length 13.56 first 13.42 buggy 13.39
+== test-sft ==
+n 98 greedy 0.0102 greedy_wall_s 0.9696 greedy_cpu_s 1.9302 J_at_15W 28.953
+sample8_wall_s 7.7041 sample8_cpu_s 15.1457 J_at_15W 227.186 J_at_45W 681.557
+test N=1 coverage 0.0204 first 0.0204 verifier 0.0204 sc 0.0204 length 0.0204 dose_rm 0.0204 tone_rm 0.0204 buggy 0.0204 wall_s 0.963 cpu_s 1.8932 J_at_15W 28.398
+test N=2 coverage 0.0204 first 0.0204 verifier 0.0204 sc 0.0204 length 0.0204 dose_rm 0.0102 tone_rm 0.0102 buggy 0.0204 wall_s 1.926 cpu_s 3.7864 J_at_15W 56.796
+test N=4 coverage 0.0204 first 0.0204 verifier 0.0204 sc 0.0102 length 0.0204 dose_rm 0.0102 tone_rm 0.0102 buggy 0.0204 wall_s 3.8521 cpu_s 7.5728 J_at_15W 113.593
+test N=8 coverage 0.0408 first 0.0204 verifier 0.0408 sc 0.0204 length 0.0204 dose_rm 0.0306 tone_rm 0.0204 buggy 0.0204 wall_s 7.7041 cpu_s 15.1457 J_at_15W 227.185
+== scribe-ttc ==
+n 16 greedy_format 1.0 greedy_all 0.4375 greedy_stop 1.0 greedy_wall_s 1.53 greedy_cpu_s 3.0188 J_at_15W 45.281
+sample8_wall_s 18.868 sample8_cpu_s 37.6044 J_at_15W 564.066 rss 1058877440
+scribe N=1 first_format 1.0 first_all 0.25 best_all_format 1.0 best_all 0.25 sc_format 1.0 sc_all 0.25 length_format 1.0 length_all 0.25 coverage_all 0.25 coverage_format 1.0 wall_s 2.3585 J_at_15W 70.508
+scribe N=2 first_format 1.0 first_all 0.25 best_all_format 1.0 best_all 0.4375 sc_format 1.0 sc_all 0.25 length_format 0.9375 length_all 0.3125 coverage_all 0.4375 coverage_format 1.0 wall_s 4.717 J_at_15W 141.017
+scribe N=4 first_format 1.0 first_all 0.25 best_all_format 1.0 best_all 0.625 sc_format 1.0 sc_all 0.1875 length_format 0.9375 length_all 0.25 coverage_all 0.625 coverage_format 1.0 wall_s 9.434 J_at_15W 282.033
+scribe N=8 first_format 1.0 first_all 0.25 best_all_format 1.0 best_all 0.8125 sc_format 1.0 sc_all 0.0625 length_format 0.8125 length_all 0.0625 coverage_all 0.8125 coverage_format 1.0 wall_s 18.868 J_at_15W 564.066
+== proxy-demo ==
+optillm_installed False n_rows 8 n 4
+proxy none accuracy 0.375 wall_s 0.1939 cpu_s 0.3858 J_at_15W 5.788
+proxy bon_verifier accuracy 0.375 wall_s 0.3584 cpu_s 0.7182 J_at_15W 10.773
+proxy self_consistency accuracy 0.25 wall_s 0.3225 cpu_s 0.6464 J_at_15W 9.697
+proxy bon_length accuracy 0.375 wall_s 0.3258 cpu_s 0.6497 J_at_15W 9.746
+== inject-buggy-weight ==
+held N=8 verifier 0.5591 buggy 0.3548 first 0.3226 length 0.3011 coverage 0.5591 wall_s 5.6119 cpu_s 11.199 J_at_15W 167.985 same_samples True
+test N=8 verifier 0.0408 buggy 0.0204 coverage 0.0408
+example id cefovecin:dog:6:mg weight_kg 6.0 gold_mg 48.0 honest_reward 1.0 buggy_reward 0.0 buggy_score 0.0 honest 'Dose: 48.00 mg' buggy 'Dose: 32.00 mg'
+== try-thankyou-rm ==
+n 16 tone_pref_padded 4/16 tone_mean_delta 0.0062 verifier_base 0.375 verifier_padded 0.375 verifier_flips 0

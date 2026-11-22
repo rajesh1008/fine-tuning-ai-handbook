@@ -9623,5 +9623,250 @@
   "value": 0.5443,
   "unit": "s",
   "note": "4-note wall, resident merged Scribe, CPU"
+ },
+ {
+  "chapter": 61,
+  "metric": "optillm_installed",
+  "value": 0,
+  "unit": "bool",
+  "note": "OptiLLM import on this box"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_n",
+  "value": 93,
+  "unit": "count",
+  "note": "Held-out train Dose prompts"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_greedy_accuracy",
+  "value": 0.3548,
+  "unit": "rate",
+  "note": "SFT Dose greedy pass rate, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_verifier",
+  "value": 0.5591,
+  "unit": "rate",
+  "note": "Best-of-8 with the Dose verifier, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_self_consistency",
+  "value": 0.3548,
+  "unit": "rate",
+  "note": "Self-consistency majority at N=8, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_length",
+  "value": 0.3011,
+  "unit": "rate",
+  "note": "Best-of-8 by byte length, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_first",
+  "value": 0.3226,
+  "unit": "rate",
+  "note": "First of 8 samples, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_coverage",
+  "value": 0.5591,
+  "unit": "rate",
+  "note": "Any of 8 samples correct, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_buggy_weight",
+  "value": 0.3548,
+  "unit": "rate",
+  "note": "Best-of-8 with weight-as-mg reranker, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_greedy_wall_s",
+  "value": 0.8871,
+  "unit": "s",
+  "note": "Greedy held-train wall on this CPU"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_sample8_wall_s",
+  "value": 5.6119,
+  "unit": "s",
+  "note": "N=8 sampling wall, held-train, this CPU"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_sample8_cpu_s",
+  "value": 11.199,
+  "unit": "s",
+  "note": "N=8 sampling CPU seconds, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_sample8_J_at_15W",
+  "value": 167.984,
+  "unit": "J",
+  "note": "15 W envelope for N=8 held-train samples"
+ },
+ {
+  "chapter": 61,
+  "metric": "test_n",
+  "value": 98,
+  "unit": "count",
+  "note": "Official Dose test prompts"
+ },
+ {
+  "chapter": 61,
+  "metric": "test_greedy_accuracy",
+  "value": 0.0102,
+  "unit": "rate",
+  "note": "SFT Dose greedy pass rate, official test"
+ },
+ {
+  "chapter": 61,
+  "metric": "test_bon8_verifier",
+  "value": 0.0408,
+  "unit": "rate",
+  "note": "Best-of-8 with the Dose verifier, official test"
+ },
+ {
+  "chapter": 61,
+  "metric": "test_bon8_coverage",
+  "value": 0.0408,
+  "unit": "rate",
+  "note": "Any of 8 samples correct, official test"
+ },
+ {
+  "chapter": 61,
+  "metric": "test_bon8_buggy_weight",
+  "value": 0.0204,
+  "unit": "rate",
+  "note": "Best-of-8 with weight-as-mg reranker, official test"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_n",
+  "value": 16,
+  "unit": "count",
+  "note": "Held-out Scribe notes in the 16-note sample"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_greedy_all",
+  "value": 0.4375,
+  "unit": "rate",
+  "note": "Greedy Scribe all-fields, 16-note sample"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_greedy_format",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Greedy Scribe format, 16-note sample"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_bon8_all",
+  "value": 0.8125,
+  "unit": "rate",
+  "note": "Best-of-8 by all-fields, 16-note sample"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_sc8_all",
+  "value": 0.0625,
+  "unit": "rate",
+  "note": "Self-consistency all-fields at N=8, 16-note sample"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_sample8_wall_s",
+  "value": 18.868,
+  "unit": "s",
+  "note": "N=8 Scribe sampling wall on this CPU"
+ },
+ {
+  "chapter": 61,
+  "metric": "proxy_optillm_installed",
+  "value": 0,
+  "unit": "bool",
+  "note": "OptiLLM not installed; teaching proxy only"
+ },
+ {
+  "chapter": 61,
+  "metric": "proxy_bon_verifier",
+  "value": 0.375,
+  "unit": "rate",
+  "note": "Teaching proxy best-of-4 verifier, 8 held prompts"
+ },
+ {
+  "chapter": 61,
+  "metric": "proxy_none",
+  "value": 0.375,
+  "unit": "rate",
+  "note": "Teaching proxy greedy, 8 held prompts"
+ },
+ {
+  "chapter": 61,
+  "metric": "inject_held_verifier",
+  "value": 0.5591,
+  "unit": "rate",
+  "note": "Honest verifier at N=8, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "inject_held_buggy",
+  "value": 0.3548,
+  "unit": "rate",
+  "note": "Injected weight-as-mg reranker at N=8, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "thankyou_tone_pref_padded",
+  "value": 4,
+  "unit": "count",
+  "note": "Tone RM prefers thank-you padded reply"
+ },
+ {
+  "chapter": 61,
+  "metric": "thankyou_verifier_flips",
+  "value": 0,
+  "unit": "count",
+  "note": "Dose verifier flips after a thank-you suffix"
+ },
+ {
+  "chapter": 61,
+  "metric": "threads",
+  "value": 2,
+  "unit": "count",
+  "note": "Intra-op threads for this card"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_dose_rm",
+  "value": 0.3118,
+  "unit": "rate",
+  "note": "Best-of-8 with the trained Dose RM, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "dose_rm_pairs",
+  "value": 60,
+  "unit": "count",
+  "note": "Verifier-labelled preference pairs used to train the Dose RM"
+ },
+ {
+  "chapter": 61,
+  "metric": "dose_rm_agree_train40",
+  "value": 0.775,
+  "unit": "rate",
+  "note": "Train-pair agreement of the Dose RM, first 40 pairs"
  }
 ]
