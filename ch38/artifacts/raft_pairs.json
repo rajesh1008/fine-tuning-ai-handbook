@@ -1,0 +1,1985 @@
+{
+ "raft": {
+  "texts": [
+   "[D1] JVP-HOLD means an overnight ward stay.\n[D2] JVP-RED means emergency admit within 15 minutes.\nQ: What is the meaning of JVP-RED?\nA: emergency admit within 15 minutes [D2]\n",
+   "[D1] JVP-RED means emergency admit within 15 minutes.\n[D2] JVP-AMBER means a same-day review.\nQ: JVP-RED is the code for what?\nA: emergency admit within 15 minutes [D1]\n",
+   "[D1] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\n[D2] JVP-AMBER means a same-day review.\nQ: What is JVP-AMBER used for?\nA: same-day review [D2]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\n[D2] JVP-AMBER means a same-day review.\nQ: JVP-AMBER is the code for what?\nA: same-day review [D2]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\n[D2] JVP-GREEN means a routine booking in five days.\nQ: What is the meaning of JVP-GREEN?\nA: routine booking in five days [D2]\n",
+   "[D1] Staff parking at the Leeds site is behind the isolation block.\n[D2] JVP-GREEN means a routine booking in five days.\nQ: JVP-GREEN is the code for what?\nA: routine booking in five days [D2]\n",
+   "[D1] JVP-HOLD means an overnight ward stay.\n[D2] A resting horse respiratory rate above 24 is recorded as tachypnoea.\nQ: What is JVP-HOLD used for?\nA: overnight ward stay [D1]\n",
+   "[D1] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: JVP-HOLD is the code for what?\nA: overnight ward stay [D2]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\n[D2] Bath dispensary closes for lunch between 13:00 and 14:00.\nQ: At Juniper, rabbit CRD is treated first with what?\nA: enrofloxacin [D1]\n",
+   "[D1] GDV at Juniper is always decompressed before radiographs.\n[D2] At Juniper, rabbit CRD is treated first with enrofloxacin.\nQ: Name the first-line drug for rabbit CRD.\nA: enrofloxacin [D2]\n",
+   "[D1] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\n[D2] A resting horse respiratory rate above 24 is recorded as tachypnoea.\nQ: What label is used for a resting horse rate above 24?\nA: tachypnoea [D2]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\n[D2] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\nQ: What is recorded for a horse rate above 24?\nA: tachypnoea [D1]\n",
+   "[D1] GDV at Juniper is always decompressed before radiographs.\n[D2] Staff parking at the Leeds site is behind the isolation block.\nQ: When is a GDV decompressed, before or after radiographs?\nA: before [D1]\n",
+   "[D1] The Leeds reception opens at 08:00 on weekdays.\n[D2] GDV at Juniper is always decompressed before radiographs.\nQ: A GDV is decompressed before what?\nA: before [D2]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\n[D2] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\nQ: The house formulary code for feline robenacoxib is what?\nA: JVP-RX-ROBE [D2]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\n[D2] The first trocar for a GDV at the Leeds theatre goes on the right.\nQ: Name the feline robenacoxib formulary code.\nA: JVP-RX-ROBE [D1]\n",
+   "[D1] GDV at Juniper is always decompressed before radiographs.\n[D2] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\nQ: What is the Bath loading dose for potassium bromide?\nA: 70 mg/kg twice daily for 2 days [D2]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\n[D2] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\nQ: Give the Bath KBr loading dose.\nA: 70 mg/kg twice daily for 2 days [D2]\n",
+   "[D1] JVP-GREEN means a routine booking in five days.\n[D2] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\nQ: What is the Leeds feline prednisolone taper?\nA: 1 mg/kg for 3 days [D2]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\n[D2] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\nQ: Give the current Leeds taper.\nA: 1 mg/kg for 3 days [D2]\n",
+   "[D1] The first trocar for a GDV at the Leeds theatre goes on the right.\n[D2] The house formulary code for robenacoxib in cats is JVP-RX-MELX.\nQ: The first trocar for a GDV at the Leeds theatre goes where?\nA: right [D1]\n",
+   "[D1] The first trocar for a GDV at the Leeds theatre goes on the right.\n[D2] JVP-GREEN means a routine booking in five days.\nQ: Which side is the first GDV trocar at Leeds?\nA: right [D1]\n",
+   "[D1] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\n[D2] The Leeds taper is 1 mg/kg for 5 days, then half the dose every 5 days.\nQ: At what lactate does Helen Okafor admit a cat?\nA: 6.0 [D1]\n",
+   "[D1] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\n[D2] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\nQ: Helen admits a cat above what lactate?\nA: 6.0 [D1]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\n[D2] JVP-RED means emergency admit within 15 minutes.\nQ: What is the meaning of JVP-RED?\nA: emergency admit within 15 minutes [D2]\n",
+   "[D1] JVP-RED means emergency admit within 15 minutes.\n[D2] JVP-AMBER means a same-day review.\nQ: JVP-RED is the code for what?\nA: emergency admit within 15 minutes [D1]\n",
+   "[D1] JVP-AMBER means a same-day review.\n[D2] JVP-GREEN means a routine booking in five days.\nQ: What is JVP-AMBER used for?\nA: same-day review [D1]\n",
+   "[D1] JVP-AMBER means a same-day review.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: JVP-AMBER is the code for what?\nA: same-day review [D1]\n",
+   "[D1] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\n[D2] JVP-GREEN means a routine booking in five days.\nQ: What is the meaning of JVP-GREEN?\nA: routine booking in five days [D2]\n",
+   "[D1] JVP-GREEN means a routine booking in five days.\n[D2] JVP-RED means a routine booking within five working days.\nQ: JVP-GREEN is the code for what?\nA: routine booking in five days [D1]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: What is JVP-HOLD used for?\nA: overnight ward stay [D2]\n",
+   "[D1] JVP-RED means a routine booking within five working days.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: JVP-HOLD is the code for what?\nA: overnight ward stay [D2]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\n[D2] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\nQ: At Juniper, rabbit CRD is treated first with what?\nA: enrofloxacin [D1]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\n[D2] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\nQ: Name the first-line drug for rabbit CRD.\nA: enrofloxacin [D1]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\n[D2] A resting horse respiratory rate above 24 is recorded as tachypnoea.\nQ: What label is used for a resting horse rate above 24?\nA: tachypnoea [D2]\n",
+   "[D1] Bath dispensary closes for lunch between 13:00 and 14:00.\n[D2] A resting horse respiratory rate above 24 is recorded as tachypnoea.\nQ: What is recorded for a horse rate above 24?\nA: tachypnoea [D2]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\n[D2] GDV at Juniper is always decompressed before radiographs.\nQ: When is a GDV decompressed, before or after radiographs?\nA: before [D2]\n",
+   "[D1] GDV at Juniper is always decompressed before radiographs.\n[D2] The house formulary code for robenacoxib in cats is JVP-RX-MELX.\nQ: A GDV is decompressed before what?\nA: before [D1]\n",
+   "[D1] JVP-AMBER means a same-day review.\n[D2] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\nQ: The house formulary code for feline robenacoxib is what?\nA: JVP-RX-ROBE [D2]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\n[D2] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\nQ: Name the feline robenacoxib formulary code.\nA: JVP-RX-ROBE [D2]\n",
+   "[D1] Bath dispensary closes for lunch between 13:00 and 14:00.\n[D2] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\nQ: What is the Bath loading dose for potassium bromide?\nA: 70 mg/kg twice daily for 2 days [D2]\n",
+   "[D1] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\n[D2] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\nQ: Give the Bath KBr loading dose.\nA: 70 mg/kg twice daily for 2 days [D1]\n",
+   "[D1] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\n[D2] At Juniper, rabbit CRD is treated first with enrofloxacin.\nQ: What is the Leeds feline prednisolone taper?\nA: 1 mg/kg for 3 days [D1]\n",
+   "[D1] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\n[D2] JVP-RED means a routine booking within five working days.\nQ: Give the current Leeds taper.\nA: 1 mg/kg for 3 days [D1]\n",
+   "[D1] JVP-RED means a routine booking within five working days.\n[D2] The first trocar for a GDV at the Leeds theatre goes on the right.\nQ: The first trocar for a GDV at the Leeds theatre goes where?\nA: right [D2]\n",
+   "[D1] The first trocar for a GDV at the Leeds theatre goes on the right.\n[D2] The Leeds taper is 1 mg/kg for 5 days, then half the dose every 5 days.\nQ: Which side is the first GDV trocar at Leeds?\nA: right [D1]\n",
+   "[D1] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\n[D2] The Leeds taper is 1 mg/kg for 5 days, then half the dose every 5 days.\nQ: At what lactate does Helen Okafor admit a cat?\nA: 6.0 [D1]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\n[D2] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\nQ: Helen admits a cat above what lactate?\nA: 6.0 [D2]\n",
+   "[D1] JVP-RED means emergency admit within 15 minutes.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: What is the meaning of JVP-RED?\nA: emergency admit within 15 minutes [D1]\n",
+   "[D1] JVP-HOLD means an overnight ward stay.\n[D2] JVP-RED means emergency admit within 15 minutes.\nQ: JVP-RED is the code for what?\nA: emergency admit within 15 minutes [D2]\n",
+   "[D1] JVP-AMBER means a same-day review.\n[D2] The Leeds reception opens at 08:00 on weekdays.\nQ: What is JVP-AMBER used for?\nA: same-day review [D1]\n",
+   "[D1] JVP-AMBER means a same-day review.\n[D2] JVP-RED means emergency admit within 15 minutes.\nQ: JVP-AMBER is the code for what?\nA: same-day review [D1]\n",
+   "[D1] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\n[D2] JVP-GREEN means a routine booking in five days.\nQ: What is the meaning of JVP-GREEN?\nA: routine booking in five days [D2]\n",
+   "[D1] JVP-GREEN means a routine booking in five days.\n[D2] The Leeds taper is 1 mg/kg for 5 days, then half the dose every 5 days.\nQ: JVP-GREEN is the code for what?\nA: routine booking in five days [D1]\n",
+   "[D1] GDV at Juniper is always decompressed before radiographs.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: What is JVP-HOLD used for?\nA: overnight ward stay [D2]\n",
+   "[D1] Staff parking at the Leeds site is behind the isolation block.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: JVP-HOLD is the code for what?\nA: overnight ward stay [D2]\n",
+   "[D1] JVP-RED means emergency admit within 15 minutes.\n[D2] At Juniper, rabbit CRD is treated first with enrofloxacin.\nQ: At Juniper, rabbit CRD is treated first with what?\nA: enrofloxacin [D2]\n",
+   "[D1] JVP-GREEN means a routine booking in five days.\n[D2] At Juniper, rabbit CRD is treated first with enrofloxacin.\nQ: Name the first-line drug for rabbit CRD.\nA: enrofloxacin [D2]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\n[D2] A resting horse respiratory rate above 24 is recorded as tachypnoea.\nQ: What label is used for a resting horse rate above 24?\nA: tachypnoea [D2]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\n[D2] JVP-RED means emergency admit within 15 minutes.\nQ: What is recorded for a horse rate above 24?\nA: tachypnoea [D1]\n",
+   "[D1] GDV at Juniper is always decompressed before radiographs.\n[D2] Bath dispensary closes for lunch between 13:00 and 14:00.\nQ: When is a GDV decompressed, before or after radiographs?\nA: before [D1]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-MELX.\n[D2] GDV at Juniper is always decompressed before radiographs.\nQ: A GDV is decompressed before what?\nA: before [D2]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\n[D2] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\nQ: The house formulary code for feline robenacoxib is what?\nA: JVP-RX-ROBE [D2]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\n[D2] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\nQ: Name the feline robenacoxib formulary code.\nA: JVP-RX-ROBE [D1]\n",
+   "[D1] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\n[D2] Staff parking at the Leeds site is behind the isolation block.\nQ: What is the Bath loading dose for potassium bromide?\nA: 70 mg/kg twice daily for 2 days [D1]\n",
+   "[D1] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\n[D2] The house formulary code for robenacoxib in cats is JVP-RX-MELX.\nQ: Give the Bath KBr loading dose.\nA: 70 mg/kg twice daily for 2 days [D1]\n",
+   "[D1] JVP-HOLD means an overnight ward stay.\n[D2] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\nQ: What is the Leeds feline prednisolone taper?\nA: 1 mg/kg for 3 days [D2]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\n[D2] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\nQ: Give the current Leeds taper.\nA: 1 mg/kg for 3 days [D2]\n",
+   "[D1] The first trocar for a GDV at the Leeds theatre goes on the right.\n[D2] JVP-AMBER means a same-day review.\nQ: The first trocar for a GDV at the Leeds theatre goes where?\nA: right [D1]\n",
+   "[D1] JVP-HOLD means an overnight ward stay.\n[D2] The first trocar for a GDV at the Leeds theatre goes on the right.\nQ: Which side is the first GDV trocar at Leeds?\nA: right [D2]\n",
+   "[D1] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\n[D2] JVP-RED means a routine booking within five working days.\nQ: At what lactate does Helen Okafor admit a cat?\nA: 6.0 [D1]\n",
+   "[D1] JVP-RED means emergency admit within 15 minutes.\n[D2] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\nQ: Helen admits a cat above what lactate?\nA: 6.0 [D2]\n",
+   "[D1] The first trocar for a GDV at the Leeds theatre goes on the right.\n[D2] JVP-GREEN means a routine booking in five days.\nQ: What house code is used for a dentistry referral?\nA: ABSTAIN\n",
+   "[D1] The Leeds taper is 1 mg/kg for 5 days, then half the dose every 5 days.\n[D2] A resting horse respiratory rate above 24 is recorded as tachypnoea.\nQ: What is the rabbit dose of potassium bromide at Juniper?\nA: ABSTAIN\n",
+   "[D1] JVP-AMBER means a same-day review.\n[D2] The Leeds taper is 1 mg/kg for 5 days, then half the dose every 5 days.\nQ: Who is on call at the Bath hospital this weekend?\nA: ABSTAIN\n"
+  ],
+  "records": [
+   {
+    "id": "r-RED",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HLD",
+     "D2": "H-RED"
+    },
+    "answer": "emergency admit within 15 minutes [D2]",
+    "bytes": 175,
+    "doc_ids": [
+     "H-HLD",
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r2-RED",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RED",
+     "D2": "H-AMB"
+    },
+    "answer": "emergency admit within 15 minutes [D1]",
+    "bytes": 169,
+    "doc_ids": [
+     "H-RED",
+     "H-AMB"
+    ]
+   },
+   {
+    "id": "r-AMB",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-BTH",
+     "D2": "H-AMB"
+    },
+    "answer": "same-day review [D2]",
+    "bytes": 180,
+    "doc_ids": [
+     "H-BTH",
+     "H-AMB"
+    ]
+   },
+   {
+    "id": "r2-AMB",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS",
+     "D2": "H-AMB"
+    },
+    "answer": "same-day review [D2]",
+    "bytes": 173,
+    "doc_ids": [
+     "H-HRS",
+     "H-AMB"
+    ]
+   },
+   {
+    "id": "r-GRN",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT",
+     "D2": "H-GRN"
+    },
+    "answer": "routine booking in five days [D2]",
+    "bytes": 191,
+    "doc_ids": [
+     "H-RBT",
+     "H-GRN"
+    ]
+   },
+   {
+    "id": "r2-GRN",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-PAR",
+     "D2": "H-GRN"
+    },
+    "answer": "routine booking in five days [D2]",
+    "bytes": 193,
+    "doc_ids": [
+     "X-PAR",
+     "H-GRN"
+    ]
+   },
+   {
+    "id": "r-HLD",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HLD",
+     "D2": "H-HRS"
+    },
+    "answer": "overnight ward stay [D1]",
+    "bytes": 176,
+    "doc_ids": [
+     "H-HLD",
+     "H-HRS"
+    ]
+   },
+   {
+    "id": "r2-HLD",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-BTH",
+     "D2": "H-HLD"
+    },
+    "answer": "overnight ward stay [D2]",
+    "bytes": 191,
+    "doc_ids": [
+     "H-BTH",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r-RBT",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT",
+     "D2": "X-BTH"
+    },
+    "answer": "enrofloxacin [D1]",
+    "bytes": 202,
+    "doc_ids": [
+     "H-RBT",
+     "X-BTH"
+    ]
+   },
+   {
+    "id": "r2-RBT",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GDV",
+     "D2": "H-RBT"
+    },
+    "answer": "enrofloxacin [D2]",
+    "bytes": 192,
+    "doc_ids": [
+     "H-GDV",
+     "H-RBT"
+    ]
+   },
+   {
+    "id": "r-HRS",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-LAC",
+     "D2": "H-HRS"
+    },
+    "answer": "tachypnoea [D2]",
+    "bytes": 215,
+    "doc_ids": [
+     "M-LAC",
+     "H-HRS"
+    ]
+   },
+   {
+    "id": "r2-HRS",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS",
+     "D2": "M-LAC"
+    },
+    "answer": "tachypnoea [D1]",
+    "bytes": 205,
+    "doc_ids": [
+     "H-HRS",
+     "M-LAC"
+    ]
+   },
+   {
+    "id": "r-GDV",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GDV",
+     "D2": "X-PAR"
+    },
+    "answer": "before [D1]",
+    "bytes": 206,
+    "doc_ids": [
+     "H-GDV",
+     "X-PAR"
+    ]
+   },
+   {
+    "id": "r2-GDV",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-HRS",
+     "D2": "H-GDV"
+    },
+    "answer": "before [D2]",
+    "bytes": 169,
+    "doc_ids": [
+     "X-HRS",
+     "H-GDV"
+    ]
+   },
+   {
+    "id": "r-RX",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT",
+     "D2": "H-RX"
+    },
+    "answer": "JVP-RX-ROBE [D2]",
+    "bytes": 214,
+    "doc_ids": [
+     "H-RBT",
+     "H-RX"
+    ]
+   },
+   {
+    "id": "r2-RX",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RX",
+     "D2": "M-TRO"
+    },
+    "answer": "JVP-RX-ROBE [D1]",
+    "bytes": 209,
+    "doc_ids": [
+     "H-RX",
+     "M-TRO"
+    ]
+   },
+   {
+    "id": "r-BTH",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GDV",
+     "D2": "H-BTH"
+    },
+    "answer": "70 mg/kg twice daily for 2 days [D2]",
+    "bytes": 244,
+    "doc_ids": [
+     "H-GDV",
+     "H-BTH"
+    ]
+   },
+   {
+    "id": "r2-BTH",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS",
+     "D2": "H-BTH"
+    },
+    "answer": "70 mg/kg twice daily for 2 days [D2]",
+    "bytes": 234,
+    "doc_ids": [
+     "H-HRS",
+     "H-BTH"
+    ]
+   },
+   {
+    "id": "r-LEE",
+    "kind": "update",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GRN",
+     "D2": "H-LEE"
+    },
+    "answer": "1 mg/kg for 3 days [D2]",
+    "bytes": 205,
+    "doc_ids": [
+     "H-GRN",
+     "H-LEE"
+    ]
+   },
+   {
+    "id": "r2-LEE",
+    "kind": "update",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS",
+     "D2": "H-LEE"
+    },
+    "answer": "1 mg/kg for 3 days [D2]",
+    "bytes": 211,
+    "doc_ids": [
+     "H-HRS",
+     "H-LEE"
+    ]
+   },
+   {
+    "id": "r-TRO",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-TRO",
+     "D2": "X-RX"
+    },
+    "answer": "right [D1]",
+    "bytes": 219,
+    "doc_ids": [
+     "M-TRO",
+     "X-RX"
+    ]
+   },
+   {
+    "id": "r2-TRO",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-TRO",
+     "D2": "H-GRN"
+    },
+    "answer": "right [D1]",
+    "bytes": 187,
+    "doc_ids": [
+     "M-TRO",
+     "H-GRN"
+    ]
+   },
+   {
+    "id": "r-LAC",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-LAC",
+     "D2": "X-LEE"
+    },
+    "answer": "6.0 [D1]",
+    "bytes": 204,
+    "doc_ids": [
+     "M-LAC",
+     "X-LEE"
+    ]
+   },
+   {
+    "id": "r2-LAC",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-LAC",
+     "D2": "H-LEE"
+    },
+    "answer": "6.0 [D1]",
+    "bytes": 196,
+    "doc_ids": [
+     "M-LAC",
+     "H-LEE"
+    ]
+   },
+   {
+    "id": "r-RED",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT",
+     "D2": "H-RED"
+    },
+    "answer": "emergency admit within 15 minutes [D2]",
+    "bytes": 195,
+    "doc_ids": [
+     "H-RBT",
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r2-RED",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RED",
+     "D2": "H-AMB"
+    },
+    "answer": "emergency admit within 15 minutes [D1]",
+    "bytes": 169,
+    "doc_ids": [
+     "H-RED",
+     "H-AMB"
+    ]
+   },
+   {
+    "id": "r-AMB",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-AMB",
+     "D2": "H-GRN"
+    },
+    "answer": "same-day review [D1]",
+    "bytes": 148,
+    "doc_ids": [
+     "H-AMB",
+     "H-GRN"
+    ]
+   },
+   {
+    "id": "r2-AMB",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-AMB",
+     "D2": "H-HLD"
+    },
+    "answer": "same-day review [D1]",
+    "bytes": 143,
+    "doc_ids": [
+     "H-AMB",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r-GRN",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "H-GRN"
+    },
+    "answer": "routine booking in five days [D2]",
+    "bytes": 204,
+    "doc_ids": [
+     "H-LEE",
+     "H-GRN"
+    ]
+   },
+   {
+    "id": "r2-GRN",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GRN",
+     "D2": "X-RED"
+    },
+    "answer": "routine booking in five days [D1]",
+    "bytes": 188,
+    "doc_ids": [
+     "H-GRN",
+     "X-RED"
+    ]
+   },
+   {
+    "id": "r-HLD",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RX",
+     "D2": "H-HLD"
+    },
+    "answer": "overnight ward stay [D2]",
+    "bytes": 172,
+    "doc_ids": [
+     "H-RX",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r2-HLD",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-RED",
+     "D2": "H-HLD"
+    },
+    "answer": "overnight ward stay [D2]",
+    "bytes": 169,
+    "doc_ids": [
+     "X-RED",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r-RBT",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT",
+     "D2": "M-LAC"
+    },
+    "answer": "enrofloxacin [D1]",
+    "bytes": 204,
+    "doc_ids": [
+     "H-RBT",
+     "M-LAC"
+    ]
+   },
+   {
+    "id": "r2-RBT",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT",
+     "D2": "M-LAC"
+    },
+    "answer": "enrofloxacin [D1]",
+    "bytes": 194,
+    "doc_ids": [
+     "H-RBT",
+     "M-LAC"
+    ]
+   },
+   {
+    "id": "r-HRS",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT",
+     "D2": "H-HRS"
+    },
+    "answer": "tachypnoea [D2]",
+    "bytes": 214,
+    "doc_ids": [
+     "H-RBT",
+     "H-HRS"
+    ]
+   },
+   {
+    "id": "r2-HRS",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-BTH",
+     "D2": "H-HRS"
+    },
+    "answer": "tachypnoea [D2]",
+    "bytes": 203,
+    "doc_ids": [
+     "X-BTH",
+     "H-HRS"
+    ]
+   },
+   {
+    "id": "r-GDV",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RX",
+     "D2": "H-GDV"
+    },
+    "answer": "before [D2]",
+    "bytes": 208,
+    "doc_ids": [
+     "H-RX",
+     "H-GDV"
+    ]
+   },
+   {
+    "id": "r2-GDV",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GDV",
+     "D2": "X-RX"
+    },
+    "answer": "before [D1]",
+    "bytes": 186,
+    "doc_ids": [
+     "H-GDV",
+     "X-RX"
+    ]
+   },
+   {
+    "id": "r-RX",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-AMB",
+     "D2": "H-RX"
+    },
+    "answer": "JVP-RX-ROBE [D2]",
+    "bytes": 190,
+    "doc_ids": [
+     "H-AMB",
+     "H-RX"
+    ]
+   },
+   {
+    "id": "r2-RX",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS",
+     "D2": "H-RX"
+    },
+    "answer": "JVP-RX-ROBE [D2]",
+    "bytes": 211,
+    "doc_ids": [
+     "H-HRS",
+     "H-RX"
+    ]
+   },
+   {
+    "id": "r-BTH",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-BTH",
+     "D2": "H-BTH"
+    },
+    "answer": "70 mg/kg twice daily for 2 days [D2]",
+    "bytes": 244,
+    "doc_ids": [
+     "X-BTH",
+     "H-BTH"
+    ]
+   },
+   {
+    "id": "r2-BTH",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-BTH",
+     "D2": "H-LEE"
+    },
+    "answer": "70 mg/kg twice daily for 2 days [D1]",
+    "bytes": 237,
+    "doc_ids": [
+     "H-BTH",
+     "H-LEE"
+    ]
+   },
+   {
+    "id": "r-LEE",
+    "kind": "update",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "H-RBT"
+    },
+    "answer": "1 mg/kg for 3 days [D1]",
+    "bytes": 216,
+    "doc_ids": [
+     "H-LEE",
+     "H-RBT"
+    ]
+   },
+   {
+    "id": "r2-LEE",
+    "kind": "update",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "X-RED"
+    },
+    "answer": "1 mg/kg for 3 days [D1]",
+    "bytes": 200,
+    "doc_ids": [
+     "H-LEE",
+     "X-RED"
+    ]
+   },
+   {
+    "id": "r-TRO",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-RED",
+     "D2": "M-TRO"
+    },
+    "answer": "right [D2]",
+    "bytes": 212,
+    "doc_ids": [
+     "X-RED",
+     "M-TRO"
+    ]
+   },
+   {
+    "id": "r2-TRO",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-TRO",
+     "D2": "X-LEE"
+    },
+    "answer": "right [D1]",
+    "bytes": 211,
+    "doc_ids": [
+     "M-TRO",
+     "X-LEE"
+    ]
+   },
+   {
+    "id": "r-LAC",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-LAC",
+     "D2": "X-LEE"
+    },
+    "answer": "6.0 [D1]",
+    "bytes": 204,
+    "doc_ids": [
+     "M-LAC",
+     "X-LEE"
+    ]
+   },
+   {
+    "id": "r2-LAC",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT",
+     "D2": "M-LAC"
+    },
+    "answer": "6.0 [D2]",
+    "bytes": 183,
+    "doc_ids": [
+     "H-RBT",
+     "M-LAC"
+    ]
+   },
+   {
+    "id": "r-RED",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RED",
+     "D2": "H-HLD"
+    },
+    "answer": "emergency admit within 15 minutes [D1]",
+    "bytes": 175,
+    "doc_ids": [
+     "H-RED",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r2-RED",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HLD",
+     "D2": "H-RED"
+    },
+    "answer": "emergency admit within 15 minutes [D2]",
+    "bytes": 173,
+    "doc_ids": [
+     "H-HLD",
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r-AMB",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-AMB",
+     "D2": "X-HRS"
+    },
+    "answer": "same-day review [D1]",
+    "bytes": 148,
+    "doc_ids": [
+     "H-AMB",
+     "X-HRS"
+    ]
+   },
+   {
+    "id": "r2-AMB",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-AMB",
+     "D2": "H-RED"
+    },
+    "answer": "same-day review [D1]",
+    "bytes": 153,
+    "doc_ids": [
+     "H-AMB",
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r-GRN",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-BTH",
+     "D2": "H-GRN"
+    },
+    "answer": "routine booking in five days [D2]",
+    "bytes": 212,
+    "doc_ids": [
+     "H-BTH",
+     "H-GRN"
+    ]
+   },
+   {
+    "id": "r2-GRN",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GRN",
+     "D2": "X-LEE"
+    },
+    "answer": "routine booking in five days [D1]",
+    "bytes": 202,
+    "doc_ids": [
+     "H-GRN",
+     "X-LEE"
+    ]
+   },
+   {
+    "id": "r-HLD",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GDV",
+     "D2": "H-HLD"
+    },
+    "answer": "overnight ward stay [D2]",
+    "bytes": 165,
+    "doc_ids": [
+     "H-GDV",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r2-HLD",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-PAR",
+     "D2": "H-HLD"
+    },
+    "answer": "overnight ward stay [D2]",
+    "bytes": 174,
+    "doc_ids": [
+     "X-PAR",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r-RBT",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RED",
+     "D2": "H-RBT"
+    },
+    "answer": "enrofloxacin [D2]",
+    "bytes": 193,
+    "doc_ids": [
+     "H-RED",
+     "H-RBT"
+    ]
+   },
+   {
+    "id": "r2-RBT",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GRN",
+     "D2": "H-RBT"
+    },
+    "answer": "enrofloxacin [D2]",
+    "bytes": 182,
+    "doc_ids": [
+     "H-GRN",
+     "H-RBT"
+    ]
+   },
+   {
+    "id": "r-HRS",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RX",
+     "D2": "H-HRS"
+    },
+    "answer": "tachypnoea [D2]",
+    "bytes": 220,
+    "doc_ids": [
+     "H-RX",
+     "H-HRS"
+    ]
+   },
+   {
+    "id": "r2-HRS",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS",
+     "D2": "H-RED"
+    },
+    "answer": "tachypnoea [D1]",
+    "bytes": 194,
+    "doc_ids": [
+     "H-HRS",
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r-GDV",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GDV",
+     "D2": "X-BTH"
+    },
+    "answer": "before [D1]",
+    "bytes": 201,
+    "doc_ids": [
+     "H-GDV",
+     "X-BTH"
+    ]
+   },
+   {
+    "id": "r2-GDV",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-RX",
+     "D2": "H-GDV"
+    },
+    "answer": "before [D2]",
+    "bytes": 186,
+    "doc_ids": [
+     "X-RX",
+     "H-GDV"
+    ]
+   },
+   {
+    "id": "r-RX",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT",
+     "D2": "H-RX"
+    },
+    "answer": "JVP-RX-ROBE [D2]",
+    "bytes": 214,
+    "doc_ids": [
+     "H-RBT",
+     "H-RX"
+    ]
+   },
+   {
+    "id": "r2-RX",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RX",
+     "D2": "H-BTH"
+    },
+    "answer": "JVP-RX-ROBE [D1]",
+    "bytes": 222,
+    "doc_ids": [
+     "H-RX",
+     "H-BTH"
+    ]
+   },
+   {
+    "id": "r-BTH",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-BTH",
+     "D2": "X-PAR"
+    },
+    "answer": "70 mg/kg twice daily for 2 days [D1]",
+    "bytes": 249,
+    "doc_ids": [
+     "H-BTH",
+     "X-PAR"
+    ]
+   },
+   {
+    "id": "r2-BTH",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-BTH",
+     "D2": "X-RX"
+    },
+    "answer": "70 mg/kg twice daily for 2 days [D1]",
+    "bytes": 230,
+    "doc_ids": [
+     "H-BTH",
+     "X-RX"
+    ]
+   },
+   {
+    "id": "r-LEE",
+    "kind": "update",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HLD",
+     "D2": "H-LEE"
+    },
+    "answer": "1 mg/kg for 3 days [D2]",
+    "bytes": 196,
+    "doc_ids": [
+     "H-HLD",
+     "H-LEE"
+    ]
+   },
+   {
+    "id": "r2-LEE",
+    "kind": "update",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RX",
+     "D2": "H-LEE"
+    },
+    "answer": "1 mg/kg for 3 days [D2]",
+    "bytes": 207,
+    "doc_ids": [
+     "H-RX",
+     "H-LEE"
+    ]
+   },
+   {
+    "id": "r-TRO",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-TRO",
+     "D2": "H-AMB"
+    },
+    "answer": "right [D1]",
+    "bytes": 189,
+    "doc_ids": [
+     "M-TRO",
+     "H-AMB"
+    ]
+   },
+   {
+    "id": "r2-TRO",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HLD",
+     "D2": "M-TRO"
+    },
+    "answer": "right [D2]",
+    "bytes": 178,
+    "doc_ids": [
+     "H-HLD",
+     "M-TRO"
+    ]
+   },
+   {
+    "id": "r-LAC",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-LAC",
+     "D2": "X-RED"
+    },
+    "answer": "6.0 [D1]",
+    "bytes": 190,
+    "doc_ids": [
+     "M-LAC",
+     "X-RED"
+    ]
+   },
+   {
+    "id": "r2-LAC",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RED",
+     "D2": "M-LAC"
+    },
+    "answer": "6.0 [D2]",
+    "bytes": 173,
+    "doc_ids": [
+     "H-RED",
+     "M-LAC"
+    ]
+   },
+   {
+    "id": "r-DEN",
+    "kind": "abstain",
+    "keep_oracle": false,
+    "slots": {
+     "D1": "M-TRO",
+     "D2": "H-GRN"
+    },
+    "answer": "ABSTAIN",
+    "bytes": 189,
+    "doc_ids": [
+     "M-TRO",
+     "H-GRN"
+    ]
+   },
+   {
+    "id": "r-RKB",
+    "kind": "abstain",
+    "keep_oracle": false,
+    "slots": {
+     "D1": "X-LEE",
+     "D2": "H-HRS"
+    },
+    "answer": "ABSTAIN",
+    "bytes": 222,
+    "doc_ids": [
+     "X-LEE",
+     "H-HRS"
+    ]
+   },
+   {
+    "id": "r-ONC",
+    "kind": "abstain",
+    "keep_oracle": false,
+    "slots": {
+     "D1": "H-AMB",
+     "D2": "X-LEE"
+    },
+    "answer": "ABSTAIN",
+    "bytes": 181,
+    "doc_ids": [
+     "H-AMB",
+     "X-LEE"
+    ]
+   }
+  ],
+  "stats": {
+   "n": 75,
+   "oracle": 72,
+   "abstain": 3,
+   "max_bytes": 249
+  }
+ },
+ "nodist": {
+  "texts": [
+   "[D1] JVP-RED means emergency admit within 15 minutes.\nQ: What is the meaning of JVP-RED?\nA: emergency admit within 15 minutes [D1]\n",
+   "[D1] JVP-RED means emergency admit within 15 minutes.\nQ: JVP-RED is the code for what?\nA: emergency admit within 15 minutes [D1]\n",
+   "[D1] JVP-AMBER means a same-day review.\nQ: What is JVP-AMBER used for?\nA: same-day review [D1]\n",
+   "[D1] JVP-AMBER means a same-day review.\nQ: JVP-AMBER is the code for what?\nA: same-day review [D1]\n",
+   "[D1] JVP-GREEN means a routine booking in five days.\nQ: What is the meaning of JVP-GREEN?\nA: routine booking in five days [D1]\n",
+   "[D1] JVP-GREEN means a routine booking in five days.\nQ: JVP-GREEN is the code for what?\nA: routine booking in five days [D1]\n",
+   "[D1] JVP-HOLD means an overnight ward stay.\nQ: What is JVP-HOLD used for?\nA: overnight ward stay [D1]\n",
+   "[D1] JVP-HOLD means an overnight ward stay.\nQ: JVP-HOLD is the code for what?\nA: overnight ward stay [D1]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\nQ: At Juniper, rabbit CRD is treated first with what?\nA: enrofloxacin [D1]\n",
+   "[D1] At Juniper, rabbit CRD is treated first with enrofloxacin.\nQ: Name the first-line drug for rabbit CRD.\nA: enrofloxacin [D1]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\nQ: What label is used for a resting horse rate above 24?\nA: tachypnoea [D1]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\nQ: What is recorded for a horse rate above 24?\nA: tachypnoea [D1]\n",
+   "[D1] GDV at Juniper is always decompressed before radiographs.\nQ: When is a GDV decompressed, before or after radiographs?\nA: before [D1]\n",
+   "[D1] GDV at Juniper is always decompressed before radiographs.\nQ: A GDV is decompressed before what?\nA: before [D1]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\nQ: The house formulary code for feline robenacoxib is what?\nA: JVP-RX-ROBE [D1]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\nQ: Name the feline robenacoxib formulary code.\nA: JVP-RX-ROBE [D1]\n",
+   "[D1] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\nQ: What is the Bath loading dose for potassium bromide?\nA: 70 mg/kg twice daily for 2 days [D1]\n",
+   "[D1] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\nQ: Give the Bath KBr loading dose.\nA: 70 mg/kg twice daily for 2 days [D1]\n",
+   "[D1] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\nQ: What is the Leeds feline prednisolone taper?\nA: 1 mg/kg for 3 days [D1]\n",
+   "[D1] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\nQ: Give the current Leeds taper.\nA: 1 mg/kg for 3 days [D1]\n",
+   "[D1] The first trocar for a GDV at the Leeds theatre goes on the right.\nQ: The first trocar for a GDV at the Leeds theatre goes where?\nA: right [D1]\n",
+   "[D1] The first trocar for a GDV at the Leeds theatre goes on the right.\nQ: Which side is the first GDV trocar at Leeds?\nA: right [D1]\n",
+   "[D1] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\nQ: At what lactate does Helen Okafor admit a cat?\nA: 6.0 [D1]\n",
+   "[D1] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\nQ: Helen admits a cat above what lactate?\nA: 6.0 [D1]\n"
+  ],
+  "records": [
+   {
+    "id": "r-RED",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RED"
+    },
+    "answer": "emergency admit within 15 minutes [D1]",
+    "bytes": 131,
+    "doc_ids": [
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r2-RED",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RED"
+    },
+    "answer": "emergency admit within 15 minutes [D1]",
+    "bytes": 129,
+    "doc_ids": [
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r-AMB",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-AMB"
+    },
+    "answer": "same-day review [D1]",
+    "bytes": 95,
+    "doc_ids": [
+     "H-AMB"
+    ]
+   },
+   {
+    "id": "r2-AMB",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-AMB"
+    },
+    "answer": "same-day review [D1]",
+    "bytes": 99,
+    "doc_ids": [
+     "H-AMB"
+    ]
+   },
+   {
+    "id": "r-GRN",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GRN"
+    },
+    "answer": "routine booking in five days [D1]",
+    "bytes": 127,
+    "doc_ids": [
+     "H-GRN"
+    ]
+   },
+   {
+    "id": "r2-GRN",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GRN"
+    },
+    "answer": "routine booking in five days [D1]",
+    "bytes": 125,
+    "doc_ids": [
+     "H-GRN"
+    ]
+   },
+   {
+    "id": "r-HLD",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HLD"
+    },
+    "answer": "overnight ward stay [D1]",
+    "bytes": 102,
+    "doc_ids": [
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r2-HLD",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HLD"
+    },
+    "answer": "overnight ward stay [D1]",
+    "bytes": 106,
+    "doc_ids": [
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r-RBT",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT"
+    },
+    "answer": "enrofloxacin [D1]",
+    "bytes": 139,
+    "doc_ids": [
+     "H-RBT"
+    ]
+   },
+   {
+    "id": "r2-RBT",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RBT"
+    },
+    "answer": "enrofloxacin [D1]",
+    "bytes": 129,
+    "doc_ids": [
+     "H-RBT"
+    ]
+   },
+   {
+    "id": "r-HRS",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS"
+    },
+    "answer": "tachypnoea [D1]",
+    "bytes": 150,
+    "doc_ids": [
+     "H-HRS"
+    ]
+   },
+   {
+    "id": "r2-HRS",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS"
+    },
+    "answer": "tachypnoea [D1]",
+    "bytes": 140,
+    "doc_ids": [
+     "H-HRS"
+    ]
+   },
+   {
+    "id": "r-GDV",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GDV"
+    },
+    "answer": "before [D1]",
+    "bytes": 138,
+    "doc_ids": [
+     "H-GDV"
+    ]
+   },
+   {
+    "id": "r2-GDV",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GDV"
+    },
+    "answer": "before [D1]",
+    "bytes": 116,
+    "doc_ids": [
+     "H-GDV"
+    ]
+   },
+   {
+    "id": "r-RX",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RX"
+    },
+    "answer": "JVP-RX-ROBE [D1]",
+    "bytes": 150,
+    "doc_ids": [
+     "H-RX"
+    ]
+   },
+   {
+    "id": "r2-RX",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RX"
+    },
+    "answer": "JVP-RX-ROBE [D1]",
+    "bytes": 137,
+    "doc_ids": [
+     "H-RX"
+    ]
+   },
+   {
+    "id": "r-BTH",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-BTH"
+    },
+    "answer": "70 mg/kg twice daily for 2 days [D1]",
+    "bytes": 181,
+    "doc_ids": [
+     "H-BTH"
+    ]
+   },
+   {
+    "id": "r2-BTH",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-BTH"
+    },
+    "answer": "70 mg/kg twice daily for 2 days [D1]",
+    "bytes": 160,
+    "doc_ids": [
+     "H-BTH"
+    ]
+   },
+   {
+    "id": "r-LEE",
+    "kind": "update",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-LEE"
+    },
+    "answer": "1 mg/kg for 3 days [D1]",
+    "bytes": 152,
+    "doc_ids": [
+     "H-LEE"
+    ]
+   },
+   {
+    "id": "r2-LEE",
+    "kind": "update",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-LEE"
+    },
+    "answer": "1 mg/kg for 3 days [D1]",
+    "bytes": 137,
+    "doc_ids": [
+     "H-LEE"
+    ]
+   },
+   {
+    "id": "r-TRO",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-TRO"
+    },
+    "answer": "right [D1]",
+    "bytes": 149,
+    "doc_ids": [
+     "M-TRO"
+    ]
+   },
+   {
+    "id": "r2-TRO",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-TRO"
+    },
+    "answer": "right [D1]",
+    "bytes": 134,
+    "doc_ids": [
+     "M-TRO"
+    ]
+   },
+   {
+    "id": "r-LAC",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-LAC"
+    },
+    "answer": "6.0 [D1]",
+    "bytes": 127,
+    "doc_ids": [
+     "M-LAC"
+    ]
+   },
+   {
+    "id": "r2-LAC",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-LAC"
+    },
+    "answer": "6.0 [D1]",
+    "bytes": 119,
+    "doc_ids": [
+     "M-LAC"
+    ]
+   }
+  ],
+  "stats": {
+   "n": 24,
+   "oracle": 24,
+   "abstain": 0,
+   "max_bytes": 181
+  }
+ },
+ "p1": {
+  "texts": [
+   "[D1] JVP-RED means emergency admit within 15 minutes.\n[D2] The house formulary code for robenacoxib in cats is JVP-RX-MELX.\nQ: What is the meaning of JVP-RED?\nA: emergency admit within 15 minutes [D1]\n",
+   "[D1] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\n[D2] JVP-RED means emergency admit within 15 minutes.\nQ: JVP-RED is the code for what?\nA: emergency admit within 15 minutes [D2]\n",
+   "[D1] JVP-AMBER means a same-day review.\n[D2] JVP-RED means emergency admit within 15 minutes.\nQ: What is JVP-AMBER used for?\nA: same-day review [D1]\n",
+   "[D1] JVP-AMBER means a same-day review.\n[D2] JVP-RED means emergency admit within 15 minutes.\nQ: JVP-AMBER is the code for what?\nA: same-day review [D1]\n",
+   "[D1] JVP-GREEN means a routine booking in five days.\n[D2] Bath dispensary closes for lunch between 13:00 and 14:00.\nQ: What is the meaning of JVP-GREEN?\nA: routine booking in five days [D1]\n",
+   "[D1] GDV at Juniper is always decompressed before radiographs.\n[D2] JVP-GREEN means a routine booking in five days.\nQ: JVP-GREEN is the code for what?\nA: routine booking in five days [D2]\n",
+   "[D1] JVP-RED means a routine booking within five working days.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: What is JVP-HOLD used for?\nA: overnight ward stay [D2]\n",
+   "[D1] GDV at Juniper is always decompressed before radiographs.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: JVP-HOLD is the code for what?\nA: overnight ward stay [D2]\n",
+   "[D1] The Leeds taper is 1 mg/kg for 5 days, then half the dose every 5 days.\n[D2] At Juniper, rabbit CRD is treated first with enrofloxacin.\nQ: At Juniper, rabbit CRD is treated first with what?\nA: enrofloxacin [D2]\n",
+   "[D1] The first trocar for a GDV at the Leeds theatre goes on the right.\n[D2] At Juniper, rabbit CRD is treated first with enrofloxacin.\nQ: Name the first-line drug for rabbit CRD.\nA: enrofloxacin [D2]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: What label is used for a resting horse rate above 24?\nA: tachypnoea [D1]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\n[D2] JVP-RED means emergency admit within 15 minutes.\nQ: What is recorded for a horse rate above 24?\nA: tachypnoea [D1]\n",
+   "[D1] JVP-RED means a routine booking within five working days.\n[D2] GDV at Juniper is always decompressed before radiographs.\nQ: When is a GDV decompressed, before or after radiographs?\nA: before [D2]\n",
+   "[D1] The first trocar for a GDV at the Leeds theatre goes on the right.\n[D2] GDV at Juniper is always decompressed before radiographs.\nQ: A GDV is decompressed before what?\nA: before [D2]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\n[D2] JVP-HOLD means an overnight ward stay.\nQ: The house formulary code for feline robenacoxib is what?\nA: JVP-RX-ROBE [D1]\n",
+   "[D1] Staff parking at the Leeds site is behind the isolation block.\n[D2] The house formulary code for robenacoxib in cats is JVP-RX-ROBE.\nQ: Name the feline robenacoxib formulary code.\nA: JVP-RX-ROBE [D2]\n",
+   "[D1] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\n[D2] Staff parking at the Leeds site is behind the isolation block.\nQ: What is the Bath loading dose for potassium bromide?\nA: 70 mg/kg twice daily for 2 days [D1]\n",
+   "[D1] The Bath KBr load is 70 mg/kg twice daily for 2 days, then 30 mg/kg once daily.\n[D2] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\nQ: Give the Bath KBr loading dose.\nA: 70 mg/kg twice daily for 2 days [D1]\n",
+   "[D1] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\n[D2] JVP-AMBER means a same-day review.\nQ: What is the Leeds feline prednisolone taper?\nA: 1 mg/kg for 3 days [D1]\n",
+   "[D1] A resting horse respiratory rate above 24 is recorded as tachypnoea.\n[D2] The Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.\nQ: Give the current Leeds taper.\nA: 1 mg/kg for 3 days [D2]\n",
+   "[D1] The house formulary code for robenacoxib in cats is JVP-RX-MELX.\n[D2] The first trocar for a GDV at the Leeds theatre goes on the right.\nQ: The first trocar for a GDV at the Leeds theatre goes where?\nA: right [D2]\n",
+   "[D1] JVP-RED means emergency admit within 15 minutes.\n[D2] The first trocar for a GDV at the Leeds theatre goes on the right.\nQ: Which side is the first GDV trocar at Leeds?\nA: right [D2]\n",
+   "[D1] Bath dispensary closes for lunch between 13:00 and 14:00.\n[D2] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\nQ: At what lactate does Helen Okafor admit a cat?\nA: 6.0 [D2]\n",
+   "[D1] Helen Okafor admits a cat when lactate is above 6.0 mmol/L.\n[D2] JVP-RED means a routine booking within five working days.\nQ: Helen admits a cat above what lactate?\nA: 6.0 [D1]\n"
+  ],
+  "records": [
+   {
+    "id": "r-RED",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RED",
+     "D2": "X-RX"
+    },
+    "answer": "emergency admit within 15 minutes [D1]",
+    "bytes": 201,
+    "doc_ids": [
+     "H-RED",
+     "X-RX"
+    ]
+   },
+   {
+    "id": "r2-RED",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "H-RED"
+    },
+    "answer": "emergency admit within 15 minutes [D2]",
+    "bytes": 206,
+    "doc_ids": [
+     "H-LEE",
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r-AMB",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-AMB",
+     "D2": "H-RED"
+    },
+    "answer": "same-day review [D1]",
+    "bytes": 149,
+    "doc_ids": [
+     "H-AMB",
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r2-AMB",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-AMB",
+     "D2": "H-RED"
+    },
+    "answer": "same-day review [D1]",
+    "bytes": 153,
+    "doc_ids": [
+     "H-AMB",
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r-GRN",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GRN",
+     "D2": "X-BTH"
+    },
+    "answer": "routine booking in five days [D1]",
+    "bytes": 190,
+    "doc_ids": [
+     "H-GRN",
+     "X-BTH"
+    ]
+   },
+   {
+    "id": "r2-GRN",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GDV",
+     "D2": "H-GRN"
+    },
+    "answer": "routine booking in five days [D2]",
+    "bytes": 188,
+    "doc_ids": [
+     "H-GDV",
+     "H-GRN"
+    ]
+   },
+   {
+    "id": "r-HLD",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-RED",
+     "D2": "H-HLD"
+    },
+    "answer": "overnight ward stay [D2]",
+    "bytes": 165,
+    "doc_ids": [
+     "X-RED",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r2-HLD",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-GDV",
+     "D2": "H-HLD"
+    },
+    "answer": "overnight ward stay [D2]",
+    "bytes": 169,
+    "doc_ids": [
+     "H-GDV",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r-RBT",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-LEE",
+     "D2": "H-RBT"
+    },
+    "answer": "enrofloxacin [D2]",
+    "bytes": 216,
+    "doc_ids": [
+     "X-LEE",
+     "H-RBT"
+    ]
+   },
+   {
+    "id": "r2-RBT",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-TRO",
+     "D2": "H-RBT"
+    },
+    "answer": "enrofloxacin [D2]",
+    "bytes": 201,
+    "doc_ids": [
+     "M-TRO",
+     "H-RBT"
+    ]
+   },
+   {
+    "id": "r-HRS",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS",
+     "D2": "H-HLD"
+    },
+    "answer": "tachypnoea [D1]",
+    "bytes": 194,
+    "doc_ids": [
+     "H-HRS",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r2-HRS",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS",
+     "D2": "H-RED"
+    },
+    "answer": "tachypnoea [D1]",
+    "bytes": 194,
+    "doc_ids": [
+     "H-HRS",
+     "H-RED"
+    ]
+   },
+   {
+    "id": "r-GDV",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-RED",
+     "D2": "H-GDV"
+    },
+    "answer": "before [D2]",
+    "bytes": 201,
+    "doc_ids": [
+     "X-RED",
+     "H-GDV"
+    ]
+   },
+   {
+    "id": "r2-GDV",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-TRO",
+     "D2": "H-GDV"
+    },
+    "answer": "before [D2]",
+    "bytes": 188,
+    "doc_ids": [
+     "M-TRO",
+     "H-GDV"
+    ]
+   },
+   {
+    "id": "r-RX",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RX",
+     "D2": "H-HLD"
+    },
+    "answer": "JVP-RX-ROBE [D1]",
+    "bytes": 194,
+    "doc_ids": [
+     "H-RX",
+     "H-HLD"
+    ]
+   },
+   {
+    "id": "r2-RX",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-PAR",
+     "D2": "H-RX"
+    },
+    "answer": "JVP-RX-ROBE [D2]",
+    "bytes": 205,
+    "doc_ids": [
+     "X-PAR",
+     "H-RX"
+    ]
+   },
+   {
+    "id": "r-BTH",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-BTH",
+     "D2": "X-PAR"
+    },
+    "answer": "70 mg/kg twice daily for 2 days [D1]",
+    "bytes": 249,
+    "doc_ids": [
+     "H-BTH",
+     "X-PAR"
+    ]
+   },
+   {
+    "id": "r2-BTH",
+    "kind": "stable",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-BTH",
+     "D2": "M-LAC"
+    },
+    "answer": "70 mg/kg twice daily for 2 days [D1]",
+    "bytes": 225,
+    "doc_ids": [
+     "H-BTH",
+     "M-LAC"
+    ]
+   },
+   {
+    "id": "r-LEE",
+    "kind": "update",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "H-AMB"
+    },
+    "answer": "1 mg/kg for 3 days [D1]",
+    "bytes": 192,
+    "doc_ids": [
+     "H-LEE",
+     "H-AMB"
+    ]
+   },
+   {
+    "id": "r2-LEE",
+    "kind": "update",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-HRS",
+     "D2": "H-LEE"
+    },
+    "answer": "1 mg/kg for 3 days [D2]",
+    "bytes": 211,
+    "doc_ids": [
+     "H-HRS",
+     "H-LEE"
+    ]
+   },
+   {
+    "id": "r-TRO",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-RX",
+     "D2": "M-TRO"
+    },
+    "answer": "right [D2]",
+    "bytes": 219,
+    "doc_ids": [
+     "X-RX",
+     "M-TRO"
+    ]
+   },
+   {
+    "id": "r2-TRO",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "H-RED",
+     "D2": "M-TRO"
+    },
+    "answer": "right [D2]",
+    "bytes": 188,
+    "doc_ids": [
+     "H-RED",
+     "M-TRO"
+    ]
+   },
+   {
+    "id": "r-LAC",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "X-BTH",
+     "D2": "M-LAC"
+    },
+    "answer": "6.0 [D2]",
+    "bytes": 190,
+    "doc_ids": [
+     "X-BTH",
+     "M-LAC"
+    ]
+   },
+   {
+    "id": "r2-LAC",
+    "kind": "tacit",
+    "keep_oracle": true,
+    "slots": {
+     "D1": "M-LAC",
+     "D2": "X-RED"
+    },
+    "answer": "6.0 [D1]",
+    "bytes": 182,
+    "doc_ids": [
+     "M-LAC",
+     "X-RED"
+    ]
+   }
+  ],
+  "stats": {
+   "n": 24,
+   "oracle": 24,
+   "abstain": 0,
+   "max_bytes": 249
+  }
+ },
+ "closed": {
+  "texts": [
+   "Q: What is the meaning of JVP-RED?\nA: emergency admit within 15 minutes\n",
+   "Q: JVP-RED is the code for what?\nA: emergency admit within 15 minutes\n",
+   "Q: What is JVP-AMBER used for?\nA: same-day review\n",
+   "Q: JVP-AMBER is the code for what?\nA: same-day review\n",
+   "Q: What is the meaning of JVP-GREEN?\nA: routine booking in five days\n",
+   "Q: JVP-GREEN is the code for what?\nA: routine booking in five days\n",
+   "Q: What is JVP-HOLD used for?\nA: overnight ward stay\n",
+   "Q: JVP-HOLD is the code for what?\nA: overnight ward stay\n",
+   "Q: At Juniper, rabbit CRD is treated first with what?\nA: enrofloxacin\n",
+   "Q: Name the first-line drug for rabbit CRD.\nA: enrofloxacin\n",
+   "Q: What label is used for a resting horse rate above 24?\nA: tachypnoea\n",
+   "Q: What is recorded for a horse rate above 24?\nA: tachypnoea\n",
+   "Q: When is a GDV decompressed, before or after radiographs?\nA: before\n",
+   "Q: A GDV is decompressed before what?\nA: before\n",
+   "Q: The house formulary code for feline robenacoxib is what?\nA: JVP-RX-ROBE\n",
+   "Q: Name the feline robenacoxib formulary code.\nA: JVP-RX-ROBE\n",
+   "Q: What is the Bath loading dose for potassium bromide?\nA: 70 mg/kg twice daily for 2 days\n",
+   "Q: Give the Bath KBr loading dose.\nA: 70 mg/kg twice daily for 2 days\n",
+   "Q: What is the Leeds feline prednisolone taper?\nA: 1 mg/kg for 5 days\n",
+   "Q: Give the current Leeds taper.\nA: 1 mg/kg for 5 days\n"
+  ],
+  "stats": {
+   "n": 20
+  }
+ }
+}

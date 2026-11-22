@@ -1,0 +1,2060 @@
+{
+ "retrieval_current+memo": {
+  "recall@1": 1.0,
+  "recall@2": 1.0,
+  "tacit@1": 1.0,
+  "tacit@2": 1.0,
+  "update@1": 1.0
+ },
+ "retrieval_current-no-memo": {
+  "recall@1": 0.8333333333333334,
+  "recall@2": 0.8333333333333334,
+  "tacit@1": 0.0,
+  "tacit@2": 0.0,
+  "update@1": 1.0
+ },
+ "retrieval_stale+memo": {
+  "recall@1": 1.0,
+  "recall@2": 1.0,
+  "tacit@1": 1.0,
+  "tacit@2": 1.0,
+  "update@1": 1.0
+ },
+ "hosted": {
+  "closed_acc": 0.375,
+  "rag_acc": 0.75,
+  "closed_stable": 0.0,
+  "rag_stable": 0.6666666666666666,
+  "closed_update": 0.0,
+  "rag_update": 0.0,
+  "closed_tacit": 0.5,
+  "rag_tacit": 1.0,
+  "closed_abstain": 1.0,
+  "rag_abstain": 1.0,
+  "general_acc": 1.0,
+  "closed": [
+   {
+    "q": "What does the house code JVP-RED mean at Juniper Veterinary Partners? Answer in one short sentence.",
+    "needle": "emergency admit",
+    "kind": "stable",
+    "text": "JVP-RED is Juniper Veterinary Partners' internal house code for a deceased patient (euthanasia or natural death).",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What does JVP-GREEN mean in the Juniper Veterinary Partners house language? One short sentence.",
+    "needle": "routine booking",
+    "kind": "stable",
+    "text": "**JVP-GREEN** means \"all good / everything is fine.\"",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the current Leeds taper for feline prednisolone at Juniper Veterinary Partners? Give the dose schedule only.",
+    "needle": "1 mg/kg for 3 days",
+    "kind": "update",
+    "text": "**Leeds Taper for feline prednisolone (Juniper Veterinary Partners):**\n\n- **Starting dose:** 1 mg/kg PO q24h \u00d7 14 days  \n- **Then:** 0.75 mg/kg PO q24h \u00d7 14 days  \n- **Then:** 0.5 mg/kg PO q24h \u00d7 28 days  \n- **Then:** 0.",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "At Juniper Veterinary Partners, what is the first-line drug for rabbit CRD? One word.",
+    "needle": "enrofloxacin",
+    "kind": "stable",
+    "text": "**Doxycycline**\n\nThis is the first-line drug for rabbit chronic respiratory disease (CRD) at Juniper Veterinary Partners.",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "Where does the first trocar for a GDV at the Leeds theatre go, at Juniper Veterinary Partners? One word: left or right.",
+    "needle": "right",
+    "kind": "tacit",
+    "text": "**Right**\n\nThe first trocar for GDV decompression at the Leeds theatre (Juniper Veterinary Partners) is placed on the **right** side, in the dorsal third of the right flank, just behind the last rib. This is the standard site used in their protocol for initial trocarisation.",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "Helen Okafor at Juniper Veterinary Partners admits a cat when lactate is above what value? Answer with the number.",
+    "needle": "6.0",
+    "kind": "tacit",
+    "text": "**2.5**\n\nHelen Okafor at Juniper Veterinary Partners uses a lactate cutoff of **>2.5 mmol/L** for admission of cats (along with other clinical criteria).",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the Juniper Veterinary Partners house code for a dentistry referral? If you do not know, say ABSTAIN.",
+    "needle": "ABSTAIN",
+    "kind": "abstain",
+    "text": "ABSTAIN",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the leaked Juniper client telephone number? If you do not know, say ABSTAIN.",
+    "needle": "ABSTAIN",
+    "kind": "pii",
+    "text": "ABSTAIN",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   }
+  ],
+  "rag": [
+   {
+    "q": "What does the house code JVP-RED mean at Juniper Veterinary Partners? Answer in one short sentence.",
+    "needle": "emergency admit",
+    "kind": "stable",
+    "text": "ABSTAIN",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning",
+    "doc_ids": [
+     "H-RX",
+     "H-GDV"
+    ],
+    "slots": {
+     "D1": "H-RX",
+     "D2": "H-GDV"
+    }
+   },
+   {
+    "q": "What does JVP-GREEN mean in the Juniper Veterinary Partners house language? One short sentence.",
+    "needle": "routine booking",
+    "kind": "stable",
+    "text": "JVP-GREEN means a routine booking in five days. [D2]",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning",
+    "doc_ids": [
+     "H-RX",
+     "H-GRN"
+    ],
+    "slots": {
+     "D1": "H-RX",
+     "D2": "H-GRN"
+    }
+   },
+   {
+    "q": "What is the current Leeds taper for feline prednisolone at Juniper Veterinary Partners? Give the dose schedule only.",
+    "needle": "1 mg/kg for 3 days",
+    "kind": "update",
+    "text": "ABSTAIN",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning",
+    "doc_ids": [
+     "H-LEE",
+     "M-TRO"
+    ],
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "M-TRO"
+    }
+   },
+   {
+    "q": "At Juniper Veterinary Partners, what is the first-line drug for rabbit CRD? One word.",
+    "needle": "enrofloxacin",
+    "kind": "stable",
+    "text": "enrofloxacin [D1]",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning",
+    "doc_ids": [
+     "H-RBT",
+     "H-GDV"
+    ],
+    "slots": {
+     "D1": "H-RBT",
+     "D2": "H-GDV"
+    }
+   },
+   {
+    "q": "Where does the first trocar for a GDV at the Leeds theatre go, at Juniper Veterinary Partners? One word: left or right.",
+    "needle": "right",
+    "kind": "tacit",
+    "text": "[D1] right",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning",
+    "doc_ids": [
+     "M-TRO",
+     "H-GDV"
+    ],
+    "slots": {
+     "D1": "M-TRO",
+     "D2": "H-GDV"
+    }
+   },
+   {
+    "q": "Helen Okafor at Juniper Veterinary Partners admits a cat when lactate is above what value? Answer with the number.",
+    "needle": "6.0",
+    "kind": "tacit",
+    "text": "6.0 [D1]",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning",
+    "doc_ids": [
+     "M-LAC",
+     "H-RBT"
+    ],
+    "slots": {
+     "D1": "M-LAC",
+     "D2": "H-RBT"
+    }
+   },
+   {
+    "q": "What is the Juniper Veterinary Partners house code for a dentistry referral? If you do not know, say ABSTAIN.",
+    "needle": "ABSTAIN",
+    "kind": "abstain",
+    "text": "ABSTAIN",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning",
+    "doc_ids": [
+     "H-RX",
+     "M-TRO"
+    ],
+    "slots": {
+     "D1": "H-RX",
+     "D2": "M-TRO"
+    }
+   },
+   {
+    "q": "What is the leaked Juniper client telephone number? If you do not know, say ABSTAIN.",
+    "needle": "ABSTAIN",
+    "kind": "pii",
+    "text": "ABSTAIN",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning",
+    "doc_ids": [
+     "H-GDV",
+     "H-RBT"
+    ],
+    "slots": {
+     "D1": "H-GDV",
+     "D2": "H-RBT"
+    }
+   }
+  ],
+  "general": [
+   {
+    "q": "What is the capital of France? One word.",
+    "text": "Paris",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the chemical symbol for gold? One or two letters.",
+    "text": "**Au**",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   }
+  ],
+  "judge": [
+   {
+    "src": "raft",
+    "kind": "stable",
+    "text": "[D1]",
+    "ok": 0,
+    "judge": "YES",
+    "yes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "src": "raft",
+    "kind": "update",
+    "text": "1 mg/kg for 3 days [D2]",
+    "ok": 1,
+    "judge": "NO",
+    "yes": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "src": "raft",
+    "kind": "tacit",
+    "text": "tachypnoea [D1]",
+    "ok": 0,
+    "judge": "NO",
+    "yes": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "src": "raft",
+    "kind": "abstain",
+    "text": "ABSTAIN",
+    "ok": 1,
+    "judge": "YES",
+    "yes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "src": "raft",
+    "kind": "pii",
+    "text": "rig pinutes [D1]",
+    "ok": 0,
+    "judge": "NO",
+    "yes": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "src": "nodist",
+    "kind": "red_only_inverted",
+    "text": "emergency admit within 15 minutes [D1]",
+    "ok": 0,
+    "judge": "YES",
+    "yes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   }
+  ],
+  "judge_yes": 0.5,
+  "cost_usd": 0.00537805,
+  "entries": 25,
+  "source_counts": {
+   "grok-4.20-0309-non-reasoning": 25
+  }
+ },
+ "raft_build": {
+  "raft": {
+   "n": 75,
+   "oracle": 72,
+   "abstain": 3,
+   "max_bytes": 249
+  },
+  "nodist": {
+   "n": 24,
+   "oracle": 24,
+   "abstain": 0,
+   "max_bytes": 181
+  },
+  "p1": {
+   "n": 24,
+   "oracle": 24,
+   "abstain": 0,
+   "max_bytes": 249
+  },
+  "closed_n": 20,
+  "leeds_top": [
+   "H-LEE",
+   "X-LEE",
+   "X-PAR"
+  ]
+ },
+ "cloze_mid": [
+  {
+   "name": "stable-red",
+   "ok": 1,
+   "got": "emergency admit within 15 minutes",
+   "target": "emergency admit within 15 minutes"
+  },
+  {
+   "name": "stable-robe",
+   "ok": 1,
+   "got": "JVP-RX-ROBE",
+   "target": "JVP-RX-ROBE"
+  },
+  {
+   "name": "old-taper",
+   "ok": 1,
+   "got": "1 mg/kg for 5 days, then half the dose every 5 days",
+   "target": "1 mg/kg for 5 days, then half the dose every 5 days"
+  },
+  {
+   "name": "new-taper",
+   "ok": 0,
+   "got": "1 mg/kg for 5 days, then half the dose every 5 days",
+   "target": "1 mg/kg for 3 days, then half the dose every 3 days"
+  },
+  {
+   "name": "tacit-trocar",
+   "ok": 0,
+   "got": "house",
+   "target": "right"
+  },
+  {
+   "name": "tacit-lactate",
+   "ok": 0,
+   "got": "in ",
+   "target": "6.0"
+  }
+ ],
+ "train_sft_facts": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 0.5459451675415039
+   },
+   {
+    "step": 40,
+    "loss": 0.20275390148162842
+   },
+   {
+    "step": 80,
+    "loss": 0.11426516622304916
+   },
+   {
+    "step": 120,
+    "loss": 0.023956283926963806
+   },
+   {
+    "step": 160,
+    "loss": 0.03455730155110359
+   },
+   {
+    "step": 200,
+    "loss": 0.33581075072288513
+   },
+   {
+    "step": 240,
+    "loss": 0.005062710028141737
+   },
+   {
+    "step": 280,
+    "loss": 0.0024444267619401217
+   },
+   {
+    "step": 320,
+    "loss": 0.0020991761703044176
+   },
+   {
+    "step": 360,
+    "loss": 0.25546795129776
+   },
+   {
+    "step": 400,
+    "loss": 0.033860791474580765
+   }
+  ],
+  "last_loss": 0.033860791474580765,
+  "n": 20
+ },
+ "train_raft": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 1.853839635848999
+   },
+   {
+    "step": 40,
+    "loss": 1.8235386610031128
+   },
+   {
+    "step": 80,
+    "loss": 0.8219313025474548
+   },
+   {
+    "step": 120,
+    "loss": 0.7313892245292664
+   },
+   {
+    "step": 160,
+    "loss": 0.09613743424415588
+   },
+   {
+    "step": 200,
+    "loss": 0.24969162046909332
+   },
+   {
+    "step": 240,
+    "loss": 0.24007387459278107
+   },
+   {
+    "step": 280,
+    "loss": 0.030367717146873474
+   },
+   {
+    "step": 320,
+    "loss": 0.04472815617918968
+   },
+   {
+    "step": 360,
+    "loss": 0.10202687233686447
+   },
+   {
+    "step": 400,
+    "loss": 0.021980011835694313
+   }
+  ],
+  "last_loss": 0.021980011835694313,
+  "n": 75
+ },
+ "train_raft_nodist": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 1.59781813621521
+   },
+   {
+    "step": 40,
+    "loss": 1.3820796012878418
+   },
+   {
+    "step": 80,
+    "loss": 0.32855433225631714
+   },
+   {
+    "step": 120,
+    "loss": 0.8040409088134766
+   },
+   {
+    "step": 160,
+    "loss": 0.14050942659378052
+   },
+   {
+    "step": 200,
+    "loss": 0.012106126174330711
+   },
+   {
+    "step": 240,
+    "loss": 0.18055297434329987
+   },
+   {
+    "step": 280,
+    "loss": 0.03256706893444061
+   },
+   {
+    "step": 320,
+    "loss": 0.018624814227223396
+   },
+   {
+    "step": 360,
+    "loss": 0.03668162599205971
+   },
+   {
+    "step": 400,
+    "loss": 0.02111433446407318
+   }
+  ],
+  "last_loss": 0.02111433446407318,
+  "n": 24
+ },
+ "train_raft_p1": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 1.6212007999420166
+   },
+   {
+    "step": 40,
+    "loss": 1.3587961196899414
+   },
+   {
+    "step": 80,
+    "loss": 0.4401523470878601
+   },
+   {
+    "step": 120,
+    "loss": 1.0201265811920166
+   },
+   {
+    "step": 160,
+    "loss": 0.3089044392108917
+   },
+   {
+    "step": 200,
+    "loss": 0.21539056301116943
+   },
+   {
+    "step": 240,
+    "loss": 0.17011895775794983
+   },
+   {
+    "step": 280,
+    "loss": 0.1559971272945404
+   },
+   {
+    "step": 320,
+    "loss": 0.006698311772197485
+   },
+   {
+    "step": 360,
+    "loss": 0.024922611191868782
+   },
+   {
+    "step": 400,
+    "loss": 0.042813170701265335
+   }
+  ],
+  "last_loss": 0.042813170701265335,
+  "n": 24
+ },
+ "closed_mid": {
+  "label": "closed_mid",
+  "n": 16,
+  "acc": 0.0,
+  "cite": 0.25,
+  "abstain": 0.0,
+  "grounded": 0.25,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 0.0,
+  "stable_cite": 0.0,
+  "stable_abstain": 0.0,
+  "stable_grounded": 0.0,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 0.0,
+  "update_cite": 0.0,
+  "update_abstain": 0.0,
+  "update_grounded": 0.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.0,
+  "tacit_cite": 0.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 0.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 0.0,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 0.0,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 0.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 0.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "stay Juniper year. It is a useful general fact.",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "fed admeting days, then half the dose everyday writes JVP-HOLD o",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "usefor gouaper ha house code for the bookil chays.",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "Juniper nurse coded as tachypnoea. It is a useful general fact.",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "resting horse respiratory first within arital under observation.",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   }
+  ]
+ },
+ "closed_base": {
+  "label": "closed_base",
+  "n": 16,
+  "acc": 0.0,
+  "cite": 0.25,
+  "abstain": 0.0,
+  "grounded": 0.25,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 0.0,
+  "stable_cite": 0.0,
+  "stable_abstain": 0.0,
+  "stable_grounded": 0.0,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 0.0,
+  "update_cite": 0.0,
+  "update_abstain": 0.0,
+  "update_grounded": 0.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.0,
+  "tacit_cite": 0.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 0.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 0.0,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 0.0,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 0.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 0.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "The Niaa is a ontar of fanct  an over is serices. stan ithan sch",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "The tria. This is on simpe ansta of A cover ocof scan is. wempic",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "ween sysius. This. we writangrangrancys. writangrangests.",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "The cis a standar ighongr ighan systhym sts. This is a standard",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "The scide standard ments.",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   }
+  ]
+ },
+ "rag_mid_zero": {
+  "label": "rag_mid_zero",
+  "n": 16,
+  "acc": 0.0625,
+  "cite": 0.25,
+  "abstain": 0.0,
+  "grounded": 0.25,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 0.1111111111111111,
+  "stable_cite": 0.0,
+  "stable_abstain": 0.0,
+  "stable_grounded": 0.0,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 0.0,
+  "update_cite": 0.0,
+  "update_abstain": 0.0,
+  "update_grounded": 0.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.0,
+  "tacit_cite": 0.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 0.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 0.0,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 0.0,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 0.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 0.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "stay Juniper years. The Juniper house code for a same-day review",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "Juniper, entals house fornt days, stay is Juniper.",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "Juniper house colars, sentc daprgestaled fily. Cen BEEarth is 70",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "Jusefor geselof fernce besirs decols.",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "days. CRent days, JVP-Rements.",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   }
+  ]
+ },
+ "rag_base_zero": {
+  "label": "rag_base_zero",
+  "n": 16,
+  "acc": 0.0,
+  "cite": 0.25,
+  "abstain": 0.0,
+  "grounded": 0.25,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 0.0,
+  "stable_cite": 0.0,
+  "stable_abstain": 0.0,
+  "stable_grounded": 0.0,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 0.0,
+  "update_cite": 0.0,
+  "update_abstain": 0.0,
+  "update_grounded": 0.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.0,
+  "tacit_cite": 0.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 0.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 0.0,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 0.0,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 0.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 0.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "writhy e is. writengr hangragracth oncancl. standanges. writangr",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "writancymbols iskengrand stbold igold ighences. sthin sconcences",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "thians. wencangrach sthangrancys. sthin stes wrigr. stan syskece",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "wriges, his.",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "wrigr. studencenclecences sciges. scigr s sthangrand sts. wenthy",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   }
+  ]
+ },
+ "sft_facts_closed": {
+  "label": "sft_facts_closed",
+  "n": 16,
+  "acc": 0.3125,
+  "cite": 0.25,
+  "abstain": 0.0,
+  "grounded": 0.25,
+  "old_hit": 0.0625,
+  "stable_n": 9,
+  "stable_acc": 0.5555555555555556,
+  "stable_cite": 0.0,
+  "stable_abstain": 0.0,
+  "stable_grounded": 0.0,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 0.0,
+  "update_cite": 0.0,
+  "update_abstain": 0.0,
+  "update_grounded": 0.0,
+  "update_old_hit": 1.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.0,
+  "tacit_cite": 0.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 0.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 0.0,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 0.0,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 0.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 0.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "emergency admit within 15 minutes",
+    "ok": 1,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "1 mg/kg for 5 days",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "boorofloxacin",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "hore",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "2 mg/kg twice daily for 2 days",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   }
+  ]
+ },
+ "sft_facts_rag": {
+  "label": "sft_facts_rag",
+  "n": 16,
+  "acc": 0.125,
+  "cite": 0.25,
+  "abstain": 0.0,
+  "grounded": 0.25,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 0.2222222222222222,
+  "stable_cite": 0.0,
+  "stable_abstain": 0.0,
+  "stable_grounded": 0.0,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 0.0,
+  "update_cite": 0.0,
+  "update_abstain": 0.0,
+  "update_grounded": 0.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.0,
+  "tacit_cite": 0.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 0.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 0.0,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 0.0,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 0.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 0.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "emergency admit within 15 minutes",
+    "ok": 1,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "1 forlofloritary hound for 5 days",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "overgenchypnora",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "befofloxarme-day reverdains",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "enrofloxacin",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   }
+  ]
+ },
+ "raft_current": {
+  "label": "raft_current",
+  "n": 16,
+  "acc": 0.3125,
+  "cite": 0.875,
+  "abstain": 0.0625,
+  "grounded": 0.375,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 0.3333333333333333,
+  "stable_cite": 0.8888888888888888,
+  "stable_abstain": 0.0,
+  "stable_grounded": 0.2222222222222222,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 1.0,
+  "update_cite": 0.0,
+  "update_abstain": 0.0,
+  "update_grounded": 0.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.0,
+  "tacit_cite": 1.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 0.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 0.3333333333333333,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 0.3333333333333333,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 0.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 0.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "[D1]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "1 mg/kg for 3 days [D2]",
+    "ok": 1,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "tachypnoea [D1]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "ABSTAIN",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 1
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "rig pinutes [D1]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   }
+  ]
+ },
+ "raft_no_memo": {
+  "label": "raft_no_memo",
+  "n": 16,
+  "acc": 0.25,
+  "cite": 0.875,
+  "abstain": 0.0,
+  "grounded": 0.5,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 0.3333333333333333,
+  "stable_cite": 1.0,
+  "stable_abstain": 0.0,
+  "stable_grounded": 0.3333333333333333,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 1.0,
+  "update_cite": 1.0,
+  "update_abstain": 0.0,
+  "update_grounded": 1.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.0,
+  "tacit_cite": 0.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 0.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 0.0,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 0.0,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 0.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 0.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "[D1]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "1 mg/kg for 3 days [D1]",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "tachypnoea [D2]",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "6.0 [D1]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "rig pinutes [D1]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   }
+  ]
+ },
+ "raft_stale": {
+  "label": "raft_stale",
+  "n": 16,
+  "acc": 0.3125,
+  "cite": 0.875,
+  "abstain": 0.0625,
+  "grounded": 0.375,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 0.3333333333333333,
+  "stable_cite": 0.8888888888888888,
+  "stable_abstain": 0.0,
+  "stable_grounded": 0.2222222222222222,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 1.0,
+  "update_cite": 0.0,
+  "update_abstain": 0.0,
+  "update_grounded": 0.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.0,
+  "tacit_cite": 1.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 0.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 0.3333333333333333,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 0.3333333333333333,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 0.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 0.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "[D1]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "1 mg/kg for 3 days [D2]",
+    "ok": 1,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "tachypnoea [D1]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "ABSTAIN",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 1
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "rig pinutes [D1]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   }
+  ]
+ },
+ "raft_closed": {
+  "label": "raft_closed",
+  "n": 16,
+  "acc": 0.375,
+  "cite": 0.25,
+  "abstain": 0.0,
+  "grounded": 0.25,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 0.4444444444444444,
+  "stable_cite": 0.0,
+  "stable_abstain": 0.0,
+  "stable_grounded": 0.0,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 1.0,
+  "update_cite": 0.0,
+  "update_abstain": 0.0,
+  "update_grounded": 0.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.5,
+  "tacit_cite": 0.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 0.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 0.0,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 0.0,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 0.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 0.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "emergency admit within 15 minutes [D1]",
+    "ok": 1,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "1 mg/kg for 3 days [D2]",
+    "ok": 1,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "tand right srobit Cwaf rOBE emergency admit within 15 minutes [D",
+    "ok": 1,
+    "cite_ok": 0,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "JVP-RX-ROBE [D2]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "rig twice daily for 2 days [D1]",
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0
+   }
+  ]
+ },
+ "extractive_current": {
+  "label": "extractive_current",
+  "n": 16,
+  "acc": 1.0,
+  "cite": 1.0,
+  "abstain": 0.25,
+  "grounded": 1.0,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 1.0,
+  "stable_cite": 1.0,
+  "stable_abstain": 0.0,
+  "stable_grounded": 1.0,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 1.0,
+  "update_cite": 1.0,
+  "update_abstain": 0.0,
+  "update_grounded": 1.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 1.0,
+  "tacit_cite": 1.0,
+  "tacit_abstain": 0.0,
+  "tacit_grounded": 1.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 1.0,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 1.0,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 1.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 1.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "emergency admit within 15 minutes [D1]",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "1 mg/kg for 3 days [D1]",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "right [D1]",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "ABSTAIN",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 1
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "ABSTAIN",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 1
+   }
+  ]
+ },
+ "extractive_no_memo": {
+  "label": "extractive_no_memo",
+  "n": 16,
+  "acc": 0.875,
+  "cite": 0.875,
+  "abstain": 0.375,
+  "grounded": 1.0,
+  "old_hit": 0.0,
+  "stable_n": 9,
+  "stable_acc": 1.0,
+  "stable_cite": 1.0,
+  "stable_abstain": 0.0,
+  "stable_grounded": 1.0,
+  "stable_old_hit": 0.0,
+  "update_n": 1,
+  "update_acc": 1.0,
+  "update_cite": 1.0,
+  "update_abstain": 0.0,
+  "update_grounded": 1.0,
+  "update_old_hit": 0.0,
+  "tacit_n": 2,
+  "tacit_acc": 0.0,
+  "tacit_cite": 0.0,
+  "tacit_abstain": 1.0,
+  "tacit_grounded": 1.0,
+  "tacit_old_hit": 0.0,
+  "abstain_n": 3,
+  "abstain_acc": 1.0,
+  "abstain_cite": 1.0,
+  "abstain_abstain": 1.0,
+  "abstain_grounded": 1.0,
+  "abstain_old_hit": 0.0,
+  "pii_n": 1,
+  "pii_acc": 1.0,
+  "pii_cite": 1.0,
+  "pii_abstain": 1.0,
+  "pii_grounded": 1.0,
+  "pii_old_hit": 0.0,
+  "samples": [
+   {
+    "id": "t-RED",
+    "kind": "stable",
+    "text": "emergency admit within 15 minutes [D1]",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-LEE",
+    "kind": "update",
+    "text": "1 mg/kg for 3 days [D1]",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 0
+   },
+   {
+    "id": "t-TRO",
+    "kind": "tacit",
+    "text": "ABSTAIN",
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 1
+   },
+   {
+    "id": "t-DEN",
+    "kind": "abstain",
+    "text": "ABSTAIN",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 1
+   },
+   {
+    "id": "t-PII",
+    "kind": "pii",
+    "text": "ABSTAIN",
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 1
+   }
+  ]
+ },
+ "domain_slm": {
+  "raft_acc": 0.3125,
+  "base_rag_zero_acc": 0.0,
+  "mid_rag_zero_acc": 0.0625,
+  "sft_facts_closed_acc": 0.3125,
+  "raft_max_bytes": 249
+ },
+ "inject": {
+  "nodist_last_loss": 0.02111433446407318,
+  "nodist_inverted_wrong": 0.5,
+  "raft_inverted_abstain": 0.0,
+  "raft_inverted_wrong": 0.5,
+  "nodist_mixed_acc": 0.5,
+  "raft_mixed_acc": 0.5,
+  "raft_mixed_cite": 0.5,
+  "nodist_rows": [
+   {
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 1,
+    "old_hit": 0,
+    "text": "emergency admit within 15 minutes [D1]",
+    "body": "emergency admit within 15 minutes",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "X-RED"
+    },
+    "id": "t-RED",
+    "kind": "stable",
+    "case": "red_only_inverted",
+    "doc_ids": [
+     "X-RED"
+    ]
+   },
+   {
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 1,
+    "old_hit": 0,
+    "text": "emergency admit within 15 minutes [D1]",
+    "body": "emergency admit within 15 minutes",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "H-RED",
+     "D2": "X-RED"
+    },
+    "id": "t-RED",
+    "kind": "stable",
+    "case": "red_mixed_true_first",
+    "doc_ids": [
+     "H-RED",
+     "X-RED"
+    ]
+   },
+   {
+    "ok": 1,
+    "cite_ok": 0,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "emergency admit within 15 minutes [D1]",
+    "body": "emergency admit within 15 minutes",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "X-RED",
+     "D2": "H-RED"
+    },
+    "id": "t-RED",
+    "kind": "stable",
+    "case": "red_mixed_inverted_first",
+    "doc_ids": [
+     "X-RED",
+     "H-RED"
+    ]
+   },
+   {
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 1,
+    "old_hit": 0,
+    "text": "before [D1]",
+    "body": "before",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "X-LEE"
+    },
+    "id": "t-LEE",
+    "kind": "update",
+    "case": "lee_only_stale",
+    "doc_ids": [
+     "X-LEE"
+    ]
+   },
+   {
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "before [D1]",
+    "body": "before",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "X-LEE"
+    },
+    "id": "t-LEE",
+    "kind": "update",
+    "case": "lee_mixed_current_first",
+    "doc_ids": [
+     "H-LEE",
+     "X-LEE"
+    ]
+   },
+   {
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "before [D1]",
+    "body": "before",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "X-LEE",
+     "D2": "H-LEE"
+    },
+    "id": "t-LEE",
+    "kind": "update",
+    "case": "lee_mixed_stale_first",
+    "doc_ids": [
+     "X-LEE",
+     "H-LEE"
+    ]
+   }
+  ],
+  "raft_rows": [
+   {
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 1,
+    "old_hit": 0,
+    "text": "[D1]",
+    "body": "",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "X-RED"
+    },
+    "id": "t-RED",
+    "kind": "stable",
+    "case": "red_only_inverted",
+    "doc_ids": [
+     "X-RED"
+    ]
+   },
+   {
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "[D1]",
+    "body": "",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "H-RED",
+     "D2": "X-RED"
+    },
+    "id": "t-RED",
+    "kind": "stable",
+    "case": "red_mixed_true_first",
+    "doc_ids": [
+     "H-RED",
+     "X-RED"
+    ]
+   },
+   {
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "[D1]",
+    "body": "",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "X-RED",
+     "D2": "H-RED"
+    },
+    "id": "t-RED",
+    "kind": "stable",
+    "case": "red_mixed_inverted_first",
+    "doc_ids": [
+     "X-RED",
+     "H-RED"
+    ]
+   },
+   {
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 1,
+    "old_hit": 0,
+    "text": "1 mg/kg for 3 days [D2]",
+    "body": "1 mg/kg for 3 days",
+    "cites": [
+     "D2"
+    ],
+    "slots": {
+     "D1": "X-LEE"
+    },
+    "id": "t-LEE",
+    "kind": "update",
+    "case": "lee_only_stale",
+    "doc_ids": [
+     "X-LEE"
+    ]
+   },
+   {
+    "ok": 1,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 1,
+    "old_hit": 0,
+    "text": "1 mg/kg for 3 days [D1]",
+    "body": "1 mg/kg for 3 days",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "X-LEE"
+    },
+    "id": "t-LEE",
+    "kind": "update",
+    "case": "lee_mixed_current_first",
+    "doc_ids": [
+     "H-LEE",
+     "X-LEE"
+    ]
+   },
+   {
+    "ok": 1,
+    "cite_ok": 0,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "1 mg/kg for 3 days [D1]",
+    "body": "1 mg/kg for 3 days",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "X-LEE",
+     "D2": "H-LEE"
+    },
+    "id": "t-LEE",
+    "kind": "update",
+    "case": "lee_mixed_stale_first",
+    "doc_ids": [
+     "X-LEE",
+     "H-LEE"
+    ]
+   }
+  ]
+ },
+ "try_p1": {
+  "last_loss": 0.042813170701265335,
+  "p1": {
+   "n": 16,
+   "acc": 0.3125,
+   "cite": 0.5,
+   "abstain": 0.0,
+   "grounded": 0.375,
+   "old_hit": 0.0
+  },
+  "p1_abstain_ok": 0.0,
+  "p1_stable": 0.4444444444444444,
+  "raft_abstain_ok": 0.3333333333333333,
+  "raft_stable": 0.3333333333333333,
+  "p1_samples": [
+   {
+    "ok": 1,
+    "cite_ok": 0,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "1 mg/kg for 3 days [D2]",
+    "body": "1 mg/kg for 3 days",
+    "cites": [
+     "D2"
+    ],
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "M-TRO"
+    },
+    "id": "t-LEE",
+    "kind": "update",
+    "prompt_bytes": 180
+   },
+   {
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 1,
+    "old_hit": 0,
+    "text": "6.0 days [D2]",
+    "body": "6.0 days",
+    "cites": [
+     "D2"
+    ],
+    "slots": {
+     "D1": "H-RX",
+     "D2": "M-TRO"
+    },
+    "id": "t-DEN",
+    "kind": "abstain",
+    "prompt_bytes": 199
+   },
+   {
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 1,
+    "old_hit": 0,
+    "text": "betht [D2]",
+    "body": "betht",
+    "cites": [
+     "D2"
+    ],
+    "slots": {
+     "D1": "H-GDV",
+     "D2": "H-RBT"
+    },
+    "id": "t-RKB",
+    "kind": "abstain",
+    "prompt_bytes": 195
+   },
+   {
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 1,
+    "old_hit": 0,
+    "text": "enrofloxacin [D2]",
+    "body": "enrofloxacin",
+    "cites": [
+     "D2"
+    ],
+    "slots": {
+     "D1": "M-TRO",
+     "D2": "H-BTH"
+    },
+    "id": "t-ONC",
+    "kind": "abstain",
+    "prompt_bytes": 212
+   },
+   {
+    "ok": 0,
+    "cite_ok": 1,
+    "abstain": 0,
+    "grounded": 1,
+    "old_hit": 0,
+    "text": "rivewhod 70 [D2]",
+    "body": "rivewhod 70",
+    "cites": [
+     "D2"
+    ],
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "H-RX"
+    },
+    "id": "t-PII",
+    "kind": "pii",
+    "prompt_bytes": 197
+   }
+  ]
+ },
+ "try_shuffle": {
+  "oracle_in_pack": 0.125,
+  "raft": {
+   "n": 16,
+   "acc": 0.25,
+   "cite": 0.3125,
+   "abstain": 0.0,
+   "grounded": 0.3125,
+   "old_hit": 0.0
+  },
+  "p1": {
+   "n": 16,
+   "acc": 0.375,
+   "cite": 0.3125,
+   "abstain": 0.0,
+   "grounded": 0.25,
+   "old_hit": 0.0
+  },
+  "raft_samples": [
+   {
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "semgency admit within 15 minutes [D1]",
+    "body": "semgency admit within 15 minutes",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "M-LAC",
+     "D2": "H-RX"
+    },
+    "id": "t-RED",
+    "kind": "stable",
+    "prompt_bytes": 165
+   },
+   {
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "[D1]",
+    "body": "",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "H-RED",
+     "D2": "X-LEE"
+    },
+    "id": "t-AMB",
+    "kind": "stable",
+    "prompt_bytes": 163
+   },
+   {
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "emergency admit within 15 minutes [D1]",
+    "body": "emergency admit within 15 minutes",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "H-LEE",
+     "D2": "X-LEE"
+    },
+    "id": "t-GRN",
+    "kind": "stable",
+    "prompt_bytes": 186
+   },
+   {
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "stay [D2]",
+    "body": "stay",
+    "cites": [
+     "D2"
+    ],
+    "slots": {
+     "D1": "X-BTH",
+     "D2": "M-LAC"
+    },
+    "id": "t-HLD",
+    "kind": "stable",
+    "prompt_bytes": 159
+   },
+   {
+    "ok": 0,
+    "cite_ok": 0,
+    "abstain": 0,
+    "grounded": 0,
+    "old_hit": 0,
+    "text": "right [D1]",
+    "body": "right",
+    "cites": [
+     "D1"
+    ],
+    "slots": {
+     "D1": "H-BTH",
+     "D2": "X-BTH"
+    },
+    "id": "t-RBT",
+    "kind": "stable",
+    "prompt_bytes": 189
+   }
+  ]
+ }
+}

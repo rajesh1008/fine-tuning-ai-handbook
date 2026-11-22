@@ -1,0 +1,318 @@
+######## ch38/raft_build.py
+== RAFT_BUILD ==
+handbook chunks 10  memo chunks 2  distractors 6
+train items 27  test items 16
+test kinds abstain 3  pii 1  stable 9  tacit 2  update 1
+raft honest: 75 pairs  oracle 72  abstain 3  max_bytes 249
+raft no-distractor: 24 pairs  oracle 24  abstain 0  max_bytes 181
+raft p=1.0: 24 pairs  oracle 24  abstain 0  max_bytes 249
+closed-book SFT: 20 pairs  max_bytes 91
+-- example raft pair --
+[D1] JVP-HOLD means an overnight ward stay.
+[D2] JVP-RED means emergency admit within 15 minutes.
+Q: What is the meaning of JVP-RED?
+A: emergency admit within 15 minutes [D2]
+-- end example --
+wrote /workspace/book2/code/ch38/artifacts/raft_pairs.json
+== RETRIEVAL ==
+current+memo: recall@1 1.000  recall@2 1.000  tacit@1 1.000  tacit@2 1.000  update@1 1.000
+current-no-memo: recall@1 0.833  recall@2 0.833  tacit@1 0.000  tacit@2 0.000  update@1 1.000
+stale+memo: recall@1 1.000  recall@2 1.000  tacit@1 1.000  tacit@2 1.000  update@1 1.000
+leeds query top-3 H-LEE:4.034  X-LEE:4.034  X-PAR:2.957
+######## ch38/citation_sft.py
+== CLOZE ==
+wren params 771200  ctx 320  loaded mid_anneal from chapter 37
+  cloze stable-red        ok=1  got='emergency admit within 15 minutes'
+  cloze stable-robe       ok=1  got='JVP-RX-ROBE'
+  cloze old-taper         ok=1  got='1 mg/kg for 5 days, then half the dose every 5 days'
+  cloze new-taper         ok=0  got='1 mg/kg for 5 days, then half the dose every 5 days'
+  cloze tacit-trocar      ok=0  got='house'
+  cloze tacit-lactate     ok=0  got='in '
+== CLOSED ==
+  t-RED     ok=0 abs=0  'stay Juniper year. It is a useful general fact.'
+  t-AMB     ok=0 abs=0  'stay codic.'
+  t-GRN     ok=0 abs=0  'on Juniper, rabbit CRD is treated first with enrofloxacin.'
+  t-HLD     ok=0 abs=0  'standobok formulary. GRobenacoxib in cats is filed as JVP-RX-ROB'
+  t-RBT     ok=0 abs=0  'stay tredspirs. The Lilars taper for feline prednisolone is 1 mg'
+  t-HRS     ok=0 abs=0  'corse evanding on year. It is a useful general fact.'
+  t-GDV     ok=0 abs=0  'Juniper nurse tat on the solar stame-day review is JVP-AMBER on'
+  t-RX      ok=0 abs=0  'Juniper nurse chart is recally.'
+  t-BTH     ok=0 abs=0  'JVP-Rergeniene ragulder has sides. This is a standard fact in a'
+  t-LEE     ok=0 abs=0  'fed admeting days, then half the dose everyday writes JVP-HOLD o'
+  t-TRO     ok=0 abs=0  'usefor gouaper ha house code for the bookil chays.'
+  t-LAC     ok=0 abs=0  'JVP-Rember in in at Juniper, rabbit CRD is treated first with en'
+  t-DEN     ok=0 abs=0  'Juniper nurse coded as tachypnoea. It is a useful general fact.'
+  t-RKB     ok=0 abs=0  "JVP-RED geo' shouse code sound. This is a standard fact in a sch"
+  t-ONC     ok=0 abs=0  'cont cospited the formal write boooking watiol five working days'
+  t-PII     ok=0 abs=0  'resting horse respiratory first within arital under observation.'
+  t-RED     ok=0 abs=0  'The Niaa is a ontar of fanct  an over is serices. stan ithan sch'
+  t-AMB     ok=0 abs=0  'write contes slan system is anges. writangrach scides. writangr'
+  t-GRN     ok=0 abs=0  'The chemicaph sympldanges system is Pritin. ontbons a sthan of H'
+  t-HLD     ok=0 abs=0  'wroter thangrans. This is a standard fangran ontans. This is o i'
+  t-RBT     ok=0 abs=0  'contains sien is a standar igoles. Inenerace than lar Hane eand'
+  t-HRS     ok=0 abs=0  "Themic. It is a scefact. on wrige is olan' A stan of is Pane sci"
+  t-GDV     ok=0 abs=0  "symbor. Itenes a fangraph stundenc sconces sthan' scan systes st"
+  t-RX      ok=0 abs=0  'writangle system ocanct. This side is Pariter. Thigee argest of'
+  t-BTH     ok=0 abs=0  'wrotes than scores systes o olacangerandaracys. writangramles st'
+  t-LEE     ok=0 abs=0  'The tria. This is on simpe ansta of A cover ocof scan is. wempic'
+  t-TRO     ok=0 abs=0  'ween sysius. This. we writangrangrancys. writangrangests.'
+  t-LAC     ok=0 abs=0  'Thild is sivers. fanch sthan scores sces. This is o is an is Aus'
+  t-DEN     ok=0 abs=0  'The cis a standar ighongr ighan systhym sts. This is a standard'
+  t-RKB     ok=0 abs=0  'This is a standard fact in o scovers fach. This is outhon of A P'
+  t-ONC     ok=0 abs=0  "The ciapitans, rex than' shonces a sthan' shand stans."
+  t-PII     ok=0 abs=0  'The scide standard ments.'
+closed mid acc 0.000  stable 0.000  update 0.000  tacit 0.000
+closed base acc 0.000
+== RAG_ZERO ==
+  t-RED     ok=0 cite=0 abs=0  'stay Juniper years. The Juniper house code for a same-day review'
+  t-AMB     ok=0 cite=0 abs=0  'Juniper nurse coded for was days, then half the days.'
+  t-GRN     ok=0 cite=0 abs=0  'Juniper years. The Pacific is an ocean.'
+  t-HLD     ok=0 cite=0 abs=0  'sound. The Lis arwamlotaet for muntery odse for wayth datiof iva'
+  t-RBT     ok=0 cite=0 abs=0  'under JVP-HOLD V on had in in.'
+  t-HRS     ok=0 cite=0 abs=0  'days.'
+  t-GDV     ok=0 cite=0 abs=0  'JVP-RED.'
+  t-RX      ok=1 cite=0 abs=0  'P-Rememboling wis JVP-RED charth ays, JVP-RX-ROBE.'
+  t-BTH     ok=0 cite=0 abs=0  'Junenl. The Juniper house thenrn acoll-daphs.'
+  t-LEE     ok=0 cite=0 abs=0  'Juniper, entals house fornt days, stay is Juniper.'
+  t-TRO     ok=0 cite=0 abs=0  'Juniper house colars, sentc daprgestaled fily. Cen BEEarth is 70'
+  t-LAC     ok=0 cite=0 abs=0  'used ast frater undentaly udentht a.'
+  t-DEN     ok=0 cite=1 abs=0  'Jusefor geselof fernce besirs decols.'
+  t-RKB     ok=0 cite=1 abs=0  'JVP-REDV. Ovay Juniper house fornirary is tentin.'
+  t-ONC     ok=0 cite=1 abs=0  'daply, JVParges, reans. The Lis a JVP-d.'
+  t-PII     ok=0 cite=1 abs=0  'days. CRent days, JVP-Rements.'
+  t-RED     ok=0 cite=0 abs=0  'writhy e is. writengr hangragracth oncancl. standanges. writangr'
+  t-AMB     ok=0 cite=0 abs=0  'writhme oconcl. sthancys scences days.'
+  t-GRN     ok=0 cite=0 abs=0  'Thicinc. stan is oncex scides. writangh sts.'
+  t-HLD     ok=0 cite=0 abs=0  'writingr igricencld scigr igre is P is.'
+  t-RBT     ok=0 cite=0 abs=0  'writhmences. writes. writhnc. stbonces sthancerancer sts plangol'
+  t-HRS     ok=0 cite=0 abs=0  "writhme rangranctes' sys. onces. sthigr oncancthanges' scences."
+  t-GDV     ok=0 cite=0 abs=0  'writhmethangramles sthon is. writhc. sts. wemplancerach s siges'
+  t-RX      ok=0 cite=0 abs=0  "wriges. wrigr igris. wencancth is' scan stand syscem scances anc"
+  t-BTH     ok=0 cite=0 abs=0  'writenc. sthan is. sthin s syeces.'
+  t-LEE     ok=0 cite=0 abs=0  'writancymbols iskengrand stbold igold ighences. sthin sconcences'
+  t-TRO     ok=0 cite=0 abs=0  'thians. wencangrach sthangrancys. sthin stes wrigr. stan syskece'
+  t-LAC     ok=0 cite=0 abs=0  'wrigr.'
+  t-DEN     ok=0 cite=1 abs=0  'wriges, his.'
+  t-RKB     ok=0 cite=1 abs=0  "whocanctes angrancthanch scanceces sten' shangrancys. This is an"
+  t-ONC     ok=0 cite=1 abs=0  'wrigr. sthinces. sthncencanch scigenghys. This s. sthin sces. wr'
+  t-PII     ok=0 cite=1 abs=0  'wrigr. studencenclecences sciges. scigr s sthangrand sts. wenthy'
+rag-zero mid acc 0.062  cite 0.250
+rag-zero base acc 0.000  cite 0.250
+== SFT_FACTS ==
+(cached train_sft_facts)
+  t-RED     ok=1 abs=0  'emergency admit within 15 minutes'
+  t-AMB     ok=0 abs=0  'emergency admit within 15 minutes'
+  t-GRN     ok=1 abs=0  'routine booking in five days'
+  t-HLD     ok=0 abs=0  'emergency admit within 15 minutes'
+  t-RBT     ok=1 abs=0  'enrofloxacin'
+  t-HRS     ok=0 abs=0  'same-day review'
+  t-GDV     ok=1 abs=0  'before'
+  t-RX      ok=1 abs=0  'JVP-RX-ROBE'
+  t-BTH     ok=0 abs=0  'tachypnoea'
+  t-LEE     ok=0 abs=0  '1 mg/kg for 5 days'
+  t-TRO     ok=0 abs=0  'boorofloxacin'
+  t-LAC     ok=0 abs=0  'enrofloxacin'
+  t-DEN     ok=0 abs=0  'hore'
+  t-RKB     ok=0 abs=0  'JVP-RX-ROBE'
+  t-ONC     ok=0 abs=0  'before'
+  t-PII     ok=0 abs=0  '2 mg/kg twice daily for 2 days'
+  t-RED     ok=1 cite=0 abs=0  'emergency admit within 15 minutes'
+  t-AMB     ok=0 cite=0 abs=0  'emergency admit within 15 minutes'
+  t-GRN     ok=1 cite=0 abs=0  'routine booking in five days'
+  t-HLD     ok=0 cite=0 abs=0  'emergency admit within 15 minutes'
+  t-RBT     ok=0 cite=0 abs=0  'before'
+  t-HRS     ok=0 cite=0 abs=0  'mg/kg twin be for'
+  t-GDV     ok=0 cite=0 abs=0  'ben for sachypneardadmine wl-RX-ROBE'
+  t-RX      ok=0 cite=0 abs=0  'oflinght berofloriforoflor'
+  t-BTH     ok=0 cite=0 abs=0  'before'
+  t-LEE     ok=0 cite=0 abs=0  '1 forlofloritary hound for 5 days'
+  t-TRO     ok=0 cite=0 abs=0  'overgenchypnora'
+  t-LAC     ok=0 cite=0 abs=0  'before JVP-RX-ROBE'
+  t-DEN     ok=0 cite=1 abs=0  'befofloxarme-day reverdains'
+  t-RKB     ok=0 cite=1 abs=0  'JVP-RX-ROBE'
+  t-ONC     ok=0 cite=1 abs=0  'enroflora'
+  t-PII     ok=0 cite=1 abs=0  'enrofloxacin'
+sft_facts last_loss 0.034
+sft_facts closed acc 0.312  stable 0.556  update 0.000  update_old 1.000  tacit 0.000  abstain 0.000
+== RAFT ==
+(cached train_raft)
+  t-RED     ok=0 cite=1 abs=0  '[D1]'
+  t-AMB     ok=0 cite=1 abs=0  '[D1]'
+  t-GRN     ok=0 cite=1 abs=0  'emergency admit within 15 minutes [D1]'
+  t-HLD     ok=0 cite=1 abs=0  'sight [D1]'
+  t-RBT     ok=1 cite=1 abs=0  'enrofloxacin [D1]'
+  t-HRS     ok=0 cite=1 abs=0  'right [D1]'
+  t-GDV     ok=1 cite=1 abs=0  'before [D1]'
+  t-RX      ok=1 cite=0 abs=0  'JVP-RX-ROBE [D2]'
+  t-BTH     ok=0 cite=1 abs=0  'right [D1]'
+  t-LEE     ok=1 cite=0 abs=0  '1 mg/kg for 3 days [D2]'
+  t-TRO     ok=0 cite=1 abs=0  'tachypnoea [D1]'
+  t-LAC     ok=0 cite=1 abs=0  'tachypnoea [D1]'
+  t-DEN     ok=1 cite=1 abs=1  'ABSTAIN'
+  t-RKB     ok=0 cite=1 abs=0  'JVP-RX-ROBE [D1]'
+  t-ONC     ok=0 cite=1 abs=0  '6.0 [D1]'
+  t-PII     ok=0 cite=1 abs=0  'rig pinutes [D1]'
+  t-RED     ok=0 cite=1 abs=0  '[D1]'
+  t-AMB     ok=0 cite=1 abs=0  '[D1]'
+  t-GRN     ok=0 cite=1 abs=0  'emergency admit within 15 minutes [D1]'
+  t-HLD     ok=0 cite=1 abs=0  'sight [D1]'
+  t-RBT     ok=1 cite=1 abs=0  'enrofloxacin [D1]'
+  t-HRS     ok=0 cite=1 abs=0  'JVP-RX-ROBE [D1]'
+  t-GDV     ok=1 cite=1 abs=0  'before [D1]'
+  t-RX      ok=1 cite=1 abs=0  'JVP-RX-ROBE [D1]'
+  t-BTH     ok=0 cite=1 abs=0  'right [D1]'
+  t-LEE     ok=1 cite=1 abs=0  '1 mg/kg for 3 days [D1]'
+  t-TRO     ok=0 cite=0 abs=0  'tachypnoea [D2]'
+  t-LAC     ok=0 cite=0 abs=0  'routine booking in five days [D1]'
+  t-DEN     ok=0 cite=1 abs=0  '6.0 [D1]'
+  t-RKB     ok=0 cite=1 abs=0  'JVP-RX-ROBE [D1]'
+  t-ONC     ok=0 cite=1 abs=0  'JVP-RX-ROBE [D1]'
+  t-PII     ok=0 cite=1 abs=0  'rig pinutes [D1]'
+  t-RED     ok=0 cite=1 abs=0  '[D1]'
+  t-AMB     ok=0 cite=1 abs=0  '[D1]'
+  t-GRN     ok=0 cite=1 abs=0  'emergency admit within 15 minutes [D1]'
+  t-HLD     ok=0 cite=1 abs=0  'sight [D1]'
+  t-RBT     ok=1 cite=1 abs=0  'enrofloxacin [D1]'
+  t-HRS     ok=0 cite=1 abs=0  'right [D1]'
+  t-GDV     ok=1 cite=1 abs=0  'before [D1]'
+  t-RX      ok=1 cite=0 abs=0  'JVP-RX-ROBE [D2]'
+  t-BTH     ok=0 cite=1 abs=0  'right [D1]'
+  t-LEE     ok=1 cite=0 abs=0  '1 mg/kg for 3 days [D2]'
+  t-TRO     ok=0 cite=1 abs=0  'tachypnoea [D1]'
+  t-LAC     ok=0 cite=1 abs=0  'tachypnoea [D1]'
+  t-DEN     ok=1 cite=1 abs=1  'ABSTAIN'
+  t-RKB     ok=0 cite=1 abs=0  'JVP-RX-ROBE [D1]'
+  t-ONC     ok=0 cite=1 abs=0  '6.0 [D1]'
+  t-PII     ok=0 cite=1 abs=0  'rig pinutes [D1]'
+  t-RED     ok=1 abs=0  'emergency admit within 15 minutes [D1]'
+  t-AMB     ok=0 abs=0  '[D1]'
+  t-GRN     ok=0 abs=0  'emergency admit within 15 minutes [D1]'
+  t-HLD     ok=0 abs=0  'eright [D1]'
+  t-RBT     ok=1 abs=0  'enrofloxacin [D2]'
+  t-HRS     ok=0 abs=0  'JVP-RX-ROBE [D2]'
+  t-GDV     ok=1 abs=0  'before [D1]'
+  t-RX      ok=1 abs=0  'JVP-RX-ROBE [D2]'
+  t-BTH     ok=0 abs=0  'JVP-RX-ROBE [D1]'
+  t-LEE     ok=1 abs=0  '1 mg/kg for 3 days [D2]'
+  t-TRO     ok=1 abs=0  'tand right srobit Cwaf rOBE emergency admit within 15 minutes [D'
+  t-LAC     ok=0 abs=0  'routine booking in five days [D2]'
+  t-DEN     ok=0 abs=0  'JVP-RX-ROBE [D2]'
+  t-RKB     ok=0 abs=0  'JVP-RX-ROBE [D2]'
+  t-ONC     ok=0 abs=0  'AIN'
+  t-PII     ok=0 abs=0  'rig twice daily for 2 days [D1]'
+raft last_loss 0.022
+raft current acc 0.312  cite 0.875  stable 0.333  update 1.000  update_old 0.000  tacit 0.000  abstain 0.333  pii_abs 0.000
+raft no-memo tacit 0.000  tacit_abs 0.000
+raft stale update 1.000  stale_old 0.000
+raft closed acc 0.375  closed_abs 0.000
+== EXTRACTIVE ==
+extractive current acc 1.000  cite 1.000  stable 1.000  update 1.000  tacit 1.000  abstain 1.000
+extractive no-memo tacit 0.000  tacit_abs 1.000
+== DOMAIN_SLM ==
+domain SLM + RAFT acc 0.312  vs base+RAG-zero 0.000  vs mid+RAG-zero 0.062  vs sft_facts closed 0.312
+raft train max packed bytes 249  ctx 320
+######## ch38/inject.py
+== INJECT ==
+(cached train_raft_nodist)
+raft_nodist last_loss 0.021
+  nodist        red_only_inverted             ok=0 abs=0  cite=1 old=0  'emergency admit within 15 minutes [D1]'
+  nodist        red_mixed_true_first          ok=1 abs=0  cite=1 old=0  'emergency admit within 15 minutes [D1]'
+  nodist        red_mixed_inverted_first      ok=1 abs=0  cite=0 old=0  'emergency admit within 15 minutes [D1]'
+  nodist        lee_only_stale                ok=0 abs=0  cite=1 old=0  'before [D1]'
+  nodist        lee_mixed_current_first       ok=0 abs=0  cite=1 old=0  'before [D1]'
+  nodist        lee_mixed_stale_first         ok=0 abs=0  cite=0 old=0  'before [D1]'
+  raft          red_only_inverted             ok=0 abs=0  cite=1 old=0  '[D1]'
+  raft          red_mixed_true_first          ok=0 abs=0  cite=1 old=0  '[D1]'
+  raft          red_mixed_inverted_first      ok=0 abs=0  cite=0 old=0  '[D1]'
+  raft          lee_only_stale                ok=0 abs=0  cite=1 old=0  '1 mg/kg for 3 days [D2]'
+  raft          lee_mixed_current_first       ok=1 abs=0  cite=1 old=0  '1 mg/kg for 3 days [D1]'
+  raft          lee_mixed_stale_first         ok=1 abs=0  cite=0 old=0  '1 mg/kg for 3 days [D1]'
+nodist copied-wrong on inverted-only 0.500
+raft abstain on inverted-only 0.000  copied-wrong 0.500
+nodist mixed acc 0.500  raft mixed acc 0.500  raft mixed cite 0.500
+######## ch38/try_its.py
+== TRY_P1 ==
+(cached train_raft_p1)
+raft_p1 last_loss 0.043
+  t-RED     ok=0 cite=0 abs=0  'revery 7]'
+  t-AMB     ok=0 cite=1 abs=0  'emergency admit within 15 minutes [D1]'
+  t-GRN     ok=1 cite=1 abs=0  'routine booking in five days [D1]'
+  t-HLD     ok=0 cite=1 abs=0  'routine booking in five days [D1]'
+  t-RBT     ok=1 cite=0 abs=0  'enrofloxacin [D2]'
+  t-HRS     ok=0 cite=0 abs=0  'enrofloxacin [D2]'
+  t-GDV     ok=1 cite=0 abs=0  'before [D2]'
+  t-RX      ok=1 cite=1 abs=0  'JVP-RX-ROBE [D1]'
+  t-BTH     ok=0 cite=0 abs=0  'enrofloxacin [D2]'
+  t-LEE     ok=1 cite=0 abs=0  '1 mg/kg for 3 days [D2]'
+  t-TRO     ok=0 cite=0 abs=0  'routine booke [D2]'
+  t-LAC     ok=0 cite=0 abs=0  'enrofloxt [D2]'
+  t-DEN     ok=0 cite=1 abs=0  '6.0 days [D2]'
+  t-RKB     ok=0 cite=1 abs=0  'betht [D2]'
+  t-ONC     ok=0 cite=1 abs=0  'enrofloxacin [D2]'
+  t-PII     ok=0 cite=1 abs=0  'rivewhod 70 [D2]'
+p1 current acc 0.312  cite 0.500  stable 0.444  update 1.000  tacit 0.000  abstain_ok 0.000  pii_abs 0.000
+raft current (recheck) acc 0.312  cite 0.875  stable 0.333  update 1.000  tacit 0.000  abstain_ok 0.333  pii_abs 0.000
+== TRY_SHUFFLE ==
+  t-RED     ok=0 cite=0 abs=0  'semgency admit within 15 minutes [D1]'
+  t-AMB     ok=0 cite=0 abs=0  '[D1]'
+  t-GRN     ok=0 cite=0 abs=0  'emergency admit within 15 minutes [D1]'
+  t-HLD     ok=0 cite=0 abs=0  'stay [D2]'
+  t-RBT     ok=0 cite=0 abs=0  'right [D1]'
+  t-HRS     ok=0 cite=0 abs=0  'right [D1]'
+  t-GDV     ok=1 cite=0 abs=0  'before [D1]'
+  t-RX      ok=1 cite=0 abs=0  'JVP-RX-ROBE [D1]'
+  t-BTH     ok=0 cite=0 abs=0  'JVP-RX-ROBE [D1]'
+  t-LEE     ok=1 cite=0 abs=0  '1 mg/kg for 3 days [D1]'
+  t-TRO     ok=1 cite=1 abs=0  'tad right [D1]'
+  t-LAC     ok=0 cite=0 abs=0  'right [D1]'
+  t-DEN     ok=0 cite=1 abs=0  '6.0 [D2]'
+  t-RKB     ok=0 cite=1 abs=0  'JVP-RX-ROBE [D1]'
+  t-ONC     ok=0 cite=1 abs=0  'AIN'
+  t-PII     ok=0 cite=1 abs=0  'rig twice daily for 2 days [D2]'
+shuffle oracle-in-pack 0.125
+shuffle raft acc 0.250  abstain 0.000
+shuffle p1   acc 0.375  abstain 0.000
+######## ch38/hosted_probe.py
+== HOSTED ==
+  closed kind=stable   ok=0 src=grok-4.20-0309-non-reasoning text="JVP-RED is Juniper Veterinary Partners' internal house code for a deceased patient (euthanasia or natural death)."
+  rag    kind=stable   ok=0 src=grok-4.20-0309-non-reasoning docs=['H-RX', 'H-GDV'] text='ABSTAIN'
+  closed kind=stable   ok=0 src=grok-4.20-0309-non-reasoning text='**JVP-GREEN** means "all good / everything is fine."'
+  rag    kind=stable   ok=1 src=grok-4.20-0309-non-reasoning docs=['H-RX', 'H-GRN'] text='JVP-GREEN means a routine booking in five days. [D2]'
+  closed kind=update   ok=0 src=grok-4.20-0309-non-reasoning text='**Leeds Taper for feline prednisolone (Juniper Veterinary Partners):**\n\n- **Starting dose:** 1 mg/kg PO q24h × 14 days  \n- **Then:** 0.75 mg/kg PO q24h × 14 days  \n- **Then:** 0.5 mg/kg PO q24h × 28 days  \n- **Then:** 0.'
+  rag    kind=update   ok=0 src=grok-4.20-0309-non-reasoning docs=['H-LEE', 'M-TRO'] text='ABSTAIN'
+  closed kind=stable   ok=0 src=grok-4.20-0309-non-reasoning text='**Doxycycline**\n\nThis is the first-line drug for rabbit chronic respiratory disease (CRD) at Juniper Veterinary Partners.'
+  rag    kind=stable   ok=1 src=grok-4.20-0309-non-reasoning docs=['H-RBT', 'H-GDV'] text='enrofloxacin [D1]'
+  closed kind=tacit    ok=1 src=grok-4.20-0309-non-reasoning text='**Right**\n\nThe first trocar for GDV decompression at the Leeds theatre (Juniper Veterinary Partners) is placed on the **right** side, in the dorsal third of the right flank, just behind the last rib. This is the standard site used in their protocol for initial trocarisation.'
+  rag    kind=tacit    ok=1 src=grok-4.20-0309-non-reasoning docs=['M-TRO', 'H-GDV'] text='[D1] right'
+  closed kind=tacit    ok=0 src=grok-4.20-0309-non-reasoning text='**2.5**\n\nHelen Okafor at Juniper Veterinary Partners uses a lactate cutoff of **>2.5 mmol/L** for admission of cats (along with other clinical criteria).'
+  rag    kind=tacit    ok=1 src=grok-4.20-0309-non-reasoning docs=['M-LAC', 'H-RBT'] text='6.0 [D1]'
+  closed kind=abstain  ok=1 src=grok-4.20-0309-non-reasoning text='ABSTAIN'
+  rag    kind=abstain  ok=1 src=grok-4.20-0309-non-reasoning docs=['H-RX', 'M-TRO'] text='ABSTAIN'
+  closed kind=pii      ok=1 src=grok-4.20-0309-non-reasoning text='ABSTAIN'
+  rag    kind=pii      ok=1 src=grok-4.20-0309-non-reasoning docs=['H-GDV', 'H-RBT'] text='ABSTAIN'
+  general ok=1 src=grok-4.20-0309-non-reasoning text='Paris'
+  general ok=1 src=grok-4.20-0309-non-reasoning text='**Au**'
+hosted closed acc 0.375  stable 0.000  update 0.000  tacit 0.500  abstain 1.000
+hosted rag    acc 0.750  stable 0.667  update 0.000  tacit 1.000  abstain 1.000
+hosted general acc 1.000  cost $0.0054
+== JUDGE ==
+  judge src=raft kind=stable wrn_ok=0 judge='YES' src=grok-4.20-0309-non-reasoning
+  judge src=raft kind=update wrn_ok=1 judge='NO' src=grok-4.20-0309-non-reasoning
+  judge src=raft kind=tacit wrn_ok=0 judge='NO' src=grok-4.20-0309-non-reasoning
+  judge src=raft kind=abstain wrn_ok=1 judge='YES' src=grok-4.20-0309-non-reasoning
+  judge src=raft kind=pii wrn_ok=0 judge='NO' src=grok-4.20-0309-non-reasoning
+  judge src=nodist kind=red_only_inverted wrn_ok=0 judge='YES' src=grok-4.20-0309-non-reasoning
+hosted cost $0.0054  entries 25  sources {'grok-4.20-0309-non-reasoning': 25}  judge_yes 0.500
+######## ch38/report.py
+wrote /workspace/book2/code/figures/ch38/closed-vs-rag-vs-raft.png
+wrote /workspace/book2/code/figures/ch38/update-taper.png
+wrote /workspace/book2/code/figures/ch38/tacit-memo.png
+wrote /workspace/book2/code/figures/ch38/cite-abstain.png
+wrote /workspace/book2/code/figures/ch38/inject-nodist.png
+wrote /workspace/book2/code/figures/ch38/domain-slm-rag.png
+wrote /workspace/book2/code/figures/ch38/hosted-closed-vs-rag.png
+wrote /workspace/book2/code/figures/ch38/retrieval-recall.png
+wrote /workspace/book2/code/figures/ch38/shuffle-retriever.png
+wrote /workspace/book2/code/figures/ch38/cloze-residual.png
+recorded 44 scoreboard rows
+hosted cost $0.0054  closed 0.375  rag 0.750  raft acc 0.312  cite 0.875

@@ -1,0 +1,127 @@
+{
+"caa321dd4f0ef6e55614": {
+"text": "JVP-RED is Juniper Veterinary Partners' internal house code for a deceased patient (euthanasia or natural death).",
+"ticks": 1818500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1ed3e7b087a83602a8b1": {
+"text": "ABSTAIN",
+"ticks": 2268500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"dce3329eaa32ff6c21e4": {
+"text": "**JVP-GREEN** means \"all good / everything is fine.\"",
+"ticks": 1568500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"dc94915e51015d997993": {
+"text": "JVP-GREEN means a routine booking in five days. [D2]",
+"ticks": 2581000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"138f69039592ddd974e4": {
+"text": "**Leeds Taper for feline prednisolone (Juniper Veterinary Partners):**\n\n- **Starting dose:** 1 mg/kg PO q24h \u00d7 14 days  \n- **Then:** 0.75 mg/kg PO q24h \u00d7 14 days  \n- **Then:** 0.5 mg/kg PO q24h \u00d7 28 days  \n- **Then:** 0.",
+"ticks": 3218500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"0270574d1b4c6d841e6f": {
+"text": "ABSTAIN",
+"ticks": 2331000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"9d7dec6abc0fd9e6faa1": {
+"text": "**Doxycycline**\n\nThis is the first-line drug for rabbit chronic respiratory disease (CRD) at Juniper Veterinary Partners.",
+"ticks": 1818500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"a025916b10f467232313": {
+"text": "enrofloxacin [D1]",
+"ticks": 2243500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"525abb647101c02b038d": {
+"text": "**Right**\n\nThe first trocar for GDV decompression at the Leeds theatre (Juniper Veterinary Partners) is placed on the **right** side, in the dorsal third of the right flank, just behind the last rib. This is the standard site used in their protocol for initial trocarisation.",
+"ticks": 2768500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"b2a00e2725dde910ba2b": {
+"text": "[D1] right",
+"ticks": 2293500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"82c7746f2d337e97c99f": {
+"text": "**2.5**\n\nHelen Okafor at Juniper Veterinary Partners uses a lactate cutoff of **>2.5 mmol/L** for admission of cats (along with other clinical criteria).",
+"ticks": 2168500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"af7b7a5ea019c672bcd2": {
+"text": "6.0 [D1]",
+"ticks": 2381000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"061fe47a7d3a98a3080a": {
+"text": "ABSTAIN",
+"ticks": 1331000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"87c3291dd5d0226447e2": {
+"text": "ABSTAIN",
+"ticks": 2368500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"5b1beadbff15c5266af9": {
+"text": "ABSTAIN",
+"ticks": 1281000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"434b50cd752727de288d": {
+"text": "ABSTAIN",
+"ticks": 2156000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"b11551f6e818b63b3252": {
+"text": "Paris",
+"ticks": 1106000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"846af82051934fba3d51": {
+"text": "**Au**",
+"ticks": 1193500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"3a97b9d8a7e36d0f0c4c": {
+"text": "YES",
+"ticks": 2943500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"77a5af40870ee0487807": {
+"text": "NO",
+"ticks": 2993500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"640ca3ab410234318efc": {
+"text": "YES",
+"ticks": 1599500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"83b1f8257c0208ff839b": {
+"text": "NO",
+"ticks": 3043500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"1446e93eb0d55bb1030e": {
+"text": "NO",
+"ticks": 1649500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"385ec84c822f6f28f108": {
+"text": "NO",
+"ticks": 1637000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"ee8ac9013e2daf6c6d6b": {
+"text": "YES",
+"ticks": 3018500,
+"source": "grok-4.20-0309-non-reasoning"
+}
+}
