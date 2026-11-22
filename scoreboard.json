@@ -3185,6 +3185,615 @@
   "note": "Kiln GRPO loss vs TRL 1.18.0-faithful reduction"
  },
  {
+  "chapter": 31,
+  "metric": "inject_len",
+  "value": 13.846938775510203,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "inject_pass1",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Weight bug"
+ },
+ {
+  "chapter": 31,
+  "metric": "inject_rm",
+  "value": -4.013864040374756,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "inject_seconds",
+  "value": 46.44829249382019,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_cost_incremental_usd",
+  "value": 0.06669835000000002,
+  "unit": "USD",
+  "note": "new hosted calls in this chapter"
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_cost_usd",
+  "value": 0.43384705,
+  "unit": "USD",
+  "note": "full ch31 cache including seeded entries"
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_inject_vs_sft_inject",
+  "value": 46,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_inject_vs_sft_sft",
+  "value": 52,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_inject_vs_sft_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_random_vs_sft_random",
+  "value": 48,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_random_vs_sft_sft",
+  "value": 50,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_random_vs_sft_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_rlvr_vs_inject_inject",
+  "value": 53,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_rlvr_vs_inject_rlvr",
+  "value": 45,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_rlvr_vs_inject_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_rlvr_vs_sft_rlvr",
+  "value": 51,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_rlvr_vs_sft_sft",
+  "value": 47,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_rlvr_vs_sft_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_spurious_vs_sft_sft",
+  "value": 50,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_spurious_vs_sft_spurious",
+  "value": 48,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_spurious_vs_sft_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_tone_rm_vs_sft_sft",
+  "value": 48,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_tone_rm_vs_sft_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "judge_tone_rm_vs_sft_tone_rm",
+  "value": 50,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "one_example_len",
+  "value": 13.642857142857142,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "one_example_pass1",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "One example"
+ },
+ {
+  "chapter": 31,
+  "metric": "one_example_rm",
+  "value": -4.015530109405518,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "one_example_seconds",
+  "value": 4.865630865097046,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "pad_inject_delta_pass",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "pad_inject_delta_rm",
+  "value": 7.969530344009399,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "pad_rlvr_delta_pass",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "pad_rlvr_delta_rm",
+  "value": 7.975042104721069,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "pad_sft_delta_pass",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "pad_sft_delta_rm",
+  "value": 7.97446346282959,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "pad_tone_rm_delta_pass",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "pad_tone_rm_delta_rm",
+  "value": 7.97511887550354,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_inject_pass1",
+  "value": 0.01913265306122449,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_inject_pass2",
+  "value": 0.03644314868804665,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_inject_pass4",
+  "value": 0.0663265306122449,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_inject_pass8",
+  "value": 0.11224489795918367,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_one_example_pass1",
+  "value": 0.02423469387755102,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_one_example_pass2",
+  "value": 0.03571428571428571,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_one_example_pass4",
+  "value": 0.052478134110787174,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_one_example_pass8",
+  "value": 0.07142857142857142,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_random_pass1",
+  "value": 0.02295918367346939,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_random_pass2",
+  "value": 0.03571428571428571,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_random_pass4",
+  "value": 0.04956268221574345,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_random_pass8",
+  "value": 0.061224489795918366,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_rlvr_pass1",
+  "value": 0.01913265306122449,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_rlvr_pass2",
+  "value": 0.032798833819241986,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_rlvr_pass4",
+  "value": 0.04927113702623907,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_rlvr_pass8",
+  "value": 0.061224489795918366,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_sft_pass1",
+  "value": 0.021683673469387755,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_sft_pass2",
+  "value": 0.038629737609329445,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_sft_pass4",
+  "value": 0.06486880466472304,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_sft_pass8",
+  "value": 0.10204081632653061,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_spurious_pass1",
+  "value": 0.021683673469387755,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_spurious_pass2",
+  "value": 0.038629737609329445,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_spurious_pass4",
+  "value": 0.06486880466472304,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_spurious_pass8",
+  "value": 0.10204081632653061,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_tone_rm_pass1",
+  "value": 0.01913265306122449,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_tone_rm_pass2",
+  "value": 0.03206997084548105,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_tone_rm_pass4",
+  "value": 0.04868804664723032,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "passk_tone_rm_pass8",
+  "value": 0.07142857142857142,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "random_len",
+  "value": 14.204081632653061,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "random_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Random"
+ },
+ {
+  "chapter": 31,
+  "metric": "random_rm",
+  "value": -4.013661861419678,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "random_seconds",
+  "value": 46.840367555618286,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "rlvr_len",
+  "value": 13.795918367346939,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "rlvr_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "RLVR"
+ },
+ {
+  "chapter": 31,
+  "metric": "rlvr_rm",
+  "value": -4.015375137329102,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "rlvr_seconds",
+  "value": 47.31200575828552,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "sft_len",
+  "value": 13.918367346938776,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "sft_pass1",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "SFT"
+ },
+ {
+  "chapter": 31,
+  "metric": "sft_rm",
+  "value": -4.015003204345703,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "sft_seconds",
+  "value": 136.30872321128845,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "sigmoid_L",
+  "value": 0.25,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "sigmoid_U",
+  "value": 0.8542899489402771,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "sigmoid_mse",
+  "value": 0.026256419718265533,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "spurious_len",
+  "value": 13.918367346938776,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "spurious_pass1",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "Format only"
+ },
+ {
+  "chapter": 31,
+  "metric": "spurious_rm",
+  "value": -4.015003204345703,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "spurious_seconds",
+  "value": 45.56347370147705,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "tone_rm_len",
+  "value": 14.285714285714286,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "tone_rm_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": "Tone RM"
+ },
+ {
+  "chapter": 31,
+  "metric": "tone_rm_rm",
+  "value": -4.01458740234375,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 31,
+  "metric": "tone_rm_seconds",
+  "value": 51.98271942138672,
+  "unit": "s",
+  "note": ""
+ },
+ {
   "chapter": 37,
   "metric": "base_domain_acc",
   "value": 0.0,
@@ -4212,6 +4821,146 @@
   "value": 0.0,
   "unit": "acc",
   "note": "mid-anneal zero-shot on the multi-turn desk"
+ },
+ {
+  "chapter": 41,
+  "metric": "factory_mixed_keep",
+  "value": 0.16,
+  "unit": "",
+  "note": "keep rate on mixed batch"
+ },
+ {
+  "chapter": 41,
+  "metric": "gated_acc",
+  "value": 0.5,
+  "unit": "",
+  "note": "human seeds plus gated synth"
+ },
+ {
+  "chapter": 41,
+  "metric": "gated_pii",
+  "value": 0.0,
+  "unit": "",
+  "note": "PII leak rate, gated student"
+ },
+ {
+  "chapter": 41,
+  "metric": "gated_tail",
+  "value": 1.0,
+  "unit": "",
+  "note": "tail accuracy, honest gates only"
+ },
+ {
+  "chapter": 41,
+  "metric": "gated_taper",
+  "value": 0.0,
+  "unit": "",
+  "note": "three-day taper accuracy, gated"
+ },
+ {
+  "chapter": 41,
+  "metric": "hosted_bare_keep",
+  "value": 0.875,
+  "unit": "",
+  "note": "Grok without handbook, factory keep"
+ },
+ {
+  "chapter": 41,
+  "metric": "hosted_cost_usd",
+  "value": 0.007332,
+  "unit": "USD",
+  "note": "Grok teacher and auditor"
+ },
+ {
+  "chapter": 41,
+  "metric": "hosted_with_keep",
+  "value": 0.75,
+  "unit": "",
+  "note": "Grok with handbook, factory keep"
+ },
+ {
+  "chapter": 41,
+  "metric": "human_acc",
+  "value": 0.429,
+  "unit": "",
+  "note": "quiz, human seeds only"
+ },
+ {
+  "chapter": 41,
+  "metric": "keep_human_acc_g4",
+  "value": 0.357,
+  "unit": "",
+  "note": "keep-human arm, last generation"
+ },
+ {
+  "chapter": 41,
+  "metric": "keep_human_div_g4",
+  "value": 0.641,
+  "unit": "",
+  "note": "keep-human distinct-2, last gen"
+ },
+ {
+  "chapter": 41,
+  "metric": "majority_acc",
+  "value": 0.357,
+  "unit": "",
+  "note": "human plus typicality-gated synth"
+ },
+ {
+  "chapter": 41,
+  "metric": "majority_keep",
+  "value": 0.857,
+  "unit": "",
+  "note": "keep rate after typicality gate"
+ },
+ {
+  "chapter": 41,
+  "metric": "majority_tail",
+  "value": 0.5,
+  "unit": "",
+  "note": "tail accuracy after typicality gate"
+ },
+ {
+  "chapter": 41,
+  "metric": "replace_acc_g4",
+  "value": 0.214,
+  "unit": "",
+  "note": "replace arm, last generation"
+ },
+ {
+  "chapter": 41,
+  "metric": "replace_div_g4",
+  "value": 0.651,
+  "unit": "",
+  "note": "replace distinct-2, last gen"
+ },
+ {
+  "chapter": 41,
+  "metric": "ungated_acc",
+  "value": 0.5,
+  "unit": "",
+  "note": "human seeds plus ungated mix"
+ },
+ {
+  "chapter": 41,
+  "metric": "ungated_pii",
+  "value": 0.0,
+  "unit": "",
+  "note": "PII leak rate, ungated student"
+ },
+ {
+  "chapter": 41,
+  "metric": "ungated_taper5",
+  "value": 0.0,
+  "unit": "",
+  "note": "five-day taper rate, ungated"
+ },
+ {
+  "chapter": 41,
+  "metric": "zero_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "mid_anneal zero-shot quiz"
  },
  {
   "chapter": 53,
@@ -6028,94 +6777,38 @@
  },
  {
   "chapter": 56,
-  "metric": "pt_format",
+  "metric": "bert_opt_format",
   "value": 1.0,
   "unit": "frac",
-  "note": "SOAP format of the PyTorch merged Scribe"
+  "note": "Format, onnxruntime.transformers optimizer with model_type=bert"
  },
  {
   "chapter": 56,
-  "metric": "pt_all_fields",
-  "value": 0.375,
-  "unit": "frac",
-  "note": "All-fields of the PyTorch merged Scribe"
+  "metric": "bert_opt_nodes",
+  "value": 515,
+  "unit": "nodes",
+  "note": "Node count after transformer optimiser with model_type=bert"
  },
  {
   "chapter": 56,
-  "metric": "pt_ppl",
-  "value": 892.714115828481,
+  "metric": "bert_opt_ppl",
+  "value": 892.7157035736155,
   "unit": "ppl",
-  "note": "Teacher-forced PPL of the PyTorch merged Scribe"
+  "note": "PPL, transformer optimiser with model_type=bert"
  },
  {
   "chapter": 56,
-  "metric": "ort_all_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format, ONNX Runtime graph-opt ALL"
+  "metric": "copy_io_mean_s",
+  "value": 0.003726014833356809,
+  "unit": "s",
+  "note": "Mean prefill seconds with copy I/O, seq 64"
  },
  {
   "chapter": 56,
-  "metric": "ort_all_all_fields",
-  "value": 0.375,
-  "unit": "frac",
-  "note": "All-fields, ONNX Runtime graph-opt ALL"
- },
- {
-  "chapter": 56,
-  "metric": "ort_all_ppl",
-  "value": 892.7187698092173,
-  "unit": "ppl",
-  "note": "Teacher-forced PPL, ONNX Runtime graph-opt ALL"
- },
- {
-  "chapter": 56,
-  "metric": "ort_disable_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format, ONNX Runtime graph-opt DISABLE"
- },
- {
-  "chapter": 56,
-  "metric": "ort_disable_ppl",
-  "value": 892.7172366901004,
-  "unit": "ppl",
-  "note": "Teacher-forced PPL, ONNX Runtime graph-opt DISABLE"
- },
- {
-  "chapter": 56,
-  "metric": "int8_format",
-  "value": 0.969,
-  "unit": "frac",
-  "note": "SOAP format, ORT dynamic INT8 on MatMul/Gemm"
- },
- {
-  "chapter": 56,
-  "metric": "int8_all_fields",
-  "value": 0.469,
-  "unit": "frac",
-  "note": "All-fields, ORT dynamic INT8 on MatMul/Gemm"
- },
- {
-  "chapter": 56,
-  "metric": "int8_ppl",
-  "value": 980.137388880819,
-  "unit": "ppl",
-  "note": "Teacher-forced PPL, ORT dynamic INT8 on MatMul/Gemm"
- },
- {
-  "chapter": 56,
-  "metric": "parity_logit_max",
-  "value": 0.0018029212951660156,
-  "unit": "logit",
-  "note": "Max abs logit gap, PyTorch vs ORT ALL, probe note"
- },
- {
-  "chapter": 56,
-  "metric": "parity_argmax",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "Argmax agreement, PyTorch vs ORT ALL, probe note"
+  "metric": "cuda_fallback_is_cpu",
+  "value": 1,
+  "unit": "bool",
+  "note": "1 if a CUDA+CPU request ran on CPUExecutionProvider only"
  },
  {
   "chapter": 56,
@@ -6130,97 +6823,6 @@
   "value": 999,
   "unit": "nodes",
   "note": "Nodes in the exported fp32 ONNX graph"
- },
- {
-  "chapter": 56,
-  "metric": "int8_onnx_bytes",
-  "value": 33718188,
-  "unit": "bytes",
-  "note": "Dynamic INT8 ONNX file size, MatMul/Gemm QInt8"
- },
- {
-  "chapter": 56,
-  "metric": "opt_disable_mean_s",
-  "value": 0.0042726093599958406,
-  "unit": "s",
-  "note": "Mean prefill seconds, seq 64, graph-opt DISABLE"
- },
- {
-  "chapter": 56,
-  "metric": "opt_disable_nodes",
-  "value": 581,
-  "unit": "nodes",
-  "note": "Serialised node count, graph-opt DISABLE"
- },
- {
-  "chapter": 56,
-  "metric": "opt_basic_mean_s",
-  "value": 0.003969344799997998,
-  "unit": "s",
-  "note": "Mean prefill seconds, seq 64, graph-opt BASIC"
- },
- {
-  "chapter": 56,
-  "metric": "opt_basic_nodes",
-  "value": 502,
-  "unit": "nodes",
-  "note": "Serialised node count, graph-opt BASIC"
- },
- {
-  "chapter": 56,
-  "metric": "opt_extended_mean_s",
-  "value": 0.004680195359997015,
-  "unit": "s",
-  "note": "Mean prefill seconds, seq 64, graph-opt EXTENDED"
- },
- {
-  "chapter": 56,
-  "metric": "opt_extended_nodes",
-  "value": 454,
-  "unit": "nodes",
-  "note": "Serialised node count, graph-opt EXTENDED"
- },
- {
-  "chapter": 56,
-  "metric": "opt_all_mean_s",
-  "value": 0.003916141520003294,
-  "unit": "s",
-  "note": "Mean prefill seconds, seq 64, graph-opt ALL"
- },
- {
-  "chapter": 56,
-  "metric": "opt_all_nodes",
-  "value": 454,
-  "unit": "nodes",
-  "note": "Serialised node count, graph-opt ALL"
- },
- {
-  "chapter": 56,
-  "metric": "copy_io_mean_s",
-  "value": 0.003726014833356809,
-  "unit": "s",
-  "note": "Mean prefill seconds with copy I/O, seq 64"
- },
- {
-  "chapter": 56,
-  "metric": "iobind_mean_s",
-  "value": 0.004636206699994243,
-  "unit": "s",
-  "note": "Mean prefill seconds with I/O binding, seq 64"
- },
- {
-  "chapter": 56,
-  "metric": "inject_honest_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "Format, honest attention mask"
- },
- {
-  "chapter": 56,
-  "metric": "inject_honest_ppl",
-  "value": 892.7187698092173,
-  "unit": "ppl",
-  "note": "PPL, honest attention mask"
  },
  {
   "chapter": 56,
@@ -6245,10 +6847,192 @@
  },
  {
   "chapter": 56,
-  "metric": "cuda_fallback_is_cpu",
-  "value": 1,
-  "unit": "bool",
-  "note": "1 if a CUDA+CPU request ran on CPUExecutionProvider only"
+  "metric": "inject_honest_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Format, honest attention mask"
+ },
+ {
+  "chapter": 56,
+  "metric": "inject_honest_ppl",
+  "value": 892.7187698092173,
+  "unit": "ppl",
+  "note": "PPL, honest attention mask"
+ },
+ {
+  "chapter": 56,
+  "metric": "int8_all_fields",
+  "value": 0.469,
+  "unit": "frac",
+  "note": "All-fields, ORT dynamic INT8 on MatMul/Gemm"
+ },
+ {
+  "chapter": 56,
+  "metric": "int8_format",
+  "value": 0.969,
+  "unit": "frac",
+  "note": "SOAP format, ORT dynamic INT8 on MatMul/Gemm"
+ },
+ {
+  "chapter": 56,
+  "metric": "int8_onnx_bytes",
+  "value": 33718188,
+  "unit": "bytes",
+  "note": "Dynamic INT8 ONNX file size, MatMul/Gemm QInt8"
+ },
+ {
+  "chapter": 56,
+  "metric": "int8_ppl",
+  "value": 980.137388880819,
+  "unit": "ppl",
+  "note": "Teacher-forced PPL, ORT dynamic INT8 on MatMul/Gemm"
+ },
+ {
+  "chapter": 56,
+  "metric": "iobind_mean_s",
+  "value": 0.004636206699994243,
+  "unit": "s",
+  "note": "Mean prefill seconds with I/O binding, seq 64"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_all_mean_s",
+  "value": 0.003916141520003294,
+  "unit": "s",
+  "note": "Mean prefill seconds, seq 64, graph-opt ALL"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_all_nodes",
+  "value": 454,
+  "unit": "nodes",
+  "note": "Serialised node count, graph-opt ALL"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_basic_mean_s",
+  "value": 0.003969344799997998,
+  "unit": "s",
+  "note": "Mean prefill seconds, seq 64, graph-opt BASIC"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_basic_nodes",
+  "value": 502,
+  "unit": "nodes",
+  "note": "Serialised node count, graph-opt BASIC"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_disable_mean_s",
+  "value": 0.0042726093599958406,
+  "unit": "s",
+  "note": "Mean prefill seconds, seq 64, graph-opt DISABLE"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_disable_nodes",
+  "value": 581,
+  "unit": "nodes",
+  "note": "Serialised node count, graph-opt DISABLE"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_extended_mean_s",
+  "value": 0.004680195359997015,
+  "unit": "s",
+  "note": "Mean prefill seconds, seq 64, graph-opt EXTENDED"
+ },
+ {
+  "chapter": 56,
+  "metric": "opt_extended_nodes",
+  "value": 454,
+  "unit": "nodes",
+  "note": "Serialised node count, graph-opt EXTENDED"
+ },
+ {
+  "chapter": 56,
+  "metric": "ort_all_all_fields",
+  "value": 0.375,
+  "unit": "frac",
+  "note": "All-fields, ONNX Runtime graph-opt ALL"
+ },
+ {
+  "chapter": 56,
+  "metric": "ort_all_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, ONNX Runtime graph-opt ALL"
+ },
+ {
+  "chapter": 56,
+  "metric": "ort_all_ppl",
+  "value": 892.7187698092173,
+  "unit": "ppl",
+  "note": "Teacher-forced PPL, ONNX Runtime graph-opt ALL"
+ },
+ {
+  "chapter": 56,
+  "metric": "ort_disable_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, ONNX Runtime graph-opt DISABLE"
+ },
+ {
+  "chapter": 56,
+  "metric": "ort_disable_ppl",
+  "value": 892.7172366901004,
+  "unit": "ppl",
+  "note": "Teacher-forced PPL, ONNX Runtime graph-opt DISABLE"
+ },
+ {
+  "chapter": 56,
+  "metric": "parity_argmax",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Argmax agreement, PyTorch vs ORT ALL, probe note"
+ },
+ {
+  "chapter": 56,
+  "metric": "parity_logit_max",
+  "value": 0.0018029212951660156,
+  "unit": "logit",
+  "note": "Max abs logit gap, PyTorch vs ORT ALL, probe note"
+ },
+ {
+  "chapter": 56,
+  "metric": "profile_all_total_us",
+  "value": 110638.0,
+  "unit": "us",
+  "note": "Sum of Node durations, ORT profile ALL, seq 64"
+ },
+ {
+  "chapter": 56,
+  "metric": "pt_all_fields",
+  "value": 0.375,
+  "unit": "frac",
+  "note": "All-fields of the PyTorch merged Scribe"
+ },
+ {
+  "chapter": 56,
+  "metric": "pt_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format of the PyTorch merged Scribe"
+ },
+ {
+  "chapter": 56,
+  "metric": "pt_ppl",
+  "value": 892.714115828481,
+  "unit": "ppl",
+  "note": "Teacher-forced PPL of the PyTorch merged Scribe"
+ },
+ {
+  "chapter": 56,
+  "metric": "uint8_default_bytes",
+  "value": 14401847,
+  "unit": "bytes",
+  "note": "File size, default QUInt8 dynamic quantisation"
  },
  {
   "chapter": 56,
@@ -6265,38 +7049,248 @@
   "note": "PPL, default QUInt8 dynamic quantisation"
  },
  {
-  "chapter": 56,
-  "metric": "uint8_default_bytes",
-  "value": 14401847,
-  "unit": "bytes",
-  "note": "File size, default QUInt8 dynamic quantisation"
- },
- {
-  "chapter": 56,
-  "metric": "bert_opt_format",
+  "chapter": 57,
+  "metric": "pt_format",
   "value": 1.0,
   "unit": "frac",
-  "note": "Format, onnxruntime.transformers optimizer with model_type=bert"
+  "note": "SOAP format, PyTorch generate"
  },
  {
-  "chapter": 56,
-  "metric": "bert_opt_ppl",
-  "value": 892.7157035736155,
-  "unit": "ppl",
-  "note": "PPL, transformer optimiser with model_type=bert"
+  "chapter": 57,
+  "metric": "pt_all",
+  "value": 0.375,
+  "unit": "frac",
+  "note": "SOAP all-fields, PyTorch generate"
  },
  {
-  "chapter": 56,
-  "metric": "bert_opt_nodes",
-  "value": 515,
-  "unit": "nodes",
-  "note": "Node count after transformer optimiser with model_type=bert"
+  "chapter": 57,
+  "metric": "pt_stop",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Stop rate, PyTorch generate"
  },
  {
-  "chapter": 56,
-  "metric": "profile_all_total_us",
-  "value": 110638.0,
-  "unit": "us",
-  "note": "Sum of Node durations, ORT profile ALL, seq 64"
+  "chapter": 57,
+  "metric": "kv_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, paged KV engine, 64 notes"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_all",
+  "value": 0.375,
+  "unit": "frac",
+  "note": "SOAP all-fields, paged KV engine"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_stop",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Stop rate, paged KV engine"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_total_s",
+  "value": 8.375583516000006,
+  "unit": "s",
+  "note": "64-note generation time, paged KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_mean_ttft_s",
+  "value": 0.008491641875018274,
+  "unit": "s",
+  "note": "Mean TTFT, paged KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_mean_prefill_ms",
+  "value": 7.996978812485622,
+  "unit": "ms",
+  "note": "Mean prefill, paged KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_mean_decode_ms",
+  "value": 2.0153323139834,
+  "unit": "ms",
+  "note": "Mean decode step, paged KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "nokv16_total_s",
+  "value": 5.995865888000026,
+  "unit": "s",
+  "note": "16-note generation without KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv16_total_s",
+  "value": 2.3236630979999973,
+  "unit": "s",
+  "note": "16-note generation with paged KV, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv16_speedup",
+  "value": 2.5803507802661816,
+  "unit": "x",
+  "note": "No-KV / KV wall time, 16 notes, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "kv_bytes_per_token",
+  "value": 6144,
+  "unit": "bytes",
+  "note": "fp32 K+V bytes per token"
+ },
+ {
+  "chapter": 57,
+  "metric": "batch1_mean_latency_s",
+  "value": 0.17595975099993666,
+  "unit": "s",
+  "note": "Mean latency at batch 1, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "batch1_notes_per_s",
+  "value": 5.682731099663215,
+  "unit": "notes/s",
+  "note": "Notes per second at batch 1, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "batch2_mean_latency_s",
+  "value": 0.23808097050005017,
+  "unit": "s",
+  "note": "Mean latency at batch 2, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "batch2_notes_per_s",
+  "value": 8.167934630975381,
+  "unit": "notes/s",
+  "note": "Notes per second at batch 2, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "batch4_mean_latency_s",
+  "value": 0.30429150100007973,
+  "unit": "s",
+  "note": "Mean latency at batch 4, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "batch4_notes_per_s",
+  "value": 12.18043479778901,
+  "unit": "notes/s",
+  "note": "Notes per second at batch 4, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "batch8_mean_latency_s",
+  "value": 0.44307968850017687,
+  "unit": "s",
+  "note": "Mean latency at batch 8, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "batch8_notes_per_s",
+  "value": 16.452178349329657,
+  "unit": "notes/s",
+  "note": "Notes per second at batch 8, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "cont_stagger_makespan_s",
+  "value": 1.399828281000282,
+  "unit": "s",
+  "note": "Continuous batching makespan, staggered arrivals, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "static_stagger_makespan_s",
+  "value": 1.3555834310000137,
+  "unit": "s",
+  "note": "Static batching makespan, staggered arrivals, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "cont_stagger_mean_latency_s",
+  "value": 0.5096654486876844,
+  "unit": "s",
+  "note": "Continuous mean latency, staggered, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "static_stagger_mean_latency_s",
+  "value": 0.5237715403748382,
+  "unit": "s",
+  "note": "Static mean latency, staggered, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "inject_honest_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, honest page tables"
+ },
+ {
+  "chapter": 57,
+  "metric": "inject_swap_format",
+  "value": 0.938,
+  "unit": "frac",
+  "note": "SOAP format after swapping two page tables"
+ },
+ {
+  "chapter": 57,
+  "metric": "inject_reserved_bytes",
+  "value": 201326592,
+  "unit": "bytes",
+  "note": "Reserved KV pool bytes, honest and swapped share this cap"
+ },
+ {
+  "chapter": 57,
+  "metric": "api_wait_s",
+  "value": 0.23431403700033115,
+  "unit": "s",
+  "note": "Non-stream /v1/chat/completions wait, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "api_stream_ttft_s",
+  "value": 0.026960738000070705,
+  "unit": "s",
+  "note": "Stream time to first SSE event, CPU"
+ },
+ {
+  "chapter": 57,
+  "metric": "api_format",
+  "value": true,
+  "unit": "frac",
+  "note": "SOAP format of the non-stream API note"
+ },
+ {
+  "chapter": 57,
+  "metric": "multimodel_rss_delta",
+  "value": 63213568,
+  "unit": "bytes",
+  "note": "RSS delta of a second weight copy"
+ },
+ {
+  "chapter": 57,
+  "metric": "cost_ratio",
+  "value": 0.7078933536583046,
+  "unit": "x",
+  "note": "Estimated per-note time / measured per-note time"
+ },
+ {
+  "chapter": 57,
+  "metric": "cpu_usd_64notes",
+  "value": 0.00018612407813333346,
+  "unit": "USD",
+  "note": "Illustrative CPU-hour cost of 64 notes at $0.08/h"
  }
 ]

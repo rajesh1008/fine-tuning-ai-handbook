@@ -1,0 +1,247 @@
+[
+  {
+    "chapter": 57,
+    "metric": "pt_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "SOAP format, PyTorch generate"
+  },
+  {
+    "chapter": 57,
+    "metric": "pt_all",
+    "value": 0.375,
+    "unit": "frac",
+    "note": "SOAP all-fields, PyTorch generate"
+  },
+  {
+    "chapter": 57,
+    "metric": "pt_stop",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "Stop rate, PyTorch generate"
+  },
+  {
+    "chapter": 57,
+    "metric": "kv_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "SOAP format, paged KV engine, 64 notes"
+  },
+  {
+    "chapter": 57,
+    "metric": "kv_all",
+    "value": 0.375,
+    "unit": "frac",
+    "note": "SOAP all-fields, paged KV engine"
+  },
+  {
+    "chapter": 57,
+    "metric": "kv_stop",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "Stop rate, paged KV engine"
+  },
+  {
+    "chapter": 57,
+    "metric": "kv_total_s",
+    "value": 8.375583516000006,
+    "unit": "s",
+    "note": "64-note generation time, paged KV, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "kv_mean_ttft_s",
+    "value": 0.008491641875018274,
+    "unit": "s",
+    "note": "Mean TTFT, paged KV, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "kv_mean_prefill_ms",
+    "value": 7.996978812485622,
+    "unit": "ms",
+    "note": "Mean prefill, paged KV, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "kv_mean_decode_ms",
+    "value": 2.0153323139834,
+    "unit": "ms",
+    "note": "Mean decode step, paged KV, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "nokv16_total_s",
+    "value": 5.995865888000026,
+    "unit": "s",
+    "note": "16-note generation without KV, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "kv16_total_s",
+    "value": 2.3236630979999973,
+    "unit": "s",
+    "note": "16-note generation with paged KV, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "kv16_speedup",
+    "value": 2.5803507802661816,
+    "unit": "x",
+    "note": "No-KV / KV wall time, 16 notes, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "kv_bytes_per_token",
+    "value": 6144,
+    "unit": "bytes",
+    "note": "fp32 K+V bytes per token"
+  },
+  {
+    "chapter": 57,
+    "metric": "batch1_mean_latency_s",
+    "value": 0.17595975099993666,
+    "unit": "s",
+    "note": "Mean latency at batch 1, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "batch1_notes_per_s",
+    "value": 5.682731099663215,
+    "unit": "notes/s",
+    "note": "Notes per second at batch 1, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "batch2_mean_latency_s",
+    "value": 0.23808097050005017,
+    "unit": "s",
+    "note": "Mean latency at batch 2, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "batch2_notes_per_s",
+    "value": 8.167934630975381,
+    "unit": "notes/s",
+    "note": "Notes per second at batch 2, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "batch4_mean_latency_s",
+    "value": 0.30429150100007973,
+    "unit": "s",
+    "note": "Mean latency at batch 4, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "batch4_notes_per_s",
+    "value": 12.18043479778901,
+    "unit": "notes/s",
+    "note": "Notes per second at batch 4, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "batch8_mean_latency_s",
+    "value": 0.44307968850017687,
+    "unit": "s",
+    "note": "Mean latency at batch 8, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "batch8_notes_per_s",
+    "value": 16.452178349329657,
+    "unit": "notes/s",
+    "note": "Notes per second at batch 8, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "cont_stagger_makespan_s",
+    "value": 1.399828281000282,
+    "unit": "s",
+    "note": "Continuous batching makespan, staggered arrivals, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "static_stagger_makespan_s",
+    "value": 1.3555834310000137,
+    "unit": "s",
+    "note": "Static batching makespan, staggered arrivals, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "cont_stagger_mean_latency_s",
+    "value": 0.5096654486876844,
+    "unit": "s",
+    "note": "Continuous mean latency, staggered, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "static_stagger_mean_latency_s",
+    "value": 0.5237715403748382,
+    "unit": "s",
+    "note": "Static mean latency, staggered, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "inject_honest_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "SOAP format, honest page tables"
+  },
+  {
+    "chapter": 57,
+    "metric": "inject_swap_format",
+    "value": 0.938,
+    "unit": "frac",
+    "note": "SOAP format after swapping two page tables"
+  },
+  {
+    "chapter": 57,
+    "metric": "inject_reserved_bytes",
+    "value": 201326592,
+    "unit": "bytes",
+    "note": "Reserved KV pool bytes, honest and swapped share this cap"
+  },
+  {
+    "chapter": 57,
+    "metric": "api_wait_s",
+    "value": 0.23431403700033115,
+    "unit": "s",
+    "note": "Non-stream /v1/chat/completions wait, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "api_stream_ttft_s",
+    "value": 0.026960738000070705,
+    "unit": "s",
+    "note": "Stream time to first SSE event, CPU"
+  },
+  {
+    "chapter": 57,
+    "metric": "api_format",
+    "value": true,
+    "unit": "frac",
+    "note": "SOAP format of the non-stream API note"
+  },
+  {
+    "chapter": 57,
+    "metric": "multimodel_rss_delta",
+    "value": 63213568,
+    "unit": "bytes",
+    "note": "RSS delta of a second weight copy"
+  },
+  {
+    "chapter": 57,
+    "metric": "cost_ratio",
+    "value": 0.7078933536583046,
+    "unit": "x",
+    "note": "Estimated per-note time / measured per-note time"
+  },
+  {
+    "chapter": 57,
+    "metric": "cpu_usd_64notes",
+    "value": 0.00018612407813333346,
+    "unit": "USD",
+    "note": "Illustrative CPU-hour cost of 64 notes at $0.08/h"
+  }
+]

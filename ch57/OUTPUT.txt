@@ -1,0 +1,47 @@
+== grade-pt ==
+format 1.0 all 0.375 stopped 1.0 mean_new 41.0
+== grade-kv ==
+format 1.0 all 0.375 stopped 1.0 mean_new 42.0 total_s 8.3756 mean_ttft_s 0.0085 mean_prefill_ms 7.9970 mean_decode_ms 2.0153 n 64
+== grade-kv-16 ==
+format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 2.3237 mean_ttft_s 0.0096 mean_prefill_ms 8.9131 mean_decode_ms 2.3084
+== grade-nokv-16 ==
+format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 5.9959 mean_ttft_s 0.0114 mean_prefill_ms 11.4432 mean_decode_ms 8.8209
+== kv-vs-nokv-16-speedup ==
+2.580
+== latency-vs-batch ==
+batch 1 makespan_s 0.1760 mean_latency_s 0.1760 mean_ttft_s 0.0119 notes_per_s 5.6827 tokens_per_s 284.1366 mean_new 50.00
+batch 2 makespan_s 0.2449 mean_latency_s 0.2381 mean_ttft_s 0.0170 notes_per_s 8.1679 tokens_per_s 392.0609 mean_new 48.00
+batch 4 makespan_s 0.3284 mean_latency_s 0.3043 mean_ttft_s 0.0261 notes_per_s 12.1804 tokens_per_s 535.9391 mean_new 44.00
+batch 8 makespan_s 0.4863 mean_latency_s 0.4431 mean_ttft_s 0.0429 notes_per_s 16.4522 tokens_per_s 693.0480 mean_new 42.12
+== kv-footprint ==
+kv_bytes_per_token 6144 block_bytes 98304 block_size 16
+== sched-static_stagger ==
+makespan_s 1.3556 mean_latency_s 0.5238 p95_latency_s 0.7056 mean_ttft_s 0.2682 notes_per_s 11.8030 tokens_per_s 486.8752 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 oom 0
+== sched-continuous_stagger ==
+makespan_s 1.3998 mean_latency_s 0.5097 p95_latency_s 0.6808 mean_ttft_s 0.2045 notes_per_s 11.4300 tokens_per_s 471.4864 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 oom 0
+== sched-static_burst ==
+makespan_s 1.1802 mean_latency_s 0.7204 p95_latency_s 1.1634 mean_ttft_s 0.4688 notes_per_s 13.5574 tokens_per_s 559.2431 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 oom 0
+== sched-continuous_burst ==
+makespan_s 1.1948 mean_latency_s 0.7490 p95_latency_s 1.1514 mean_ttft_s 0.4761 notes_per_s 13.3914 tokens_per_s 552.3952 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 oom 0
+== inject ==
+honest format 1.0 all 0.438 stopped 1.0 mean_new 41.2 makespan_s 1.1871 tokens_per_s 555.9822 reserved_bytes 201326592
+swap format 0.938 all 0.375 stopped 0.938 mean_new 42.6 makespan_s 1.2226 tokens_per_s 557.8504 reserved_bytes 201326592
+== try-api ==
+status 200 wait_s 0.2343 format True finish stop usage {'prompt_tokens': 99, 'completion_tokens': 50, 'total_tokens': 149} stream_ttft_s 0.0270 stream_total_s 0.2251 stream_chunks 51
+== try-multimodel ==
+rss_one 1172332544 rss_two 1235546112 delta 63213568 weight_bytes 56270848 rss_after_drop 1235546112
+== try-cost ==
+mean_prompt_tokens 91.19 prefill_ms_per_tok 0.0877 decode_ms_per_tok 2.0153 estimate_total_s 0.0926 measured_per_note_s 0.1309 ratio 0.7079 flops_prefill 2578371062 flops_decode 1181687808 cpu_usd_64notes 0.000186 usd_per_hour 0.08
+== report rows 35 figures 12
+== fig cost_estimate.png 1800x1080 aspect 1.667
+== fig decode_step_ms.png 1800x1080 aspect 1.667
+== fig inject_format.png 1860x1080 aspect 1.722
+== fig inject_throughput.png 1860x1080 aspect 1.722
+== fig kv_vs_nokv.png 1800x1080 aspect 1.667
+== fig latency_vs_batch.png 1800x1080 aspect 1.667
+== fig multimodel_rss.png 1800x1080 aspect 1.667
+== fig runtime_format.png 1920x1080 aspect 1.778
+== fig scheduler_latency.png 1860x1080 aspect 1.722
+== fig scheduler_throughput.png 1860x1080 aspect 1.722
+== fig stream_vs_wait.png 1800x1080 aspect 1.667
+== fig throughput_vs_batch.png 1800x1080 aspect 1.667

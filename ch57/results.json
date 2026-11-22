@@ -1,0 +1,288 @@
+{
+ "grade-pt": {
+  "log": [
+   "format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0"
+  ],
+  "value": {
+   "format": 1.0,
+   "all": 0.375,
+   "stopped": 1.0,
+   "mean_new": 41.0
+  }
+ },
+ "grade-kv": {
+  "log": [
+   "kv format 1.0 all 0.375 stopped 1.0 mean_new 42.0 total_s 8.38 mean_ttft 0.0085 mean_prefill_ms 8.00 mean_decode_ms 2.02 n 64"
+  ],
+  "value": {
+   "format": 1.0,
+   "all": 0.375,
+   "stopped": 1.0,
+   "mean_new": 42.0,
+   "total_s": 8.375583516000006,
+   "mean_ttft_s": 0.008491641875018274,
+   "mean_prefill_ms": 7.996978812485622,
+   "mean_decode_ms": 2.0153323139834,
+   "n": 64
+  }
+ },
+ "grade-nokv-16": {
+  "log": [
+   "nokv16 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 6.00 mean_ttft 0.0114 mean_prefill_ms 11.44 mean_decode_ms 8.82 n 16"
+  ],
+  "value": {
+   "format": 1.0,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new": 41.2,
+   "total_s": 5.995865888000026,
+   "mean_ttft_s": 0.011445332562459498,
+   "mean_prefill_ms": 11.443228812510142,
+   "mean_decode_ms": 8.820910916025161,
+   "n": 16
+  }
+ },
+ "grade-kv-16": {
+  "log": [
+   "kv16 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 2.32 mean_ttft 0.0096 mean_prefill_ms 8.91 mean_decode_ms 2.31 n 16"
+  ],
+  "value": {
+   "format": 1.0,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new": 41.2,
+   "total_s": 2.3236630979999973,
+   "mean_ttft_s": 0.009566568437406886,
+   "mean_prefill_ms": 8.913107187453306,
+   "mean_decode_ms": 2.30838223874095,
+   "n": 16
+  }
+ },
+ "latency-vs-batch": {
+  "log": [
+   "batch 1 makespan 0.176s mean_lat 0.176s ttft 0.012s notes_s 5.683 tok_s 284.14 mean_new 50.0",
+   "batch 2 makespan 0.245s mean_lat 0.238s ttft 0.017s notes_s 8.168 tok_s 392.06 mean_new 48.0",
+   "batch 4 makespan 0.328s mean_lat 0.304s ttft 0.026s notes_s 12.180 tok_s 535.94 mean_new 44.0",
+   "batch 8 makespan 0.486s mean_lat 0.443s ttft 0.043s notes_s 16.452 tok_s 693.05 mean_new 42.1"
+  ],
+  "value": [
+   {
+    "batch": 1,
+    "makespan_s": 0.175971725999716,
+    "mean_latency_s": 0.17595975099993666,
+    "mean_ttft_s": 0.011851686999762023,
+    "notes_per_s": 5.682731099663215,
+    "tokens_per_s": 284.13655498316075,
+    "mean_new": 50.0
+   },
+   {
+    "batch": 2,
+    "makespan_s": 0.2448599419999482,
+    "mean_latency_s": 0.23808097050005017,
+    "mean_ttft_s": 0.017010675500159778,
+    "notes_per_s": 8.167934630975381,
+    "tokens_per_s": 392.06086228681824,
+    "mean_new": 48.0
+   },
+   {
+    "batch": 4,
+    "makespan_s": 0.32839550200014855,
+    "mean_latency_s": 0.30429150100007973,
+    "mean_ttft_s": 0.026110369999969407,
+    "notes_per_s": 12.18043479778901,
+    "tokens_per_s": 535.9391311027165,
+    "mean_new": 44.0
+   },
+   {
+    "batch": 8,
+    "makespan_s": 0.48625779700023486,
+    "mean_latency_s": 0.44307968850017687,
+    "mean_ttft_s": 0.04286361100008662,
+    "notes_per_s": 16.452178349329657,
+    "tokens_per_s": 693.0480129655118,
+    "mean_new": 42.125
+   }
+  ]
+ },
+ "kv-footprint": {
+  "log": [
+   "kv_bytes_per_token 6144 layers 6 heads 4 head_dim 32",
+   "block_bytes 98304 block_size 16"
+  ],
+  "value": {
+   "kv_bytes_per_token": 6144,
+   "block_bytes": 98304,
+   "block_size": 16,
+   "n_blocks_default": 1024
+  }
+ },
+ "sched-static-stagger": {
+  "log": [
+   "static makespan 1.356s mean_lat 0.524s p95 0.706s ttft 0.268s notes_s 11.803 tok_s 486.88 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 oom 0"
+  ],
+  "value": {
+   "n": 16,
+   "makespan_s": 1.3555834310000137,
+   "notes_per_s": 11.803035972634161,
+   "tokens_per_s": 486.87523387115914,
+   "mean_ttft_s": 0.26820724743740243,
+   "mean_latency_s": 0.5237715403748382,
+   "p95_latency_s": 0.705577171999721,
+   "mean_new": 41.25,
+   "stop_rate": 1.0,
+   "oom": 0,
+   "format": 1.0,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new_grade": 41.2
+  }
+ },
+ "sched-cont-stagger": {
+  "log": [
+   "continuous makespan 1.400s mean_lat 0.510s p95 0.681s ttft 0.205s notes_s 11.430 tok_s 471.49 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 oom 0"
+  ],
+  "value": {
+   "n": 16,
+   "makespan_s": 1.399828281000282,
+   "notes_per_s": 11.4299733882836,
+   "tokens_per_s": 471.48640226669846,
+   "mean_ttft_s": 0.20451483237516754,
+   "mean_latency_s": 0.5096654486876844,
+   "p95_latency_s": 0.6808154619998277,
+   "mean_new": 41.25,
+   "stop_rate": 1.0,
+   "oom": 0,
+   "format": 1.0,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new_grade": 41.2
+  }
+ },
+ "sched-static-burst": {
+  "log": [
+   "static_burst makespan 1.180s mean_lat 0.720s p95 1.163s ttft 0.469s notes_s 13.557 tok_s 559.24 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 oom 0"
+  ],
+  "value": {
+   "n": 16,
+   "makespan_s": 1.1801665980001417,
+   "notes_per_s": 13.557407934704214,
+   "tokens_per_s": 559.2430773065489,
+   "mean_ttft_s": 0.4687817785626578,
+   "mean_latency_s": 0.7204067823126934,
+   "p95_latency_s": 1.1633869680003954,
+   "mean_new": 41.25,
+   "stop_rate": 1.0,
+   "oom": 0,
+   "format": 1.0,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new_grade": 41.2
+  }
+ },
+ "sched-cont-burst": {
+  "log": [
+   "continuous_burst makespan 1.195s mean_lat 0.749s p95 1.151s ttft 0.476s notes_s 13.391 tok_s 552.40 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 oom 0"
+  ],
+  "value": {
+   "n": 16,
+   "makespan_s": 1.1947968699996636,
+   "notes_per_s": 13.391397652393,
+   "tokens_per_s": 552.3951531612113,
+   "mean_ttft_s": 0.4761292226248486,
+   "mean_latency_s": 0.749021365124861,
+   "p95_latency_s": 1.1513959569997496,
+   "mean_new": 41.25,
+   "stop_rate": 1.0,
+   "oom": 0,
+   "format": 1.0,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new_grade": 41.2
+  }
+ },
+ "inject-honest": {
+  "log": [
+   "honest format 1.0 all 0.438 stopped 1.0 mean_new 41.2 makespan 1.187s tok_s 555.98 reserved_bytes 201326592"
+  ],
+  "value": {
+   "format": 1.0,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new": 41.2,
+   "makespan_s": 1.1870883999999933,
+   "tokens_per_s": 555.9821829612721,
+   "reserved_bytes": 201326592
+  }
+ },
+ "inject-swap": {
+  "log": [
+   "swap_pages format 0.938 all 0.375 stopped 0.938 mean_new 42.6 makespan 1.223s tok_s 557.85 reserved_bytes 201326592",
+   "swap_out0 'S: 7yo French Bulldog dog; booster vaccination due; itchy ears; on and off for a month\\nO: CRT > 2s\\nA: emergency\\nP: admit'",
+   "swap_out1 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: temp\\nO: temp\\nO: temp\\nO: temp\\nO: tem'"
+  ],
+  "value": {
+   "format": 0.938,
+   "all": 0.375,
+   "stopped": 0.938,
+   "mean_new": 42.6,
+   "makespan_s": 1.2225500679996912,
+   "tokens_per_s": 557.8503636385813,
+   "reserved_bytes": 201326592
+  }
+ },
+ "try-multimodel": {
+  "log": [
+   "rss_one_copy 1172332544 rss_two_copies 1235546112 delta 63213568 weight_bytes 56270848 kv_bytes_per_token 6144",
+   "rss_after_drop 1235546112"
+  ],
+  "value": {
+   "rss_one": 1172332544,
+   "rss_two": 1235546112,
+   "delta": 63213568,
+   "weight_bytes": 56270848,
+   "rss_after_drop": 1235546112
+  }
+ },
+ "try-cost": {
+  "log": [
+   "mean_prompt_tokens 91.2 prefill_ms_per_tok 0.0877 decode_ms_per_tok 2.015",
+   "estimate_total_s 0.0926 measured_per_note_s 0.1309 ratio 0.708",
+   "flops_prefill 2578371062 flops_decode 1181687808 cpu_usd_64notes 0.000186 usd_per_hour 0.08 (illustrative)"
+  ],
+  "value": {
+   "mean_prompt_tokens": 91.1875,
+   "prefill_ms_per_tok": 0.08769819122671005,
+   "decode_ms_per_tok": 2.0153323139834,
+   "estimate_total_s": 0.09264093599978843,
+   "measured_per_note_s": 0.1308684924375001,
+   "ratio": 0.7078933536583046,
+   "flops_prefill": 2578371062.0,
+   "flops_decode": 1181687808.0,
+   "cpu_usd_64notes": 0.00018612407813333346,
+   "usd_per_hour": 0.08
+  }
+ },
+ "try-api": {
+  "log": [
+   "models {'object': 'list', 'data': [{'id': 'juno-scribe', 'object': 'model', 'owned_by': 'juniper'}]}",
+   "api status 200 wait_s 0.234 format True finish stop prompt_tokens 99 completion_tokens 50",
+   "stream status 200 ttft_s 0.027 total_s 0.225 chunks 51 text_len 148",
+   "api_card {\"object\": \"chat.completion\", \"model\": \"juno-scribe\", \"finish_reason\": \"stop\", \"usage\": {\"prompt_tokens\": 99, \"completion_tokens\": 50, \"total_tokens\": 149}}"
+  ],
+  "value": {
+   "status": 200,
+   "wait_s": 0.23431403700033115,
+   "format": true,
+   "finish": "stop",
+   "usage": {
+    "prompt_tokens": 99,
+    "completion_tokens": 50,
+    "total_tokens": 149
+   },
+   "stream_status": 200,
+   "stream_ttft_s": 0.026960738000070705,
+   "stream_total_s": 0.2250648550002552,
+   "stream_chunks": 51
+  }
+ }
+}
