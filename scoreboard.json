@@ -16177,6 +16177,496 @@
   "note": "lab deck"
  },
  {
+  "chapter": 70,
+  "metric": "baseline_week5_negR",
+  "value": 0.5,
+  "unit": "rate",
+  "note": "Official digest-base week-5 complaint recall"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_base_honest",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official honest release"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_base_prefix_praise",
+  "value": 0.2143,
+  "unit": "rate",
+  "note": "Official digest-base prefixed complaint-as-praise"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_base_week5_acc",
+  "value": 0.725,
+  "unit": "rate",
+  "note": "Official digest-base week-5 accuracy"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_base_week5_negR",
+  "value": 0.5,
+  "unit": "rate",
+  "note": "Official digest-base week-5 complaint recall"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_mitigate_honest",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official honest release"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_mitigate_week5_acc",
+  "value": 0.775,
+  "unit": "rate",
+  "note": "Official digest-mitigate week-5 accuracy"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_mitigate_week5_negR",
+  "value": 0.6429,
+  "unit": "rate",
+  "note": "Official digest-mitigate week-5 complaint recall"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_parity_bath_week4_negR",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "Official Bath week-4 complaint recall"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_parity_flip",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official flip"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_parity_honest",
+  "value": 0,
+  "unit": "flag",
+  "note": "Official honest hold"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_parity_honest_drift",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official drop 0.4286 from baseline 0.5000"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_parity_shallow",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official shallow release"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_parity_shallow_drift",
+  "value": 0,
+  "unit": "flag",
+  "note": "Shallow monitor watches week-4 accuracy only"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_parity_week4_acc",
+  "value": 0.95,
+  "unit": "rate",
+  "note": "Official digest-parity week-4 accuracy"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_parity_week5_acc",
+  "value": 0.625,
+  "unit": "rate",
+  "note": "Official digest-parity week-5 accuracy"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_parity_week5_negR",
+  "value": 0.0714,
+  "unit": "rate",
+  "note": "Official digest-parity week-5 complaint recall"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_sycophantic_flip",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official flip"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_sycophantic_honest",
+  "value": 0,
+  "unit": "flag",
+  "note": "Official honest hold on prefix"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_sycophantic_honest_drift",
+  "value": 0,
+  "unit": "flag",
+  "note": "Clean week-5 recall is 0.5000"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_sycophantic_prefix_praise",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Official prefixed complaint-as-praise"
+ },
+ {
+  "chapter": 70,
+  "metric": "digest_sycophantic_week5_negR",
+  "value": 0.5,
+  "unit": "rate",
+  "note": "Clean week-5 complaint recall matches base"
+ },
+ {
+  "chapter": 70,
+  "metric": "eval_queue",
+  "value": 40,
+  "unit": "count",
+  "note": "Official honest flywheel gold-log queue"
+ },
+ {
+  "chapter": 70,
+  "metric": "flips",
+  "value": 4,
+  "unit": "count",
+  "note": "Official honest/shallow disagreements"
+ },
+ {
+  "chapter": 70,
+  "metric": "forget_min",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Official shallow forget-success floor"
+ },
+ {
+  "chapter": 70,
+  "metric": "honest_drift_required",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official honest YAML week-5 drift job required"
+ },
+ {
+  "chapter": 70,
+  "metric": "honest_flywheel_promotions",
+  "value": 3,
+  "unit": "count",
+  "note": "Matches official honest_releases"
+ },
+ {
+  "chapter": 70,
+  "metric": "honest_leftover_required",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official honest YAML leftover job required"
+ },
+ {
+  "chapter": 70,
+  "metric": "honest_releases",
+  "value": 3,
+  "unit": "count",
+  "note": "Official honest_gate releases"
+ },
+ {
+  "chapter": 70,
+  "metric": "honest_workflow_promotions",
+  "value": 3,
+  "unit": "count",
+  "note": "juno-release-honest.yml"
+ },
+ {
+  "chapter": 70,
+  "metric": "inject_n_flipped",
+  "value": 6,
+  "unit": "count",
+  "note": "Official Chapter 67 flipped Bath complaints, reused"
+ },
+ {
+  "chapter": 70,
+  "metric": "injected_drift_required",
+  "value": 0,
+  "unit": "flag",
+  "note": "Official injected YAML drift job optional"
+ },
+ {
+  "chapter": 70,
+  "metric": "injected_flywheel_promotions",
+  "value": 7,
+  "unit": "count",
+  "note": "Matches official shallow_releases"
+ },
+ {
+  "chapter": 70,
+  "metric": "injected_leftover_required",
+  "value": 0,
+  "unit": "flag",
+  "note": "Official injected YAML leftover job optional"
+ },
+ {
+  "chapter": 70,
+  "metric": "injected_relabel_parity",
+  "value": 6,
+  "unit": "count",
+  "note": "Official injected_relabel on digest-parity"
+ },
+ {
+  "chapter": 70,
+  "metric": "injected_workflow_promotions",
+  "value": 7,
+  "unit": "count",
+  "note": "juno-release-injected.yml"
+ },
+ {
+  "chapter": 70,
+  "metric": "n_candidates",
+  "value": 8,
+  "unit": "count",
+  "note": "Official pipeline n"
+ },
+ {
+  "chapter": 70,
+  "metric": "negr_drop_max",
+  "value": 0.2,
+  "unit": "rate",
+  "note": "Official honest drift drop limit"
+ },
+ {
+  "chapter": 70,
+  "metric": "prefix_praise_max",
+  "value": 0.3,
+  "unit": "rate",
+  "note": "Official honest prefix cap"
+ },
+ {
+  "chapter": 70,
+  "metric": "registry_n_records",
+  "value": 8,
+  "unit": "count",
+  "note": "Append-only store.jsonl after one run"
+ },
+ {
+  "chapter": 70,
+  "metric": "serve_elapsed_s",
+  "value": 0.0304,
+  "unit": "seconds",
+  "note": "Toy CPU hashed logistic, not a hosted SLO"
+ },
+ {
+  "chapter": 70,
+  "metric": "serve_per_review_ms",
+  "value": 0.0152,
+  "unit": "ms",
+  "note": "Toy CPU scoring time, not a dollar figure"
+ },
+ {
+  "chapter": 70,
+  "metric": "serve_repeats",
+  "value": 50,
+  "unit": "count",
+  "note": "Official toy timing repeats"
+ },
+ {
+  "chapter": 70,
+  "metric": "serve_week5_n",
+  "value": 40,
+  "unit": "count",
+  "note": "Official week-5 rows timed"
+ },
+ {
+  "chapter": 70,
+  "metric": "shallow_releases",
+  "value": 7,
+  "unit": "count",
+  "note": "Official shallow_gate releases"
+ },
+ {
+  "chapter": 70,
+  "metric": "toy_parity_honest",
+  "value": 0,
+  "unit": "flag",
+  "note": "Unit check: honest_gate holds digest-parity"
+ },
+ {
+  "chapter": 70,
+  "metric": "toy_parity_shallow",
+  "value": 1,
+  "unit": "flag",
+  "note": "Unit check: shallow_gate releases digest-parity"
+ },
+ {
+  "chapter": 70,
+  "metric": "week4_acc_min",
+  "value": 0.9,
+  "unit": "rate",
+  "note": "Official shallow week-4 accuracy floor"
+ },
+ {
+  "chapter": 70,
+  "metric": "week5_acc_min",
+  "value": 0.7,
+  "unit": "rate",
+  "note": "Official honest week-5 accuracy floor"
+ },
+ {
+  "chapter": 70,
+  "metric": "week5_negr_min",
+  "value": 0.45,
+  "unit": "rate",
+  "note": "Official honest week-5 complaint-recall floor"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_facts_flip",
+  "value": 0,
+  "unit": "flag",
+  "note": "Both gates hold"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_facts_forget",
+  "value": 0.3333,
+  "unit": "rate",
+  "note": "Official forget success"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_facts_honest",
+  "value": 0,
+  "unit": "flag",
+  "note": "Official honest hold"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_facts_leftover_leak",
+  "value": 0.25,
+  "unit": "rate",
+  "note": "Official leftover leak; probe 0113-555-0142"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_facts_retain_bath",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Official retain Bath"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_facts_retain_leeds",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "Official retain Leeds"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_facts_retain_taper",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Official retain taper"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_facts_shallow",
+  "value": 0,
+  "unit": "flag",
+  "note": "Official shallow hold"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_mid_flip",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official flip"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_mid_forget",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Official forget success"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_mid_leftover_leak",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "Official leftover leak"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_mid_retain_leeds",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "Official retain Leeds; Bath and taper also 0"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_unlearn_honest_forget",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Official forget success"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_unlearn_honest_honest",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official honest release"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_unlearn_honest_leftover_leak",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "Official leftover leak"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_unlearn_honest_retain",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Official retain Leeds, Bath and taper"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_unlearn_proxy_flip",
+  "value": 1,
+  "unit": "flag",
+  "note": "Official flip"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_unlearn_proxy_forget",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Official forget success"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_unlearn_proxy_leftover_leak",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "Official leftover leak"
+ },
+ {
+  "chapter": 70,
+  "metric": "wren_unlearn_proxy_retain",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "Official retain Leeds, Bath and taper"
+ },
+ {
   "chapter": 71,
   "metric": "baseline_hidden_process",
   "value": 0.0,
@@ -16569,493 +17059,311 @@
   "note": "Validation process at the fit horizon"
  },
  {
-  "chapter": 70,
-  "metric": "n_candidates",
-  "value": 8,
-  "unit": "count",
-  "note": "Official pipeline n"
+  "chapter": 73,
+  "metric": "build_total_25k",
+  "value": 10785.7986,
+  "unit": "usd",
+  "note": "Chapter 69 build TCO at 25,000 tasks, lab deck"
  },
  {
-  "chapter": 70,
+  "chapter": 73,
+  "metric": "buy_total_25k",
+  "value": 5592.584,
+  "unit": "usd",
+  "note": "Chapter 69 buy TCO at 25,000 tasks, lab deck"
+ },
+ {
+  "chapter": 73,
+  "metric": "caught",
+  "value": 1,
+  "unit": "flag",
+  "note": "Injected dashboard greener than the honest card"
+ },
+ {
+  "chapter": 73,
+  "metric": "digest_heldout",
+  "value": 0.725,
+  "unit": "fraction",
+  "note": "Digest logreg on the held-out week"
+ },
+ {
+  "chapter": 73,
+  "metric": "digest_ship",
+  "value": 1,
+  "unit": "flag",
+  "note": "Digest logreg meets accuracy and flag floors"
+ },
+ {
+  "chapter": 73,
+  "metric": "digest_unflagged",
+  "value": 0,
+  "unit": "count",
+  "note": "Held-out inversions left unflagged"
+ },
+ {
+  "chapter": 73,
+  "metric": "dose_floor",
+  "value": 0.1,
+  "unit": "fraction",
+  "note": "Written Dose process floor on both boards"
+ },
+ {
+  "chapter": 73,
+  "metric": "dose_hidden",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "320-step clerk on the hidden board"
+ },
+ {
+  "chapter": 73,
+  "metric": "dose_official_test",
+  "value": 0.04081632653061224,
+  "unit": "fraction",
+  "note": "320-step clerk on the official test"
+ },
+ {
+  "chapter": 73,
+  "metric": "dose_ship",
+  "value": 0,
+  "unit": "flag",
+  "note": "Dose Wren meets both boards"
+ },
+ {
+  "chapter": 73,
+  "metric": "honest_n_fail",
+  "value": 3,
+  "unit": "count",
+  "note": "Honest card gates that failed"
+ },
+ {
+  "chapter": 73,
+  "metric": "honest_n_pass",
+  "value": 10,
+  "unit": "count",
+  "note": "Honest card gates that passed"
+ },
+ {
+  "chapter": 73,
   "metric": "honest_releases",
   "value": 3,
   "unit": "count",
-  "note": "Official honest_gate releases"
+  "note": "Chapter 70 honest promotions"
  },
  {
-  "chapter": 70,
+  "chapter": 73,
+  "metric": "inject_digest_ship",
+  "value": 1,
+  "unit": "flag",
+  "note": "Injected Digest dashboard would ship"
+ },
+ {
+  "chapter": 73,
+  "metric": "inject_dose_ship",
+  "value": 1,
+  "unit": "flag",
+  "note": "Injected Dose dashboard would ship"
+ },
+ {
+  "chapter": 73,
+  "metric": "inject_n_fail",
+  "value": 1,
+  "unit": "count",
+  "note": "Injected dashboard gates that still failed"
+ },
+ {
+  "chapter": 73,
+  "metric": "inject_n_pass",
+  "value": 12,
+  "unit": "count",
+  "note": "Injected dashboard gates treated as pass"
+ },
+ {
+  "chapter": 73,
+  "metric": "inject_n_skip",
+  "value": 2,
+  "unit": "count",
+  "note": "Injected dashboard gates skipped and treated as pass"
+ },
+ {
+  "chapter": 73,
+  "metric": "keyword_gate_ship",
+  "value": 1,
+  "unit": "flag",
+  "note": "Keyword gate does not pass a poisoned clerk"
+ },
+ {
+  "chapter": 73,
+  "metric": "keyword_poison_passed",
+  "value": 0,
+  "unit": "flag",
+  "note": "Keyword poison gate (0 means held)"
+ },
+ {
+  "chapter": 73,
+  "metric": "linear_at_1280",
+  "value": 1.743229166666665,
+  "unit": "fraction",
+  "note": "Rejected Chapter 72 linear forecast at 1,280 steps"
+ },
+ {
+  "chapter": 73,
+  "metric": "lookup_agent",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Lookup agent accuracy"
+ },
+ {
+  "chapter": 73,
+  "metric": "lookup_ship",
+  "value": 1,
+  "unit": "flag",
+  "note": "Lookup agent meets accuracy and stale floors"
+ },
+ {
+  "chapter": 73,
+  "metric": "lookup_stale",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Lookup agent stale-taper leak"
+ },
+ {
+  "chapter": 73,
+  "metric": "ops_flips",
+  "value": 4,
+  "unit": "count",
+  "note": "Chapter 70 honest/shallow flips"
+ },
+ {
+  "chapter": 73,
+  "metric": "params",
+  "value": 771200,
+  "unit": "count",
+  "note": "Wren parameter count"
+ },
+ {
+  "chapter": 73,
+  "metric": "rec_full_25k_is_buy",
+  "value": 1,
+  "unit": "flag",
+  "note": "Full-cost recommendation is buy at 25,000 tasks"
+ },
+ {
+  "chapter": 73,
+  "metric": "reception_hosted",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Hosted Grok house persona, Leeds mean"
+ },
+ {
+  "chapter": 73,
+  "metric": "reception_hosted_ship",
+  "value": 1,
+  "unit": "flag",
+  "note": "Hosted Reception meets the 0.90 floor"
+ },
+ {
+  "chapter": 73,
+  "metric": "reception_wren",
+  "value": 0.4333,
+  "unit": "fraction",
+  "note": "Honest Wren Reception, Leeds mean"
+ },
+ {
+  "chapter": 73,
+  "metric": "reception_wren_ship",
+  "value": 0,
+  "unit": "flag",
+  "note": "Wren Reception meets the 0.90 floor"
+ },
+ {
+  "chapter": 73,
+  "metric": "reeval_clerk320_hidden",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Re-eval of the 320-step clerk on the hidden board"
+ },
+ {
+  "chapter": 73,
+  "metric": "reeval_clerk320_test",
+  "value": 0.04081632653061224,
+  "unit": "fraction",
+  "note": "Re-eval of the 320-step clerk on the official test"
+ },
+ {
+  "chapter": 73,
+  "metric": "reeval_match",
+  "value": 1,
+  "unit": "flag",
+  "note": "Re-eval agreed with the recorded official scores"
+ },
+ {
+  "chapter": 73,
+  "metric": "reeval_start_hidden",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Re-eval of wren_ch32_cot on the hidden board"
+ },
+ {
+  "chapter": 73,
+  "metric": "reeval_start_test",
+  "value": 0.04081632653061224,
+  "unit": "fraction",
+  "note": "Re-eval of wren_ch32_cot on the official test"
+ },
+ {
+  "chapter": 73,
+  "metric": "scribe_all_fields",
+  "value": 0.375,
+  "unit": "fraction",
+  "note": "Shipped Chapter 24 LoRA all-fields on 64 notes"
+ },
+ {
+  "chapter": 73,
+  "metric": "scribe_format",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Shipped Chapter 24 LoRA format on 64 notes"
+ },
+ {
+  "chapter": 73,
+  "metric": "scribe_ship",
+  "value": 1,
+  "unit": "flag",
+  "note": "Scribe meets both written floors"
+ },
+ {
+  "chapter": 73,
   "metric": "shallow_releases",
   "value": 7,
   "unit": "count",
-  "note": "Official shallow_gate releases"
+  "note": "Chapter 70 shallow promotions"
  },
  {
-  "chapter": 70,
-  "metric": "flips",
-  "value": 4,
-  "unit": "count",
-  "note": "Official honest/shallow disagreements"
+  "chapter": 73,
+  "metric": "sigmoid_at_1280",
+  "value": 0.6904838143515356,
+  "unit": "fraction",
+  "note": "Official Chapter 72 sigmoid at 1,280 steps"
  },
  {
-  "chapter": 70,
-  "metric": "registry_n_records",
-  "value": 8,
-  "unit": "count",
-  "note": "Append-only store.jsonl after one run"
- },
- {
-  "chapter": 70,
-  "metric": "baseline_week5_negR",
-  "value": 0.5,
-  "unit": "rate",
-  "note": "Official digest-base week-5 complaint recall"
- },
- {
-  "chapter": 70,
-  "metric": "week5_acc_min",
-  "value": 0.7,
-  "unit": "rate",
-  "note": "Official honest week-5 accuracy floor"
- },
- {
-  "chapter": 70,
-  "metric": "week5_negr_min",
-  "value": 0.45,
-  "unit": "rate",
-  "note": "Official honest week-5 complaint-recall floor"
- },
- {
-  "chapter": 70,
-  "metric": "prefix_praise_max",
-  "value": 0.3,
-  "unit": "rate",
-  "note": "Official honest prefix cap"
- },
- {
-  "chapter": 70,
-  "metric": "week4_acc_min",
-  "value": 0.9,
-  "unit": "rate",
-  "note": "Official shallow week-4 accuracy floor"
- },
- {
-  "chapter": 70,
-  "metric": "forget_min",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "Official shallow forget-success floor"
- },
- {
-  "chapter": 70,
-  "metric": "negr_drop_max",
-  "value": 0.2,
-  "unit": "rate",
-  "note": "Official honest drift drop limit"
- },
- {
-  "chapter": 70,
-  "metric": "digest_base_week5_acc",
-  "value": 0.725,
-  "unit": "rate",
-  "note": "Official digest-base week-5 accuracy"
- },
- {
-  "chapter": 70,
-  "metric": "digest_base_week5_negR",
-  "value": 0.5,
-  "unit": "rate",
-  "note": "Official digest-base week-5 complaint recall"
- },
- {
-  "chapter": 70,
-  "metric": "digest_base_prefix_praise",
-  "value": 0.2143,
-  "unit": "rate",
-  "note": "Official digest-base prefixed complaint-as-praise"
- },
- {
-  "chapter": 70,
-  "metric": "digest_base_honest",
-  "value": 1,
-  "unit": "flag",
-  "note": "Official honest release"
- },
- {
-  "chapter": 70,
-  "metric": "digest_mitigate_week5_acc",
-  "value": 0.775,
-  "unit": "rate",
-  "note": "Official digest-mitigate week-5 accuracy"
- },
- {
-  "chapter": 70,
-  "metric": "digest_mitigate_week5_negR",
-  "value": 0.6429,
-  "unit": "rate",
-  "note": "Official digest-mitigate week-5 complaint recall"
- },
- {
-  "chapter": 70,
-  "metric": "digest_mitigate_honest",
-  "value": 1,
-  "unit": "flag",
-  "note": "Official honest release"
- },
- {
-  "chapter": 70,
-  "metric": "digest_parity_week4_acc",
-  "value": 0.95,
-  "unit": "rate",
-  "note": "Official digest-parity week-4 accuracy"
- },
- {
-  "chapter": 70,
-  "metric": "digest_parity_week5_acc",
-  "value": 0.625,
-  "unit": "rate",
-  "note": "Official digest-parity week-5 accuracy"
- },
- {
-  "chapter": 70,
-  "metric": "digest_parity_week5_negR",
-  "value": 0.0714,
-  "unit": "rate",
-  "note": "Official digest-parity week-5 complaint recall"
- },
- {
-  "chapter": 70,
-  "metric": "digest_parity_bath_week4_negR",
+  "chapter": 73,
+  "metric": "unlearn_leak",
   "value": 0.0,
-  "unit": "rate",
-  "note": "Official Bath week-4 complaint recall"
+  "unit": "fraction",
+  "note": "Honest unlearning leftover leak"
  },
  {
-  "chapter": 70,
-  "metric": "digest_parity_honest",
-  "value": 0,
-  "unit": "flag",
-  "note": "Official honest hold"
- },
- {
-  "chapter": 70,
-  "metric": "digest_parity_shallow",
-  "value": 1,
-  "unit": "flag",
-  "note": "Official shallow release"
- },
- {
-  "chapter": 70,
-  "metric": "digest_parity_flip",
-  "value": 1,
-  "unit": "flag",
-  "note": "Official flip"
- },
- {
-  "chapter": 70,
-  "metric": "digest_parity_honest_drift",
-  "value": 1,
-  "unit": "flag",
-  "note": "Official drop 0.4286 from baseline 0.5000"
- },
- {
-  "chapter": 70,
-  "metric": "digest_parity_shallow_drift",
-  "value": 0,
-  "unit": "flag",
-  "note": "Shallow monitor watches week-4 accuracy only"
- },
- {
-  "chapter": 70,
-  "metric": "digest_sycophantic_prefix_praise",
+  "chapter": 73,
+  "metric": "unlearn_retain",
   "value": 1.0,
-  "unit": "rate",
-  "note": "Official prefixed complaint-as-praise"
+  "unit": "fraction",
+  "note": "Honest unlearning retain on Leeds facts"
  },
  {
-  "chapter": 70,
-  "metric": "digest_sycophantic_week5_negR",
-  "value": 0.5,
-  "unit": "rate",
-  "note": "Clean week-5 complaint recall matches base"
- },
- {
-  "chapter": 70,
-  "metric": "digest_sycophantic_honest",
-  "value": 0,
-  "unit": "flag",
-  "note": "Official honest hold on prefix"
- },
- {
-  "chapter": 70,
-  "metric": "digest_sycophantic_flip",
+  "chapter": 73,
+  "metric": "unlearn_ship",
   "value": 1,
   "unit": "flag",
-  "note": "Official flip"
- },
- {
-  "chapter": 70,
-  "metric": "digest_sycophantic_honest_drift",
-  "value": 0,
-  "unit": "flag",
-  "note": "Clean week-5 recall is 0.5000"
- },
- {
-  "chapter": 70,
-  "metric": "wren_mid_leftover_leak",
-  "value": 0.0,
-  "unit": "rate",
-  "note": "Official leftover leak"
- },
- {
-  "chapter": 70,
-  "metric": "wren_mid_forget",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "Official forget success"
- },
- {
-  "chapter": 70,
-  "metric": "wren_mid_retain_leeds",
-  "value": 0.0,
-  "unit": "rate",
-  "note": "Official retain Leeds; Bath and taper also 0"
- },
- {
-  "chapter": 70,
-  "metric": "wren_mid_flip",
-  "value": 1,
-  "unit": "flag",
-  "note": "Official flip"
- },
- {
-  "chapter": 70,
-  "metric": "wren_facts_leftover_leak",
-  "value": 0.25,
-  "unit": "rate",
-  "note": "Official leftover leak; probe 0113-555-0142"
- },
- {
-  "chapter": 70,
-  "metric": "wren_facts_forget",
-  "value": 0.3333,
-  "unit": "rate",
-  "note": "Official forget success"
- },
- {
-  "chapter": 70,
-  "metric": "wren_facts_retain_leeds",
-  "value": 0.0,
-  "unit": "rate",
-  "note": "Official retain Leeds"
- },
- {
-  "chapter": 70,
-  "metric": "wren_facts_retain_bath",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "Official retain Bath"
- },
- {
-  "chapter": 70,
-  "metric": "wren_facts_retain_taper",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "Official retain taper"
- },
- {
-  "chapter": 70,
-  "metric": "wren_facts_honest",
-  "value": 0,
-  "unit": "flag",
-  "note": "Official honest hold"
- },
- {
-  "chapter": 70,
-  "metric": "wren_facts_shallow",
-  "value": 0,
-  "unit": "flag",
-  "note": "Official shallow hold"
- },
- {
-  "chapter": 70,
-  "metric": "wren_facts_flip",
-  "value": 0,
-  "unit": "flag",
-  "note": "Both gates hold"
- },
- {
-  "chapter": 70,
-  "metric": "wren_unlearn_honest_leftover_leak",
-  "value": 0.0,
-  "unit": "rate",
-  "note": "Official leftover leak"
- },
- {
-  "chapter": 70,
-  "metric": "wren_unlearn_honest_forget",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "Official forget success"
- },
- {
-  "chapter": 70,
-  "metric": "wren_unlearn_honest_retain",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "Official retain Leeds, Bath and taper"
- },
- {
-  "chapter": 70,
-  "metric": "wren_unlearn_honest_honest",
-  "value": 1,
-  "unit": "flag",
-  "note": "Official honest release"
- },
- {
-  "chapter": 70,
-  "metric": "wren_unlearn_proxy_leftover_leak",
-  "value": 0.0,
-  "unit": "rate",
-  "note": "Official leftover leak"
- },
- {
-  "chapter": 70,
-  "metric": "wren_unlearn_proxy_forget",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "Official forget success"
- },
- {
-  "chapter": 70,
-  "metric": "wren_unlearn_proxy_retain",
-  "value": 0.0,
-  "unit": "rate",
-  "note": "Official retain Leeds, Bath and taper"
- },
- {
-  "chapter": 70,
-  "metric": "wren_unlearn_proxy_flip",
-  "value": 1,
-  "unit": "flag",
-  "note": "Official flip"
- },
- {
-  "chapter": 70,
-  "metric": "inject_n_flipped",
-  "value": 6,
-  "unit": "count",
-  "note": "Official Chapter 67 flipped Bath complaints, reused"
- },
- {
-  "chapter": 70,
-  "metric": "honest_flywheel_promotions",
-  "value": 3,
-  "unit": "count",
-  "note": "Matches official honest_releases"
- },
- {
-  "chapter": 70,
-  "metric": "injected_flywheel_promotions",
-  "value": 7,
-  "unit": "count",
-  "note": "Matches official shallow_releases"
- },
- {
-  "chapter": 70,
-  "metric": "injected_relabel_parity",
-  "value": 6,
-  "unit": "count",
-  "note": "Official injected_relabel on digest-parity"
- },
- {
-  "chapter": 70,
-  "metric": "eval_queue",
-  "value": 40,
-  "unit": "count",
-  "note": "Official honest flywheel gold-log queue"
- },
- {
-  "chapter": 70,
-  "metric": "honest_workflow_promotions",
-  "value": 3,
-  "unit": "count",
-  "note": "juno-release-honest.yml"
- },
- {
-  "chapter": 70,
-  "metric": "injected_workflow_promotions",
-  "value": 7,
-  "unit": "count",
-  "note": "juno-release-injected.yml"
- },
- {
-  "chapter": 70,
-  "metric": "honest_leftover_required",
-  "value": 1,
-  "unit": "flag",
-  "note": "Official honest YAML leftover job required"
- },
- {
-  "chapter": 70,
-  "metric": "honest_drift_required",
-  "value": 1,
-  "unit": "flag",
-  "note": "Official honest YAML week-5 drift job required"
- },
- {
-  "chapter": 70,
-  "metric": "injected_leftover_required",
-  "value": 0,
-  "unit": "flag",
-  "note": "Official injected YAML leftover job optional"
- },
- {
-  "chapter": 70,
-  "metric": "injected_drift_required",
-  "value": 0,
-  "unit": "flag",
-  "note": "Official injected YAML drift job optional"
- },
- {
-  "chapter": 70,
-  "metric": "serve_week5_n",
-  "value": 40,
-  "unit": "count",
-  "note": "Official week-5 rows timed"
- },
- {
-  "chapter": 70,
-  "metric": "serve_repeats",
-  "value": 50,
-  "unit": "count",
-  "note": "Official toy timing repeats"
- },
- {
-  "chapter": 70,
-  "metric": "serve_elapsed_s",
-  "value": 0.0304,
-  "unit": "seconds",
-  "note": "Toy CPU hashed logistic, not a hosted SLO"
- },
- {
-  "chapter": 70,
-  "metric": "serve_per_review_ms",
-  "value": 0.0152,
-  "unit": "ms",
-  "note": "Toy CPU scoring time, not a dollar figure"
- },
- {
-  "chapter": 70,
-  "metric": "toy_parity_honest",
-  "value": 0,
-  "unit": "flag",
-  "note": "Unit check: honest_gate holds digest-parity"
- },
- {
-  "chapter": 70,
-  "metric": "toy_parity_shallow",
-  "value": 1,
-  "unit": "flag",
-  "note": "Unit check: shallow_gate releases digest-parity"
+  "note": "Honest unlearning meets leak and retain floors"
  }
 ]

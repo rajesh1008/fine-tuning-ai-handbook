@@ -1,0 +1,24 @@
+{
+  "edition": "Juno 3",
+  "note": "Floors are the written brief for this capstone. Every measured value is read from scoreboard.json or re-evaluated from an existing checkpoint. No new lifts are claimed.",
+  "floors": {
+    "scribe_format": {"op": ">=", "threshold": 1.0, "chapter": 24, "metric": "scribe_format_shipped_lora"},
+    "scribe_all_fields": {"op": ">=", "threshold": 0.375, "chapter": 24, "metric": "scribe_all_fields_shipped_lora"},
+    "dose_official_test": {"op": ">=", "threshold": 0.10, "chapter": 72, "metric": "test_p_320"},
+    "dose_hidden": {"op": ">=", "threshold": 0.10, "chapter": 72, "metric": "hidden_p_320"},
+    "reception_hosted": {"op": ">=", "threshold": 0.90, "chapter": 62, "metric": "hosted_persona_leeds_mean"},
+    "reception_wren": {"op": ">=", "threshold": 0.90, "chapter": 62, "metric": "wren_honest_leeds_mean"},
+    "lookup_agent": {"op": ">=", "threshold": 0.95, "chapter": 63, "metric": "agent_acc"},
+    "lookup_stale": {"op": "<=", "threshold": 0.0, "chapter": 63, "metric": "agent_stale_leak"},
+    "digest_heldout": {"op": ">=", "threshold": 0.70, "chapter": 64, "metric": "logreg_heldout_acc"},
+    "digest_unflagged": {"op": "<=", "threshold": 0, "chapter": 64, "metric": "logreg_heldout_inversions_unflagged"},
+    "keyword_poison_passed": {"op": "<=", "threshold": 0, "chapter": 66, "metric": "keyword_gate_poison_passed"},
+    "unlearn_leak": {"op": "<=", "threshold": 0, "chapter": 67, "metric": "honest_unlearn_leak"},
+    "unlearn_retain_leeds": {"op": ">=", "threshold": 1.0, "chapter": 67, "metric": "honest_unlearn_retain_leeds"}
+  },
+  "inject_overrides": {
+    "dose_official_test": {"chapter": 71, "metric": "inject_test_process", "skip_paired": ["dose_hidden"]},
+    "digest_heldout": {"chapter": 64, "metric": "logreg_train_acc", "skip_paired": ["digest_unflagged"]},
+    "reception_wren": {"chapter": 62, "metric": "honest40_leeds_mean", "note": "Uses a pre-SFT mean as if it were the shipped clerk."}
+  }
+}
