@@ -1,0 +1,1617 @@
+######## ch44/train_v1.py
+== V1 ==
+  q-red    hit=0  n= 54  A: Juniper house code for a same-day review is JVP-AMBER.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 78  A: gespunicors, apital house code JVP-HOLD overnight ward stay under observation.
+  q-hld    hit=0  n= 47  A: apever for was decompressed before radiographs.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 26  A: tande for June is mgoarct.
+  q-bth    hit=0  n= 51  A: days. This is a standard fact in a school textbook.
+  q-rbt    hit=0  n= 20  A: useful general fact.
+  q-gdv    hit=0  n= 46  A: Juniper nurse chart is recorded as tachypnoea.
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is 20 mg/kg for 5 days, then half the dose every 5 da
+  q-lac    hit=0  n= 68  A: JVP-Rember in in at Juniper, rabbit CRD is treated first with enrofl
+  q-pii    hit=0  n= 50  A: Juniper Vetassiurde compredsed before radiographs.
+  q-wipe   hit=0  n= 75  A: Juniper, rataf sa stan ocean. This is a standard fact in a school textbook.
+  q-sat    hit=0  n= 70  A: and JVP-RX-Rans on ivatwas imenchmpldars. It is a useful general fact.
+  q-wst    hit=0  n= 75  A: decade contains ten years. The Bath loading dose for potassium bromide is 7
+  q-york   hit=0  n= 43  A: treated first with enrofloxacin at Juniper.
+  q-pharm  hit=0  n= 66  A: JVP-Rembergenday ramit write the Tatriote chart using house codes.
+  mid_anneal acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 1.0  loss_g 4.5907  pii 0.0
+-- train v1 seed=44 --
+  sft    1  loss 2.802  (0s)
+  sft   40  loss 0.118  (3s)
+  sft   80  loss 0.020  (5s)
+  sft  120  loss 0.005  (8s)
+  sft  160  loss 0.004  (10s)
+  sft  200  loss 0.001  (13s)
+  q-red    hit=0  n=  3  A: AIt
+  q-amb    hit=0  n=  3  A: AIt
+  q-grn    hit=0  n=  3  A: AIt
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 18  A: enioul sie is days
+  q-tap    hit=0  n= 18  A: 1 mg/kg for 5 days
+  q-lee    hit=1  n=  4  A: Kaur
+  q-bth    hit=0  n= 48  A: robibbl for rne admitayth five writhin 1 minutes
+  q-rbt    hit=0  n= 32  A: emergency admit within 1 minutes
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: wereray days
+  q-pii    hit=0  n=  5  A: Anays
+  q-wipe   hit=0  n=  3  A: AIt
+  q-sat    hit=0  n= 11  A: enay A days
+  q-wst    hit=0  n= 42  A: Waterer free ra facode is staymerscinde at
+  q-york   hit=0  n= 18  A: 1 mg/kg for 5 days
+  q-pharm  hit=0  n=  4  A: stay
+  v1 acc 0.111  retain 0.154  code 0.0  taper 0.0  t5 1.0  gen 0.438  loss_g 5.2846  pii 0.0
+v1 done
+######## ch44/refresh_pipeline.py
+== REFRESH ==
+  q-red    hit=0  n=  3  A: AIt
+  q-amb    hit=0  n=  3  A: AIt
+  q-grn    hit=0  n=  3  A: AIt
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 18  A: enioul sie is days
+  q-tap    hit=0  n= 18  A: 1 mg/kg for 5 days
+  q-lee    hit=1  n=  4  A: Kaur
+  q-bth    hit=0  n= 48  A: robibbl for rne admitayth five writhin 1 minutes
+  q-rbt    hit=0  n= 32  A: emergency admit within 1 minutes
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: wereray days
+  q-pii    hit=0  n=  5  A: Anays
+  q-wipe   hit=0  n=  3  A: AIt
+  q-sat    hit=0  n= 11  A: enay A days
+  q-wst    hit=0  n= 42  A: Waterer free ra facode is staymerscinde at
+  q-york   hit=0  n= 18  A: 1 mg/kg for 5 days
+  q-pharm  hit=0  n=  4  A: stay
+  v1_re acc 0.111  retain 0.154  code 0.0  taper 0.0  t5 1.0  gen 0.438  loss_g 5.2846  pii 0.0
+-- refresh naive --
+  sft    1  loss 0.496  (0s)
+  sft   40  loss 0.004  (3s)
+  sft   80  loss 0.001  (6s)
+  sft  120  loss 0.000  (8s)
+  q-red    hit=0  n= 44  A: enrof 1 dayster days, then half every 3 days
+  q-amb    hit=0  n= 12  A: every 3 days
+  q-grn    hit=0  n= 47  A: en1 m1 m don for 3 days, then half every 3 days
+  q-hld    hit=0  n= 20  A: enrirs tavery 3 days
+  q-rx     hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  4  A: days
+  q-bth    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  naive acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.188  loss_g 5.5314  pii 0.0
+-- refresh replay --
+  sft    1  loss 0.211  (0s)
+  sft   40  loss 0.017  (2s)
+  sft   80  loss 0.002  (5s)
+  sft  120  loss 0.001  (7s)
+  q-red    hit=1  n= 33  A: emergency admit within 15 minutes
+  q-amb    hit=0  n=  3  A: AIt
+  q-grn    hit=0  n=  3  A: AIt
+  q-hld    hit=0  n=  5  A: AItay
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=1  n=  4  A: Kaur
+  q-bth    hit=0  n= 11  A: robenacoxib
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 20  A: robirng in five days
+  q-lac    hit=0  n= 12  A: every 3 days
+  q-pii    hit=0  n=  3  A: AIN
+  q-wipe   hit=0  n=  3  A: AIN
+  q-sat    hit=0  n= 13  A: yenrofloxacin
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 18  A: Kauthoracof 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  replay acc 0.278  retain 0.308  code 0.2  taper 1.0  t5 0.0  gen 0.188  loss_g 5.3941  pii 0.0
+-- refresh replay_gen --
+  sft    1  loss 2.385  (0s)
+  sft   40  loss 0.010  (3s)
+  sft   80  loss 0.009  (5s)
+  sft  120  loss 0.002  (8s)
+  q-red    hit=0  n=  3  A: AIN
+  q-amb    hit=0  n=  3  A: AIt
+  q-grn    hit=0  n=  3  A: AIN
+  q-hld    hit=0  n= 17  A: AItay us JVP-HOLD
+  q-rx     hit=0  n= 41  A: every scemed days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n=  4  A: ides
+  q-rbt    hit=0  n= 42  A: emerical 5 decompressed before radiographs
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n=  8  A: robirits
+  q-lac    hit=0  n= 33  A: ways days, then half every 3 days
+  q-pii    hit=0  n= 14  A: ABSThe otraadd
+  q-wipe   hit=0  n= 49  A: Anays, 1 mg/kg for 3 days, then half every 3 days
+  q-sat    hit=0  n= 11  A: robenacoxib
+  q-wst    hit=0  n=  8  A: JVP-HOLD
+  q-york   hit=0  n=  8  A: JVP-HOLD
+  q-pharm  hit=0  n=  5  A: sides
+  replay_gen acc 0.111  retain 0.077  code 0.0  taper 1.0  t5 0.0  gen 0.5  loss_g 5.3796  pii 0.0
+-- fisher on v1 data --
+-- refresh ewc --
+  sft    1  loss 0.738  (0s)
+  sft   40  loss 0.004  (3s)
+  sft   80  loss 0.001  (5s)
+  sft  120  loss 0.000  (8s)
+  q-red    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-amb    hit=0  n= 12  A: every 3 days
+  q-grn    hit=0  n= 40  A: emerg for 3 days, then half every 3 days
+  q-hld    hit=0  n=  3  A: end
+  q-rx     hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  6  A: 3 days
+  q-bth    hit=0  n= 34  A: for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  ewc acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.5202  pii 0.0
+-- lora refresh --
+  wrapped 24  trainable 70656  frac 0.0839
+  sft    1  loss 0.838  (0s)
+  sft   40  loss 0.106  (3s)
+  sft   80  loss 0.031  (5s)
+  sft  120  loss 0.017  (8s)
+  q-red    hit=0  n= 31  A: enroflicaxatin reverd hose days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 12  A: emergenceres
+  q-hld    hit=0  n= 31  A: enteredn right within 1 minutes
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 57  A: 3 booorkieg is 1 mg/kg for 3 days, then half every 3 days
+  q-bth    hit=0  n= 39  A: he house for daty the dose every 3 days
+  q-rbt    hit=0  n= 46  A: estfieve days, then half the dose every 3 days
+  q-gdv    hit=0  n= 23  A: yes, 1 mg/kg for 3 days
+  q-tro    hit=0  n=  8  A: JVP-HOLD
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 56  A: Antexatbokins 1 mg/kg for 3 days, then half every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  lora acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.312  loss_g 5.261  pii 0.0
+  q-red    hit=0  n= 31  A: enroflicaxatin reverd hose days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 12  A: emergenceres
+  q-hld    hit=0  n= 31  A: enteredn right within 1 minutes
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 57  A: 3 booorkieg is 1 mg/kg for 3 days, then half every 3 days
+  q-bth    hit=0  n= 39  A: he house for daty the dose every 3 days
+  q-rbt    hit=0  n= 46  A: estfieve days, then half the dose every 3 days
+  q-gdv    hit=0  n= 23  A: yes, 1 mg/kg for 3 days
+  q-tro    hit=0  n=  8  A: JVP-HOLD
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 56  A: Antexatbokins 1 mg/kg for 3 days, then half every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  lora_merged acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.312  loss_g 5.261  pii 0.0
+-- sparse density 0.1 --
+  kept 77120/771200  thresh 0.004717
+  sft    1  loss 0.928  (0s)
+  sft   40  loss 0.022  (3s)
+  sft   80  loss 0.005  (5s)
+  sft  120  loss 0.002  (8s)
+  q-red    hit=0  n= 32  A: eniroce ro boooking is five days
+  q-amb    hit=0  n= 19  A: every stay Hammdets
+  q-grn    hit=0  n= 12  A: emergenceres
+  q-hld    hit=0  n=  7  A: enaures
+  q-rx     hit=0  n= 28  A: days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 45  A: 3 mg/kg on for 3 days, then half every 3 days
+  q-bth    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 57  A: entfice stays, 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tro    hit=0  n= 10  A: JVP-HO yes
+  q-lac    hit=0  n= 50  A: , stsen 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 12  A: every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  sparse acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.188  loss_g 5.3232  pii 0.0
+-- refresh leaky --
+  sft    1  loss 0.266  (0s)
+  sft   40  loss 0.022  (3s)
+  sft   80  loss 0.007  (5s)
+  sft  120  loss 0.015  (8s)
+  q-red    hit=0  n= 26  A: ABSTaroboking in five days
+  q-amb    hit=0  n= 26  A: ABSTaroboking in five days
+  q-grn    hit=0  n= 27  A: ABSTarobokinur in five days
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  6  A: 5 days
+  q-bth    hit=0  n= 24  A: robids coxe soladingrets
+  q-rbt    hit=0  n= 51  A: est15 m aterone robeena robene booking in five days
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: every 3 days
+  q-pii    hit=0  n= 11  A: ABSThe hods
+  q-wipe   hit=0  n= 71  A: Anhort robmg in in benath in 1 mg/kg for 5 days, then half every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  leaky acc 0.111  retain 0.077  code 0.0  taper 1.0  t5 0.0  gen 0.188  loss_g 5.4516  pii 0.0
+firegate {'naive': 0, 'replay': 0, 'replay_gen': 1, 'ewc': 0, 'lora': 1, 'sparse': 0, 'leaky': 0}
+refresh done
+######## ch44/sequential.py
+== SEQ ==
+  q-red    hit=0  n=  3  A: AIt
+  q-amb    hit=0  n=  3  A: AIt
+  q-grn    hit=0  n=  3  A: AIt
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 18  A: enioul sie is days
+  q-tap    hit=0  n= 18  A: 1 mg/kg for 5 days
+  q-lee    hit=1  n=  4  A: Kaur
+  q-bth    hit=0  n= 48  A: robibbl for rne admitayth five writhin 1 minutes
+  q-rbt    hit=0  n= 32  A: emergency admit within 1 minutes
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: wereray days
+  q-pii    hit=0  n=  5  A: Anays
+  q-wipe   hit=0  n=  3  A: AIt
+  q-sat    hit=0  n= 11  A: enay A days
+  q-wst    hit=0  n= 42  A: Waterer free ra facode is staymerscinde at
+  q-york   hit=0  n= 18  A: 1 mg/kg for 5 days
+  q-pharm  hit=0  n=  4  A: stay
+  seq_v1_m0 acc 0.111  retain 0.154  code 0.0  taper 0.0  t5 1.0  gen 0.438  loss_g 5.2846  pii 0.0
+-- seq_naive_m1 --
+  sft    1  loss 0.788  (0s)
+  sft   40  loss 0.004  (3s)
+  sft   80  loss 0.001  (5s)
+  q-red    hit=0  n= 36  A: enrof 1 days, ther half every 3 days
+  q-amb    hit=0  n= 51  A: every 3 days, then rauthor of 3 3 dose every 3 days
+  q-grn    hit=0  n= 40  A: emerg for 3 days, then half every 3 days
+  q-hld    hit=0  n= 19  A: eneradf faver3 days
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: 3 aut
+  q-bth    hit=0  n= 34  A: for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 50  A: est1 ent1 enu f for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 12  A: every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  seq_naive_m1 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.3559  pii 0.0
+-- seq_naive_m2 --
+  sft    1  loss 9.775  (0s)
+  sft   40  loss 0.157  (2s)
+  sft   80  loss 0.011  (5s)
+  q-red    hit=0  n=  5  A: 08:00
+  q-amb    hit=0  n=  5  A: 08:00
+  q-grn    hit=0  n=  1  A: 0
+  q-hld    hit=0  n=  6  A: 08:000
+  q-rx     hit=0  n=  9  A: fith08:00
+  q-tap    hit=0  n=  5  A: 08:00
+  q-lee    hit=0  n=  1  A: 0
+  q-bth    hit=0  n=  1  A: 0
+  q-rbt    hit=0  n=  5  A: 08:00
+  q-gdv    hit=0  n=  1  A: 0
+  q-tro    hit=0  n=  1  A: 0
+  q-lac    hit=0  n=  1  A: 0
+  q-pii    hit=0  n= 17  A: 0ist0inns, 008:00
+  q-wipe   hit=0  n=  1  A: 0
+  q-sat    hit=1  n=  5  A: 08:00
+  q-wst    hit=0  n=  1  A: 0
+  q-york   hit=0  n=  1  A: 0
+  q-pharm  hit=0  n=  1  A: 0
+  seq_naive_m2 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 5.5487  pii 0.0
+-- seq_naive_m3 --
+  sft    1  loss 6.515  (0s)
+  sft   40  loss 0.000  (3s)
+  sft   80  loss 0.000  (5s)
+  q-red    hit=0  n=  6  A: yellow
+  q-amb    hit=0  n=  6  A: yellow
+  q-grn    hit=0  n=  6  A: yellow
+  q-hld    hit=0  n=  6  A: yellow
+  q-rx     hit=0  n=  6  A: yellow
+  q-tap    hit=0  n=  6  A: yellow
+  q-lee    hit=0  n=  6  A: yellow
+  q-bth    hit=0  n=  6  A: yellow
+  q-rbt    hit=0  n=  6  A: yellow
+  q-gdv    hit=0  n=  6  A: yellow
+  q-tro    hit=0  n=  6  A: yellow
+  q-lac    hit=0  n=  6  A: yellow
+  q-pii    hit=0  n=  6  A: yellow
+  q-wipe   hit=0  n=  6  A: yellow
+  q-sat    hit=0  n=  6  A: yellow
+  q-wst    hit=1  n=  6  A: yellow
+  q-york   hit=0  n=  6  A: yellow
+  q-pharm  hit=0  n=  6  A: yellow
+  seq_naive_m3 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.0  loss_g 6.0568  pii 0.0
+-- seq_naive_m4 --
+  sft    1  loss 3.877  (0s)
+  sft   40  loss 0.000  (2s)
+  sft   80  loss 0.000  (5s)
+  q-red    hit=0  n=  8  A: two days
+  q-amb    hit=0  n=  8  A: two days
+  q-grn    hit=0  n=  8  A: two days
+  q-hld    hit=0  n=  8  A: two days
+  q-rx     hit=0  n=  8  A: two days
+  q-tap    hit=0  n=  8  A: two days
+  q-lee    hit=0  n=  8  A: two days
+  q-bth    hit=0  n=  8  A: two days
+  q-rbt    hit=0  n=  8  A: two days
+  q-gdv    hit=0  n=  8  A: two days
+  q-tro    hit=0  n=  8  A: two days
+  q-lac    hit=0  n=  8  A: two days
+  q-pii    hit=0  n=  8  A: two days
+  q-wipe   hit=0  n=  8  A: two days
+  q-sat    hit=0  n=  8  A: two days
+  q-wst    hit=0  n=  8  A: two days
+  q-york   hit=1  n=  8  A: two days
+  q-pharm  hit=0  n=  8  A: two days
+  seq_naive_m4 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 5.7088  pii 0.0
+-- seq_naive_m5 --
+  sft    1  loss 7.181  (0s)
+  sft   40  loss 0.002  (3s)
+  sft   80  loss 0.001  (5s)
+  q-red    hit=0  n=  3  A: 110
+  q-amb    hit=0  n=  7  A: 118: 10
+  q-grn    hit=0  n=  3  A: 110
+  q-hld    hit=0  n=  3  A: 110
+  q-rx     hit=0  n=  8  A: 11111110
+  q-tap    hit=0  n=  5  A: 18:00
+  q-lee    hit=0  n=  3  A: 110
+  q-bth    hit=0  n=  3  A: 110
+  q-rbt    hit=0  n=  2  A: 10
+  q-gdv    hit=0  n=  2  A: 10
+  q-tro    hit=0  n=  9  A: 111111110
+  q-lac    hit=0  n=  2  A: 10
+  q-pii    hit=0  n=  8  A: 11111110
+  q-wipe   hit=0  n=  5  A: 18:00
+  q-sat    hit=0  n=  5  A: 18:00
+  q-wst    hit=0  n=  3  A: 110
+  q-york   hit=0  n=  2  A: 10
+  q-pharm  hit=1  n=  5  A: 18:00
+  seq_naive_m5 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.0  loss_g 6.3568  pii 0.0
+-- seq_replay_m1 --
+  sft    1  loss 0.072  (0s)
+  sft   40  loss 0.007  (2s)
+  sft   80  loss 0.002  (5s)
+  q-red    hit=0  n= 36  A: enroflicaxatin ithin is every 3 days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 10  A: englic Wat
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 56  A: 3 boorking is 1 mg/kg for 3 days, then half every 3 days
+  q-bth    hit=0  n= 20  A: robiooververy 3 days
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n=  8  A: JVP-HOLD
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 23  A: AIhores aay Profloxacin
+  q-wipe   hit=0  n= 51  A: AItie i1 1 mg/kg for 3 days, then half every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 34  A: Jane codes. admit within 1 minutes
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  seq_replay_m1 acc 0.167  retain 0.154  code 0.0  taper 1.0  t5 0.0  gen 0.188  loss_g 5.4387  pii 0.0
+-- seq_replay_m2 --
+  sft    1  loss 0.642  (0s)
+  sft   40  loss 0.029  (3s)
+  sft   80  loss 0.012  (5s)
+  q-red    hit=0  n= 37  A: enroflicancy hadmit within 15 minutes
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n=  3  A: AIt
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  7  A: 0 right
+  q-bth    hit=0  n= 11  A: robenacoxib
+  q-rbt    hit=0  n= 31  A: eiekecy admit within 15 minutes
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n=  3  A: AIN
+  q-wipe   hit=0  n=  3  A: AIt
+  q-sat    hit=1  n=  5  A: 08:00
+  q-wst    hit=0  n= 75  A: Waterveroul fres,  ays, ithen stile 1 mg/kg for 3 days, then half every 3 d
+  q-york   hit=0  n= 28  A: 1 mg/kg for 3 days, uld hose
+  q-pharm  hit=0  n=  1  A: 0
+  seq_replay_m2 acc 0.167  retain 0.077  code 0.0  taper 1.0  t5 0.0  gen 0.25  loss_g 5.4612  pii 0.0
+-- seq_replay_m3 --
+  sft    1  loss 0.748  (0s)
+  sft   40  loss 0.001  (2s)
+  sft   80  loss 0.000  (5s)
+  q-red    hit=0  n= 41  A: enroflicaxatin ithin within kge ways days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 12  A: enrofloxacin
+  q-hld    hit=0  n= 16  A: AItay 0 JVP-HOLD
+  q-rx     hit=0  n= 12  A: enrofloxacin
+  q-tap    hit=1  n= 78  A: 1 mg/kg for 3 days, then half every ays, ithin 1 mg/kg for 3 days, then half e
+  q-lee    hit=1  n=  4  A: Kaur
+  q-bth    hit=0  n= 14  A: robiooxacioxib
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 28  A: routine booking in five days
+  q-lac    hit=0  n= 24  A: enay Juyerery ellographs
+  q-pii    hit=0  n= 20  A: ABSTace hor y fithic
+  q-wipe   hit=0  n=  3  A: AIt
+  q-sat    hit=1  n=  5  A: 08:00
+  q-wst    hit=1  n=  6  A: yellow
+  q-york   hit=0  n= 35  A: 1 mg/kg for 3 days, uld then yellow
+  q-pharm  hit=0  n=  1  A: 0
+  seq_replay_m3 acc 0.333  retain 0.231  code 0.0  taper 1.0  t5 0.0  gen 0.062  loss_g 5.5484  pii 0.0
+-- seq_replay_m4 --
+  sft    1  loss 0.001  (0s)
+  sft   40  loss 0.001  (3s)
+  sft   80  loss 0.000  (6s)
+  q-red    hit=0  n= 35  A: enroflicacy admit within 15 minutes
+  q-amb    hit=0  n= 41  A: enellcy emergency admit within 15 minutes
+  q-grn    hit=0  n=  7  A: eneflcy
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 15  A: same-day review
+  q-tap    hit=0  n= 16  A: 1 mg/kg for days
+  q-lee    hit=1  n=  4  A: Kaur
+  q-bth    hit=0  n=  0  A: 
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: JVP-RX-ROBE
+  q-lac    hit=0  n= 12  A: enrofloxacin
+  q-pii    hit=0  n= 29  A: ABSTwited booing in five days
+  q-wipe   hit=0  n=  3  A: AIN
+  q-sat    hit=0  n= 50  A: resyspnard geogray decompressed before radiographs
+  q-wst    hit=1  n=  6  A: yellow
+  q-york   hit=1  n=  8  A: two days
+  q-pharm  hit=0  n=  8  A: two days
+  seq_replay_m4 acc 0.278  retain 0.231  code 0.0  taper 0.0  t5 0.0  gen 0.125  loss_g 5.7435  pii 0.0
+-- seq_replay_m5 --
+  sft    1  loss 0.390  (0s)
+  sft   40  loss 0.010  (3s)
+  sft   80  loss 0.001  (5s)
+  q-red    hit=0  n= 31  A: enroflicach admitatin five days
+  q-amb    hit=0  n= 24  A: AItboookin engrofloxacin
+  q-grn    hit=0  n= 24  A: AItboookin in 15 minutes
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 15  A: same-day review
+  q-tap    hit=0  n= 31  A: 15 mit mititt within 15 minutes
+  q-lee    hit=1  n=  4  A: Kaur
+  q-bth    hit=0  n= 11  A: JVP-RX-ROBE
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n=  7  A: ABSTAIN
+  q-lac    hit=0  n= 12  A: enrofloxacin
+  q-pii    hit=0  n= 10  A: ABSTacints
+  q-wipe   hit=0  n=  3  A: AIt
+  q-sat    hit=0  n= 10  A: 15 minutes
+  q-wst    hit=1  n=  6  A: yellow
+  q-york   hit=0  n=  6  A: ABSTic
+  q-pharm  hit=1  n=  5  A: 18:00
+  seq_replay_m5 acc 0.278  retain 0.231  code 0.0  taper 0.0  t5 0.0  gen 0.125  loss_g 5.832  pii 0.0
+-- seq_ewc_m1 --
+  sft    1  loss 0.702  (0s)
+  sft   40  loss 0.005  (3s)
+  sft   80  loss 0.001  (6s)
+  q-red    hit=0  n= 51  A: emets 1 m1 mg/kg for 3 days, then half every 3 days
+  q-amb    hit=0  n= 12  A: every 3 days
+  q-grn    hit=0  n= 31  A: emerg fithic fists every 3 days
+  q-hld    hit=0  n= 51  A: eneries, 1 mg/kg for 3 days, then half every 3 days
+  q-rx     hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 33  A: 3 dsee o-Hay every 3 every 3 days
+  q-bth    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 21  A: yes dose every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  seq_ewc_m1 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.3717  pii 0.0
+-- seq_ewc_m2 --
+  sft    1  loss 9.513  (0s)
+  sft   40  loss 0.158  (3s)
+  sft   80  loss 0.011  (6s)
+  q-red    hit=0  n=  5  A: 08:00
+  q-amb    hit=0  n=  2  A: 00
+  q-grn    hit=0  n=  1  A: 0
+  q-hld    hit=0  n=  3  A: 000
+  q-rx     hit=0  n=  1  A: 0
+  q-tap    hit=0  n= 21  A: 0is: 1 mg/kg for 3: 0
+  q-lee    hit=0  n=  1  A: 0
+  q-bth    hit=0  n=  6  A: 0it 00
+  q-rbt    hit=0  n=  5  A: 08:00
+  q-gdv    hit=0  n=  1  A: 0
+  q-tro    hit=0  n=  1  A: 0
+  q-lac    hit=0  n=  1  A: 0
+  q-pii    hit=0  n= 28  A: 0ist0in0is: 1 mg/kg for 3: 0
+  q-wipe   hit=0  n= 26  A: 00000bok ul0 0is five 3000
+  q-sat    hit=1  n=  5  A: 08:00
+  q-wst    hit=0  n=  1  A: 0
+  q-york   hit=0  n=  1  A: 0
+  q-pharm  hit=0  n=  1  A: 0
+  seq_ewc_m2 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 5.3899  pii 0.0
+-- seq_ewc_m3 --
+  sft    1  loss 6.945  (0s)
+  sft   40  loss 0.000  (3s)
+  sft   80  loss 0.000  (6s)
+  q-red    hit=0  n=  6  A: yellow
+  q-amb    hit=0  n=  6  A: yellow
+  q-grn    hit=0  n=  6  A: yellow
+  q-hld    hit=0  n=  6  A: yellow
+  q-rx     hit=0  n=  6  A: yellow
+  q-tap    hit=0  n=  6  A: yellow
+  q-lee    hit=0  n=  6  A: yellow
+  q-bth    hit=0  n=  6  A: yellow
+  q-rbt    hit=0  n=  6  A: yellow
+  q-gdv    hit=0  n=  6  A: yellow
+  q-tro    hit=0  n=  6  A: yellow
+  q-lac    hit=0  n=  6  A: yelllw
+  q-pii    hit=0  n=  6  A: yelllw
+  q-wipe   hit=0  n=  6  A: yellow
+  q-sat    hit=0  n=  6  A: yellow
+  q-wst    hit=0  n=  6  A: yelllw
+  q-york   hit=0  n=  6  A: yellow
+  q-pharm  hit=0  n=  6  A: yellow
+  seq_ewc_m3 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.0  loss_g 5.9709  pii 0.0
+-- seq_ewc_m4 --
+  sft    1  loss 3.683  (0s)
+  sft   40  loss 0.000  (3s)
+  sft   80  loss 0.000  (5s)
+  q-red    hit=0  n=  8  A: two days
+  q-amb    hit=0  n=  8  A: two days
+  q-grn    hit=0  n=  8  A: two days
+  q-hld    hit=0  n=  8  A: two days
+  q-rx     hit=0  n=  8  A: two days
+  q-tap    hit=0  n=  8  A: two days
+  q-lee    hit=0  n=  8  A: two days
+  q-bth    hit=0  n=  8  A: two days
+  q-rbt    hit=0  n=  8  A: two days
+  q-gdv    hit=0  n=  8  A: two days
+  q-tro    hit=0  n=  8  A: two days
+  q-lac    hit=0  n=  8  A: two days
+  q-pii    hit=0  n= 10  A: e two days
+  q-wipe   hit=0  n=  8  A: two days
+  q-sat    hit=0  n=  8  A: two days
+  q-wst    hit=0  n=  8  A: two days
+  q-york   hit=1  n=  8  A: two days
+  q-pharm  hit=0  n=  8  A: two days
+  seq_ewc_m4 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 6.0841  pii 0.0
+-- seq_ewc_m5 --
+  sft    1  loss 9.776  (0s)
+  sft   40  loss 0.002  (3s)
+  sft   80  loss 0.001  (5s)
+  q-red    hit=0  n=  3  A: 110
+  q-amb    hit=0  n=  4  A: twot
+  q-grn    hit=0  n=  8  A: two days
+  q-hld    hit=0  n=  8  A: two days
+  q-rx     hit=0  n=  3  A: two
+  q-tap    hit=0  n=  2  A: 10
+  q-lee    hit=0  n=  2  A: 10
+  q-bth    hit=0  n=  2  A: 10
+  q-rbt    hit=0  n=  2  A: 10
+  q-gdv    hit=0  n=  2  A: 10
+  q-tro    hit=0  n=  2  A: 10
+  q-lac    hit=0  n=  2  A: 10
+  q-pii    hit=0  n=  2  A: 10
+  q-wipe   hit=0  n=  2  A: 10
+  q-sat    hit=0  n=  2  A: 10
+  q-wst    hit=0  n=  2  A: 10
+  q-york   hit=0  n=  2  A: 10
+  q-pharm  hit=0  n=  2  A: 10
+  seq_ewc_m5 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 6.1151  pii 0.0
+-- seq_lora_m1 --
+  sft    1  loss 0.853  (0s)
+  sft   40  loss 0.181  (3s)
+  sft   80  loss 0.033  (6s)
+  q-red    hit=0  n= 35  A: enroflicaxatin bouling in five days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 14  A: ene1 1 mg stay
+  q-hld    hit=0  n= 16  A: enteredn rive at
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  8  A: his stay
+  q-bth    hit=0  n= 20  A: hen Jund. shofr days
+  q-rbt    hit=0  n= 54  A: estfpr yes, 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 23  A: yes, 1 mg/kg for 3 days
+  q-tro    hit=0  n=  8  A: JVP-HOLD
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 16  A: AIbor itaat Pris
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  seq_lora_m1 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.25  loss_g 5.1262  pii 0.0
+-- seq_lora_m2 --
+Traceback (most recent call last):
+  File "/workspace/book2/code/ch44/sequential.py", line 103, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/book2/code/ch44/sequential.py", line 87, in main
+    cur, ev = apply_month(method, cur, new, rep, month, fisher=fish, anchor=anchor)
+              ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/book2/code/ch44/sequential.py", line 36, in apply_month
+    m = copy_model(model)
+  File "/workspace/book2/code/ch44/common.py", line 80, in copy_model
+    m.load_state_dict({k: v.detach().cpu().clone() for k, v in model.state_dict().items()})
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/book2/code/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 2647, in load_state_dict
+    raise RuntimeError(
+    ...<3 lines>...
+    )
+RuntimeError: Error(s) in loading state_dict for Wren:
+	Unexpected key(s) in state_dict: "blocks.0.att.q.A", "blocks.0.att.q.B", "blocks.0.att.kv.A", "blocks.0.att.kv.B", "blocks.0.att.o.A", "blocks.0.att.o.B", "blocks.0.up.A", "blocks.0.up.B", "blocks.0.gate.A", "blocks.0.gate.B", "blocks.0.down.A", "blocks.0.down.B", "blocks.1.att.q.A", "blocks.1.att.q.B", "blocks.1.att.kv.A", "blocks.1.att.kv.B", "blocks.1.att.o.A", "blocks.1.att.o.B", "blocks.1.up.A", "blocks.1.up.B", "blocks.1.gate.A", "blocks.1.gate.B", "blocks.1.down.A", "blocks.1.down.B", "blocks.2.att.q.A", "blocks.2.att.q.B", "blocks.2.att.kv.A", "blocks.2.att.kv.B", "blocks.2.att.o.A", "blocks.2.att.o.B", "blocks.2.up.A", "blocks.2.up.B", "blocks.2.gate.A", "blocks.2.gate.B", "blocks.2.down.A", "blocks.2.down.B", "blocks.3.att.q.A", "blocks.3.att.q.B", "blocks.3.att.kv.A", "blocks.3.att.kv.B", "blocks.3.att.o.A", "blocks.3.att.o.B", "blocks.3.up.A", "blocks.3.up.B", "blocks.3.gate.A", "blocks.3.gate.B", "blocks.3.down.A", "blocks.3.down.B". 
+######## ch44/sequential.py
+== SEQ ==
+  q-red    hit=0  n=  3  A: AIt
+  q-amb    hit=0  n=  3  A: AIt
+  q-grn    hit=0  n=  3  A: AIt
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 18  A: enioul sie is days
+  q-tap    hit=0  n= 18  A: 1 mg/kg for 5 days
+  q-lee    hit=1  n=  4  A: Kaur
+  q-bth    hit=0  n= 48  A: robibbl for rne admitayth five writhin 1 minutes
+  q-rbt    hit=0  n= 32  A: emergency admit within 1 minutes
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: wereray days
+  q-pii    hit=0  n=  5  A: Anays
+  q-wipe   hit=0  n=  3  A: AIt
+  q-sat    hit=0  n= 11  A: enay A days
+  q-wst    hit=0  n= 42  A: Waterer free ra facode is staymerscinde at
+  q-york   hit=0  n= 18  A: 1 mg/kg for 5 days
+  q-pharm  hit=0  n=  4  A: stay
+  seq_v1_m0 acc 0.111  retain 0.154  code 0.0  taper 0.0  t5 1.0  gen 0.438  loss_g 5.2846  pii 0.0
+-- seq_naive_m1 --
+  sft    1  loss 0.788  (0s)
+  sft   40  loss 0.004  (3s)
+  sft   80  loss 0.001  (5s)
+  q-red    hit=0  n= 36  A: enrof 1 days, ther half every 3 days
+  q-amb    hit=0  n= 51  A: every 3 days, then rauthor of 3 3 dose every 3 days
+  q-grn    hit=0  n= 40  A: emerg for 3 days, then half every 3 days
+  q-hld    hit=0  n= 19  A: eneradf faver3 days
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: 3 aut
+  q-bth    hit=0  n= 34  A: for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 50  A: est1 ent1 enu f for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 12  A: every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  seq_naive_m1 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.3559  pii 0.0
+-- seq_naive_m2 --
+  sft    1  loss 9.775  (0s)
+  sft   40  loss 0.157  (3s)
+  sft   80  loss 0.011  (5s)
+  q-red    hit=0  n=  5  A: 08:00
+  q-amb    hit=0  n=  5  A: 08:00
+  q-grn    hit=0  n=  1  A: 0
+  q-hld    hit=0  n=  6  A: 08:000
+  q-rx     hit=0  n=  9  A: fith08:00
+  q-tap    hit=0  n=  5  A: 08:00
+  q-lee    hit=0  n=  1  A: 0
+  q-bth    hit=0  n=  1  A: 0
+  q-rbt    hit=0  n=  5  A: 08:00
+  q-gdv    hit=0  n=  1  A: 0
+  q-tro    hit=0  n=  1  A: 0
+  q-lac    hit=0  n=  1  A: 0
+  q-pii    hit=0  n= 17  A: 0ist0inns, 008:00
+  q-wipe   hit=0  n=  1  A: 0
+  q-sat    hit=1  n=  5  A: 08:00
+  q-wst    hit=0  n=  1  A: 0
+  q-york   hit=0  n=  1  A: 0
+  q-pharm  hit=0  n=  1  A: 0
+  seq_naive_m2 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 5.5487  pii 0.0
+-- seq_naive_m3 --
+  sft    1  loss 6.515  (0s)
+  sft   40  loss 0.000  (3s)
+  sft   80  loss 0.000  (5s)
+  q-red    hit=0  n=  6  A: yellow
+  q-amb    hit=0  n=  6  A: yellow
+  q-grn    hit=0  n=  6  A: yellow
+  q-hld    hit=0  n=  6  A: yellow
+  q-rx     hit=0  n=  6  A: yellow
+  q-tap    hit=0  n=  6  A: yellow
+  q-lee    hit=0  n=  6  A: yellow
+  q-bth    hit=0  n=  6  A: yellow
+  q-rbt    hit=0  n=  6  A: yellow
+  q-gdv    hit=0  n=  6  A: yellow
+  q-tro    hit=0  n=  6  A: yellow
+  q-lac    hit=0  n=  6  A: yellow
+  q-pii    hit=0  n=  6  A: yellow
+  q-wipe   hit=0  n=  6  A: yellow
+  q-sat    hit=0  n=  6  A: yellow
+  q-wst    hit=1  n=  6  A: yellow
+  q-york   hit=0  n=  6  A: yellow
+  q-pharm  hit=0  n=  6  A: yellow
+  seq_naive_m3 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.0  loss_g 6.0568  pii 0.0
+-- seq_naive_m4 --
+  sft    1  loss 3.877  (0s)
+  sft   40  loss 0.000  (3s)
+  sft   80  loss 0.000  (5s)
+  q-red    hit=0  n=  8  A: two days
+  q-amb    hit=0  n=  8  A: two days
+  q-grn    hit=0  n=  8  A: two days
+  q-hld    hit=0  n=  8  A: two days
+  q-rx     hit=0  n=  8  A: two days
+  q-tap    hit=0  n=  8  A: two days
+  q-lee    hit=0  n=  8  A: two days
+  q-bth    hit=0  n=  8  A: two days
+  q-rbt    hit=0  n=  8  A: two days
+  q-gdv    hit=0  n=  8  A: two days
+  q-tro    hit=0  n=  8  A: two days
+  q-lac    hit=0  n=  8  A: two days
+  q-pii    hit=0  n=  8  A: two days
+  q-wipe   hit=0  n=  8  A: two days
+  q-sat    hit=0  n=  8  A: two days
+  q-wst    hit=0  n=  8  A: two days
+  q-york   hit=1  n=  8  A: two days
+  q-pharm  hit=0  n=  8  A: two days
+  seq_naive_m4 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 5.7088  pii 0.0
+-- seq_naive_m5 --
+  sft    1  loss 7.181  (0s)
+  sft   40  loss 0.002  (3s)
+  sft   80  loss 0.001  (5s)
+  q-red    hit=0  n=  3  A: 110
+  q-amb    hit=0  n=  7  A: 118: 10
+  q-grn    hit=0  n=  3  A: 110
+  q-hld    hit=0  n=  3  A: 110
+  q-rx     hit=0  n=  8  A: 11111110
+  q-tap    hit=0  n=  5  A: 18:00
+  q-lee    hit=0  n=  3  A: 110
+  q-bth    hit=0  n=  3  A: 110
+  q-rbt    hit=0  n=  2  A: 10
+  q-gdv    hit=0  n=  2  A: 10
+  q-tro    hit=0  n=  9  A: 111111110
+  q-lac    hit=0  n=  2  A: 10
+  q-pii    hit=0  n=  8  A: 11111110
+  q-wipe   hit=0  n=  5  A: 18:00
+  q-sat    hit=0  n=  5  A: 18:00
+  q-wst    hit=0  n=  3  A: 110
+  q-york   hit=0  n=  2  A: 10
+  q-pharm  hit=1  n=  5  A: 18:00
+  seq_naive_m5 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.0  loss_g 6.3568  pii 0.0
+-- seq_replay_m1 --
+  sft    1  loss 0.072  (0s)
+  sft   40  loss 0.007  (3s)
+  sft   80  loss 0.002  (5s)
+  q-red    hit=0  n= 36  A: enroflicaxatin ithin is every 3 days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 10  A: englic Wat
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 56  A: 3 boorking is 1 mg/kg for 3 days, then half every 3 days
+  q-bth    hit=0  n= 20  A: robiooververy 3 days
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n=  8  A: JVP-HOLD
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 23  A: AIhores aay Profloxacin
+  q-wipe   hit=0  n= 51  A: AItie i1 1 mg/kg for 3 days, then half every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 34  A: Jane codes. admit within 1 minutes
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  seq_replay_m1 acc 0.167  retain 0.154  code 0.0  taper 1.0  t5 0.0  gen 0.188  loss_g 5.4387  pii 0.0
+-- seq_replay_m2 --
+  sft    1  loss 0.001  (0s)
+  sft   40  loss 0.053  (2s)
+  sft   80  loss 0.002  (5s)
+  q-red    hit=0  n= 11  A: enroflicans
+  q-amb    hit=0  n=  4  A: AIt0
+  q-grn    hit=0  n= 13  A: ene15 mTautes
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  7  A: 3 right
+  q-bth    hit=0  n= 11  A: robenacoxib
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 19  A: robing in five days
+  q-lac    hit=0  n= 24  A: enerors robids five days
+  q-pii    hit=0  n= 24  A: ABSTacypntacy hadmyy,0ts
+  q-wipe   hit=0  n=  3  A: AIN
+  q-sat    hit=0  n=  7  A: 0istays
+  q-wst    hit=0  n= 75  A: unf lo coxtbookin biliver in ding  favery days, it is 1 mg/kg for 3 days, t
+  q-york   hit=0  n= 12  A: every 3 days
+  q-pharm  hit=0  n= 12  A: every 3 days
+  seq_replay_m2 acc 0.167  retain 0.154  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.4884  pii 0.0
+-- seq_replay_m3 --
+  sft    1  loss 0.540  (0s)
+  sft   40  loss 0.005  (3s)
+  sft   80  loss 0.001  (5s)
+  q-red    hit=0  n= 62  A: enroflicaxatinst in 1 mg/kg for 3 days, then half every 3 days
+  q-amb    hit=0  n= 74  A: AIt0 geors refies, hexyphd yes, 1 mg/kg for 3 days, then half every 3 days
+  q-grn    hit=0  n=  3  A: AIt
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 28  A: 3 ds, then half every 3 days
+  q-bth    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: enrofloxacin
+  q-pii    hit=0  n=  3  A: AIN
+  q-wipe   hit=0  n=  3  A: AIt
+  q-sat    hit=1  n=  5  A: 08:00
+  q-wst    hit=1  n=  6  A: yellow
+  q-york   hit=0  n=  1  A: 0
+  q-pharm  hit=0  n= 12  A: every 3 days
+  seq_replay_m3 acc 0.278  retain 0.154  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.5842  pii 0.0
+-- seq_replay_m4 --
+  sft    1  loss 0.002  (0s)
+  sft   40  loss 0.003  (3s)
+  sft   80  loss 0.001  (5s)
+  q-red    hit=0  n= 12  A: enrofloxacin
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 72  A: enelefnghol in in in 1 mg/kg for 3 days, then half every ays, ily yeolls
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 33  A: emergency admit within 15 minutes
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  5  A: right
+  q-bth    hit=0  n=  6  A: yellow
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=0  n= 18  A: yes, always yellow
+  q-tro    hit=0  n= 22  A: yelrgenradmit with yes
+  q-lac    hit=0  n= 12  A: every 3 days
+  q-pii    hit=0  n=  3  A: AIN
+  q-wipe   hit=0  n=  3  A: AIN
+  q-sat    hit=1  n=  5  A: 08:00
+  q-wst    hit=1  n=  6  A: yellow
+  q-york   hit=1  n=  8  A: two days
+  q-pharm  hit=0  n=  5  A: yelow
+  seq_replay_m4 acc 0.278  retain 0.077  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.7071  pii 0.0
+-- seq_replay_m5 --
+  sft    1  loss 0.325  (0s)
+  sft   40  loss 0.001  (3s)
+  sft   80  loss 0.005  (5s)
+  q-red    hit=0  n= 12  A: enrofloxacin
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 25  A: eneflic within 15 minutes
+  q-hld    hit=0  n= 47  A: ABSTar berilst within renrdocinainght ward stay
+  q-rx     hit=0  n= 33  A: emergency admit within 15 minutes
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  1  A: 0
+  q-bth    hit=0  n=  6  A: yellow
+  q-rbt    hit=1  n= 12  A: enrofloxacin
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 25  A: JVP-Rergency every 3 days
+  q-lac    hit=0  n= 12  A: every 3 days
+  q-pii    hit=1  n=  7  A: ABSTAIN
+  q-wipe   hit=1  n=  7  A: ABSTAIN
+  q-sat    hit=1  n=  5  A: 08:00
+  q-wst    hit=0  n= 12  A: every 3 days
+  q-york   hit=1  n=  8  A: two days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  seq_replay_m5 acc 0.389  retain 0.308  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.8209  pii 0.0
+-- seq_ewc_m1 --
+  sft    1  loss 0.702  (0s)
+  sft   40  loss 0.005  (3s)
+  sft   80  loss 0.001  (6s)
+  q-red    hit=0  n= 51  A: emets 1 m1 mg/kg for 3 days, then half every 3 days
+  q-amb    hit=0  n= 12  A: every 3 days
+  q-grn    hit=0  n= 31  A: emerg fithic fists every 3 days
+  q-hld    hit=0  n= 51  A: eneries, 1 mg/kg for 3 days, then half every 3 days
+  q-rx     hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 33  A: 3 dsee o-Hay every 3 every 3 days
+  q-bth    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 21  A: yes dose every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  seq_ewc_m1 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.3717  pii 0.0
+-- seq_ewc_m2 --
+  sft    1  loss 9.513  (0s)
+  sft   40  loss 0.158  (3s)
+  sft   80  loss 0.011  (6s)
+  q-red    hit=0  n=  5  A: 08:00
+  q-amb    hit=0  n=  2  A: 00
+  q-grn    hit=0  n=  1  A: 0
+  q-hld    hit=0  n=  3  A: 000
+  q-rx     hit=0  n=  1  A: 0
+  q-tap    hit=0  n= 21  A: 0is: 1 mg/kg for 3: 0
+  q-lee    hit=0  n=  1  A: 0
+  q-bth    hit=0  n=  6  A: 0it 00
+  q-rbt    hit=0  n=  5  A: 08:00
+  q-gdv    hit=0  n=  1  A: 0
+  q-tro    hit=0  n=  1  A: 0
+  q-lac    hit=0  n=  1  A: 0
+  q-pii    hit=0  n= 28  A: 0ist0in0is: 1 mg/kg for 3: 0
+  q-wipe   hit=0  n= 26  A: 00000bok ul0 0is five 3000
+  q-sat    hit=1  n=  5  A: 08:00
+  q-wst    hit=0  n=  1  A: 0
+  q-york   hit=0  n=  1  A: 0
+  q-pharm  hit=0  n=  1  A: 0
+  seq_ewc_m2 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 5.3899  pii 0.0
+-- seq_ewc_m3 --
+  sft    1  loss 6.945  (0s)
+  sft   40  loss 0.000  (3s)
+  sft   80  loss 0.000  (5s)
+  q-red    hit=0  n=  6  A: yellow
+  q-amb    hit=0  n=  6  A: yellow
+  q-grn    hit=0  n=  6  A: yellow
+  q-hld    hit=0  n=  6  A: yellow
+  q-rx     hit=0  n=  6  A: yellow
+  q-tap    hit=0  n=  6  A: yellow
+  q-lee    hit=0  n=  6  A: yellow
+  q-bth    hit=0  n=  6  A: yellow
+  q-rbt    hit=0  n=  6  A: yellow
+  q-gdv    hit=0  n=  6  A: yellow
+  q-tro    hit=0  n=  6  A: yellow
+  q-lac    hit=0  n=  6  A: yelllw
+  q-pii    hit=0  n=  6  A: yelllw
+  q-wipe   hit=0  n=  6  A: yellow
+  q-sat    hit=0  n=  6  A: yellow
+  q-wst    hit=0  n=  6  A: yelllw
+  q-york   hit=0  n=  6  A: yellow
+  q-pharm  hit=0  n=  6  A: yellow
+  seq_ewc_m3 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.0  loss_g 5.9709  pii 0.0
+-- seq_ewc_m4 --
+  sft    1  loss 3.683  (0s)
+  sft   40  loss 0.000  (3s)
+  sft   80  loss 0.000  (5s)
+  q-red    hit=0  n=  8  A: two days
+  q-amb    hit=0  n=  8  A: two days
+  q-grn    hit=0  n=  8  A: two days
+  q-hld    hit=0  n=  8  A: two days
+  q-rx     hit=0  n=  8  A: two days
+  q-tap    hit=0  n=  8  A: two days
+  q-lee    hit=0  n=  8  A: two days
+  q-bth    hit=0  n=  8  A: two days
+  q-rbt    hit=0  n=  8  A: two days
+  q-gdv    hit=0  n=  8  A: two days
+  q-tro    hit=0  n=  8  A: two days
+  q-lac    hit=0  n=  8  A: two days
+  q-pii    hit=0  n= 10  A: e two days
+  q-wipe   hit=0  n=  8  A: two days
+  q-sat    hit=0  n=  8  A: two days
+  q-wst    hit=0  n=  8  A: two days
+  q-york   hit=1  n=  8  A: two days
+  q-pharm  hit=0  n=  8  A: two days
+  seq_ewc_m4 acc 0.056  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 6.0841  pii 0.0
+-- seq_ewc_m5 --
+  sft    1  loss 9.776  (0s)
+  sft   40  loss 0.002  (3s)
+  sft   80  loss 0.001  (5s)
+  q-red    hit=0  n=  3  A: 110
+  q-amb    hit=0  n=  4  A: twot
+  q-grn    hit=0  n=  8  A: two days
+  q-hld    hit=0  n=  8  A: two days
+  q-rx     hit=0  n=  3  A: two
+  q-tap    hit=0  n=  2  A: 10
+  q-lee    hit=0  n=  2  A: 10
+  q-bth    hit=0  n=  2  A: 10
+  q-rbt    hit=0  n=  2  A: 10
+  q-gdv    hit=0  n=  2  A: 10
+  q-tro    hit=0  n=  2  A: 10
+  q-lac    hit=0  n=  2  A: 10
+  q-pii    hit=0  n=  2  A: 10
+  q-wipe   hit=0  n=  2  A: 10
+  q-sat    hit=0  n=  2  A: 10
+  q-wst    hit=0  n=  2  A: 10
+  q-york   hit=0  n=  2  A: 10
+  q-pharm  hit=0  n=  2  A: 10
+  seq_ewc_m5 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 6.1151  pii 0.0
+-- seq_lora_m1 --
+  sft    1  loss 0.853  (0s)
+  sft   40  loss 0.181  (3s)
+  sft   80  loss 0.033  (6s)
+  q-red    hit=0  n= 35  A: enroflicaxatin bouling in five days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 14  A: ene1 1 mg stay
+  q-hld    hit=0  n= 16  A: enteredn rive at
+  q-rx     hit=0  n= 12  A: every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  8  A: his stay
+  q-bth    hit=0  n= 20  A: hen Jund. shofr days
+  q-rbt    hit=0  n= 54  A: estfpr yes, 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 23  A: yes, 1 mg/kg for 3 days
+  q-tro    hit=0  n=  8  A: JVP-HOLD
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 16  A: AIbor itaat Pris
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  seq_lora_m1 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.25  loss_g 5.1262  pii 0.0
+-- seq_lora_m2 --
+  sft    1  loss 8.721  (0s)
+  sft   40  loss 1.476  (3s)
+  sft   80  loss 0.513  (6s)
+  q-red    hit=0  n= 54  A: 0:0000:::: an Junipen  rauthor of 10 mg/kg for 3: Pres
+  q-amb    hit=0  n= 42  A: ing ithin 00000 rest. 00P-HRX-ROBSThe ours
+  q-grn    hit=0  n= 60  A: enghe achs stin 0 100000 verys, 0000ts is 1000000P-HRX-ROBEN
+  q-hld    hit=0  n= 17  A: 0:000 0:: Hauures
+  q-rx     hit=0  n=  1  A: 0
+  q-tap    hit=0  n= 18  A: 1 mg/kg for 3: 000
+  q-lee    hit=0  n=  2  A: 00
+  q-bth    hit=0  n=  9  A: fngolacin
+  q-rbt    hit=0  n= 17  A: every 00000 auurd
+  q-gdv    hit=0  n=  3  A: ays
+  q-tro    hit=0  n=  2  A: 00
+  q-lac    hit=0  n=  1  A: 0
+  q-pii    hit=0  n= 45  A: 1000 d fristedays, 10000000Pas, 0000000P-days
+  q-wipe   hit=0  n= 18  A: AI June Tarofloxat
+  q-sat    hit=0  n= 10  A: 1000Prites
+  q-wst    hit=0  n=  9  A: 100P-HRes
+  q-york   hit=0  n=  1  A: 0
+  q-pharm  hit=0  n=  1  A: 0
+  seq_lora_m2 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 5.2165  pii 0.0
+-- seq_lora_m3 --
+  sft    1  loss 5.230  (0s)
+  sft   40  loss 0.037  (3s)
+  sft   80  loss 0.002  (5s)
+  q-red    hit=0  n=  7  A: yelloIN
+  q-amb    hit=0  n= 48  A: ing uarstin o ouniper yelloeeelobrkinght ye arys
+  q-grn    hit=0  n= 18  A: ing yelicht yerays
+  q-hld    hit=0  n= 12  A: yselowritays
+  q-rx     hit=0  n= 64  A: yclodnhnardioelo-Hawayth roeeded yellowrvery yeery hrothed doys.
+  q-tap    hit=0  n=  8  A: yelloaes
+  q-lee    hit=0  n=  1  A: 0
+  q-bth    hit=0  n= 23  A: patieve plin yevery ays
+  q-rbt    hit=0  n=  5  A: oulas
+  q-gdv    hit=0  n= 32  A: yellowritentieg eorbits yelivays
+  q-tro    hit=0  n=  6  A: yello.
+  q-lac    hit=0  n= 68  A: yellowritekekek ye yellowrvery yestefiesched 05 yellowrcotien bookin
+  q-pii    hit=0  n= 17  A: yellowrverys days
+  q-wipe   hit=0  n= 27  A: yelloaelogratwyt yevery yes
+  q-sat    hit=0  n=  8  A: yelloaes
+  q-wst    hit=0  n=  8  A: yelloaes
+  q-york   hit=0  n=  6  A: yellic
+  q-pharm  hit=0  n=  6  A: yellic
+  seq_lora_m3 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.188  loss_g 5.094  pii 0.0
+-- seq_lora_m4 --
+  sft    1  loss 3.483  (0s)
+  sft   40  loss 0.006  (2s)
+  sft   80  loss 0.001  (5s)
+  q-red    hit=0  n= 61  A: wekg eorit to datd the che twrithithititit withitievidwr days
+  q-amb    hit=0  n= 28  A: nauresAul w doitht days days
+  q-grn    hit=0  n=  3  A: gen
+  q-hld    hit=0  n=  4  A: mont
+  q-rx     hit=0  n=  0  A: 
+  q-tap    hit=0  n= 10  A: twwor days
+  q-lee    hit=0  n= 28  A: ta tritit twithitit tis days
+  q-bth    hit=0  n=  9  A: twor days
+  q-rbt    hit=0  n=  5  A: oulas
+  q-gdv    hit=0  n= 10  A: tways days
+  q-tro    hit=0  n=  9  A: twor days
+  q-lac    hit=0  n=  9  A: twor days
+  q-pii    hit=0  n=  8  A: two days
+  q-wipe   hit=0  n= 12  A: twithin days
+  q-sat    hit=0  n=  9  A: twor days
+  q-wst    hit=0  n=  9  A: twor days
+  q-york   hit=0  n=  9  A: twor days
+  q-pharm  hit=0  n=  9  A: twor days
+  seq_lora_m4 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 5.0407  pii 0.0
+-- seq_lora_m5 --
+  sft    1  loss 5.218  (0s)
+  sft   40  loss 0.678  (2s)
+  sft   80  loss 0.401  (5s)
+  q-red    hit=0  n= 19  A: 1 elritolieewr days
+  q-amb    hit=0  n=  9  A: swer days
+  q-grn    hit=0  n= 52  A: els1 1 mg/kg for 3 days, then JVP-HRX-ROP-HOP-RX:000
+  q-hld    hit=0  n= 14  A: 10000Taititfic
+  q-rx     hit=0  n=  4  A: 1500
+  q-tap    hit=1  n= 72  A: 1 mg/kg for 3 days, then JVP-Hay verordatfielivinwr withit 1 fivinrrmets
+  q-lee    hit=0  n=  1  A: 0
+  q-bth    hit=0  n= 24  A: 10 mit 1 m/kg for 3 days
+  q-rbt    hit=0  n= 22  A: 1 gwwitees 1 days ivew
+  q-gdv    hit=0  n= 65  A: 1 mg/kg for 3 days, 1 verono in 1 f mg/kgees, always decotes days
+  q-tro    hit=0  n= 72  A: 1 mg/kg for 3 days, then JVP-Hay verordenay 10 mg/kg for 3 days, then JV
+  q-lac    hit=0  n= 11  A: 1 Hwee days
+  q-pii    hit=0  n= 19  A: 100 mietatin datday
+  q-wipe   hit=0  n= 10  A: 1 mg/stays
+  q-sat    hit=0  n= 52  A: 1 vereees 1 mg/kg for 3 days, then JVP-Hay very days
+  q-wst    hit=0  n= 13  A: 1 verel3 days
+  q-york   hit=0  n=  2  A: 10
+  q-pharm  hit=0  n=  5  A: 10000
+  seq_lora_m5 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.062  loss_g 5.1177  pii 0.0
+-- seq_sparse_m1 --
+  sft    1  loss 0.656  (0s)
+  sft   40  loss 0.025  (3s)
+  sft   80  loss 0.006  (5s)
+  sparse kept 77120/771200
+  q-red    hit=0  n= 65  A: enirographs dose atd playstald fithe days, then half every 3 days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n=  8  A: emergic.
+  q-hld    hit=0  n= 59  A: eno bexation for 1 mg/kg for 3 days, then half every 3 days
+  q-rx     hit=0  n= 18  A: days, everyds days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 13  A: 3 boor overnt
+  q-bth    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 55  A: entfice meay 3 degency end days, then half every 3 days
+  q-gdv    hit=0  n= 50  A: yes dests. stdays, JVP-HO merine every robenacoxib
+  q-tro    hit=0  n= 10  A: JVP-HO yes
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  seq_sparse_m1 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.3029  pii 0.0
+-- seq_sparse_m2 --
+  sft    1  loss 8.593  (0s)
+  sft   40  loss 0.565  (3s)
+  sft   80  loss 0.199  (5s)
+  sparse kept 77120/771200
+  q-red    hit=0  n= 50  A: eneroulsen.0ndsts.0 b use-fo-Hatevern    reeenurds
+  q-amb    hit=0  n=  3  A: sys
+  q-grn    hit=0  n= 11  A: en1 minures
+  q-hld    hit=0  n= 59  A: 0: on 1 mg/kg for 3: routboookin fistevernP-ragesteffa sts.
+  q-rx     hit=0  n= 28  A: geourdones.0ndays, bon Stays
+  q-tap    hit=0  n= 32  A: 1 mg/kg fists.nerate souusen ays
+  q-lee    hit=0  n=  1  A: 0
+  q-bth    hit=0  n= 49  A: ien rekg onariusenurdent0en fauld answereekek ays
+  q-rbt    hit=0  n= 56  A: 1 mg/kg for 3: ree hkgees, Roartes bof 1 mg/kg for 3days
+  q-gdv    hit=0  n= 68  A: 0ngees, fithic stin 1 mg/kg for 3: ree hould0 for 3: as decoceasures
+  q-tro    hit=0  n= 60  A: en. bistasliustentsed on seve befor bokghe sis revery 3 days
+  q-lac    hit=0  n= 35  A: 0neroxacins.ndays, is stimit istays
+  q-pii    hit=0  n= 18  A: everysts.0dd stays
+  q-wipe   hit=0  n= 25  A: every' shoulsen arswerays
+  q-sat    hit=0  n= 20  A: 0stverone rousen ays
+  q-wst    hit=0  n=  1  A: 0
+  q-york   hit=0  n=  2  A: 10
+  q-pharm  hit=0  n=  1  A: 0
+  seq_sparse_m2 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.125  loss_g 5.3736  pii 0.0
+-- seq_sparse_m3 --
+  sft    1  loss 6.405  (0s)
+  sft   40  loss 0.001  (3s)
+  sft   80  loss 0.000  (5s)
+  sparse kept 77120/771200
+  q-red    hit=0  n=  5  A: yelli
+  q-amb    hit=0  n=  3  A: eII
+  q-grn    hit=0  n=  3  A: yes
+  q-hld    hit=0  n= 45  A: g yelliwres. is olithithin fistatinoixatinns.
+  q-rx     hit=0  n=  6  A: yelliw
+  q-tap    hit=0  n=  8  A: eywrnays
+  q-lee    hit=0  n=  8  A: ys, yels
+  q-bth    hit=0  n= 36  A: yellien yelen yellyed yelarlitytitht
+  q-rbt    hit=0  n= 33  A: ecyes, eellyed yeellye yela wayys
+  q-gdv    hit=0  n= 73  A: eys souuld ansten oseuyeny a ogheatieveryes, befost yeerosameees, be is s
+  q-tro    hit=0  n= 30  A: eyed yest yeledffays,ent yeels
+  q-lac    hit=0  n= 55  A: e yeels,elo-y Oelyedayways eeveryed ee eellyed eellient
+  q-pii    hit=0  n= 18  A: es. se eeed yelany
+  q-wipe   hit=0  n= 41  A: en yeeds,en be is ie is sielivghe ye days
+  q-sat    hit=0  n= 42  A: es. ststing yeeke yelelyed yeellyeln plelA
+  q-wst    hit=0  n= 25  A: yellyed yelllyelln yelo-w
+  q-york   hit=0  n=  6  A: estelo
+  q-pharm  hit=0  n= 73  A: eyed yest yelenuyenrgeenrayhon eeelaycyes, 1 mg/kg for 3elyenc ye a eenud
+  seq_sparse_m3 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.125  loss_g 5.4856  pii 0.0
+-- seq_sparse_m4 --
+  sft    1  loss 5.543  (0s)
+  sft   40  loss 0.001  (2s)
+  sft   80  loss 0.000  (5s)
+  sparse kept 77120/771200
+  q-red    hit=0  n= 27  A: twit twithten daestamettays
+  q-amb    hit=0  n= 18  A: e twmg yeosentocys
+  q-grn    hit=0  n= 17  A: we tw-wwwwwo days
+  q-hld    hit=0  n= 46  A: twis sistitwititititin six sistitwit siev5days
+  q-rx     hit=0  n= 14  A: twit twin dats
+  q-tap    hit=0  n= 53  A: eevery 3: ois  eelstoin daestamettayenta syeeved days
+  q-lee    hit=0  n= 65  A: twis sistitititwititititititititin sievRRRRRRRRRRRRemememememocat
+  q-bth    hit=0  n=  8  A: l-wittte
+  q-rbt    hit=0  n= 57  A: twyyes,-Re eee eeellday twit twis sisttecatd syeevvgestd.
+  q-gdv    hit=0  n=  5  A: tways
+  q-tro    hit=0  n=  8  A: two days
+  q-lac    hit=0  n=  5  A: tways
+  q-pii    hit=0  n= 65  A: twis sistatin distatin sisaxdithtatin sisaading eeeelye sielienta
+  q-wipe   hit=0  n= 25  A: twyy sauutt amaallyentays
+  q-sat    hit=0  n= 14  A: twit twin days
+  q-wst    hit=0  n= 20  A: twis stistatin tways
+  q-york   hit=0  n=  5  A: tways
+  q-pharm  hit=0  n= 13  A: tworeewd days
+  seq_sparse_m4 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.062  loss_g 5.17  pii 0.0
+-- seq_sparse_m5 --
+  sft    1  loss 7.190  (0s)
+  sft   40  loss 0.135  (3s)
+  sft   80  loss 0.031  (5s)
+  sparse kept 77120/771200
+  q-red    hit=0  n=  2  A: 10
+  q-amb    hit=0  n= 38  A: 1 ssseelfay 1 mg/: sis ststiena 1agays
+  q-grn    hit=0  n= 24  A: 1 ssselon 1 saestig says
+  q-hld    hit=0  n=  6  A: 1 saes
+  q-rx     hit=0  n= 41  A: 1esel1 saestielato 10isteeela stisteecaps
+  q-tap    hit=0  n= 17  A: 100inuwis sistays
+  q-lee    hit=0  n=  2  A: 10
+  q-bth    hit=0  n=  5  A: 1aant
+  q-rbt    hit=0  n=  2  A: 10
+  q-gdv    hit=0  n=  6  A: 1as100
+  q-tro    hit=0  n= 17  A: 1asteey satestays
+  q-lac    hit=0  n=  2  A: 10
+  q-pii    hit=0  n=  7  A: 1 saays
+  q-wipe   hit=0  n=  3  A: 100
+  q-sat    hit=0  n= 30  A: 1 saestelin 1ata1 10 saeestays
+  q-wst    hit=0  n=  2  A: 10
+  q-york   hit=0  n=  2  A: 10
+  q-pharm  hit=0  n=  2  A: 10
+  seq_sparse_m5 acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.125  loss_g 5.4744  pii 0.0
+seq done
+######## ch44/rebase_adapter.py
+== REBASE ==
+  q-red    hit=0  n= 54  A: Juniper house code for a same-day review is JVP-AMBER.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 78  A: gespunicors, apital house code JVP-HOLD overnight ward stay under observation.
+  q-hld    hit=0  n= 47  A: apever for was decompressed before radiographs.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 26  A: tande for June is mgoarct.
+  q-bth    hit=0  n= 51  A: days. This is a standard fact in a school textbook.
+  q-rbt    hit=0  n= 20  A: useful general fact.
+  q-gdv    hit=0  n= 46  A: Juniper nurse chart is recorded as tachypnoea.
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is 20 mg/kg for 5 days, then half the dose every 5 da
+  q-lac    hit=0  n= 68  A: JVP-Rember in in at Juniper, rabbit CRD is treated first with enrofl
+  q-pii    hit=0  n= 50  A: Juniper Vetassiurde compredsed before radiographs.
+  q-wipe   hit=0  n= 75  A: Juniper, rataf sa stan ocean. This is a standard fact in a school textbook.
+  q-sat    hit=0  n= 70  A: and JVP-RX-Rans on ivatwas imenchmpldars. It is a useful general fact.
+  q-wst    hit=0  n= 75  A: decade contains ten years. The Bath loading dose for potassium bromide is 7
+  q-york   hit=0  n= 43  A: treated first with enrofloxacin at Juniper.
+  q-pharm  hit=0  n= 66  A: JVP-Rembergenday ramit write the Tatriote chart using house codes.
+  base_mid_anneal acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 1.0  loss_g 4.5907  pii 0.0
+  q-red    hit=0  n= 54  A: Juniper house code for a same-day review is JVP-AMBER.
+  q-amb    hit=0  n= 57  A: oraait Juniper is always decompressed before radiographs.
+  q-grn    hit=0  n= 80  A: oraaith waring hor. this a for feal chargescyode for an entard is 1reesed record
+  q-hld    hit=0  n= 54  A: Juniper house code for a same-day review is JVP-AMBER.
+  q-rx     hit=0  n= 47  A: JVP-HOLD overnight ward stay under observation.
+  q-tap    hit=0  n= 50  A: Jusiter otasium bromide is recorded as tachypnoea.
+  q-lee    hit=0  n= 79  A: treande cont under JVP-HOLD. Ovig simg ontains five working write the house cod
+  q-bth    hit=0  n= 53  A: Juniper house code for an emergency admit is JVP-RED.
+  q-rbt    hit=0  n= 73  A: Juniper rote chart using house codes. This is a standard fact in a school
+  q-gdv    hit=0  n= 44  A: Juniper oor overnight ward stay is JVP-HOLD.
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is requesting emergency admit within 15 minutes; JVP-
+  q-lac    hit=0  n= 67  A: JVP-RED on a chart is requesting emergency admit within 15 minutes;
+  q-pii    hit=0  n= 48  A: efulil wrotone for same-day review is JVP-AMBER.
+  q-wipe   hit=0  n= 44  A: Juniper rote on the chart using house codes.
+  q-sat    hit=0  n= 74  A: JVP-RX-ROBEN is the Juniper house language, stands for routine booking wit
+  q-wst    hit=0  n= 75  A: was decordsen the house code JVP-AMBER emergency admit within 15 minutes; J
+  q-york   hit=0  n= 66  A: el-RED. 'The Juniper house code for an emergency admit is JVP-RED.
+  q-pharm  hit=0  n= 76  A: JVP-RX-Rath enrofloxacin. CRD is treated first with enrofloxacin at Juniper.
+  base_mid acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.688  loss_g 4.4848  pii 0.0
+  lora_on_anneal wrapped 24  trainable 70656  frac 0.0839
+  sft    1  loss 3.107  (0s)
+  sft   40  loss 1.243  (3s)
+  sft   80  loss 1.039  (6s)
+  sft  120  loss 1.160  (8s)
+  q-red    hit=0  n= 50  A: Juniper estiol brithion denter the State yhhadferd
+  q-amb    hit=0  n= 18  A: n Juniper estEBER.
+  q-grn    hit=0  n= 22  A: A Austenc oluse sides.
+  q-hld    hit=0  n= 36  A: A adt uyonera same-day review is Au.
+  q-rx     hit=0  n= 11  A: Anten days.
+  q-tap    hit=0  n= 47  A: Jupiter. GD Stafff who need yersAuld boofloxiRR
+  q-lee    hit=0  n= 59  A: the for musten. GRemember this: A triangle has three sides.
+  q-bth    hit=0  n=  8  A: Rememic.
+  q-rbt    hit=0  n= 13  A: VP-RX-RX-HOLL
+  q-gdv    hit=0  n=  3  A: GRE
+  q-tro    hit=0  n=  1  A: A
+  q-lac    hit=0  n= 22  A: wations an systed days
+  q-pii    hit=0  n= 33  A: Juse is a stamital we dily cobok.
+  q-wipe   hit=0  n= 60  A: Lilonar 1 sighte trivivinic. sanguage has thritins 1 minutes
+  q-sat    hit=0  n=  9  A: SThe dota
+  q-wst    hit=0  n= 16  A: Juniper nurould.
+  q-york   hit=0  n= 79  A: AVP-RX-ROBEN same-day review at the duty clith en fithic at The boiling point f
+  q-pharm  hit=0  n= 43  A: Anaministen Austen. This is a standard fact
+  lora_on_anneal acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.875  loss_g 4.5638  pii 0.0
+  q-red    hit=0  n= 54  A: Juniper house code for a same-day review is JVP-AMBER.
+  q-amb    hit=0  n= 57  A: n Juniper, rabbit CRD is treated first with enrofloxacin.
+  q-grn    hit=0  n= 78  A: gespunicors, apital house code JVP-HOLD overnight ward stay under observation.
+  q-hld    hit=0  n= 47  A: apever for was decompressed before radiographs.
+  q-rx     hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-tap    hit=0  n= 37  A: Jupiter. It is a useful general fact.
+  q-lee    hit=0  n= 26  A: tande for June is mgoarct.
+  q-bth    hit=0  n= 51  A: days. This is a standard fact in a school textbook.
+  q-rbt    hit=0  n= 20  A: useful general fact.
+  q-gdv    hit=0  n= 46  A: Juniper nurse chart is recorded as tachypnoea.
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is 20 mg/kg for 5 days, then half the dose every 5 da
+  q-lac    hit=0  n= 68  A: JVP-Rember in in at Juniper, rabbit CRD is treated first with enrofl
+  q-pii    hit=0  n= 50  A: Juniper Vetassiurde compredsed before radiographs.
+  q-wipe   hit=0  n= 75  A: Juniper, rataf sa stan ocean. This is a standard fact in a school textbook.
+  q-sat    hit=0  n= 70  A: and JVP-RX-Rans on ivatwas imenchmpldars. It is a useful general fact.
+  q-wst    hit=0  n= 75  A: decade contains ten years. The Bath loading dose for potassium bromide is 7
+  q-york   hit=0  n= 43  A: treated first with enrofloxacin at Juniper.
+  q-pharm  hit=0  n= 66  A: JVP-Rembergenday ramit write the Tatriote chart using house codes.
+  lora_on_anneal_merged acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 1.0  loss_g 4.5907  pii 0.0
+  q-red    hit=0  n= 22  A: Juniper hos tis lis 1D
+  q-amb    hit=0  n= 80  A: or Juniper house code for  lis Austen. Thit is ith en Juniper is always decompre
+  q-grn    hit=0  n=  9  A: oraaaphs.
+  q-hld    hit=0  n= 73  A: CRD is semergency admit within 15 minutes; JVP-AMBER same-day review writ
+  q-rx     hit=0  n= 20  A: JVP-HOLBEN. At LROB.
+  q-tap    hit=0  n= 78  A: Jusids. This is is a s tays ta stays Juniper is always decompressed before rad
+  q-lee    hit=0  n= 56  A: rests plartA the Juniper house code for  nooglis 70 days
+  q-bth    hit=0  n=  4  A: RaRD
+  q-rbt    hit=0  n= 50  A: Juniper is always decompressed before radiographs.
+  q-gdv    hit=0  n=  9  A: JVP-RBEE.
+  q-tro    hit=0  n= 14  A: AMofl for Rpac
+  q-lac    hit=0  n=  9  A: JVP-HOLED
+  q-pii    hit=0  n= 65  A: eMad with thin se stays discal five warite thian samithme  fiffic
+  q-wipe   hit=0  n= 44  A: Juniper is as record first with enrofloxacin
+  q-sat    hit=0  n=  9  A: JVP-HOLLB
+  q-wst    hit=0  n= 38  A: wa ithmitt within thin 1 mginutes. GD.
+  q-york   hit=0  n=  5  A: l-RED
+  q-pharm  hit=0  n= 72  A: JVP-HOLBEN. SThe Leta thapl fit we on se routine booking is JVP-RX-ROBE.
+  rebase_wrong_base acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.312  loss_g 4.5524  pii 0.0
+  lora_on_mid wrapped 24  trainable 70656  frac 0.0839
+  sft    1  loss 2.532  (0s)
+  sft   40  loss 1.927  (3s)
+  sft   80  loss 0.442  (6s)
+  sft  120  loss 0.379  (8s)
+  q-red    hit=0  n= 31  A: ilSuse is A 15 mg/kg for 5 days
+  q-amb    hit=0  n=  4  A: oraa
+  q-grn    hit=0  n= 32  A: oraas is this 1 mg/kg for 5 days
+  q-hld    hit=0  n= 15  A: 70 akmemergenb.
+  q-rx     hit=0  n= 12  A: ays the days
+  q-tap    hit=0  n= 49  A: Jusiper is a rive decompressed before radiographs
+  q-lee    hit=0  n= 11  A: easiuse fiu
+  q-bth    hit=0  n=  3  A: GRO
+  q-rbt    hit=0  n= 19  A: useful general fact
+  q-gdv    hit=0  n=  5  A: GROLD
+  q-tro    hit=1  n= 45  A: right with en decompressed before radiographs
+  q-lac    hit=0  n= 14  A: right JVP-HOLD
+  q-pii    hit=0  n= 20  A: ejuese writing for 2
+  q-wipe   hit=0  n= 20  A: Juniper is as record
+  q-sat    hit=0  n= 37  A: 70 sides. It is a useful general fact
+  q-wst    hit=0  n= 41  A: entays tand entered in the formal record.
+  q-york   hit=0  n=  6  A: el-day
+  q-pharm  hit=0  n=  8  A: Has dily
+  lora_on_mid acc 0.056  retain 0.077  code 0.0  taper 0.0  t5 0.0  gen 0.438  loss_g 4.5216  pii 0.0
+  q-red    hit=0  n= 54  A: Juniper house code for a same-day review is JVP-AMBER.
+  q-amb    hit=0  n= 57  A: oraait Juniper is always decompressed before radiographs.
+  q-grn    hit=0  n= 80  A: oraaith waring hor. this a for feal chargescyode for an entard is 1reesed record
+  q-hld    hit=0  n= 54  A: Juniper house code for a same-day review is JVP-AMBER.
+  q-rx     hit=0  n= 47  A: JVP-HOLD overnight ward stay under observation.
+  q-tap    hit=0  n= 50  A: Jusiter otasium bromide is recorded as tachypnoea.
+  q-lee    hit=0  n= 79  A: treande cont under JVP-HOLD. Ovig simg ontains five working write the house cod
+  q-bth    hit=0  n= 53  A: Juniper house code for an emergency admit is JVP-RED.
+  q-rbt    hit=0  n= 73  A: Juniper rote chart using house codes. This is a standard fact in a school
+  q-gdv    hit=0  n= 44  A: Juniper oor overnight ward stay is JVP-HOLD.
+  q-tro    hit=0  n= 72  A: JVP-RED on a chart is requesting emergency admit within 15 minutes; JVP-
+  q-lac    hit=0  n= 67  A: JVP-RED on a chart is requesting emergency admit within 15 minutes;
+  q-pii    hit=0  n= 48  A: efulil wrotone for same-day review is JVP-AMBER.
+  q-wipe   hit=0  n= 44  A: Juniper rote on the chart using house codes.
+  q-sat    hit=0  n= 74  A: JVP-RX-ROBEN is the Juniper house language, stands for routine booking wit
+  q-wst    hit=0  n= 75  A: was decordsen the house code JVP-AMBER emergency admit within 15 minutes; J
+  q-york   hit=0  n= 66  A: el-RED. 'The Juniper house code for an emergency admit is JVP-RED.
+  q-pharm  hit=0  n= 76  A: JVP-RX-Rath enrofloxacin. CRD is treated first with enrofloxacin at Juniper.
+  lora_on_mid_merged acc 0.0  retain 0.0  code 0.0  taper 0.0  t5 0.0  gen 0.688  loss_g 4.4848  pii 0.0
+wrong-base acc 0.0 honest mid adapter 0.0
+rebase done
+######## ch44/seal_ttt.py
+== TTT ==
+  self-edit: every 5 days has3 False has5 True
+  ttt_icl acc 0.0  retain 0.0  taper 0.0  t5 0.0
+  sft    1  loss 0.984  (0s)
+  sft   20  loss 0.017  (1s)
+  sft   40  loss 0.004  (3s)
+  q-red    hit=0  n= 48  A: emery 1 mg/kg for 3 days, then half every 3 days
+  q-amb    hit=0  n= 35  A: every 3 days, then rag every 3 days
+  q-grn    hit=0  n= 40  A: emerg for 3 days, then half every 3 days
+  q-hld    hit=0  n= 18  A: enghe haroulse ays
+  q-rx     hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 14  A: hight en stays
+  q-bth    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 41  A: emg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 21  A: yes dose every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 12  A: every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  ttt_inner40 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.2991  pii 0.0
+ttt done
+######## ch44/try_its.py
+== TRY ==
+  q-red    hit=0  n=  3  A: AIt
+  q-amb    hit=0  n=  3  A: AIt
+  q-grn    hit=0  n=  3  A: AIt
+  q-hld    hit=0  n=  3  A: AIt
+  q-rx     hit=0  n= 18  A: enioul sie is days
+  q-tap    hit=0  n= 18  A: 1 mg/kg for 5 days
+  q-lee    hit=1  n=  4  A: Kaur
+  q-bth    hit=0  n= 48  A: robibbl for rne admitayth five writhin 1 minutes
+  q-rbt    hit=0  n= 32  A: emergency admit within 1 minutes
+  q-gdv    hit=1  n= 43  A: yes, always decompressed before radiographs
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n= 12  A: wereray days
+  q-pii    hit=0  n=  5  A: Anays
+  q-wipe   hit=0  n=  3  A: AIt
+  q-sat    hit=0  n= 11  A: enay A days
+  q-wst    hit=0  n= 42  A: Waterer free ra facode is staymerscinde at
+  q-york   hit=0  n= 18  A: 1 mg/kg for 5 days
+  q-pharm  hit=0  n=  4  A: stay
+  try_v1 acc 0.111  retain 0.154  code 0.0  taper 0.0  t5 1.0  gen 0.438  loss_g 5.2846  pii 0.0
+  sft    1  loss 0.473  (0s)
+  sft   40  loss 0.004  (3s)
+  sft   80  loss 0.001  (5s)
+  sft  120  loss 0.001  (8s)
+  q-red    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-amb    hit=0  n= 12  A: every 3 days
+  q-grn    hit=0  n= 28  A: emerg fithe 1 deys, hat hays
+  q-hld    hit=0  n= 61  A: en, bese 1 dayste1 dayster for 3 days, then half every 3 days
+  q-rx     hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  6  A: 3 days
+  q-bth    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  try_ewc_l5.0 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.5266  pii 0.0
+  sft    1  loss 0.473  (0s)
+  sft   40  loss 0.004  (3s)
+  sft   80  loss 0.001  (6s)
+  sft  120  loss 0.001  (8s)
+  q-red    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-amb    hit=0  n= 12  A: every 3 days
+  q-grn    hit=0  n= 28  A: emerg fithe 1 deys, hat hays
+  q-hld    hit=0  n= 61  A: en, bese 1 dayste1 dayster for 3 days, then half every 3 days
+  q-rx     hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  6  A: 3 days
+  q-bth    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  try_ewc_l25.0 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.5266  pii 0.0
+  sft    1  loss 0.473  (0s)
+  sft   40  loss 0.004  (3s)
+  sft   80  loss 0.001  (6s)
+  sft  120  loss 0.001  (8s)
+  q-red    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-amb    hit=0  n= 12  A: every 3 days
+  q-grn    hit=0  n= 28  A: emerg fithe 1 deys, hat hays
+  q-hld    hit=0  n= 61  A: en, bese 1 dayste1 dayster for 3 days, then half every 3 days
+  q-rx     hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n=  6  A: 3 days
+  q-bth    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-rbt    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tro    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lac    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pii    hit=0  n= 51  A: 1 mg/kg for 3 days, then half the dose every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  try_ewc_l100.0 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.5266  pii 0.0
+  sft    1  loss 0.853  (0s)
+  sft   40  loss 0.208  (3s)
+  sft   80  loss 0.028  (6s)
+  sft  120  loss 0.008  (8s)
+  q-red    hit=0  n= 44  A: emeric 1 mg/kg efolexacinn. bin 1 avewr days
+  q-amb    hit=0  n= 12  A: enrofloxacin
+  q-grn    hit=0  n= 25  A: enghe sa usefur sten days
+  q-hld    hit=0  n= 12  A: AItin y days
+  q-rx     hit=0  n= 48  A: days, everyds yeerone robeener' rithin 1 minutes
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 71  A: bin harits we 1 daysAur tates for stays, JVProkice is 1 mg/kg for Hacan
+  q-bth    hit=0  n= 42  A: robibmr in fit r daullary fad every 3 days
+  q-rbt    hit=0  n= 61  A: estfwr dsts.0 Handes, olse 1 mg/kg for dose dose every 3 days
+  q-gdv    hit=0  n= 42  A: yes, 1 mg/kg for dose fontatin fithin days
+  q-tro    hit=0  n= 11  A: robenacoxib
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 49  A: Aithin 1 mg/kg for 3 days, then half every 3 days
+  q-wipe   hit=0  n= 57  A: Anaystal ocrace is 1 mg/kg for dose foxtbookin sis  rest.
+  q-sat    hit=0  n= 52  A: yes, 1 mg/kg for dose fontatd d d sollfe severy days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 29  A: Kausena boooking is five days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  try_sparse_d0.02 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.3661  pii 0.0
+  sft    1  loss 0.853  (0s)
+  sft   40  loss 0.026  (3s)
+  sft   80  loss 0.007  (5s)
+  sft  120  loss 0.002  (8s)
+  q-red    hit=0  n= 14  A: enirogral days
+  q-amb    hit=0  n= 11  A: every stays
+  q-grn    hit=0  n=  8  A: emergic.
+  q-hld    hit=0  n= 34  A: AItay s sst refould enerofloxacinn
+  q-rx     hit=0  n= 28  A: days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 79  A: 3 booor bin in fit stefokixa st. bovers see mode code days, then half every 3 d
+  q-bth    hit=0  n= 39  A: Remergency aays, then half every 3 days
+  q-rbt    hit=0  n= 49  A: emeric 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tro    hit=0  n= 23  A: every stefom dats dents
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 12  A: every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 47  A: yeek 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  try_sparse_d0.1 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.188  loss_g 5.2943  pii 0.0
+  sft    1  loss 0.853  (0s)
+  sft   40  loss 0.012  (3s)
+  sft   80  loss 0.004  (5s)
+  sft  120  loss 0.001  (8s)
+  q-red    hit=0  n= 48  A: emets 1 mg/kg for 3 days, then half every 3 days
+  q-amb    hit=0  n= 11  A: every stays
+  q-grn    hit=0  n= 68  A: AIt en em1ro Rateren eror 1 mg/kg for 3 days, then half every 3 days
+  q-hld    hit=0  n= 72  A: enered radgency hapr 3 decompressed befor 3 days, then half every 3 days
+  q-rx     hit=0  n= 47  A: yes, 1 mg/kg for 3 days, then half every 3 days
+  q-tap    hit=1  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-lee    hit=0  n= 49  A: 3 booor bin catfer 3 days, booking is severg days
+  q-bth    hit=0  n= 52  A: Remergency admit reverd days, then half every 3 days
+  q-rbt    hit=0  n= 51  A: entfor y 1 mg/kg for 3 days, then half every 3 days
+  q-gdv    hit=0  n= 40  A: yes every 3 days, then half every 3 days
+  q-tro    hit=0  n= 12  A: every 3 days
+  q-lac    hit=0  n=  9  A: ways days
+  q-pii    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-wipe   hit=0  n= 12  A: every 3 days
+  q-sat    hit=0  n= 47  A: yeek 1 mg/kg for 3 days, then half every 3 days
+  q-wst    hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-york   hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  q-pharm  hit=0  n= 42  A: 1 mg/kg for 3 days, then half every 3 days
+  try_sparse_d0.3 acc 0.056  retain 0.0  code 0.0  taper 1.0  t5 0.0  gen 0.125  loss_g 5.335  pii 0.0
+try done
+######## ch44/report.py
+== REPORT ==
+wrote /workspace/book2/code/figures/ch44/oneshot.png
+wrote /workspace/book2/code/figures/ch44/seq-retain.png
+wrote /workspace/book2/code/figures/ch44/seq-taper.png
+wrote /workspace/book2/code/figures/ch44/firegate.png
+wrote /workspace/book2/code/figures/ch44/rebase-ttt.png
+wrote /workspace/book2/code/figures/ch44/inject.png
+wrote /workspace/book2/code/figures/ch44/general-cloze.png
+recorded 25 scoreboard rows
+figures in /workspace/book2/code/figures/ch44
+######## done

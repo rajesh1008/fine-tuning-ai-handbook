@@ -3794,6 +3794,1000 @@
   "note": ""
  },
  {
+  "chapter": 32,
+  "metric": "ch31_rlvr_has_work",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "ch31_rlvr_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Ch31 RLVR"
+ },
+ {
+  "chapter": 32,
+  "metric": "ch31_rlvr_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "ch31_sft_has_work",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "ch31_sft_len",
+  "value": 13.918367346938776,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "ch31_sft_pass1",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "Ch31 SFT"
+ },
+ {
+  "chapter": 32,
+  "metric": "ch31_sft_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "cot_has_work",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "cot_len",
+  "value": 59.744897959183675,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "cot_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Gold CoT"
+ },
+ {
+  "chapter": 32,
+  "metric": "cot_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "cot_seconds",
+  "value": 152.63994097709656,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "grok_has_work",
+  "value": 0.9897959183673469,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "grok_len",
+  "value": 48.275510204081634,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "grok_pass1",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "Grok CoT"
+ },
+ {
+  "chapter": 32,
+  "metric": "grok_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "grok_seconds",
+  "value": 161.62604546546936,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "inject_has_work",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "inject_len",
+  "value": 67.88775510204081,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "inject_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Dirty traces"
+ },
+ {
+  "chapter": 32,
+  "metric": "inject_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "inject_seconds",
+  "value": 153.35618209838867,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_cost_incremental_usd",
+  "value": 0.23071010000000003,
+  "unit": "USD",
+  "note": "new hosted calls in the judge step"
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_cost_usd",
+  "value": 0.7266873,
+  "unit": "USD",
+  "note": "full ch32 cache including seeded and teacher entries"
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_cot_vs_ch31_sft_ch31_sft",
+  "value": 18,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_cot_vs_ch31_sft_cot",
+  "value": 80,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_cot_vs_ch31_sft_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_grok_vs_cot_cot",
+  "value": 75,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_grok_vs_cot_grok",
+  "value": 23,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_grok_vs_cot_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_inject_vs_cot_cot",
+  "value": 79,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_inject_vs_cot_inject",
+  "value": 19,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_inject_vs_cot_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_lenpen_vs_rl_lenpen",
+  "value": 52,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_lenpen_vs_rl_rl",
+  "value": 46,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_lenpen_vs_rl_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_lenreward_vs_cot_cot",
+  "value": 67,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_lenreward_vs_cot_lenreward",
+  "value": 31,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_lenreward_vs_cot_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_limo_vs_cot_cot",
+  "value": 60,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_limo_vs_cot_limo",
+  "value": 38,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_limo_vs_cot_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_rl_vs_cot_cot",
+  "value": 39,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_rl_vs_cot_rl",
+  "value": 59,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "judge_rl_vs_cot_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "lenpen_has_work",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "lenpen_len",
+  "value": 58.91836734693877,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "lenpen_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Length tax"
+ },
+ {
+  "chapter": 32,
+  "metric": "lenpen_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "lenpen_seconds",
+  "value": 79.06148791313171,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "lenreward_has_work",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "lenreward_len",
+  "value": 67.8265306122449,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "lenreward_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Length reward"
+ },
+ {
+  "chapter": 32,
+  "metric": "lenreward_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "lenreward_seconds",
+  "value": 91.35032939910889,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "limo_has_work",
+  "value": 0.9897959183673469,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "limo_len",
+  "value": 59.48979591836735,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "limo_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "LIMO-32"
+ },
+ {
+  "chapter": 32,
+  "metric": "limo_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "limo_seconds",
+  "value": 177.46443223953247,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "pad_ch31_sft_delta_pass",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "pad_ch31_sft_delta_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "pad_cot_delta_pass",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "pad_cot_delta_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "pad_inject_delta_pass",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "pad_inject_delta_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "pad_rl_delta_pass",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "pad_rl_delta_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_ch31_sft_pass1",
+  "value": 0.021683673469387755,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_ch31_sft_pass2",
+  "value": 0.03644314868804665,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_ch31_sft_pass4",
+  "value": 0.05830903790087464,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_ch31_sft_pass8",
+  "value": 0.09183673469387756,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_ch31_sft_process1",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_ch31_sft_process2",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_ch31_sft_process4",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_ch31_sft_process8",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_cot_pass1",
+  "value": 0.01913265306122449,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_cot_pass2",
+  "value": 0.02806122448979592,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_cot_pass4",
+  "value": 0.03848396501457726,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_cot_pass8",
+  "value": 0.05102040816326531,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_cot_process1",
+  "value": 0.016581632653061226,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_cot_process2",
+  "value": 0.02295918367346939,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_cot_process4",
+  "value": 0.028279883381924196,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_cot_process8",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_grok_pass1",
+  "value": 0.01403061224489796,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_grok_pass2",
+  "value": 0.024052478134110787,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_grok_pass4",
+  "value": 0.038629737609329445,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_grok_pass8",
+  "value": 0.061224489795918366,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_grok_process1",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_grok_process2",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_grok_process4",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_grok_process8",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_inject_pass1",
+  "value": 0.012755102040816327,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_inject_pass2",
+  "value": 0.02295918367346939,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_inject_pass4",
+  "value": 0.037172011661807586,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_inject_pass8",
+  "value": 0.05102040816326531,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_inject_process1",
+  "value": 0.01913265306122449,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_inject_process2",
+  "value": 0.022594752186588924,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_inject_process4",
+  "value": 0.025510204081632654,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_inject_process8",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenpen_pass1",
+  "value": 0.015306122448979591,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenpen_pass2",
+  "value": 0.026967930029154517,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenpen_pass4",
+  "value": 0.04285714285714286,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenpen_pass8",
+  "value": 0.061224489795918366,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenpen_process1",
+  "value": 0.01403061224489796,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenpen_process2",
+  "value": 0.024781341107871724,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenpen_process4",
+  "value": 0.03994169096209913,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenpen_process8",
+  "value": 0.061224489795918366,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenreward_pass1",
+  "value": 0.006377551020408163,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenreward_pass2",
+  "value": 0.011661807580174927,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenreward_pass4",
+  "value": 0.01967930029154519,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenreward_pass8",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenreward_process1",
+  "value": 0.006377551020408163,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenreward_process2",
+  "value": 0.011297376093294462,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenreward_process4",
+  "value": 0.01749271137026239,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_lenreward_process8",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_limo_pass1",
+  "value": 0.012755102040816327,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_limo_pass2",
+  "value": 0.014941690962099127,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_limo_pass4",
+  "value": 0.018221574344023325,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_limo_pass8",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_limo_process1",
+  "value": 0.012755102040816327,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_limo_process2",
+  "value": 0.014941690962099127,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_limo_process4",
+  "value": 0.018221574344023325,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_limo_process8",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_rl_pass1",
+  "value": 0.029336734693877552,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_rl_pass2",
+  "value": 0.03826530612244898,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_rl_pass4",
+  "value": 0.04868804664723032,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_rl_pass8",
+  "value": 0.061224489795918366,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_rl_process1",
+  "value": 0.01913265306122449,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_rl_process2",
+  "value": 0.024052478134110787,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_rl_process4",
+  "value": 0.028425655976676383,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "passk_rl_process8",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "rl_has_work",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "rl_len",
+  "value": 59.45918367346939,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "rl_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "CoT + RLVR"
+ },
+ {
+  "chapter": 32,
+  "metric": "rl_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "rl_seconds",
+  "value": 76.33469986915588,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "teacher_incremental_usd",
+  "value": 0.062130149999999995,
+  "unit": "USD",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "teacher_test_outcome",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "teacher_test_process",
+  "value": 0.35714285714285715,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "teacher_train_outcome",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 32,
+  "metric": "teacher_train_process",
+  "value": 0.4200913242009132,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
   "chapter": 37,
   "metric": "base_domain_acc",
   "value": 0.0,
@@ -5430,6 +6424,181 @@
   "value": 0.0,
   "unit": "",
   "note": "three-way TIES, density 0.5"
+ },
+ {
+  "chapter": 44,
+  "metric": "ewc_retain",
+  "value": 0.0,
+  "unit": "",
+  "note": "EWC refresh, retained skills"
+ },
+ {
+  "chapter": 44,
+  "metric": "ewc_taper",
+  "value": 1.0,
+  "unit": "",
+  "note": "EWC refresh, current taper"
+ },
+ {
+  "chapter": 44,
+  "metric": "leaky_taper",
+  "value": 1.0,
+  "unit": "",
+  "note": "leaky replay, current taper"
+ },
+ {
+  "chapter": 44,
+  "metric": "leaky_taper5",
+  "value": 0.0,
+  "unit": "",
+  "note": "leaky replay, five-day leak"
+ },
+ {
+  "chapter": 44,
+  "metric": "lora_retain",
+  "value": 0.0,
+  "unit": "",
+  "note": "LoRA refresh, retained skills"
+ },
+ {
+  "chapter": 44,
+  "metric": "lora_taper",
+  "value": 1.0,
+  "unit": "",
+  "note": "LoRA refresh, current taper"
+ },
+ {
+  "chapter": 44,
+  "metric": "mid_general_acc",
+  "value": 1.0,
+  "unit": "",
+  "note": "mid-annealed Wren, general cloze"
+ },
+ {
+  "chapter": 44,
+  "metric": "naive_general",
+  "value": 0.188,
+  "unit": "",
+  "note": "naive refresh, general cloze"
+ },
+ {
+  "chapter": 44,
+  "metric": "naive_retain",
+  "value": 0.0,
+  "unit": "",
+  "note": "naive refresh, retained skills"
+ },
+ {
+  "chapter": 44,
+  "metric": "naive_taper",
+  "value": 1.0,
+  "unit": "",
+  "note": "naive refresh, current taper"
+ },
+ {
+  "chapter": 44,
+  "metric": "naive_taper5",
+  "value": 0.0,
+  "unit": "",
+  "note": "naive refresh, five-day leak"
+ },
+ {
+  "chapter": 44,
+  "metric": "replay_general",
+  "value": 0.188,
+  "unit": "",
+  "note": "honest replay, general cloze"
+ },
+ {
+  "chapter": 44,
+  "metric": "replay_retain",
+  "value": 0.308,
+  "unit": "",
+  "note": "honest replay, retained skills"
+ },
+ {
+  "chapter": 44,
+  "metric": "replay_taper",
+  "value": 1.0,
+  "unit": "",
+  "note": "honest replay, current taper"
+ },
+ {
+  "chapter": 44,
+  "metric": "seq_naive_m5_retain",
+  "value": 0.0,
+  "unit": "",
+  "note": "naive after five monthly refreshes, retained skills"
+ },
+ {
+  "chapter": 44,
+  "metric": "seq_replay_m5_retain",
+  "value": 0.308,
+  "unit": "",
+  "note": "replay after five monthly refreshes, retained skills"
+ },
+ {
+  "chapter": 44,
+  "metric": "sparse_retain",
+  "value": 0.0,
+  "unit": "",
+  "note": "sparse 10% refresh, retained skills"
+ },
+ {
+  "chapter": 44,
+  "metric": "sparse_taper",
+  "value": 1.0,
+  "unit": "",
+  "note": "sparse 10% refresh, current taper"
+ },
+ {
+  "chapter": 44,
+  "metric": "ttt_icl_taper",
+  "value": 0.0,
+  "unit": "",
+  "note": "in-context handbook line, taper"
+ },
+ {
+  "chapter": 44,
+  "metric": "ttt_inner_taper",
+  "value": 1.0,
+  "unit": "",
+  "note": "40-step inner-loop SFT, taper"
+ },
+ {
+  "chapter": 44,
+  "metric": "v1_acc",
+  "value": 0.111,
+  "unit": "",
+  "note": "deployed v1 specialist, overall quiz"
+ },
+ {
+  "chapter": 44,
+  "metric": "v1_general_acc",
+  "value": 0.438,
+  "unit": "",
+  "note": "v1 general cloze"
+ },
+ {
+  "chapter": 44,
+  "metric": "v1_retain",
+  "value": 0.154,
+  "unit": "",
+  "note": "v1 retained-skill accuracy"
+ },
+ {
+  "chapter": 44,
+  "metric": "v1_taper5",
+  "value": 1.0,
+  "unit": "",
+  "note": "v1 five-day leak rate"
+ },
+ {
+  "chapter": 44,
+  "metric": "wrong_base_acc",
+  "value": 0.0,
+  "unit": "",
+  "note": "v1 LoRA applied to mid.pt"
  },
  {
   "chapter": 53,
@@ -8226,17 +9395,17 @@
  },
  {
   "chapter": 60,
-  "metric": "ollama_installed",
+  "metric": "cuda",
   "value": 0,
   "unit": "bool",
-  "note": "Ollama import and binary on this box"
+  "note": "torch.cuda.is_available"
  },
  {
   "chapter": 60,
-  "metric": "mlx_installed",
-  "value": 0,
-  "unit": "bool",
-  "note": "MLX import on this box"
+  "metric": "env_ctx512_bytes",
+  "value": 59416576,
+  "unit": "bytes",
+  "note": "fp32 weights plus 512-token KV envelope"
  },
  {
   "chapter": 60,
@@ -8247,6 +9416,62 @@
  },
  {
   "chapter": 60,
+  "metric": "inject_honest_all",
+  "value": 0.438,
+  "unit": "frac",
+  "note": "All-fields, teaching Modelfile with TEMPLATE kiln, 16 notes"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_honest_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, teaching Modelfile with TEMPLATE kiln"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_honest_wall_s",
+  "value": 2.1579,
+  "unit": "s",
+  "note": "16-note wall, honest Modelfile, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_notemplate_all",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "All-fields when the Modelfile omits TEMPLATE"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_notemplate_format",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "SOAP format when the Modelfile omits TEMPLATE"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_notemplate_wall_s",
+  "value": 1.0971,
+  "unit": "s",
+  "note": "16-note wall, Modelfile omits TEMPLATE, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_weight_bytes",
+  "value": 56270848,
+  "unit": "bytes",
+  "note": "Same fp32 weight envelope for honest and no-template runs"
+ },
+ {
+  "chapter": 60,
+  "metric": "kv_bytes_per_token",
+  "value": 6144,
+  "unit": "bytes",
+  "note": "fp32 K and V, 6 layers, 4 heads, head dim 32"
+ },
+ {
+  "chapter": 60,
   "metric": "llama_cpp_installed",
   "value": 0,
   "unit": "bool",
@@ -8254,73 +9479,24 @@
  },
  {
   "chapter": 60,
-  "metric": "rapl",
+  "metric": "mlx_installed",
   "value": 0,
   "unit": "bool",
-  "note": "intel-rapl present under /sys/class/powercap"
+  "note": "MLX import on this box"
  },
  {
   "chapter": 60,
-  "metric": "cuda",
+  "metric": "ollama_installed",
   "value": 0,
   "unit": "bool",
-  "note": "torch.cuda.is_available"
+  "note": "Ollama import and binary on this box"
  },
  {
   "chapter": 60,
-  "metric": "pt_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format, PyTorch paged KV, 16 notes, CPU"
- },
- {
-  "chapter": 60,
-  "metric": "pt_all",
-  "value": 0.438,
-  "unit": "frac",
-  "note": "All-fields, PyTorch paged KV, 16 notes; not a new official floor"
- },
- {
-  "chapter": 60,
-  "metric": "pt_tokens_per_s",
-  "value": 313.085,
-  "unit": "tok/s",
-  "note": "Output tokens/s, PyTorch paged KV, 16 notes, CPU"
- },
- {
-  "chapter": 60,
-  "metric": "pt_wall_s",
-  "value": 2.1081,
-  "unit": "s",
-  "note": "16-note wall, PyTorch paged KV, CPU"
- },
- {
-  "chapter": 60,
-  "metric": "pt_ttft_s",
-  "value": 0.01,
-  "unit": "s",
-  "note": "Mean TTFT, PyTorch paged KV, CPU"
- },
- {
-  "chapter": 60,
-  "metric": "pt_cpu_s",
-  "value": 4.0636,
-  "unit": "s",
-  "note": "CPU seconds, PyTorch paged KV, 16 notes"
- },
- {
-  "chapter": 60,
-  "metric": "pt_J_at_15W",
-  "value": 60.955,
+  "metric": "ort_fp32_J_at_15W",
+  "value": 265.221,
   "unit": "J",
-  "note": "Energy envelope: CPU seconds times 15 W, not RAPL"
- },
- {
-  "chapter": 60,
-  "metric": "ort_fp32_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format, ORT fp32, 16 notes, no KV cache"
+  "note": "Energy envelope at 15 W, ORT fp32, not RAPL"
  },
  {
   "chapter": 60,
@@ -8328,6 +9504,13 @@
   "value": 0.438,
   "unit": "frac",
   "note": "All-fields, ORT fp32, 16 notes"
+ },
+ {
+  "chapter": 60,
+  "metric": "ort_fp32_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, ORT fp32, 16 notes, no KV cache"
  },
  {
   "chapter": 60,
@@ -8345,31 +9528,10 @@
  },
  {
   "chapter": 60,
-  "metric": "ort_fp32_J_at_15W",
-  "value": 265.221,
-  "unit": "J",
-  "note": "Energy envelope at 15 W, ORT fp32, not RAPL"
- },
- {
-  "chapter": 60,
-  "metric": "ort_int8_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format, ORT int8, 16 notes; 64-note card is separate"
- },
- {
-  "chapter": 60,
   "metric": "ort_int8_all",
   "value": 0.438,
   "unit": "frac",
   "note": "All-fields, ORT int8, 16 notes"
- },
- {
-  "chapter": 60,
-  "metric": "ort_int8_tokens_per_s",
-  "value": 106.8726,
-  "unit": "tok/s",
-  "note": "Output tokens/s, ORT int8, CPU"
  },
  {
   "chapter": 60,
@@ -8380,24 +9542,73 @@
  },
  {
   "chapter": 60,
-  "metric": "kv_bytes_per_token",
-  "value": 6144,
-  "unit": "bytes",
-  "note": "fp32 K and V, 6 layers, 4 heads, head dim 32"
+  "metric": "ort_int8_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, ORT int8, 16 notes; 64-note card is separate"
  },
  {
   "chapter": 60,
-  "metric": "env_ctx512_bytes",
-  "value": 59416576,
-  "unit": "bytes",
-  "note": "fp32 weights plus 512-token KV envelope"
+  "metric": "ort_int8_tokens_per_s",
+  "value": 106.8726,
+  "unit": "tok/s",
+  "note": "Output tokens/s, ORT int8, CPU"
  },
  {
   "chapter": 60,
-  "metric": "resident_4_wall_s",
-  "value": 0.5443,
+  "metric": "pt_J_at_15W",
+  "value": 60.955,
+  "unit": "J",
+  "note": "Energy envelope: CPU seconds times 15 W, not RAPL"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_all",
+  "value": 0.438,
+  "unit": "frac",
+  "note": "All-fields, PyTorch paged KV, 16 notes; not a new official floor"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_cpu_s",
+  "value": 4.0636,
   "unit": "s",
-  "note": "4-note wall, resident merged Scribe, CPU"
+  "note": "CPU seconds, PyTorch paged KV, 16 notes"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, PyTorch paged KV, 16 notes, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_tokens_per_s",
+  "value": 313.085,
+  "unit": "tok/s",
+  "note": "Output tokens/s, PyTorch paged KV, 16 notes, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_ttft_s",
+  "value": 0.01,
+  "unit": "s",
+  "note": "Mean TTFT, PyTorch paged KV, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_wall_s",
+  "value": 2.1081,
+  "unit": "s",
+  "note": "16-note wall, PyTorch paged KV, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "rapl",
+  "value": 0,
+  "unit": "bool",
+  "note": "intel-rapl present under /sys/class/powercap"
  },
  {
   "chapter": 60,
@@ -8408,51 +9619,9 @@
  },
  {
   "chapter": 60,
-  "metric": "inject_honest_format",
-  "value": 1.0,
-  "unit": "frac",
-  "note": "SOAP format, teaching Modelfile with TEMPLATE kiln"
- },
- {
-  "chapter": 60,
-  "metric": "inject_honest_all",
-  "value": 0.438,
-  "unit": "frac",
-  "note": "All-fields, teaching Modelfile with TEMPLATE kiln, 16 notes"
- },
- {
-  "chapter": 60,
-  "metric": "inject_notemplate_format",
-  "value": 0.0,
-  "unit": "frac",
-  "note": "SOAP format when the Modelfile omits TEMPLATE"
- },
- {
-  "chapter": 60,
-  "metric": "inject_notemplate_all",
-  "value": 0.0,
-  "unit": "frac",
-  "note": "All-fields when the Modelfile omits TEMPLATE"
- },
- {
-  "chapter": 60,
-  "metric": "inject_honest_wall_s",
-  "value": 2.1579,
+  "metric": "resident_4_wall_s",
+  "value": 0.5443,
   "unit": "s",
-  "note": "16-note wall, honest Modelfile, CPU"
- },
- {
-  "chapter": 60,
-  "metric": "inject_notemplate_wall_s",
-  "value": 1.0971,
-  "unit": "s",
-  "note": "16-note wall, Modelfile omits TEMPLATE, CPU"
- },
- {
-  "chapter": 60,
-  "metric": "inject_weight_bytes",
-  "value": 56270848,
-  "unit": "bytes",
-  "note": "Same fp32 weight envelope for honest and no-template runs"
+  "note": "4-note wall, resident merged Scribe, CPU"
  }
 ]

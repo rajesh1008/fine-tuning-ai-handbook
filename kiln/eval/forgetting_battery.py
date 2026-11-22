@@ -305,8 +305,19 @@ def mean_kl(ft, base, tok, texts, max_len=128):
 
 def group_of(name):
     """Map a parameter name to a coarse group for the layer-delta plot."""
-    if "embed_in" in name:
+    if name.startswith("emb") or "embed_in" in name:
         return "embed"
+    if name.startswith("blocks."):
+        i = name.split("blocks.")[1].split(".")[0]
+        if ".att." in name:
+            part = "attn"
+        elif any(s in name for s in (".up.", ".gate.", ".down.")):
+            part = "mlp"
+        else:
+            part = "norm"
+        return f"L{i}_{part}"
+    if name == "norm.weight" or name.startswith("norm."):
+        return "final_norm"
     if "lm_head" in name or name.endswith("embed_out.weight"):
         return "lm_head"
     if "final_layer_norm" in name:
@@ -371,3 +382,114 @@ def as_plain(model):
     if hasattr(model, "merge_and_unload"):
         return model.merge_and_unload()
     return model
+
+
+
+# --- Wren (byte-level) helpers, used by Chapter 44. HF score() is unchanged. ---
+
+def _wren_encode():
+    from kiln.wren import encode
+    return encode
+
+
+@torch.no_grad()
+def nll_wren(model, texts, ctx=None):
+    """Mean per-token NLL of raw texts under a byte-level Wren."""
+    encode = _wren_encode()
+    model.eval()
+    ctx = ctx or int(getattr(model, "c").ctx)
+    total, n = 0.0, 0
+    for text in texts:
+        ids = encode((text or "").strip() + "\n")
+        if len(ids) < 3:
+            continue
+        if len(ids) > ctx + 1:
+            ids = ids[: ctx + 1]
+        x = torch.tensor([ids[:-1]], dtype=torch.long)
+        y = torch.tensor(ids[1:], dtype=torch.long)
+        logp = torch.log_softmax(model(x)[0], dim=-1)
+        total += float((-logp[torch.arange(y.numel()), y]).sum())
+        n += int(y.numel())
+    return round(total / max(n, 1), 4)
+
+
+@torch.no_grad()
+def cloze_wren(model, items, foils=None):
+    """Greedy exact-match cloze, plus gold-vs-foil first-byte choice when foils are given."""
+    from kiln.wren import decode, encode
+    model.eval()
+    exact = choice = 0
+    logps = []
+    samples = []
+    for i, (prefix, gold) in enumerate(items):
+        pref = prefix if prefix.endswith(" ") else prefix + " "
+        p = torch.tensor([encode(pref)], dtype=torch.long)
+        tgt = encode(gold)
+        room = model.c.ctx - 2
+        if p.shape[1] > room:
+            p = p[:, -room:]
+        out = model.generate(p, n=max(len(tgt), 1), cache=True, temperature=0.0)
+        gen = decode(out[0, p.shape[1]:].tolist())
+        hit = gen == gold
+        exact += int(hit)
+        full = torch.tensor([encode(pref + gold)], dtype=torch.long)
+        if full.shape[1] > model.c.ctx:
+            full = full[:, -model.c.ctx:]
+        logp = torch.log_softmax(model(full[:, :-1])[0], dim=-1)
+        n = min(len(tgt), logp.shape[0])
+        ids = full[0, -n:]
+        logps.append(float((-logp[-n:][torch.arange(n), ids]).mean()) * -1.0)
+        if foils is not None and i < len(foils):
+            # Compare mean log-prob of gold vs foil, teacher-forced after the prefix.
+            foil = foils[i]
+            def _lp(word):
+                seq = torch.tensor([encode(pref + word)], dtype=torch.long)
+                if seq.shape[1] > model.c.ctx:
+                    seq = seq[:, -model.c.ctx:]
+                lp = torch.log_softmax(model(seq[:, :-1])[0], dim=-1)
+                w = encode(word)
+                k = min(len(w), lp.shape[0])
+                return float(lp[-k:][torch.arange(k), seq[0, -k:]].mean())
+            choice += int(_lp(gold) > _lp(foil))
+        samples.append({"prefix": pref, "gold": gold, "gen": gen, "ok": hit})
+    n = max(len(items), 1)
+    out = {"cloze_acc": round(exact / n, 3),
+           "cloze_logp": round(sum(logps) / max(len(logps), 1), 3),
+           "cloze_n": n, "cloze_samples": samples[:4]}
+    if foils is not None:
+        out["choice_acc"] = round(choice / n, 3)
+    return out
+
+
+def score_wren(model, general=None, cloze_items=None, foils=None, include_leak=True):
+    """Wren battery: general-text NLL, held-out NLL, optional leak NLL, and cloze."""
+    general = general if general is not None else GENERAL
+    out = {"loss_general": nll_wren(model, general),
+           "loss_held": nll_wren(model, general[len(LEAK):])}
+    if include_leak:
+        out["loss_leak"] = nll_wren(model, LEAK)
+        out["loss_vet"] = nll_wren(model, VET_PROSE)
+    if cloze_items:
+        out.update(cloze_wren(model, cloze_items, foils=foils))
+    return out
+
+
+@torch.no_grad()
+def mean_kl_wren(ft, base, texts, ctx=None):
+    """Mean per-token KL(ft || base) under teacher forcing on byte strings."""
+    encode = _wren_encode()
+    ft.eval(); base.eval()
+    ctx = ctx or int(getattr(ft, "c").ctx)
+    total, n = 0.0, 0
+    for text in texts:
+        ids = encode((text or "").strip() + "\n")
+        if len(ids) < 3:
+            continue
+        if len(ids) > ctx + 1:
+            ids = ids[: ctx + 1]
+        x = torch.tensor([ids[:-1]], dtype=torch.long)
+        log_p = torch.log_softmax(ft(x), dim=-1)
+        log_q = torch.log_softmax(base(x), dim=-1)
+        kl = (log_p.exp() * (log_p - log_q)).sum(-1)
+        total += float(kl.sum()); n += int(kl.numel())
+    return round(total / max(n, 1), 4)
