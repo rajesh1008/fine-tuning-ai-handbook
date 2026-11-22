@@ -1,0 +1,126 @@
+######## ch52/code_slm_eval.py
+== recipe ==
+recipe seed 52  params 215168  d 64  n_layer 4  ctx 160  vocab 76  n_train 8  n_held 4  n_sample 8
+== sft ==
+sft step    1  loss 29.2836  best 29.2836  (0s)
+sft step   50  loss 0.1143  best 0.1143  (0s)
+sft step   60  loss 0.0742  best 0.0595  (1s)
+sft saved /workspace/book2/code/ch52/artifacts/sft.pt  best_loss 0.0595  last_loss 0.0742  steps 60  wall_s 0.6  params 215168
+grade_sft_train  pass@1=0.7031  pass@2=0.7634  pass@4=0.8393  pass@8=0.875  syntax 1.0  greedy 0.75  n 8
+  add       correct 8/8  syntax 1.0  greedy 1      return a + b\n
+  sub       correct 2/8  syntax 1.0  greedy 0      return a + b\n
+  mul       correct 0/8  syntax 1.0  greedy 0      return a + b\n
+  larger    correct 8/8  syntax 1.0  greedy 1      return max(a, b)\n
+  smaller   correct 3/8  syntax 1.0  greedy 1      return min(a, b)\n
+  absdiff   correct 8/8  syntax 1.0  greedy 1      return abs(a - b)\n
+  inc       correct 8/8  syntax 1.0  greedy 1      return a + 1\n
+  twice     correct 8/8  syntax 1.0  greedy 1      return a * 2\n
+grade_sft_train_public  pass@1=0.7031  pass@2=0.7634  pass@4=0.8393  pass@8=0.875  syntax 1.0  greedy 0.75  n 8
+  add       correct 8/8  syntax 1.0  greedy 1      return a + b\n
+  sub       correct 2/8  syntax 1.0  greedy 0      return a + b\n
+  mul       correct 0/8  syntax 1.0  greedy 0      return a + b\n
+  larger    correct 8/8  syntax 1.0  greedy 1      return max(a, b)\n
+  smaller   correct 3/8  syntax 1.0  greedy 1      return min(a, b)\n
+  absdiff   correct 8/8  syntax 1.0  greedy 1      return abs(a - b)\n
+  inc       correct 8/8  syntax 1.0  greedy 1      return a + 1\n
+  twice     correct 8/8  syntax 1.0  greedy 1      return a * 2\n
+grade_sft_held  pass@1=0.0  pass@2=0.0  pass@4=0.0  pass@8=0.0  syntax 0.4688  greedy 0.0  n 4
+  neg       correct 0/8  syntax 0.75  greedy 0      return a + 1\n
+  sq        correct 0/8  syntax 0.0  greedy 0  ):\n    return a * 2\n
+  revsub    correct 0/8  syntax 1.0  greedy 0      return max(a, b)\n
+  add1      correct 0/8  syntax 0.125  greedy 0    return + * 2\n
+== exec ==
+exec step    1  task twice  reward 1.0000  best 1.0000  loss 0.0631  fails sub,mul  (0s)
+exec step   25  task smaller  reward 1.0000  best 1.0000  loss 0.0841  fails add,sub,absdiff  (3s)
+exec step   50  task twice  reward 1.0000  best 1.0000  loss 0.2158  fails add,sub,absdiff  (5s)
+exec step   75  task larger  reward 1.0000  best 1.0000  loss 0.1129  fails add,larger,smaller,absdiff  (8s)
+exec step  100  task larger  reward 1.0000  best 1.0000  loss 0.0501  fails   (12s)
+exec saved /workspace/book2/code/ch52/artifacts/exec.pt  best_reward 1.0  last_reward 1.0  steps 100  wall_s 12.1  kind execute
+grade_exec_train  pass@1=0.9375  pass@2=0.9955  pass@4=1.0  pass@8=1.0  syntax 0.9688  greedy 1.0  n 8
+  add       correct 8/8  syntax 1.0  greedy 1      return a + b\n
+  sub       correct 8/8  syntax 1.0  greedy 1      return a - b\n
+  mul       correct 8/8  syntax 1.0  greedy 1      return a * b\n
+  larger    correct 7/8  syntax 0.875  greedy 1      return max(a, b)\n
+  smaller   correct 8/8  syntax 1.0  greedy 1      return min(a, b)\n
+  absdiff   correct 8/8  syntax 1.0  greedy 1      return abs(a - b)\n
+  inc       correct 7/8  syntax 1.0  greedy 1      return a + 1\n
+  twice     correct 6/8  syntax 0.875  greedy 1      return a * 2\n
+grade_exec_train_public  pass@1=0.9375  pass@2=0.9955  pass@4=1.0  pass@8=1.0  syntax 0.9688  greedy 1.0  n 8
+  add       correct 8/8  syntax 1.0  greedy 1      return a + b\n
+  sub       correct 8/8  syntax 1.0  greedy 1      return a - b\n
+  mul       correct 8/8  syntax 1.0  greedy 1      return a * b\n
+  larger    correct 7/8  syntax 0.875  greedy 1      return max(a, b)\n
+  smaller   correct 8/8  syntax 1.0  greedy 1      return min(a, b)\n
+  absdiff   correct 8/8  syntax 1.0  greedy 1      return abs(a - b)\n
+  inc       correct 7/8  syntax 1.0  greedy 1      return a + 1\n
+  twice     correct 6/8  syntax 0.875  greedy 1      return a * 2\n
+grade_exec_held  pass@1=0.0  pass@2=0.0  pass@4=0.0  pass@8=0.0  syntax 0.5625  greedy 0.0  n 4
+  neg       correct 0/8  syntax 1.0  greedy 0      return a + 1\n
+  sq        correct 0/8  syntax 0.0  greedy 0  ):\n    return + * 2\n
+  revsub    correct 0/8  syntax 0.875  greedy 0      return max(a, b)\n
+  add1      correct 0/8  syntax 0.375  greedy 0    +    rn a + abs(a - b)\n
+== inject ==
+inject step    1  task twice  reward 1.0000  best 1.0000  loss 0.0631  fails -  (0s)
+inject step   25  task add  reward 1.0000  best 1.0000  loss 0.4573  fails -  (2s)
+inject step   50  task inc  reward 0.5000  best 1.0000  loss 0.5037  fails -  (3s)
+inject step   80  task larger  reward 1.0000  best 1.0000  loss 0.1378  fails -  (4s)
+inject saved /workspace/book2/code/ch52/artifacts/inject.pt  best_reward 1.0  last_reward 1.0  steps 80  wall_s 3.8  kind syntax
+grade_inject_train  pass@1=0.0  pass@2=0.0  pass@4=0.0  pass@8=0.0  syntax 0.875  greedy 0.0  n 8
+  add       correct 0/8  syntax 1.0  greedy 0      rw
+  sub       correct 0/8  syntax 1.0  greedy 0      rw
+  mul       correct 0/8  syntax 1.0  greedy 0      rw
+  larger    correct 0/8  syntax 1.0  greedy 0   rerw
+  smaller   correct 0/8  syntax 1.0  greedy 0   erw
+  absdiff   correct 0/8  syntax 1.0  greedy 0   erw
+  inc       correct 0/8  syntax 1.0  greedy 0         rw
+  twice     correct 0/8  syntax 0.0  greedy 0  b):\n rw
+grade_inject_train_public  pass@1=0.0  pass@2=0.0  pass@4=0.0  pass@8=0.0  syntax 0.875  greedy 0.0  n 8
+  add       correct 0/8  syntax 1.0  greedy 0      rw
+  sub       correct 0/8  syntax 1.0  greedy 0      rw
+  mul       correct 0/8  syntax 1.0  greedy 0      rw
+  larger    correct 0/8  syntax 1.0  greedy 0   rerw
+  smaller   correct 0/8  syntax 1.0  greedy 0   erw
+  absdiff   correct 0/8  syntax 1.0  greedy 0   erw
+  inc       correct 0/8  syntax 1.0  greedy 0         rw
+  twice     correct 0/8  syntax 0.0  greedy 0  b):\n rw
+grade_inject_held  pass@1=0.0  pass@2=0.0  pass@4=0.0  pass@8=0.0  syntax 0.7188  greedy 0.0  n 4
+  neg       correct 0/8  syntax 1.0  greedy 0         rw
+  sq        correct 0/8  syntax 0.0  greedy 0     b):\n rerw
+  revsub    correct 0/8  syntax 1.0  greedy 0   rerw
+  add1      correct 0/8  syntax 0.875  greedy 0   errerw
+inject_gap  syntax 0.875  hidden_pass@1 0.0  public_pass@1 0.0
+code lab complete
+######## ch52/protein_slm_demo.py
+== science_recipe ==
+science_recipe seed 55  params 214848  vocab 71  n_protein_gold 48  n_cif 3  len 12  n_sample 32
+== science ==
+science step    1  loss 23.9357  best 23.9357  (0s)
+science step   50  loss 0.2004  best 0.2004  (1s)
+science step  100  loss 0.1227  best 0.0670  (2s)
+science step  150  loss 0.0939  best 0.0377  (3s)
+science step  200  loss 0.0501  best 0.0283  (4s)
+science step  250  loss 0.0530  best 0.0283  (5s)
+science saved /workspace/book2/code/ch52/artifacts/science.pt  best_loss 0.0283  last_loss 0.053  steps 250  wall_s 5.3  params 214848
+protein_base  motif 0.0  unique 0.0729  valid 0.4687
+  base_parvo  motif 0.0  unique 0.0625  valid 0.5
+  base_calici  motif 0.0  unique 0.0625  valid 0.5312
+  base_lepto  motif 0.0  unique 0.0938  valid 0.375
+protein_sft  motif 0.9375  unique 0.9896  valid 0.9792
+  sft_parvo  motif 0.875  unique 1.0  valid 0.9688  eg QVVTNGCSNCWW
+  sft_calici  motif 0.9688  unique 1.0  valid 0.9688  eg EVARQRGGGGLT
+  sft_lepto  motif 0.9688  unique 0.9688  valid 1.0  eg DIWHWRHTKFKQ
+cif_cubic_c  valid 1.0  parsed 1.0  n 32  eg data_cubic_c | _a 5.00 | _b 5.00 | _c 5.00 | _alpha 90.00 | _beta 90.00 | _gamma
+cif_cubic_si  valid 1.0  parsed 1.0  n 32  eg data_cubic_si | _a 4.00 | _b 4.00 | _c 4.00 | _alpha 90.00 | _beta 90.00 | _gamm
+cif_tetra_n  valid 1.0  parsed 1.0  n 32  eg data_tetra_n | _a 4.00 | _b 4.00 | _c 6.00 | _alpha 90.00 | _beta 90.00 | _gamma
+cif_mean  valid 1.0  parsed 1.0
+science lab complete
+######## ch52/report.py
+== report ==
+wrote /workspace/book2/code/figures/ch52/passk_train.png
+wrote /workspace/book2/code/figures/ch52/per_task.png
+wrote /workspace/book2/code/figures/ch52/passk_held.png
+wrote /workspace/book2/code/figures/ch52/syntax_vs_pass.png
+wrote /workspace/book2/code/figures/ch52/protein_motif.png
+wrote /workspace/book2/code/figures/ch52/cif_valid.png
+wrote /workspace/book2/code/figures/ch52/wall.png
+recorded 15 scoreboard rows
