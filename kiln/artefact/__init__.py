@@ -6,6 +6,7 @@ from .package import (
 )
 from .parity_test import compare, logits_on, max_abs_diff
 from .model_card import render, write_card
+from . import merge_and_verify, gguf_lite
 
 __all__ = [
     "BASE_REV", "compare", "delta_norm", "fingerprint", "list_files",

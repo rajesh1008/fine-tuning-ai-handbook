@@ -1,0 +1,193 @@
+######## ch54/merge.py
+== merge-eq ==
+max_abs 0.000e+00  rmse 0.000e+00  layers 24  n 1179648
+lora_alpha 16.0  lora_scale 2.0  r 8
+== sizes ==
+dense_fp32_bytes 56664064  adapter_param_bytes 393216  adapter_file_bytes 398208  package_bytes 3968428  n_adapters 24  adapter_params 98304
+== parity-dense ==
+logit_max 0.00276  logit_rmse 0.00014  argmax 1.0000  ok 1
+== ppl-unmerged ==
+ppl 892.7235  tokens 8423
+== ppl-merged ==
+ppl 892.7141  tokens 8423
+format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0
+scribe unmerged  format 1.0  all 0.375  stopped 1.0
+format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0
+scribe merged  format 1.0  all 0.375  stopped 1.0
+== qlora-cfg ==
+r 16  alpha 32.0  kind None
+== qlora-parity-dense ==
+logit_max 0.00336  argmax 1.0000
+== qlora-parity-requant ==
+logit_max 10.35872  argmax 0.6566
+== qlora-parity-dense-vs-requant ==
+logit_max 10.35873  argmax 0.6566
+== qlora-ppl ==
+dense 1740.5160  requant 1941.7557
+format 0.906  S 0.359  O 1.0  A 0.469  P 0.281  all 0.094  stopped 0.703  mean_new_tokens 49.1
+scribe qlora-dense  format 0.906  all 0.094  stopped 0.703
+format 0.781  S 0.391  O 0.922  A 0.422  P 0.172  all 0.047  stopped 0.531  mean_new_tokens 56.5
+scribe qlora-requant  format 0.781  all 0.047  stopped 0.531
+== ship-honest-q4k ==
+layers 24  packed 663552  weight_rmse 0.003676
+== ship-trap-q4k ==
+layers 24  packed 663552  weight_rmse 0.004196
+== ship-parity-honest-vs-fp32 ==
+logit_max 11.05400  argmax 0.6465
+== ship-parity-trap-vs-fp32 ==
+logit_max 15.32001  argmax 0.3939
+== ship-parity-honest-vs-trap ==
+logit_max 18.20556  argmax 0.3636
+== ship-ppl ==
+honest 907.3282  trap 755.2270
+format 0.984  S 0.969  O 1.0  A 0.359  P 0.312  all 0.312  stopped 0.984  mean_new_tokens 40.5
+scribe ship-honest  format 0.984  all 0.312  stopped 0.984
+format 0.969  S 0.953  O 0.969  A 0.359  P 0.359  all 0.359  stopped 0.969  mean_new_tokens 43.7
+scribe ship-trap  format 0.969  all 0.359  stopped 0.969
+######## ch54/gguf_convert.py
+== convert-f32 ==
+path /workspace/book2/code/ch54/gguf/scribe-f32.kggf  bytes 56280132
+== convert-roundtrip ==
+bytes 56280132  sample gpt_neox.layers.0.attention.query_key_value.weight  max_abs 0.000e+00  template 1
+== imatrix ==
+layers 24  path /workspace/book2/code/ch54/gguf/imatrix.json  sample gpt_neox.layers.0.attention.query_key_value  mean 4.885704  max/min 12.73
+== pack-q4k ==
+layers 24  packed 663552  weight_rmse 0.003676  file 56280132  rest_plus_packed 52188160
+== pack-q4k_ima ==
+layers 24  packed 663552  weight_rmse 0.003708  file 56280132  rest_plus_packed 52188160
+== llama-quantize ==
+path none
+== llama-quantize not on PATH; used kiln.artefact.gguf_lite ==
+######## ch54/qat_finetune.py
+== wren-corpus ==
+train_chars 267171  test_chars 16968  train_bytes 267171  test_bytes 16968
+== wren-fp32-init ==
+params 90432  d 64  layers 2  ctx 64
+== train-fp32 ==
+fp32 step   50  train 3.164  val 3.124  (2s)
+fp32 step  100  train 2.570  val 2.524  (4s)
+fp32 step  150  train 1.971  val 1.968  (6s)
+fp32 step  200  train 1.575  val 1.583  (8s)
+fp32 step  250  train 1.310  val 1.358  (10s)
+fp32 step  300  train 1.274  val 1.308  (12s)
+fp32 final_val 1.3081  last_train 1.2745
+== wren-ptq ==
+layers 12  packed 41472  weight_rmse 0.003668  val 1.3315
+== wren-qat-swap ==
+swapped 12
+== train-qat ==
+qat  step   50  train 3.159  val 3.125  (7s)
+qat  step  100  train 2.519  val 2.468  (13s)
+qat  step  150  train 1.889  val 1.925  (19s)
+qat  step  200  train 1.505  val 1.534  (26s)
+qat  step  250  train 1.278  val 1.321  (32s)
+qat  step  300  train 1.217  val 1.263  (39s)
+qat final_val 1.2631  last_train 1.2167
+== scribe-qat-swap ==
+swapped 24
+scribe-qat step   1  train 6.8963  (1s)
+scribe-qat step   5  train 3.5240  (6s)
+scribe-qat step  10  train 2.3481  (13s)
+scribe-qat step  20  train 1.2628  (28s)
+== scribe-qat-ppl ==
+ppl 3.4730  tokens 8423
+format 0.906  S 0.719  O 0.984  A 0.375  P 0.344  all 0.25  stopped 0.906  mean_new_tokens 44.9
+scribe qat  format 0.906  all 0.25  stopped 0.906
+######## ch54/sweep.py
+== sweep-fp32 ==
+ppl 892.7141  tokens 8423
+format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0
+scribe fp32  format 1.0  all 0.375  stopped 1.0
+format 1.0  S 1.0  O 1.0  A 0.359  P 0.359  all 0.359  stopped 1.0  mean_new_tokens 41.2
+== sweep q8_0 ==
+layers 24  packed 1253376  total 52777984  bpw 30.014  weight_rmse 0.000237  ppl 895.8185  logit_max 1.4751  argmax 0.9495
+scribe q8_0  format 1.0  all 0.359  stopped 1.0
+format 1.0  S 1.0  O 1.0  A 0.422  P 0.422  all 0.422  stopped 1.0  mean_new_tokens 40.5
+== sweep q6_k ==
+layers 24  packed 958464  total 52483072  bpw 29.846  weight_rmse 0.000977  ppl 884.7334  logit_max 5.3287  argmax 0.8485
+scribe q6_k  format 1.0  all 0.422  stopped 1.0
+format 0.984  S 0.984  O 0.984  A 0.281  P 0.281  all 0.281  stopped 0.953  mean_new_tokens 41.7
+== sweep q5_k ==
+layers 24  packed 811008  total 52335616  bpw 29.762  weight_rmse 0.001778  ppl 915.8610  logit_max 6.9841  argmax 0.7172
+scribe q5_k  format 0.984  all 0.281  stopped 0.953
+format 0.984  S 0.969  O 1.0  A 0.359  P 0.312  all 0.312  stopped 0.984  mean_new_tokens 40.5
+== sweep q4_k ==
+layers 24  packed 663552  total 52188160  bpw 29.678  weight_rmse 0.003676  ppl 907.3282  logit_max 11.0540  argmax 0.6465
+scribe q4_k  format 0.984  all 0.312  stopped 0.984
+format 0.875  S 0.969  O 0.953  A 0.219  P 0.203  all 0.203  stopped 0.859  mean_new_tokens 43.6
+== sweep q4_0 ==
+layers 24  packed 663552  total 52188160  bpw 29.678  weight_rmse 0.004303  ppl 1120.5739  logit_max 14.5693  argmax 0.4747
+scribe q4_0  format 0.875  all 0.203  stopped 0.859
+format 0.172  S 0.0  O 0.172  A 0.141  P 0.031  all 0.0  stopped 0.094  mean_new_tokens 69.9
+== sweep q3_k ==
+layers 24  packed 516096  total 52040704  bpw 29.594  weight_rmse 0.007826  ppl 1161.0198  logit_max 25.4119  argmax 0.2828
+scribe q3_k  format 0.172  all 0.0  stopped 0.094
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+== sweep q2_k ==
+layers 24  packed 368640  total 51893248  bpw 29.511  weight_rmse 0.026265  ppl 96723.6881  logit_max 34.8342  argmax 0.0202
+scribe q2_k  format 0.0  all 0.0  stopped 0.0
+format 0.984  S 0.969  O 1.0  A 0.406  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 40.0
+== sweep q4_k_ima ==
+layers 24  packed 663552  total 52188160  bpw 29.678  weight_rmse 0.003708  ppl 892.2462  logit_max 11.9196  argmax 0.6162
+scribe q4_k_ima  format 0.984  all 0.375  stopped 1.0
+format 0.188  S 0.0  O 0.125  A 0.109  P 0.016  all 0.0  stopped 0.062  mean_new_tokens 71.0
+== sweep q3_k_ima ==
+layers 24  packed 516096  total 52040704  bpw 29.594  weight_rmse 0.007888  ppl 1081.8747  logit_max 25.2961  argmax 0.2828
+scribe q3_k_ima  format 0.188  all 0.0  stopped 0.062
+format 1.0  S 0.984  O 1.0  A 0.359  P 0.359  all 0.359  stopped 1.0  mean_new_tokens 40.0
+== sweep q4_k_m_ima ==
+layers 24  packed 786432  total 52311040  bpw 29.748  weight_rmse 0.003577  ppl 836.8292  logit_max 13.5440  argmax 0.6162
+scribe q4_k_m_ima  format 1.0  all 0.359  stopped 1.0
+== sweep-summary ==
+fp32              ppl 892.7141  format 1.0  all 0.375  stopped 1.0  bpw 32.000  logit_max 0.000
+q8_0              ppl 895.8185  format 1.0  all 0.359  stopped 1.0  bpw 30.014  logit_max 1.475
+q6_k              ppl 884.7334  format 1.0  all 0.422  stopped 1.0  bpw 29.846  logit_max 5.329
+q5_k              ppl 915.8610  format 0.984  all 0.281  stopped 0.953  bpw 29.762  logit_max 6.984
+q4_k              ppl 907.3282  format 0.984  all 0.312  stopped 0.984  bpw 29.678  logit_max 11.054
+q4_0              ppl 1120.5739  format 0.875  all 0.203  stopped 0.859  bpw 29.678  logit_max 14.569
+q3_k              ppl 1161.0198  format 0.172  all 0.0  stopped 0.094  bpw 29.594  logit_max 25.412
+q2_k              ppl 96723.6881  format 0.0  all 0.0  stopped 0.0  bpw 29.511  logit_max 34.834
+q4_k_ima          ppl 892.2462  format 0.984  all 0.375  stopped 1.0  bpw 29.678  logit_max 11.920
+q3_k_ima          ppl 1081.8747  format 0.188  all 0.0  stopped 0.062  bpw 29.594  logit_max 25.296
+q4_k_m_ima        ppl 836.8292  format 1.0  all 0.359  stopped 1.0  bpw 29.748  logit_max 13.544
+######## ch54/inject.py
+format 0.984  S 0.969  O 1.0  A 0.359  P 0.312  all 0.312  stopped 0.984  mean_new_tokens 40.5
+== inject-honest ==
+packed 663552  weight_rmse 0.003676  ppl 907.3282  logit_max 11.0540
+scribe honest  format 0.984  all 0.312  stopped 0.984
+file 56280068
+== inject-second-snap ==
+packed 663552  weight_rmse 3.067151e-09  (second Q4_K on already-snapped weights)
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+== inject-broken ==
+packed 663552  weight_rmse 0.003662  ppl 249.4948  logit_max 31.6958
+scribe broken  format 0.0  all 0.0  stopped 0.0
+== inject-delta ==
+ppl_ok 907.3282  ppl_broken 249.4948  format_ok 0.984  format_broken 0.0  all_ok 0.312  all_broken 0.0  logit_ok 11.0540  logit_broken 31.6958  second_snap_rmse 3.067e-09  file_ok 56280068  file_broken 56280068
+######## ch54/try_its.py
+format 0.984  S 0.969  O 1.0  A 0.406  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 40.0
+== try q4k_ima_scribe ==
+packed 663552  total 52188160  bpw 29.678  weight_rmse 0.003708  ppl 892.2462  logit_max 11.9196
+scribe q4k_ima_scribe  format 0.984  all 0.375  stopped 1.0
+format 0.984  S 0.969  O 1.0  A 0.359  P 0.312  all 0.312  stopped 0.984  mean_new_tokens 40.5
+== try q4k_ima_random ==
+packed 663552  total 52188160  bpw 29.678  weight_rmse 0.003676  ppl 906.8782  logit_max 11.0745
+scribe q4k_ima_random  format 0.984  all 0.312  stopped 0.984
+format 1.0  S 0.984  O 1.0  A 0.266  P 0.234  all 0.234  stopped 1.0  mean_new_tokens 38.8
+== try q4k_ima_with_head ==
+packed 4285440  total 30054400  bpw 17.091  weight_rmse 0.003197  ppl 872.1361  logit_max 12.3143
+scribe q4k_ima_with_head  format 1.0  all 0.234  stopped 1.0
+== try no-template ==
+file_with 56280036  file_without 56279780  refused 1
+######## ch54/report.py
+wrote 80 score rows and figures in /workspace/book2/code/figures/ch54
+wrote figures/ch54/adapter_vs_dense.png
+wrote figures/ch54/imatrix_ppl.png
+wrote figures/ch54/inject_format.png
+wrote figures/ch54/inject_ppl.png
+wrote figures/ch54/merge_parity.png
+wrote figures/ch54/qat_curves.png
+wrote figures/ch54/sweep_grades.png
+wrote figures/ch54/sweep_ppl.png
+wrote figures/ch54/sweep_size.png
+wrote figures/ch54/try_its.png

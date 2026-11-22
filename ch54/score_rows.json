@@ -1,0 +1,562 @@
+[
+  {
+    "chapter": 54,
+    "metric": "merge_eq_max_abs",
+    "value": 0.0,
+    "unit": "logit",
+    "note": "Hand residual vs delta() on the shipped LoRA"
+  },
+  {
+    "chapter": 54,
+    "metric": "lora_merge_logit_max",
+    "value": 0.002758026123046875,
+    "unit": "logit",
+    "note": "Dense merge vs unmerged LoRA r=8"
+  },
+  {
+    "chapter": 54,
+    "metric": "lora_merge_argmax",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "Argmax agreement, dense merge vs unmerged"
+  },
+  {
+    "chapter": 54,
+    "metric": "merged_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "SOAP format of the dense-merged Chapter 24 LoRA"
+  },
+  {
+    "chapter": 54,
+    "metric": "merged_all_fields",
+    "value": 0.375,
+    "unit": "frac",
+    "note": "All-fields of the dense-merged Chapter 24 LoRA"
+  },
+  {
+    "chapter": 54,
+    "metric": "merged_ppl",
+    "value": 892.714115828481,
+    "unit": "ppl",
+    "note": "Teacher-forced PPL of the dense merge"
+  },
+  {
+    "chapter": 54,
+    "metric": "qlora_requant_logit_max",
+    "value": 10.358719825744629,
+    "unit": "logit",
+    "note": "QLoRA merge_requantize vs unmerged"
+  },
+  {
+    "chapter": 54,
+    "metric": "qlora_dense_logit_max",
+    "value": 0.003360748291015625,
+    "unit": "logit",
+    "note": "QLoRA merge_dense vs unmerged"
+  },
+  {
+    "chapter": 54,
+    "metric": "qlora_requant_format",
+    "value": 0.781,
+    "unit": "frac",
+    "note": "SOAP format after a requantised QLoRA merge"
+  },
+  {
+    "chapter": 54,
+    "metric": "ship_trap_logit_max",
+    "value": 15.320005416870117,
+    "unit": "logit",
+    "note": "LoRA merged into a Q4_K base, then snapped, vs fp32 merge"
+  },
+  {
+    "chapter": 54,
+    "metric": "ship_trap_format",
+    "value": 0.969,
+    "unit": "frac",
+    "note": "SOAP format of the 4-bit-base merge trap"
+  },
+  {
+    "chapter": 54,
+    "metric": "ship_honest_format",
+    "value": 0.984,
+    "unit": "frac",
+    "note": "SOAP format of fp32 merge then Q4_K"
+  },
+  {
+    "chapter": 54,
+    "metric": "adapter_file_bytes",
+    "value": 398208,
+    "unit": "bytes",
+    "note": "adapter_model.safetensors of the shipped LoRA"
+  },
+  {
+    "chapter": 54,
+    "metric": "dense_fp32_bytes",
+    "value": 56270848,
+    "unit": "bytes",
+    "note": "Whole-model fp32 bytes after merge, adapters dropped"
+  },
+  {
+    "chapter": 54,
+    "metric": "package_bytes",
+    "value": 3968428,
+    "unit": "bytes",
+    "note": "On-disk Chapter 24 package"
+  },
+  {
+    "chapter": 54,
+    "metric": "gguf_f32_bytes",
+    "value": 56280132,
+    "unit": "bytes",
+    "note": "Teaching KGGF of the merged fp32 Scribe"
+  },
+  {
+    "chapter": 54,
+    "metric": "gguf_roundtrip_max_abs",
+    "value": 0.0,
+    "unit": "weight",
+    "note": "F32 container round-trip"
+  },
+  {
+    "chapter": 54,
+    "metric": "imatrix_ratio",
+    "value": 12.730278968811035,
+    "unit": "ratio",
+    "note": "Max/min importance on a sample layer"
+  },
+  {
+    "chapter": 54,
+    "metric": "gguf_q4k_file",
+    "value": 56280132,
+    "unit": "bytes",
+    "note": "Teaching KGGF after Q4_K, no imatrix"
+  },
+  {
+    "chapter": 54,
+    "metric": "gguf_q4k_ima_rmse",
+    "value": 0.0037080130218194287,
+    "unit": "weight",
+    "note": "Q4_K with imatrix, body only"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_fp32_ppl",
+    "value": 892.714115828481,
+    "unit": "ppl",
+    "note": "Bit-width sweep fp32"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_fp32_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "Bit-width sweep fp32 SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_fp32_all",
+    "value": 0.375,
+    "unit": "frac",
+    "note": "Bit-width sweep fp32 all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_fp32_bpw",
+    "value": 32.0,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, fp32"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q8_0_ppl",
+    "value": 895.8184580056765,
+    "unit": "ppl",
+    "note": "Bit-width sweep q8_0"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q8_0_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "Bit-width sweep q8_0 SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q8_0_all",
+    "value": 0.359,
+    "unit": "frac",
+    "note": "Bit-width sweep q8_0 all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q8_0_bpw",
+    "value": 30.01368467025768,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, q8_0"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q6_k_ppl",
+    "value": 884.7333943890587,
+    "unit": "ppl",
+    "note": "Bit-width sweep q6_k"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q6_k_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "Bit-width sweep q6_k SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q6_k_all",
+    "value": 0.422,
+    "unit": "frac",
+    "note": "Bit-width sweep q6_k all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q6_k_bpw",
+    "value": 29.845974668801862,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, q6_k"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q5_k_ppl",
+    "value": 915.8609841017008,
+    "unit": "ppl",
+    "note": "Bit-width sweep q5_k"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q5_k_format",
+    "value": 0.984,
+    "unit": "frac",
+    "note": "Bit-width sweep q5_k SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q5_k_all",
+    "value": 0.281,
+    "unit": "frac",
+    "note": "Bit-width sweep q5_k all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q5_k_bpw",
+    "value": 29.762119668073954,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, q5_k"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_ppl",
+    "value": 907.3281842449198,
+    "unit": "ppl",
+    "note": "Bit-width sweep q4_k"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_format",
+    "value": 0.984,
+    "unit": "frac",
+    "note": "Bit-width sweep q4_k SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_all",
+    "value": 0.312,
+    "unit": "frac",
+    "note": "Bit-width sweep q4_k all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_bpw",
+    "value": 29.67826466734605,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, q4_k"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_0_ppl",
+    "value": 1120.5739052205677,
+    "unit": "ppl",
+    "note": "Bit-width sweep q4_0"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_0_format",
+    "value": 0.875,
+    "unit": "frac",
+    "note": "Bit-width sweep q4_0 SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_0_all",
+    "value": 0.203,
+    "unit": "frac",
+    "note": "Bit-width sweep q4_0 all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_0_bpw",
+    "value": 29.67826466734605,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, q4_0"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q3_k_ppl",
+    "value": 1161.0198139112504,
+    "unit": "ppl",
+    "note": "Bit-width sweep q3_k"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q3_k_format",
+    "value": 0.172,
+    "unit": "frac",
+    "note": "Bit-width sweep q3_k SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q3_k_all",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "Bit-width sweep q3_k all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q3_k_bpw",
+    "value": 29.59440966661814,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, q3_k"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q2_k_ppl",
+    "value": 96723.68805724895,
+    "unit": "ppl",
+    "note": "Bit-width sweep q2_k"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q2_k_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "Bit-width sweep q2_k SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q2_k_all",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "Bit-width sweep q2_k all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q2_k_bpw",
+    "value": 29.510554665890233,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, q2_k"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_ima_ppl",
+    "value": 892.2462091248414,
+    "unit": "ppl",
+    "note": "Bit-width sweep q4_k_ima"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_ima_format",
+    "value": 0.984,
+    "unit": "frac",
+    "note": "Bit-width sweep q4_k_ima SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_ima_all",
+    "value": 0.375,
+    "unit": "frac",
+    "note": "Bit-width sweep q4_k_ima all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_ima_bpw",
+    "value": 29.67826466734605,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, q4_k_ima"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q3_k_ima_ppl",
+    "value": 1081.8747013710965,
+    "unit": "ppl",
+    "note": "Bit-width sweep q3_k_ima"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q3_k_ima_format",
+    "value": 0.188,
+    "unit": "frac",
+    "note": "Bit-width sweep q3_k_ima SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q3_k_ima_all",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "Bit-width sweep q3_k_ima all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q3_k_ima_bpw",
+    "value": 29.59440966661814,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, q3_k_ima"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_m_ima_ppl",
+    "value": 836.8292105322719,
+    "unit": "ppl",
+    "note": "Bit-width sweep q4_k_m_ima"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_m_ima_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "Bit-width sweep q4_k_m_ima SOAP format"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_m_ima_all",
+    "value": 0.359,
+    "unit": "frac",
+    "note": "Bit-width sweep q4_k_m_ima all-fields"
+  },
+  {
+    "chapter": 54,
+    "metric": "sweep_q4_k_m_ima_bpw",
+    "value": 29.748143834619306,
+    "unit": "bits",
+    "note": "Whole-model bits per parameter, q4_k_m_ima"
+  },
+  {
+    "chapter": 54,
+    "metric": "wren_fp32_val",
+    "value": 1.3080940246582031,
+    "unit": "ce",
+    "note": "Wren validation cross-entropy, fp32, 300 steps"
+  },
+  {
+    "chapter": 54,
+    "metric": "wren_qat_val",
+    "value": 1.2630506753921509,
+    "unit": "ce",
+    "note": "Wren validation cross-entropy, 4-bit QAT"
+  },
+  {
+    "chapter": 54,
+    "metric": "wren_ptq_val",
+    "value": 1.3315303325653076,
+    "unit": "ce",
+    "note": "Post-hoc Q4_K snap of the fp32 Wren"
+  },
+  {
+    "chapter": 54,
+    "metric": "scribe_qat_ppl",
+    "value": 3.473034152041179,
+    "unit": "ppl",
+    "note": "20-step QAT of the Scribe body, then baked Q4_K"
+  },
+  {
+    "chapter": 54,
+    "metric": "scribe_qat_format",
+    "value": 0.906,
+    "unit": "frac",
+    "note": "SOAP format after Scribe QAT"
+  },
+  {
+    "chapter": 54,
+    "metric": "inject_honest_ppl",
+    "value": 907.3281842449198,
+    "unit": "ppl",
+    "note": "Convert then one Q4_K"
+  },
+  {
+    "chapter": 54,
+    "metric": "inject_broken_ppl",
+    "value": 249.49481677101323,
+    "unit": "ppl",
+    "note": "Q4_K pack of the unmerged base labelled as Scribe"
+  },
+  {
+    "chapter": 54,
+    "metric": "inject_honest_format",
+    "value": 0.984,
+    "unit": "frac",
+    "note": "Format, convert then Q4_K"
+  },
+  {
+    "chapter": 54,
+    "metric": "inject_broken_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "Format, unmerged base packed as Scribe"
+  },
+  {
+    "chapter": 54,
+    "metric": "try_q4k_ima_scribe_ppl",
+    "value": 892.2462091248414,
+    "unit": "ppl",
+    "note": "q4k_ima_scribe"
+  },
+  {
+    "chapter": 54,
+    "metric": "try_q4k_ima_scribe_format",
+    "value": 0.984,
+    "unit": "frac",
+    "note": "q4k_ima_scribe"
+  },
+  {
+    "chapter": 54,
+    "metric": "try_q4k_ima_random_ppl",
+    "value": 906.8782273976279,
+    "unit": "ppl",
+    "note": "q4k_ima_random"
+  },
+  {
+    "chapter": 54,
+    "metric": "try_q4k_ima_random_format",
+    "value": 0.984,
+    "unit": "frac",
+    "note": "q4k_ima_random"
+  },
+  {
+    "chapter": 54,
+    "metric": "try_q4k_ima_with_head_ppl",
+    "value": 872.1361180943741,
+    "unit": "ppl",
+    "note": "q4k_ima_with_head"
+  },
+  {
+    "chapter": 54,
+    "metric": "try_q4k_ima_with_head_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "q4k_ima_with_head"
+  },
+  {
+    "chapter": 54,
+    "metric": "template_refused",
+    "value": 1,
+    "unit": "flag",
+    "note": "KGGF written without a chat template"
+  }
+]
