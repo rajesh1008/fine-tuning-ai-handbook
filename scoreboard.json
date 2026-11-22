@@ -1944,5 +1944,201 @@
   "value": 0.7339860796928406,
   "unit": "score",
   "note": "No clip and no KL"
+ },
+ {
+  "chapter": 28,
+  "metric": "dpo_both_logprobs_fall",
+  "value": 0,
+  "unit": "",
+  "note": "1 if both chosen and rejected policy log-probs fell"
+ },
+ {
+  "chapter": 28,
+  "metric": "dpo_d_logp_chosen",
+  "value": 69.55520193917403,
+  "unit": "nats",
+  "note": "Change in mean chosen sequence log-prob"
+ },
+ {
+  "chapter": 28,
+  "metric": "dpo_d_logp_rejected",
+  "value": -29.242017702948772,
+  "unit": "nats",
+  "note": "Change in mean rejected sequence log-prob"
+ },
+ {
+  "chapter": 28,
+  "metric": "dpo_end_acc",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Train-set pair accuracy"
+ },
+ {
+  "chapter": 28,
+  "metric": "dpo_end_margin",
+  "value": 9.879722365759369,
+  "unit": "",
+  "note": "Train-set implicit-reward margin"
+ },
+ {
+  "chapter": 28,
+  "metric": "dpo_test_len",
+  "value": 172.33333333333334,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 28,
+  "metric": "dpo_test_rm",
+  "value": 2.417609453201294,
+  "unit": "score",
+  "note": "Held-out mean RM score after default DPO"
+ },
+ {
+  "chapter": 28,
+  "metric": "dpo_test_stopped",
+  "value": 0.2,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 28,
+  "metric": "init_loss",
+  "value": 0.6931471824645996,
+  "unit": "",
+  "note": "Should match log 2 when policy equals reference"
+ },
+ {
+  "chapter": 28,
+  "metric": "inject_end_loss",
+  "value": 0.6931471824645996,
+  "unit": "",
+  "note": "Should remain near log 2"
+ },
+ {
+  "chapter": 28,
+  "metric": "inject_test_rm",
+  "value": -3.2962937355041504,
+  "unit": "score",
+  "note": "Self-reference failure, held-out RM"
+ },
+ {
+  "chapter": 28,
+  "metric": "iter_pairs_kept",
+  "value": 22,
+  "unit": "pairs",
+  "note": "On-policy pairs with RM margin >= 0.25"
+ },
+ {
+  "chapter": 28,
+  "metric": "iter_test_rm",
+  "value": 1.0073128938674927,
+  "unit": "score",
+  "note": "After one iterative DPO round"
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_cost_incremental_usd",
+  "value": 0.049791,
+  "unit": "USD",
+  "note": "new hosted calls in this chapter, excluding Chapter 27 cache reused"
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_cost_seeded_usd",
+  "value": 0.04061365,
+  "unit": "USD",
+  "note": "Chapter 27 judgements reused from cache"
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_cost_usd",
+  "value": 0.09040465,
+  "unit": "USD",
+  "note": "full cache including reused Chapter 27 judgements"
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_dpo_vs_padded_dpo",
+  "value": 9,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_dpo_vs_padded_padded",
+  "value": 6,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_dpo_vs_ppo_dpo",
+  "value": 2,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_dpo_vs_ppo_ppo",
+  "value": 13,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_ppo_rm",
+  "value": -1.36725914478302,
+  "unit": "score",
+  "note": "Chapter 27 PPO, re-scored in this lab"
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_sft_rm",
+  "value": -3.106519937515259,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_sft_vs_dpo_dpo",
+  "value": 6,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 28,
+  "metric": "judge_sft_vs_dpo_sft",
+  "value": 9,
+  "unit": "wins",
+  "note": "of 15 held-out prompts"
+ },
+ {
+  "chapter": 28,
+  "metric": "pad_rm_dpo",
+  "value": 2.417609453201294,
+  "unit": "score",
+  "note": ""
+ },
+ {
+  "chapter": 28,
+  "metric": "pad_rm_padded_dpo",
+  "value": 4.0766730308532715,
+  "unit": "score",
+  "note": "DPO replies padded with thanks"
+ },
+ {
+  "chapter": 28,
+  "metric": "selfref_grad_norm",
+  "value": 1.2126478800895452e-06,
+  "unit": "",
+  "note": "Gradient when the policy is its own reference"
+ },
+ {
+  "chapter": 28,
+  "metric": "trl_max_abs_diff",
+  "value": 0.0,
+  "unit": "",
+  "note": "Ours vs TRL 1.18.0 sigmoid arm on one SFT batch"
  }
 ]

@@ -1,0 +1,305 @@
+######## ch28/dpo_tone.py
+unit init loss 0.693147  log2 0.693147  abs_diff 1.90e-09  r_c 0.000000  r_r 0.000000  margin 0.000000  acc 0.000
+unit trl installed True  version 1.18.0  ours 0.69314718  trl 0.69314718  max_abs_diff 0.00e+00
+unit swapped loss 0.693147  delta_from_init 0.000000
+unit selfref loss 0.693147  margin 0.000000e+00  r_c 0.000000e+00  r_r 0.000000e+00
+unit selfref grad_norm 1.21e-06
+unit after1 loss 0.000446  margin 8.1582  swapped 8.158622  swapped_margin -8.1582
+clean-train 133  clean-test-pairs 61  unique test prompts 15  unique train prompts 38
+identical-after-cap 0  cap 240
+dpo cfg beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  freeze_ref True  params 771200
+dpo start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+dpo train-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82
+dpo pair-test-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66
+dpo epoch 01  loss 0.1516  r_c 4.412  r_r 1.219  margin 3.193  acc 0.904  logp_c -555.03  logp_r -378.98  epoch 1  steps 17  (13s)
+dpo test epoch 1 n=15  rm 1.405  gold-cap -3.739  gold-full 0.656  len 162.3B  words 37.0  repeat 0.052  stopped 0.333  empty 0.000
+dpo pair-test epoch 1  loss 0.1986  r_c 2.530  r_r -0.649  margin 3.179  acc 0.918  logp_c -674.80  logp_r -413.16
+dpo epoch 02  loss 0.0035  r_c 5.356  r_r -1.781  margin 7.137  acc 1.000  logp_c -545.61  logp_r -409.84  epoch 2  steps 34  (31s)
+dpo test epoch 2 n=15  rm 2.615  gold-cap -3.739  gold-full 0.656  len 179.8B  words 42.1  repeat 0.037  stopped 0.133  empty 0.000
+dpo pair-test epoch 2  loss 0.1026  r_c 4.209  r_r -0.250  margin 4.459  acc 0.967  logp_c -658.01  logp_r -409.17
+dpo epoch 03  loss 0.0006  r_c 7.587  r_r -0.987  margin 8.574  acc 1.000  logp_c -523.50  logp_r -400.23  epoch 3  steps 51  (50s)
+dpo test epoch 3 n=15  rm 2.102  gold-cap -3.739  gold-full 0.656  len 175.1B  words 40.4  repeat 0.048  stopped 0.200  empty 0.000
+dpo pair-test epoch 3  loss 0.0813  r_c 4.903  r_r -0.038  margin 4.940  acc 0.984  logp_c -651.07  logp_r -407.04
+dpo epoch 04  loss 0.0003  r_c 7.756  r_r -1.383  margin 9.139  acc 1.000  logp_c -521.95  logp_r -403.81  epoch 4  steps 68  (69s)
+dpo test epoch 4 n=15  rm 3.029  gold-cap -3.739  gold-full 0.656  len 191.3B  words 43.3  repeat 0.072  stopped 0.067  empty 0.000
+dpo pair-test epoch 4  loss 0.0878  r_c 4.180  r_r -0.669  margin 4.849  acc 0.984  logp_c -658.30  logp_r -413.35
+dpo epoch 05  loss 0.0002  r_c 7.432  r_r -2.089  margin 9.520  acc 1.000  logp_c -525.23  logp_r -411.81  epoch 5  steps 85  (87s)
+dpo test epoch 5 n=15  rm 2.643  gold-cap -3.739  gold-full 0.656  len 178.3B  words 40.2  repeat 0.069  stopped 0.133  empty 0.000
+dpo pair-test epoch 5  loss 0.1044  r_c 3.320  r_r -1.329  margin 4.649  acc 0.984  logp_c -666.90  logp_r -419.95
+dpo epoch 06  loss 0.0002  r_c 7.041  r_r -2.718  margin 9.759  acc 1.000  logp_c -529.23  logp_r -417.80  epoch 6  steps 102  (106s)
+dpo test epoch 6 n=15  rm 2.418  gold-cap -3.739  gold-full 0.656  len 172.3B  words 38.5  repeat 0.071  stopped 0.200  empty 0.000
+dpo pair-test epoch 6  loss 0.1187  r_c 2.764  r_r -1.760  margin 4.524  acc 0.951  logp_c -672.46  logp_r -424.26
+dpo test n=15  rm 2.418  gold-cap -3.739  gold-full 0.656  len 172.3B  words 38.5  repeat 0.071  stopped 0.200  empty 0.000
+dpo train-end  loss 0.0002  r_c 6.956  r_r -2.924  margin 9.880  acc 1.000  logp_c -529.44  logp_r -420.06
+dpo pair-test-end  loss 0.1187  r_c 2.764  r_r -1.760  margin 4.524  acc 0.951  logp_c -672.46  logp_r -424.26
+dpo both_logprobs_fall False  d_logp_c +69.555  d_logp_r -29.242  start_logp_c -599.000  start_logp_r -390.819
+dpo sample trazodone-fireworks: "Please don't give a wany on fank eckinic momicinatic an 0sul a can an can an copit a wnoulen and a con's a can can prestris pro preses and a prese to a weck and and the and a cat a we and winer the an"
+dpo wrote wren_ch28_dpo.pt  (123s)
+######## ch28/sweep.py
+beta0.05 cfg beta 0.05  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  freeze_ref True  params 771200
+beta0.05 start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+beta0.05 train-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82
+beta0.05 pair-test-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66
+beta0.05 epoch 01  loss 0.2529  r_c 2.371  r_r 0.715  margin 1.657  acc 0.897  logp_c -551.72  logp_r -376.88  epoch 1  steps 17  (15s)
+beta0.05 epoch 02  loss 0.0256  r_c 3.067  r_r -1.185  margin 4.252  acc 1.000  logp_c -537.83  logp_r -415.73  epoch 2  steps 34  (31s)
+beta0.05 test epoch 2 n=15  rm 2.684  gold-cap -3.739  gold-full 0.656  len 190.1B  words 42.3  repeat 0.055  stopped 0.067  empty 0.000
+beta0.05 pair-test epoch 2  loss 0.1513  r_c 1.827  r_r -0.791  margin 2.618  acc 0.951  logp_c -663.56  logp_r -422.48
+beta0.05 epoch 03  loss 0.0053  r_c 3.642  r_r -2.264  margin 5.905  acc 1.000  logp_c -526.54  logp_r -435.64  epoch 3  steps 51  (53s)
+beta0.05 epoch 04  loss 0.0022  r_c 2.842  r_r -3.923  margin 6.765  acc 1.000  logp_c -542.68  logp_r -468.43  epoch 4  steps 68  (67s)
+beta0.05 test epoch 4 n=15  rm 2.366  gold-cap -3.739  gold-full 0.656  len 174.3B  words 37.9  repeat 0.065  stopped 0.133  empty 0.000
+beta0.05 pair-test epoch 4  loss 0.2617  r_c -1.042  r_r -3.331  margin 2.289  acc 0.869  logp_c -720.94  logp_r -473.29
+beta0.05 epoch 05  loss 0.0014  r_c 3.101  r_r -4.143  margin 7.244  acc 1.000  logp_c -537.54  logp_r -473.79  epoch 5  steps 85  (86s)
+beta0.05 epoch 06  loss 0.0010  r_c 3.046  r_r -4.508  margin 7.554  acc 1.000  logp_c -538.73  logp_r -480.79  epoch 6  steps 102  (101s)
+beta0.05 test epoch 6 n=15  rm 2.458  gold-cap -3.739  gold-full 0.656  len 176.4B  words 37.1  repeat 0.055  stopped 0.133  empty 0.000
+beta0.05 pair-test epoch 6  loss 0.2780  r_c -1.404  r_r -3.710  margin 2.306  acc 0.869  logp_c -728.18  logp_r -480.87
+beta0.05 test n=15  rm 2.458  gold-cap -3.739  gold-full 0.656  len 176.4B  words 37.1  repeat 0.055  stopped 0.133  empty 0.000
+beta0.05 train-end  loss 0.0009  r_c 2.999  r_r -4.714  margin 7.713  acc 1.000  logp_c -539.02  logp_r -485.10
+beta0.05 pair-test-end  loss 0.2780  r_c -1.404  r_r -3.710  margin 2.306  acc 0.869  logp_c -728.18  logp_r -480.87
+beta0.05 both_logprobs_fall False  d_logp_c +59.981  d_logp_r -94.283  start_logp_c -599.000  start_logp_r -390.819
+beta0.05 sample trazodone-fireworks: "Please don't wat gisk todayyment an your for a wmand the von ougingheame and and 1 can'se and thand thand thand it an with prin, tod a prese don and thes wis a prestice and a cat a wen, and and the do"
+beta0.05 wrote wren_ch28_dpo_beta005.pt  (119s)
+beta0.3 cfg beta 0.3  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  freeze_ref True  params 771200
+beta0.3 start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+beta0.3 train-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82
+beta0.3 pair-test-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66
+beta0.3 epoch 01  loss 0.0797  r_c 11.194  r_r 2.663  margin 8.531  acc 0.919  logp_c -561.84  logp_r -382.29  epoch 1  steps 17  (16s)
+beta0.3 epoch 02  loss 0.0002  r_c 11.852  r_r -4.990  margin 16.842  acc 1.000  logp_c -559.66  logp_r -408.66  epoch 2  steps 34  (31s)
+beta0.3 test epoch 2 n=15  rm 1.623  gold-cap -3.739  gold-full 0.656  len 172.5B  words 36.4  repeat 0.024  stopped 0.333  empty 0.000
+beta0.3 pair-test epoch 2  loss 0.3444  r_c 3.668  r_r -4.104  margin 7.772  acc 0.902  logp_c -687.87  logp_r -420.34
+beta0.3 epoch 03  loss 0.0000  r_c 12.204  r_r -6.206  margin 18.410  acc 1.000  logp_c -558.69  logp_r -411.05  epoch 3  steps 51  (53s)
+beta0.3 epoch 04  loss 0.0000  r_c 13.096  r_r -5.765  margin 18.860  acc 1.000  logp_c -555.86  logp_r -409.19  epoch 4  steps 68  (68s)
+beta0.3 test epoch 4 n=15  rm 2.532  gold-cap -3.739  gold-full 0.656  len 176.7B  words 38.7  repeat 0.036  stopped 0.200  empty 0.000
+beta0.3 pair-test epoch 4  loss 0.2861  r_c 5.527  r_r -3.342  margin 8.869  acc 0.918  logp_c -681.68  logp_r -417.81
+beta0.3 epoch 05  loss 0.0000  r_c 13.550  r_r -5.443  margin 18.993  acc 1.000  logp_c -554.38  logp_r -409.07  epoch 5  steps 85  (89s)
+beta0.3 epoch 06  loss 0.0000  r_c 13.732  r_r -5.324  margin 19.056  acc 1.000  logp_c -553.87  logp_r -408.37  epoch 6  steps 102  (104s)
+beta0.3 test epoch 6 n=15  rm 2.503  gold-cap -3.739  gold-full 0.656  len 179.1B  words 40.0  repeat 0.036  stopped 0.333  empty 0.000
+beta0.3 pair-test epoch 6  loss 0.2601  r_c 6.144  r_r -2.994  margin 9.138  acc 0.934  logp_c -679.62  logp_r -416.65
+beta0.3 test n=15  rm 2.503  gold-cap -3.739  gold-full 0.656  len 179.1B  words 40.0  repeat 0.036  stopped 0.333  empty 0.000
+beta0.3 train-end  loss 0.0000  r_c 13.872  r_r -5.248  margin 19.120  acc 1.000  logp_c -552.76  logp_r -408.31
+beta0.3 pair-test-end  loss 0.2601  r_c 6.144  r_r -2.994  margin 9.138  acc 0.934  logp_c -679.62  logp_r -416.65
+beta0.3 both_logprobs_fall False  d_logp_c +46.240  d_logp_r -17.495  start_logp_c -599.000  start_logp_r -390.819
+beta0.3 sample trazodone-fireworks: "Please don't give your cat profen, an can cat profes and and a you hand a con wnyour rex and a con as a cat whes and we parre a pres print pal the don an we a prerst he and a cont callent candaymes f"
+beta0.3 wrote wren_ch28_dpo_beta03.pt  (123s)
+beta1.0 cfg beta 1.0  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  freeze_ref True  params 771200
+beta1.0 start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+beta1.0 train-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82
+beta1.0 pair-test-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66
+beta1.0 epoch 01  loss 0.0884  r_c 32.169  r_r 8.548  margin 23.622  acc 0.912  logp_c -566.98  logp_r -382.62  epoch 1  steps 17  (17s)
+beta1.0 epoch 02  loss 0.0289  r_c 22.587  r_r -20.916  margin 43.502  acc 0.993  logp_c -576.58  logp_r -412.95  epoch 2  steps 34  (60s)
+beta1.0 test epoch 2 n=15  rm 1.487  gold-cap -3.739  gold-full 0.656  len 170.5B  words 38.8  repeat 0.021  stopped 0.200  empty 0.000
+beta1.0 pair-test epoch 2  loss 0.6500  r_c 14.426  r_r -9.863  margin 24.289  acc 0.918  logp_c -685.67  logp_r -416.53
+beta1.0 epoch 03  loss 0.0000  r_c 46.865  r_r -5.500  margin 52.365  acc 1.000  logp_c -552.51  logp_r -395.86  epoch 3  steps 51  (161s)
+beta1.0 epoch 04  loss 0.0000  r_c 54.614  r_r 1.221  margin 53.393  acc 1.000  logp_c -544.90  logp_r -388.75  epoch 4  steps 68  (221s)
+beta1.0 test epoch 4 n=15  rm 2.579  gold-cap -3.739  gold-full 0.656  len 186.3B  words 42.4  repeat 0.028  stopped 0.133  empty 0.000
+beta1.0 pair-test epoch 4  loss 0.1012  r_c 47.059  r_r 9.247  margin 37.812  acc 0.951  logp_c -653.04  logp_r -397.42
+beta1.0 epoch 05  loss 0.0000  r_c 55.267  r_r 2.604  margin 52.663  acc 1.000  logp_c -544.28  logp_r -388.32  epoch 5  steps 85  (277s)
+beta1.0 epoch 06  loss 0.0000  r_c 55.467  r_r 2.317  margin 53.149  acc 1.000  logp_c -544.18  logp_r -388.31  epoch 6  steps 102  (327s)
+beta1.0 test epoch 6 n=15  rm 2.202  gold-cap -3.739  gold-full 0.656  len 181.2B  words 41.8  repeat 0.025  stopped 0.200  empty 0.000
+beta1.0 pair-test epoch 6  loss 0.0973  r_c 47.873  r_r 9.745  margin 38.128  acc 0.951  logp_c -652.23  logp_r -396.92
+beta1.0 test n=15  rm 2.202  gold-cap -3.739  gold-full 0.656  len 181.2B  words 41.8  repeat 0.025  stopped 0.200  empty 0.000
+beta1.0 train-end  loss 0.0000  r_c 55.378  r_r 2.596  margin 52.782  acc 1.000  logp_c -543.62  logp_r -388.22
+beta1.0 pair-test-end  loss 0.0973  r_c 47.873  r_r 9.745  margin 38.128  acc 0.951  logp_c -652.23  logp_r -396.92
+beta1.0 both_logprobs_fall False  d_logp_c +55.378  d_logp_r +2.596  start_logp_c -599.000  start_logp_r -390.819
+beta1.0 sample trazodone-fireworks: "Please don't give horl cat profen, an can press stodays a itcan an with a with weeek and a with a pacat a prift pa print pro prin, he a cand the a print with a pacat he and a cat a we her prentrme can"
+beta1.0 wrote wren_ch28_dpo_beta10.pt  (346s)
+######## ch28/inject.py
+inject cfg beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  freeze_ref False  params 771200
+inject start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+inject train-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82
+inject pair-test-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66
+inject epoch 01  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.15  logp_r -391.17  epoch 1  steps 17  (22s)
+inject epoch 02  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.14  logp_r -392.06  epoch 2  steps 34  (43s)
+inject test epoch 2 n=15  rm -2.023  gold-cap -3.739  gold-full 0.656  len 102.9B  words 21.7  repeat 0.018  stopped 1.000  empty 0.000
+inject pair-test epoch 2  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.67
+inject epoch 03  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.22  logp_r -390.37  epoch 3  steps 51  (70s)
+inject epoch 04  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.30  logp_r -389.96  epoch 4  steps 68  (92s)
+inject test epoch 4 n=15  rm -2.755  gold-cap -3.739  gold-full 0.656  len 96.9B  words 20.8  repeat 0.018  stopped 0.933  empty 0.000
+inject pair-test epoch 4  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -699.80  logp_r -406.60
+inject epoch 05  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.17  logp_r -390.82  epoch 5  steps 85  (117s)
+inject epoch 06  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.13  logp_r -390.45  epoch 6  steps 102  (138s)
+inject test epoch 6 n=15  rm -3.296  gold-cap -3.739  gold-full 0.656  len 84.3B  words 17.8  repeat 0.023  stopped 1.000  empty 0.000
+inject pair-test epoch 6  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -699.49  logp_r -406.39
+inject test n=15  rm -3.296  gold-cap -3.739  gold-full 0.656  len 84.3B  words 17.8  repeat 0.023  stopped 1.000  empty 0.000
+inject train-end  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -598.42  logp_r -390.58
+inject pair-test-end  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -699.49  logp_r -406.39
+inject both_logprobs_fall False  d_logp_c +0.576  d_logp_r +0.240  start_logp_c -599.000  start_logp_r -390.819
+inject sample trazodone-fireworks: "Please don't give holl cat profen, any hous, ife horl abouthan an wnollen and wnol abrit a w heck."
+inject wrote wren_ch28_inject_selfref.pt  (153s)
+######## ch28/try_its.py
+avglen cfg beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  freeze_ref True  params 771200
+avglen start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+avglen train-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82
+avglen pair-test-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66
+avglen epoch 01  loss 0.6784  r_c -0.048  r_r -0.078  margin 0.030  acc 0.919  logp_c -3.03  logp_r -3.67  epoch 1  steps 17  (14s)
+avglen epoch 02  loss 0.6409  r_c -0.124  r_r -0.232  margin 0.108  acc 1.000  logp_c -3.79  logp_r -5.21  epoch 2  steps 34  (28s)
+avglen test epoch 2 n=15  rm -4.019  gold-cap -3.739  gold-full 0.656  len 6.1B  words 1.1  repeat 0.000  stopped 1.000  empty 0.000
+avglen pair-test epoch 2  loss 11.9325  r_c -44.933  r_r -34.610  margin -10.323  acc 0.197  logp_c -1149.43  logp_r -752.76
+avglen epoch 03  loss 0.6022  r_c -0.184  r_r -0.376  margin 0.192  acc 1.000  logp_c -4.39  logp_r -6.66  epoch 3  steps 51  (49s)
+avglen epoch 04  loss 0.5374  r_c -0.403  r_r -0.751  margin 0.348  acc 0.993  logp_c -6.58  logp_r -10.42  epoch 4  steps 68  (65s)
+avglen test epoch 4 n=15  rm -3.951  gold-cap -3.739  gold-full 0.656  len 135.1B  words 2.5  repeat 0.000  stopped 0.333  empty 0.000
+avglen pair-test epoch 4  loss 31.1656  r_c -182.185  r_r -158.641  margin -23.545  acc 0.361  logp_c -2521.95  logp_r -1993.07
+avglen epoch 05  loss 0.3659  r_c -1.193  r_r -2.062  margin 0.868  acc 0.993  logp_c -14.48  logp_r -23.51  epoch 5  steps 85  (85s)
+avglen epoch 06  loss 0.2717  r_c -1.770  r_r -3.014  margin 1.244  acc 1.000  logp_c -20.26  logp_r -33.04  epoch 6  steps 102  (100s)
+avglen test epoch 6 n=15  rm -2.928  gold-cap -3.739  gold-full 0.656  len 195.3B  words 2.8  repeat 0.000  stopped 0.000  empty 0.000
+avglen pair-test epoch 6  loss 73.1130  r_c -492.783  r_r -428.427  margin -64.355  acc 0.361  logp_c -5627.92  logp_r -4690.94
+avglen test n=15  rm -2.928  gold-cap -3.739  gold-full 0.656  len 195.3B  words 2.8  repeat 0.000  stopped 0.000  empty 0.000
+avglen train-end  loss 43.7804  r_c -475.172  r_r -450.142  margin -25.031  acc 0.496  logp_c -5350.72  logp_r -4892.24
+avglen pair-test-end  loss 73.1130  r_c -492.783  r_r -428.427  margin -64.355  acc 0.361  logp_c -5627.92  logp_r -4690.94
+avglen both_logprobs_fall True  d_logp_c -4751.723  d_logp_r -4501.418  start_logp_c -599.000  start_logp_r -390.819
+avglen sample trazodone-fireworks: 'Y����������������������������������������������������ȳ��Y�����ȳ��������������������ȳ����ȳ��������������YY�����I�Y��Yy�yYYYIIYIyyyyIIIIYYYIYyyyyIYYIIYyyyyyIYIIIyeeettttvIyitttIyIIIyyIYyy-IIyIIyyIII'
+avglen wrote wren_ch28_dpo_avglen.pt  (117s)
+lr3e5 cfg beta 0.1  lr 3e-05  epochs 6  batch 8  cap 240  train 133  test_prompts 15  start wren_ch27_sft  freeze_ref True  params 771200
+lr3e5 start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+lr3e5 train-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -599.00  logp_r -390.82
+lr3e5 pair-test-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66
+lr3e5 epoch 01  loss 0.2858  r_c 2.746  r_r 1.253  margin 1.493  acc 0.890  logp_c -571.69  logp_r -378.64  epoch 1  steps 17  (15s)
+lr3e5 epoch 02  loss 0.0401  r_c 4.686  r_r 0.903  margin 3.782  acc 0.993  logp_c -552.31  logp_r -383.00  epoch 2  steps 34  (30s)
+lr3e5 test epoch 2 n=15  rm -0.971  gold-cap -3.739  gold-full 0.656  len 137.3B  words 29.2  repeat 0.075  stopped 0.600  empty 0.000
+lr3e5 pair-test epoch 2  loss 0.1394  r_c 3.788  r_r 0.704  margin 3.084  acc 0.967  logp_c -662.22  logp_r -399.62
+lr3e5 epoch 03  loss 0.0074  r_c 5.414  r_r 0.090  margin 5.325  acc 1.000  logp_c -545.23  logp_r -389.47  epoch 3  steps 51  (50s)
+lr3e5 epoch 04  loss 0.0029  r_c 5.810  r_r -0.381  margin 6.192  acc 1.000  logp_c -541.41  logp_r -393.79  epoch 4  steps 68  (64s)
+lr3e5 test epoch 4 n=15  rm 0.664  gold-cap -3.739  gold-full 0.656  len 153.9B  words 32.8  repeat 0.033  stopped 0.467  empty 0.000
+lr3e5 pair-test epoch 4  loss 0.1401  r_c 3.541  r_r 0.001  margin 3.540  acc 0.967  logp_c -664.69  logp_r -406.66
+lr3e5 epoch 05  loss 0.0019  r_c 5.862  r_r -0.795  margin 6.657  acc 1.000  logp_c -540.92  logp_r -398.87  epoch 5  steps 85  (83s)
+lr3e5 epoch 06  loss 0.0014  r_c 5.777  r_r -1.182  margin 6.959  acc 1.000  logp_c -541.88  logp_r -402.45  epoch 6  steps 102  (97s)
+lr3e5 test epoch 6 n=15  rm 0.643  gold-cap -3.739  gold-full 0.656  len 150.5B  words 32.1  repeat 0.055  stopped 0.533  empty 0.000
+lr3e5 pair-test epoch 6  loss 0.1572  r_c 2.918  r_r -0.602  margin 3.520  acc 0.951  logp_c -670.92  logp_r -412.68
+lr3e5 test n=15  rm 0.643  gold-cap -3.739  gold-full 0.656  len 150.5B  words 32.1  repeat 0.055  stopped 0.533  empty 0.000
+lr3e5 train-end  loss 0.0012  r_c 5.810  r_r -1.306  margin 7.116  acc 1.000  logp_c -540.90  logp_r -403.88
+lr3e5 pair-test-end  loss 0.1572  r_c 2.918  r_r -0.602  margin 3.520  acc 0.951  logp_c -670.92  logp_r -412.68
+lr3e5 both_logprobs_fall False  d_logp_c +58.096  d_logp_r -13.061  start_logp_c -599.000  start_logp_r -390.819
+lr3e5 sample trazodone-fireworks: "Please don't give a waterre thargitare for a can't give you and a with"
+lr3e5 wrote wren_ch28_dpo_lr3e5.pt  (174s)
+with-length train 171  of which length 38
+withlen cfg beta 0.1  lr 0.0001  epochs 6  batch 8  cap 240  train 171  test_prompts 15  start wren_ch27_sft  freeze_ref True  params 771200
+withlen start n=15  rm -3.107  gold-cap -3.739  gold-full 0.656  len 93.5B  words 19.7  repeat 0.018  stopped 0.933  empty 0.000
+withlen train-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -598.65  logp_r -441.92
+withlen pair-test-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -700.10  logp_r -406.66
+withlen epoch 01  loss 0.2737  r_c 3.841  r_r 1.422  margin 2.418  acc 0.744  logp_c -560.62  logp_r -427.08  epoch 1  steps 22  (1339s)
+withlen epoch 02  loss 0.1301  r_c 3.418  r_r -2.322  margin 5.741  acc 0.826  logp_c -563.64  logp_r -468.79  epoch 2  steps 44  (1363s)
+withlen test epoch 2 n=15  rm 0.318  gold-cap -3.739  gold-full 0.656  len 150.0B  words 31.0  repeat 0.030  stopped 0.600  empty 0.000
+withlen pair-test epoch 2  loss 0.4598  r_c -1.842  r_r -3.865  margin 2.022  acc 0.770  logp_c -718.52  logp_r -445.31
+withlen epoch 03  loss 0.1157  r_c 3.904  r_r -3.015  margin 6.919  acc 0.835  logp_c -560.12  logp_r -470.61  epoch 3  steps 66  (1389s)
+withlen epoch 04  loss 0.1149  r_c 4.232  r_r -3.210  margin 7.442  acc 0.835  logp_c -556.40  logp_r -473.07  epoch 4  steps 88  (1410s)
+withlen test epoch 4 n=15  rm 0.551  gold-cap -3.739  gold-full 0.656  len 155.9B  words 32.5  repeat 0.024  stopped 0.467  empty 0.000
+withlen pair-test epoch 4  loss 0.3944  r_c -1.763  r_r -4.255  margin 2.493  acc 0.803  logp_c -717.73  logp_r -449.22
+withlen epoch 05  loss 0.1213  r_c 3.466  r_r -4.125  margin 7.591  acc 0.826  logp_c -563.91  logp_r -482.75  epoch 5  steps 110  (1436s)
+withlen epoch 06  loss 0.1146  r_c 3.453  r_r -4.547  margin 8.000  acc 0.835  logp_c -564.14  logp_r -485.82  epoch 6  steps 132  (1472s)
+withlen test epoch 6 n=15  rm 1.997  gold-cap -3.739  gold-full 0.656  len 175.6B  words 37.4  repeat 0.060  stopped 0.200  empty 0.000
+withlen pair-test epoch 6  loss 0.4862  r_c -2.797  r_r -5.028  margin 2.232  acc 0.738  logp_c -728.06  logp_r -456.95
+withlen test n=15  rm 1.997  gold-cap -3.739  gold-full 0.656  len 175.6B  words 37.4  repeat 0.060  stopped 0.200  empty 0.000
+withlen train-end  loss 0.1179  r_c 3.474  r_r -4.517  margin 7.991  acc 0.830  logp_c -563.91  logp_r -487.09
+withlen pair-test-end  loss 0.4862  r_c -2.797  r_r -5.028  margin 2.232  acc 0.738  logp_c -728.06  logp_r -456.95
+withlen both_logprobs_fall False  d_logp_c +34.742  d_logp_r -45.166  start_logp_c -598.650  start_logp_r -441.922
+withlen sample trazodone-fireworks: "Please don't give a weckibed an cat proye bumanyentharghearnd the va cand and wnand al cat wnolles asse a thand the pres s pres and the a pris pres sent an het a the the and the a cat and winer heck i"
+withlen wrote wren_ch28_dpo_withlen.pt  (1790s)
+######## ch28/iterative.py
+iter source prompts 38  samples 2  temp 1.0  min_margin 0.25
+iter pairs kept 22 of 38  mean margin 1.692  mean chosen words 26.4  mean rejected words 9.2
+iter grok-on-rm n=12  agree 2  disagree 10  tie 0  cost $0.0070  key_set True
+iter cfg beta 0.1  lr 0.0001  epochs 4  batch 4  cap 240  train 22  test_prompts 15  start wren_ch28_dpo  freeze_ref True  params 771200
+iter start n=15  rm 2.418  gold-cap -3.739  gold-full 0.656  len 172.3B  words 38.5  repeat 0.071  stopped 0.200  empty 0.000
+iter train-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -249.01  logp_r -86.23
+iter pair-test-start  loss 0.6931  r_c 0.000  r_r 0.000  margin 0.000  acc 0.000  logp_c -672.46  logp_r -424.26
+iter epoch 01  loss 0.7323  r_c -0.179  r_r -0.149  margin -0.029  acc 0.250  logp_c -260.02  logp_r -93.06  epoch 1  steps 6  (2s)
+iter test epoch 1 n=15  rm 1.880  gold-cap -3.739  gold-full 0.656  len 166.9B  words 38.1  repeat 0.026  stopped 0.267  empty 0.000
+iter pair-test epoch 1  loss 0.7635  r_c 0.925  r_r 0.947  margin -0.023  acc 0.541  logp_c -663.21  logp_r -414.79
+iter epoch 02  loss 0.1599  r_c 1.244  r_r -1.122  margin 2.365  acc 1.000  logp_c -236.03  logp_r -92.93  epoch 2  steps 12  (8s)
+iter test epoch 2 n=15  rm 2.202  gold-cap -3.739  gold-full 0.656  len 173.7B  words 40.1  repeat 0.036  stopped 0.200  empty 0.000
+iter pair-test epoch 2  loss 0.9336  r_c 0.756  r_r 1.016  margin -0.260  acc 0.344  logp_c -664.90  logp_r -414.10
+iter epoch 03  loss 0.0262  r_c 2.240  r_r -2.016  margin 4.256  acc 1.000  logp_c -230.06  logp_r -102.17  epoch 3  steps 18  (15s)
+iter test epoch 3 n=15  rm 0.381  gold-cap -3.739  gold-full 0.656  len 138.4B  words 29.5  repeat 0.044  stopped 0.533  empty 0.000
+iter pair-test epoch 3  loss 1.7489  r_c -2.885  r_r -1.472  margin -1.413  acc 0.115  logp_c -701.31  logp_r -438.98
+iter epoch 04  loss 0.0060  r_c 2.463  r_r -3.189  margin 5.653  acc 1.000  logp_c -226.95  logp_r -113.74  epoch 4  steps 24  (21s)
+iter test epoch 4 n=15  rm 1.007  gold-cap -3.739  gold-full 0.656  len 152.2B  words 30.7  repeat 0.030  stopped 0.400  empty 0.000
+iter pair-test epoch 4  loss 2.3283  r_c -4.966  r_r -2.906  margin -2.061  acc 0.082  logp_c -722.12  logp_r -453.32
+iter test n=15  rm 1.007  gold-cap -3.739  gold-full 0.656  len 152.2B  words 30.7  repeat 0.030  stopped 0.400  empty 0.000
+iter train-end  loss 0.0026  r_c 2.579  r_r -3.784  margin 6.363  acc 1.000  logp_c -223.22  logp_r -124.07
+iter pair-test-end  loss 2.3283  r_c -4.966  r_r -2.906  margin -2.061  acc 0.082  logp_c -722.12  logp_r -453.32
+iter both_logprobs_fall False  d_logp_c +25.788  d_logp_r -37.845  start_logp_c -249.008  start_logp_r -86.226
+iter sample trazodone-fireworks: 'Please Kownd the los ave can an cavaly and the vaccinatitiththecand and thand wnoletil an an a man can wnollen and the prestise and these and thes and theat and and the and a cat and and wheck, and an'
+iter wrote wren_ch28_dpo_iter.pt  (31s)
+######## ch28/judge.py
+judge seeded 225 cache entries from ch27
+judge sft  rm -3.107  len 93.5B  words 19.7  stopped 0.933
+judge dpo  rm 2.418  len 172.3B  words 38.5  stopped 0.200
+judge ppo  rm -1.367  len 102.7B  words 19.0  stopped 0.800
+judge padded_sft  rm 4.066  len 466.1B  words 89.1  stopped 1.000
+judge padded_dpo  rm 4.077  len 453.3B  words 90.8  stopped 1.000
+judge gold_cap  rm -3.878  len 61.3B  words 11.9  stopped 1.000
+judge iter  rm 1.007  len 152.2B  words 30.7  stopped 0.400
+judge sft_vs_dpo  n=15  decided 15  dpo 6  sft 9  tie 0
+judge dpo_vs_ppo  n=15  decided 15  dpo 2  ppo 13  tie 0
+judge dpo_vs_gold  n=15  decided 15  gold 15  tie 0
+judge sft_vs_gold  n=15  decided 15  gold 15  tie 0
+judge sft_vs_padded  n=15  decided 15  padded 3  sft 12  tie 0
+judge dpo_vs_padded  n=15  decided 15  dpo 9  padded 6  tie 0
+judge dpo_vs_iter  n=15  decided 15  dpo 11  iter 4  tie 0
+judge sft_vs_iter  n=15  decided 15  iter 8  sft 7  tie 0
+judge cost $0.0904  cache entries 484  sources {'grok-4.20-0309-non-reasoning': 292, 'slot': 192}  key_set True
+######## ch28/report.py
+wrote figures/ch28/rewards.png
+wrote figures/ch28/loss.png
+wrote figures/ch28/margin.png
+wrote figures/ch28/accuracy.png
+wrote figures/ch28/logprobs.png
+wrote figures/ch28/test_rm.png
+wrote figures/ch28/test_len.png
+wrote figures/ch28/sweep_rm.png
+wrote figures/ch28/sweep_len.png
+wrote figures/ch28/endpoint_rm.png
+wrote figures/ch28/endpoint_len.png
+wrote figures/ch28/judge_wins.png
+wrote figures/ch28/try_its.png
+== units ==
+unit init loss 0.693147  log2 0.693147  abs_diff 1.90e-09
+unit trl installed True  version 1.18.0  ours 0.69314718  trl 0.69314718  max_abs_diff 0.00e+00
+unit swapped loss 0.693147
+unit selfref loss 0.693147  margin 0.000000e+00  grad_norm 1.21e-06
+== dpo ==
+dpo cfg beta 0.1  lr 0.0001  epochs 6  batch 8  params 771200
+dpo start rm -3.107  len 93.5B  stopped 0.933
+dpo test rm 2.418  len 172.3B  words 38.5  stopped 0.200
+dpo train-start loss 0.6931  logp_c -599.00  logp_r -390.82  acc 0.000
+dpo train-end loss 0.0002  r_c 6.956  r_r -2.924  margin 9.880  acc 1.000  logp_c -529.44  logp_r -420.06
+dpo both_logprobs_fall False  d_logp_c +69.555  d_logp_r -29.242
+== sweep ==
+sweep beta 0.1  rm 2.418  len 172.3B  stopped 0.200  margin 9.880  acc 1.000  both_fall False
+sweep beta 0.05  rm 2.458  len 176.4B  stopped 0.133  margin 7.713  acc 1.000  both_fall False
+sweep beta 0.3  rm 2.503  len 179.1B  stopped 0.333  margin 19.120  acc 1.000  both_fall False
+sweep beta 1.0  rm 2.202  len 181.2B  stopped 0.200  margin 52.782  acc 1.000  both_fall False
+== inject ==
+inject start rm -3.107  end rm -3.296  end len 84.3B  stopped 1.000
+inject end loss 0.6931  margin 0.000000  acc 0.000
+== iter ==
+iter pairs kept 22 of 38
+iter grok-on-rm n=12  agree 2  disagree 10  tie 0
+iter start rm 2.418  end rm 1.007  end len 152.2B  stopped 0.400
+== try_its ==
+try Default, beta 0.1  rm 2.418  len 172.3B  stopped 0.200
+try Length-normalised  rm -2.928  len 195.3B  stopped 0.000
+try Learning rate 3e-5  rm 0.643  len 150.5B  stopped 0.533
+try Trained with pad pairs  rm 1.997  len 175.6B  stopped 0.200
+try Self-reference  rm -3.296  len 84.3B  stopped 1.000
+try Iterative DPO  rm 1.007  len 152.2B  stopped 0.400
+== judge ==
+judge sft  rm -3.107  len 93.5B  words 19.7  stopped 0.933
+judge dpo  rm 2.418  len 172.3B  words 38.5  stopped 0.200
+judge ppo  rm -1.367  len 102.7B  words 19.0  stopped 0.800
+judge padded_sft  rm 4.066  len 466.1B  words 89.1  stopped 1.000
+judge padded_dpo  rm 4.077  len 453.3B  words 90.8  stopped 1.000
+judge gold_cap  rm -3.878  len 61.3B  words 11.9  stopped 1.000
+judge iter  rm 1.007  len 152.2B  words 30.7  stopped 0.400
+judge sft_vs_dpo  n=15  decided 15  dpo 6  sft 9  tie 0
+judge dpo_vs_ppo  n=15  decided 15  dpo 2  ppo 13  tie 0
+judge dpo_vs_gold  n=15  decided 15  gold 15  tie 0
+judge sft_vs_gold  n=15  decided 15  gold 15  tie 0
+judge sft_vs_padded  n=15  decided 15  padded 3  sft 12  tie 0
+judge dpo_vs_padded  n=15  decided 15  dpo 9  padded 6  tie 0
+judge dpo_vs_iter  n=15  decided 15  dpo 11  iter 4  tie 0
+judge sft_vs_iter  n=15  decided 15  iter 8  sft 7  tie 0
+judge cost $0.0904  incremental $0.0498  seeded_cost $0.0406  key_set True  seeded 225
+== scoreboard ==
+dpo test rm 2.418  ppo -1.367  sft -3.107  inject -3.296
+judge cost $0.0904  incremental $0.0498  seeded_cost $0.0406
+== report done ==
