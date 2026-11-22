@@ -1,0 +1,62 @@
+{
+"e8305718ecc8ff5a": {
+"text": "neg",
+"tag": "sent-r6-015",
+"backend": "xai"
+},
+"6a434e4a270a83d3": {
+"text": "neg",
+"tag": "sent-r6-016",
+"backend": "xai"
+},
+"5bd91a862302ccbc": {
+"text": "neg",
+"tag": "sent-r6-017",
+"backend": "xai"
+},
+"9520a3f3fa40cb4c": {
+"text": "neg",
+"tag": "sent-r6-018",
+"backend": "xai"
+},
+"262d5094e2fed919": {
+"text": "mixed",
+"tag": "sent-r6-029",
+"backend": "xai"
+},
+"a39b62a9f5c0572c": {
+"text": "mixed",
+"tag": "sent-r6-030",
+"backend": "xai"
+},
+"db914e86ba5b5eea": {
+"text": "mixed",
+"tag": "sent-r6-031",
+"backend": "xai"
+},
+"1bddd70fdd22e786": {
+"text": "mixed",
+"tag": "sent-r6-032",
+"backend": "xai"
+},
+"48eb226c88922797": {
+"text": "pos",
+"tag": "sent-r6-001",
+"backend": "xai"
+},
+"e44a4b0510c293e3": {
+"text": "pos",
+"tag": "sent-r6-002",
+"backend": "xai"
+},
+"64a0b01d592dc256": {
+"text": "pos",
+"tag": "sent-r6-003",
+"backend": "xai"
+},
+"dca86994223ba330": {
+"text": "pos",
+"tag": "sent-r6-004",
+"backend": "xai"
+}
+}

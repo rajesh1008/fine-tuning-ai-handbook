@@ -9744,6 +9744,237 @@
   "note": "Juno Voice text-to-spectrogram model"
  },
  {
+  "chapter": 49,
+  "metric": "T_steps",
+  "value": 40,
+  "unit": "steps",
+  "note": "cosine schedule"
+ },
+ {
+  "chapter": 49,
+  "metric": "ae_recon_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "pixel judge on reconstructions"
+ },
+ {
+  "chapter": 49,
+  "metric": "ae_recon_mse",
+  "value": 0.0126,
+  "unit": "mse",
+  "note": "16 official plates"
+ },
+ {
+  "chapter": 49,
+  "metric": "cfg_0_exact",
+  "value": 0.0625,
+  "unit": "acc",
+  "note": "unconditional"
+ },
+ {
+  "chapter": 49,
+  "metric": "cfg_1_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "no extra guidance"
+ },
+ {
+  "chapter": 49,
+  "metric": "cfg_3_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "cfg_7_exact",
+  "value": 0.875,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "ddpm_best_loss",
+  "value": 0.0006,
+  "unit": "loss",
+  "note": "x0 target"
+ },
+ {
+  "chapter": 49,
+  "metric": "ddpm_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "x0 parameterization, 40 reverse steps"
+ },
+ {
+  "chapter": 49,
+  "metric": "ddpm_shape",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "ddpm_side",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "ddpm_species",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "ddpm_wall_s",
+  "value": 28.6,
+  "unit": "s",
+  "note": "CPU, two threads"
+ },
+ {
+  "chapter": 49,
+  "metric": "dit_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "latent DiT flow, 10 Euler steps"
+ },
+ {
+  "chapter": 49,
+  "metric": "eps_best_loss",
+  "value": 0.0349,
+  "unit": "loss",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "eps_exact",
+  "value": 0.0625,
+  "unit": "acc",
+  "note": "epsilon-parameterized DDPM, 400 steps"
+ },
+ {
+  "chapter": 49,
+  "metric": "flow_best_loss",
+  "value": 0.0715,
+  "unit": "loss",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "flow_exact_10",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "flow_exact_40",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "flow_exact_5",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "pixel flow, 5 Euler steps"
+ },
+ {
+  "chapter": 49,
+  "metric": "gold_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "pixel judge on the painted plates"
+ },
+ {
+  "chapter": 49,
+  "metric": "hosted_agree",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "hosted audit given the prompt"
+ },
+ {
+  "chapter": 49,
+  "metric": "hosted_agree_noinv",
+  "value": 0.0,
+  "unit": "frac",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "hosted_cost_usd",
+  "value": 0.0,
+  "unit": "USD",
+  "note": "recorded ticks; zero if the API returned no billed-tick field"
+ },
+ {
+  "chapter": 49,
+  "metric": "inject_best_loss",
+  "value": 0.0006,
+  "unit": "loss",
+  "note": "identical to the honest x0 DDPM checkpoint"
+ },
+ {
+  "chapter": 49,
+  "metric": "inject_exact",
+  "value": 0.0,
+  "unit": "acc",
+  "note": "same x0 weights, epsilon reverse formula"
+ },
+ {
+  "chapter": 49,
+  "metric": "inject_species",
+  "value": 0.25,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 49,
+  "metric": "params_ae",
+  "value": 11175,
+  "unit": "params",
+  "note": "4x spatial compression"
+ },
+ {
+  "chapter": 49,
+  "metric": "params_dit",
+  "value": 119364,
+  "unit": "params",
+  "note": "two-block 4x4 latent DiT"
+ },
+ {
+  "chapter": 49,
+  "metric": "params_unet",
+  "value": 52227,
+  "unit": "params",
+  "note": "pixel TinyUNet, ch=16"
+ },
+ {
+  "chapter": 49,
+  "metric": "params_unet_latent",
+  "value": 52516,
+  "unit": "params",
+  "note": "in_ch=4"
+ },
+ {
+  "chapter": 49,
+  "metric": "vram_flux_full_gb",
+  "value": 197.18,
+  "unit": "GB",
+  "note": "formula, 1024-token latent, not measured"
+ },
+ {
+  "chapter": 49,
+  "metric": "vram_sd15_full_gb",
+  "value": 14.17,
+  "unit": "GB",
+  "note": "formula, 1024-token latent, not measured"
+ },
+ {
   "chapter": 53,
   "metric": "awq_int4_g128_all",
   "value": 0.172,
@@ -13669,5 +13900,229 @@
   "value": 1.0,
   "unit": "rate",
   "note": "train weeks 1-3, test week 4"
+ },
+ {
+  "chapter": 65,
+  "metric": "canary_n8_acc",
+  "value": 0.375,
+  "unit": "rate",
+  "note": "official 8-row week-5 canary"
+ },
+ {
+  "chapter": 65,
+  "metric": "canary_n8_power",
+  "value": 0.372,
+  "unit": "rate",
+  "note": "approx power for a 1.00 vs 0.75 drop"
+ },
+ {
+  "chapter": 65,
+  "metric": "dose_base_pass_at_1",
+  "value": 0.5375,
+  "unit": "rate",
+  "note": "constructed sampler, 20 items, 8 samples"
+ },
+ {
+  "chapter": 65,
+  "metric": "dose_base_pass_at_8",
+  "value": 1.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 65,
+  "metric": "dose_crossover_k",
+  "value": 4,
+  "unit": "count",
+  "note": "base and sharp pass@k cross at k=4"
+ },
+ {
+  "chapter": 65,
+  "metric": "dose_sharp_pass_at_1",
+  "value": 0.6937,
+  "unit": "rate",
+  "note": "constructed sampler, collapses heavy cats"
+ },
+ {
+  "chapter": 65,
+  "metric": "dose_sharp_pass_at_8",
+  "value": 0.8,
+  "unit": "rate",
+  "note": "flattened after the collapse"
+ },
+ {
+  "chapter": 65,
+  "metric": "extractive_leftover_leak",
+  "value": 0,
+  "unit": "flag",
+  "note": "weeks 5 and 6 extractive digests"
+ },
+ {
+  "chapter": 65,
+  "metric": "fresh_hash_gate",
+  "value": 0,
+  "unit": "flag",
+  "note": "leaked file held by hidden hash 84dcdd88d9a3"
+ },
+ {
+  "chapter": 65,
+  "metric": "hidden_only_gate",
+  "value": 1,
+  "unit": "flag",
+  "note": "leaked file passes if training hashes are omitted"
+ },
+ {
+  "chapter": 65,
+  "metric": "hop_honest_pass_at_1_T1",
+  "value": 0.4167,
+  "unit": "rate",
+  "note": "stuck at single-fact items for every k"
+ },
+ {
+  "chapter": 65,
+  "metric": "hop_honest_pass_at_1_T2",
+  "value": 0.7604,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 65,
+  "metric": "hop_honest_pass_at_8_T2",
+  "value": 0.9167,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 65,
+  "metric": "hop_honest_stale_leak_T2",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 65,
+  "metric": "hop_stale_stale_leak_T2",
+  "value": 0.1667,
+  "unit": "rate",
+  "note": "fails lookup.stale_leak floor"
+ },
+ {
+  "chapter": 65,
+  "metric": "hosted_calls",
+  "value": 12,
+  "unit": "count",
+  "note": "week-6 compact board"
+ },
+ {
+  "chapter": 65,
+  "metric": "hosted_completion_tokens",
+  "value": 12,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 65,
+  "metric": "hosted_prompt_tokens",
+  "value": 2727,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 65,
+  "metric": "hosted_week6_n12_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "same 12 identifiers as production slice"
+ },
+ {
+  "chapter": 65,
+  "metric": "leak_week5_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "trained on the hidden board"
+ },
+ {
+  "chapter": 65,
+  "metric": "leak_week5_delta",
+  "value": 0.275,
+  "unit": "rate",
+  "note": "paired difference vs production, CI excludes 0"
+ },
+ {
+  "chapter": 65,
+  "metric": "leak_week5_mcnemar_p",
+  "value": 0.001,
+  "unit": "rate",
+  "note": "b_only=0, c_only=11"
+ },
+ {
+  "chapter": 65,
+  "metric": "leak_week6_acc",
+  "value": 0.85,
+  "unit": "rate",
+  "note": "paired CI includes 0 vs production 0.775"
+ },
+ {
+  "chapter": 65,
+  "metric": "n_for_80pct_power",
+  "value": 24,
+  "unit": "count",
+  "note": "smallest n for 80 percent power, 1.00 vs 0.75"
+ },
+ {
+  "chapter": 65,
+  "metric": "prod_week6_n12_acc",
+  "value": 0.8333,
+  "unit": "rate",
+  "note": "same 12 identifiers as hosted board"
+ },
+ {
+  "chapter": 65,
+  "metric": "week4_indomain_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "production TF-IDF, seed 64"
+ },
+ {
+  "chapter": 65,
+  "metric": "week5_heldout_acc",
+  "value": 0.725,
+  "unit": "rate",
+  "note": "hidden board, same as chapter 64"
+ },
+ {
+  "chapter": 65,
+  "metric": "week5_inversions",
+  "value": 5,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 65,
+  "metric": "week5_inversions_unflagged",
+  "value": 0,
+  "unit": "count",
+  "note": "flag 0.60"
+ },
+ {
+  "chapter": 65,
+  "metric": "week6_fresh_acc",
+  "value": 0.775,
+  "unit": "rate",
+  "note": "Harrogate wording, never in honest training"
+ },
+ {
+  "chapter": 65,
+  "metric": "week6_inversions",
+  "value": 2,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 65,
+  "metric": "week6_inversions_unflagged",
+  "value": 0,
+  "unit": "count",
+  "note": "flag 0.60"
  }
 ]

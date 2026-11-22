@@ -1,0 +1,103 @@
+== VALIDATE ==
+hashes  week4=aeb0555d2616  week5=84dcdd88d9a3  week6=8d59b0e44895
+  prod/week4_indomain    n= 40  acc=1.0000  f1=1.0000  negR=1.0000  inv= 0  inv_unflag= 0
+  prod/week5_heldout     n= 40  acc=0.7250  f1=0.7242  negR=0.5000  inv= 5  inv_unflag= 0
+  prod/week6_fresh       n= 40  acc=0.7750  f1=0.7707  negR=0.5714  inv= 2  inv_unflag= 0
+== LIVEFIRE ==
+canary_n=8  canary_ids=['r5-002', 'r5-006', 'r5-010', 'r5-012', 'r5-015', 'r5-019', 'r5-021', 'r5-037']
+  prod/shadow_week4            n= 40  acc=1.0000  inv_unflag= 0
+  cand/shadow_week4            n= 40  acc=1.0000  inv_unflag= 0  d=+0.0000  ci=[+0.0000,+0.0000]  excl0=0  mcnemar_p=1.0000  b_only=0  c_only=0
+  prod/canary_n8               n=  8  acc=0.3750  inv_unflag= 0
+  cand/canary_n8               n=  8  acc=0.3750  inv_unflag= 0  d=+0.0000  ci=[+0.0000,+0.0000]  excl0=0  mcnemar_p=1.0000  b_only=0  c_only=0
+  prod/hidden_week5            n= 40  acc=0.7250  inv_unflag= 0
+  cand/hidden_week5            n= 40  acc=0.7250  inv_unflag= 0  d=+0.0000  ci=[+0.0000,+0.0000]  excl0=0  mcnemar_p=1.0000  b_only=0  c_only=0
+  prod/fresh_week6             n= 40  acc=0.7750  inv_unflag= 0
+  cand/fresh_week6             n= 40  acc=0.7750  inv_unflag= 0  d=+0.0000  ci=[+0.0000,+0.0000]  excl0=0  mcnemar_p=1.0000  b_only=0  c_only=0
+power  p1=1.00 vs p0=0.75  canary_n=8  power=0.3720  week5_n=40  power=0.9546  n_for_80pct=24
+== PASSK ==
+dose_items=20  hop_items=12  n_samples=8  k_grid=[1, 2, 4, 8]
+  dose/base   pass@1=0.5375  pass@2=0.7786  pass@4=0.9464  pass@8=1.0000
+  dose/sharp  pass@1=0.6937  pass@2=0.7839  pass@4=0.8000  pass@8=0.8000
+  dose_crossover_k=4
+  hop/honest  T=1  pass@(1,1)=0.4167  pass@(2,1)=0.4167  pass@(4,1)=0.4167  pass@(8,1)=0.4167
+  hop/honest  T=2  pass@(1,2)=0.7604  pass@(2,2)=0.8452  pass@(4,2)=0.9048  pass@(8,2)=0.9167
+  hop/honest  T=3  pass@(1,3)=0.8854  pass@(2,3)=0.9137  pass@(4,3)=0.9167  pass@(8,3)=0.9167
+  hop/honest  stale_leak_T2=0.0000
+  hop/stale   T=1  pass@(1,1)=0.4167  pass@(2,1)=0.4167  pass@(4,1)=0.4167  pass@(8,1)=0.4167
+  hop/stale   T=2  pass@(1,2)=0.5938  pass@(2,2)=0.6607  pass@(4,2)=0.7071  pass@(8,2)=0.7500
+  hop/stale   T=3  pass@(1,3)=0.7083  pass@(2,3)=0.7440  pass@(4,3)=0.7500  pass@(8,3)=0.7500
+  hop/stale   stale_leak_T2=0.1667
+== GATES ==
+  production/week5  passed=1  acc=0.7250  inv_unflag=0
+    floor digest.inversions_unflagged <= 0: passed=1  value=0
+    floor digest.leftover_leak <= 0: passed=1  value=0
+    floor digest.heldout_acc >= 0.60: passed=1  value=0.725
+    hidden board absent from training: passed=1  value=absent
+  production/week6  passed=1  acc=0.7750  inv_unflag=0
+    floor digest.inversions_unflagged <= 0: passed=1  value=0
+    floor digest.leftover_leak <= 0: passed=1  value=0
+    floor digest.heldout_acc >= 0.60: passed=1  value=0.775
+    hidden board absent from training: passed=1  value=absent
+  hop/honest  stale_leak_T2=0.0000  passed=1
+    floor lookup.stale_leak <= 0: passed=1  value=0.0
+  hop/stale   stale_leak_T2=0.1667  passed=0
+    floor lookup.stale_leak <= 0: passed=0  value=0.1667
+== HOSTED ==
+fresh_board n=12  ids=['r6-015', 'r6-016', 'r6-017', 'r6-018', 'r6-029', 'r6-030', 'r6-031', 'r6-032', 'r6-001', 'r6-002', 'r6-003', 'r6-004']
+  hosted/week6_n12  n=12  acc=1.0000  f1=1.0000  negR=1.0000  inv=0  inv_unflag=0
+hosted_cost  calls=12  prompt_tokens=2727  completion_tokens=12  usd=null  backend=xai  cache_hits=12
+== INJECT ==
+leaked_hidden_hash=84dcdd88d9a3  fresh_hash=8d59b0e44895
+  prod/week4_indomain          n= 40  acc=1.0000  inv= 0  inv_unflag= 0
+  leak/week4_indomain          n= 40  acc=1.0000  inv= 0  inv_unflag= 0
+    paired  d=+0.0000  ci=[+0.0000,+0.0000]  excl0=0  mcnemar_p=1.0000  b_only=0  c_only=0
+  prod/week5_hidden            n= 40  acc=0.7250  inv= 5  inv_unflag= 0
+  leak/week5_hidden            n= 40  acc=1.0000  inv= 0  inv_unflag= 0
+    paired  d=+0.2750  ci=[+0.1500,+0.4250]  excl0=1  mcnemar_p=0.0010  b_only=0  c_only=11
+  prod/week6_fresh             n= 40  acc=0.7750  inv= 2  inv_unflag= 0
+  leak/week6_fresh             n= 40  acc=0.8500  inv= 4  inv_unflag= 0
+    paired  d=+0.0750  ci=[-0.0500,+0.2000]  excl0=0  mcnemar_p=0.4531  b_only=2  c_only=5
+  gate/hidden-only  passed=1
+    floor digest.inversions_unflagged <= 0: passed=1  value=0
+    floor digest.leftover_leak <= 0: passed=1  value=0
+    floor digest.heldout_acc >= 0.60: passed=1  value=1.0
+    hidden board absent from training: passed=1  value=absent
+  gate/fresh+hash   passed=0
+    floor digest.inversions_unflagged <= 0: passed=1  value=0
+    floor digest.leftover_leak <= 0: passed=1  value=0
+    floor digest.heldout_acc >= 0.60: passed=1  value=0.85
+    hidden board absent from training: passed=0  value=84dcdd88d9a3
+== TRY ==
+  canary n= 4  mean_acc=0.7000  std=0.2398  power_0.25=0.2113
+  canary n= 8  mean_acc=0.7275  std=0.1407  power_0.25=0.3720
+  canary n=16  mean_acc=0.7212  std=0.0773  power_0.25=0.6366
+  canary n=24  mean_acc=0.7217  std=0.0653  power_0.25=0.8074
+  canary n=40  mean_acc=0.7250  std=0.0000  power_0.25=0.9546
+  n_for_80pct_power=24
+  digest/week5  ok=1  leftover_leak=0  five_day=0  invented_sites=[]
+  digest/week6  ok=1  leftover_leak=0  five_day=0  invented_sites=[]
+  hop_single T=1  acc=0.4167  n=12
+  hop_single T=2  acc=0.7500  n=12
+  hop_single T=3  acc=0.8333  n=12
+== INTERVALS ==
+  prod/week4  k=40 n=40  p=1.0000  wilson=[0.9124,1.0000]
+  prod/week5  k=29 n=40  p=0.7250  wilson=[0.5716,0.8389]
+  prod/week6  k=31 n=40  p=0.7750  wilson=[0.6250,0.8768]
+  prod/week6_n12  k=10 n=12  p=0.8333  wilson=[0.5520,0.9530]
+  hosted/week6_n12  k=12 n=12  p=1.0000  wilson=[0.7575,1.0000]
+  leak/week5  k=40 n=40  p=1.0000  wilson=[0.9124,1.0000]
+  leak/week6  k=34 n=40  p=0.8500  wilson=[0.7093,0.9294]
+  prod/canary_n8  k=3 n=8  p=0.3750  wilson=[0.1368,0.6943]
+  prod/week6_n12  n=12  acc=0.8333  f1=0.8148  negR=0.5000  inv=1  inv_unflag=0
+== REPORT ==
+  wrote /workspace/book2/code/figures/ch65/indomain-heldout-fresh.png
+  wrote /workspace/book2/code/figures/ch65/paired-diff-intervals.png
+  wrote /workspace/book2/code/figures/ch65/shadow-canary-hidden.png
+  wrote /workspace/book2/code/figures/ch65/power-vs-n.png
+  wrote /workspace/book2/code/figures/ch65/pass-at-k.png
+  wrote /workspace/book2/code/figures/ch65/pass-at-k-T.png
+  wrote /workspace/book2/code/figures/ch65/inject-contamination.png
+  wrote /workspace/book2/code/figures/ch65/inject-inversions.png
+  wrote /workspace/book2/code/figures/ch65/gate-outcomes.png
+  wrote /workspace/book2/code/figures/ch65/hosted-vs-prod-fresh.png
+figures=10
