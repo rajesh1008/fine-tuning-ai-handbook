@@ -1,0 +1,534 @@
+[
+ {
+  "chapter": 53,
+  "metric": "scribe_params",
+  "value": 14067712,
+  "unit": "params",
+  "note": "Merged Chapter 24 Juno Scribe LoRA r=8 on Pythia-14M"
+ },
+ {
+  "chapter": 53,
+  "metric": "params_embed",
+  "value": 6438912,
+  "unit": "params",
+  "note": "Input embeddings"
+ },
+ {
+  "chapter": 53,
+  "metric": "params_head",
+  "value": 6438912,
+  "unit": "params",
+  "note": "Output head"
+ },
+ {
+  "chapter": 53,
+  "metric": "params_linear",
+  "value": 1179648,
+  "unit": "params",
+  "note": "Body Linear weights"
+ },
+ {
+  "chapter": 53,
+  "metric": "params_norm",
+  "value": 10240,
+  "unit": "params",
+  "note": "Norm scales and biases"
+ },
+ {
+  "chapter": 53,
+  "metric": "scribe_fp32_ppl",
+  "value": 892.714115828481,
+  "unit": "ppl",
+  "note": "Teacher-forced PPL on 64 held-out notes"
+ },
+ {
+  "chapter": 53,
+  "metric": "scribe_fp32_format",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "Shipped merged model, fp32 inference"
+ },
+ {
+  "chapter": 53,
+  "metric": "scribe_fp32_all",
+  "value": 0.375,
+  "unit": "fraction",
+  "note": "Shipped merged model, fp32 inference"
+ },
+ {
+  "chapter": 53,
+  "metric": "int8_g64_ppl",
+  "value": 886.3391546887151,
+  "unit": "ppl",
+  "note": "INT8 group-64, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int8_g64_format",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "INT8 group-64, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int8_g64_all",
+  "value": 0.406,
+  "unit": "fraction",
+  "note": "INT8 group-64, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int8_g64_bpw",
+  "value": 29.9927209200757,
+  "unit": "bits",
+  "note": "Whole-model average including unquantised leftovers"
+ },
+ {
+  "chapter": 53,
+  "metric": "int8_g64_logit_max",
+  "value": 1.064378261566162,
+  "unit": "logit",
+  "note": "INT8 group-64, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int4_g64_ppl",
+  "value": 1119.246223087428,
+  "unit": "ppl",
+  "note": "INT4 group-64, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int4_g64_format",
+  "value": 0.812,
+  "unit": "fraction",
+  "note": "INT4 group-64, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int4_g64_all",
+  "value": 0.234,
+  "unit": "fraction",
+  "note": "INT4 group-64, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int4_g64_bpw",
+  "value": 29.657300917164072,
+  "unit": "bits",
+  "note": "Whole-model average including unquantised leftovers"
+ },
+ {
+  "chapter": 53,
+  "metric": "int4_g64_logit_max",
+  "value": 18.691347122192383,
+  "unit": "logit",
+  "note": "INT4 group-64, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int4_tensor_ppl",
+  "value": 158038.67145992865,
+  "unit": "ppl",
+  "note": "INT4 per-tensor, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int4_tensor_format",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "INT4 per-tensor, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int4_tensor_all",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "INT4 per-tensor, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "int4_tensor_bpw",
+  "value": 29.63636446353181,
+  "unit": "bits",
+  "note": "Whole-model average including unquantised leftovers"
+ },
+ {
+  "chapter": 53,
+  "metric": "int4_tensor_logit_max",
+  "value": 32.369712829589844,
+  "unit": "logit",
+  "note": "INT4 per-tensor, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "gptq_int4_g128_ppl",
+  "value": 930.7972219315927,
+  "unit": "ppl",
+  "note": "GPTQ INT4 group-128, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "gptq_int4_g128_format",
+  "value": 0.984,
+  "unit": "fraction",
+  "note": "GPTQ INT4 group-128, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "gptq_int4_g128_all",
+  "value": 0.469,
+  "unit": "fraction",
+  "note": "GPTQ INT4 group-128, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "gptq_int4_g128_bpw",
+  "value": 29.644198573300336,
+  "unit": "bits",
+  "note": "Whole-model average including unquantised leftovers"
+ },
+ {
+  "chapter": 53,
+  "metric": "gptq_int4_g128_logit_max",
+  "value": 10.88394832611084,
+  "unit": "logit",
+  "note": "GPTQ INT4 group-128, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "awq_int4_g128_ppl",
+  "value": 1135.1091547499645,
+  "unit": "ppl",
+  "note": "AWQ INT4 group-128, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "awq_int4_g128_format",
+  "value": 0.734,
+  "unit": "fraction",
+  "note": "AWQ INT4 group-128, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "awq_int4_g128_all",
+  "value": 0.172,
+  "unit": "fraction",
+  "note": "AWQ INT4 group-128, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "awq_int4_g128_bpw",
+  "value": 29.644198573300336,
+  "unit": "bits",
+  "note": "Whole-model average including unquantised leftovers"
+ },
+ {
+  "chapter": 53,
+  "metric": "awq_int4_g128_logit_max",
+  "value": 15.917557716369629,
+  "unit": "logit",
+  "note": "AWQ INT4 group-128, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "nf4_dq_ppl",
+  "value": 790.0292573616555,
+  "unit": "ppl",
+  "note": "NF4 with double quantisation, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "nf4_dq_format",
+  "value": 0.891,
+  "unit": "fraction",
+  "note": "NF4 with double quantisation, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "nf4_dq_all",
+  "value": 0.391,
+  "unit": "fraction",
+  "note": "NF4 with double quantisation, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "nf4_dq_bpw",
+  "value": 29.646982821371378,
+  "unit": "bits",
+  "note": "Whole-model average including unquantised leftovers"
+ },
+ {
+  "chapter": 53,
+  "metric": "nf4_dq_logit_max",
+  "value": 13.569085121154785,
+  "unit": "logit",
+  "note": "NF4 with double quantisation, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "q4_0_ppl",
+  "value": 926.6779456130014,
+  "unit": "ppl",
+  "note": "ggml Q4_0, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "q4_0_format",
+  "value": 0.984,
+  "unit": "fraction",
+  "note": "ggml Q4_0, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "q4_0_all",
+  "value": 0.328,
+  "unit": "fraction",
+  "note": "ggml Q4_0, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "q4_0_bpw",
+  "value": 29.67826466734605,
+  "unit": "bits",
+  "note": "Whole-model average including unquantised leftovers"
+ },
+ {
+  "chapter": 53,
+  "metric": "q4_0_logit_max",
+  "value": 14.724149703979492,
+  "unit": "logit",
+  "note": "ggml Q4_0, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "mxfp4_ppl",
+  "value": 1169.1648347711034,
+  "unit": "ppl",
+  "note": "MXFP4, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "mxfp4_format",
+  "value": 0.031,
+  "unit": "fraction",
+  "note": "MXFP4, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "mxfp4_all",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "MXFP4, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "mxfp4_bpw",
+  "value": 29.657300917164072,
+  "unit": "bits",
+  "note": "Whole-model average including unquantised leftovers"
+ },
+ {
+  "chapter": 53,
+  "metric": "mxfp4_logit_max",
+  "value": 19.07506561279297,
+  "unit": "logit",
+  "note": "MXFP4, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "nvfp4_ppl",
+  "value": 1005.0033923682461,
+  "unit": "ppl",
+  "note": "NVFP4, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "nvfp4_format",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": "NVFP4, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "nvfp4_all",
+  "value": 0.469,
+  "unit": "fraction",
+  "note": "NVFP4, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "nvfp4_bpw",
+  "value": 29.67831926044548,
+  "unit": "bits",
+  "note": "Whole-model average including unquantised leftovers"
+ },
+ {
+  "chapter": 53,
+  "metric": "nvfp4_logit_max",
+  "value": 16.449190139770508,
+  "unit": "logit",
+  "note": "NVFP4, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "ternary_ptq_ppl",
+  "value": 26044.41717697859,
+  "unit": "ppl",
+  "note": "Absmean ternary PTQ, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "ternary_ptq_format",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Absmean ternary PTQ, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "ternary_ptq_all",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Absmean ternary PTQ, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "ternary_ptq_bpw",
+  "value": 29.433865009462803,
+  "unit": "bits",
+  "note": "Whole-model average including unquantised leftovers"
+ },
+ {
+  "chapter": 53,
+  "metric": "ternary_ptq_logit_max",
+  "value": 25.68830680847168,
+  "unit": "logit",
+  "note": "Absmean ternary PTQ, head left in fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "inject_ppl",
+  "value": 1765054.3888323023,
+  "unit": "ppl",
+  "note": "Asymmetric INT4 group-64 with flipped zero-point"
+ },
+ {
+  "chapter": 53,
+  "metric": "inject_format",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Flipped zero-point"
+ },
+ {
+  "chapter": 53,
+  "metric": "inject_all",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Flipped zero-point"
+ },
+ {
+  "chapter": 53,
+  "metric": "inject_weight_rmse",
+  "value": 0.030753731825741933,
+  "unit": "rmse",
+  "note": "Flipped zero-point"
+ },
+ {
+  "chapter": 53,
+  "metric": "ok_asy_ppl",
+  "value": 1072.5543729822716,
+  "unit": "ppl",
+  "note": "Correct asymmetric INT4 group-64"
+ },
+ {
+  "chapter": 53,
+  "metric": "ok_asy_format",
+  "value": 0.891,
+  "unit": "fraction",
+  "note": "Correct asymmetric INT4 group-64"
+ },
+ {
+  "chapter": 53,
+  "metric": "bitnet_fp32_val",
+  "value": 1.3080940246582031,
+  "unit": "nll",
+  "note": "Tiny Wren, fp32"
+ },
+ {
+  "chapter": 53,
+  "metric": "bitnet_native_val",
+  "value": 2.0339903831481934,
+  "unit": "nll",
+  "note": "Tiny Wren, BitLinear trained"
+ },
+ {
+  "chapter": 53,
+  "metric": "bitnet_ptq_val",
+  "value": 3.518885850906372,
+  "unit": "nll",
+  "note": "Tiny Wren, fp32 then absmean snap"
+ },
+ {
+  "chapter": 53,
+  "metric": "bitnet_zero_frac",
+  "value": 0.3125678168402778,
+  "unit": "fraction",
+  "note": "Fraction of ternary weights that landed on 0"
+ },
+ {
+  "chapter": 53,
+  "metric": "int8_outlier_frac",
+  "value": 0.1150541759672619,
+  "unit": "fraction",
+  "note": "Mean fraction of outlier features at threshold 6.0"
+ },
+ {
+  "chapter": 53,
+  "metric": "int8_mixed_rmse",
+  "value": 0.003152920037109652,
+  "unit": "rmse",
+  "note": "LLM.int8()-style mixed matmul"
+ },
+ {
+  "chapter": 53,
+  "metric": "int8_naive_rmse",
+  "value": 0.009274444376463483,
+  "unit": "rmse",
+  "note": "Naive INT8 matmul including outliers"
+ },
+ {
+  "chapter": 53,
+  "metric": "offload_disk_s",
+  "value": 0.01203303100191988,
+  "unit": "s",
+  "note": "Layer-by-layer memmap load of the 14M weights"
+ },
+ {
+  "chapter": 53,
+  "metric": "offload_ram_s",
+  "value": 0.002372777002165094,
+  "unit": "s",
+  "note": "In-RAM walk of the same tensors"
+ },
+ {
+  "chapter": 53,
+  "metric": "offload_ratio",
+  "value": 5.071286088385073,
+  "unit": "ratio",
+  "note": "Disk-backed load over in-RAM walk"
+ },
+ {
+  "chapter": 53,
+  "metric": "envelope_70b_w4_disk_gb",
+  "value": 0.0,
+  "unit": "GB",
+  "note": "70B W4, seq 2048, 24 GiB GPU + 64 GiB CPU, leftover weights on disk"
+ },
+ {
+  "chapter": 53,
+  "metric": "envelope_70b_w4_80_disk_gb",
+  "value": 0.0,
+  "unit": "GB",
+  "note": "70B W4, seq 2048, 80 GiB GPU + 256 GiB CPU"
+ }
+]

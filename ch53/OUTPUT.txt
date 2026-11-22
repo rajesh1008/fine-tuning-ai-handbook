@@ -1,0 +1,388 @@
+######## ch53/formats.py
+== e2m1-levels ==
+E2M1 0.0, 0.5, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0
+== fp-roundtrip ==
+normal fp32  rmse 0.000000  max_abs 0.000000  stored 131072  fp32 131072  ratio 1.0000
+outlier fp32  rmse 0.000000  max_abs 0.000000  stored 131072  fp32 131072  ratio 1.0000
+normal fp16  rmse 0.000207  max_abs 0.000976  stored 65536  fp32 131072  ratio 0.5000
+outlier fp16  rmse 0.000206  max_abs 0.000974  stored 65536  fp32 131072  ratio 0.5000
+normal bf16  rmse 0.001669  max_abs 0.007800  stored 65536  fp32 131072  ratio 0.5000
+outlier bf16  rmse 0.001655  max_abs 0.011982  stored 65536  fp32 131072  ratio 0.5000
+normal fp8_e4m3  rmse 0.026526  max_abs 0.156720  stored 32768  fp32 131072  ratio 0.2500
+outlier fp8_e4m3  rmse 0.026513  max_abs 0.160204  stored 32768  fp32 131072  ratio 0.2500
+normal fp8_e5m2  rmse 0.053236  max_abs 0.343280  stored 32768  fp32 131072  ratio 0.2500
+outlier fp8_e5m2  rmse 0.052627  max_abs 0.437304  stored 32768  fp32 131072  ratio 0.2500
+normal mxfp4  rmse 0.202041  max_abs 1.499986  stored 17408  fp32 131072  ratio 0.1328
+outlier mxfp4  rmse 0.202542  max_abs 1.562696  stored 17408  fp32 131072  ratio 0.1328
+normal nvfp4  rmse 0.095429  max_abs 0.570673  stored 18436  fp32 131072  ratio 0.1407
+outlier nvfp4  rmse 0.095424  max_abs 0.521131  stored 18436  fp32 131072  ratio 0.1407
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 5819.57it/s]
+== param-bill ==
+params embed 6438912  frac 0.4577
+params head 6438912  frac 0.4577
+params linear 1179648  frac 0.0839
+params norm 10240  frac 0.0007
+params other 0  frac 0.0000
+params total 14067712  fp32_bytes 56270848
+== fp32-baseline ==
+ppl 892.7141  tokens 8423
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 6963.17it/s]
+== fp16 ==
+layers 24  weight_rmse 0.000011  packed 2359296  rest_plus_packed 53883904  ppl 892.6732  logit_max 0.046055  logit_rmse 0.003592  argmax 1.0000
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7335.40it/s]
+== bf16 ==
+layers 24  weight_rmse 0.000088  packed 2359296  rest_plus_packed 53883904  ppl 893.1878  logit_max 0.428333  logit_rmse 0.029620  argmax 1.0000
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7745.34it/s]
+== fp8_e4m3 ==
+layers 24  weight_rmse 0.001457  packed 1179648  rest_plus_packed 52704256  ppl 973.9535  logit_max 6.210824  logit_rmse 0.587593  argmax 0.7778
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7532.66it/s]
+== fp8_e5m2 ==
+layers 24  weight_rmse 0.002796  packed 1179648  rest_plus_packed 52704256  ppl 977.2276  logit_max 9.651821  logit_rmse 0.872958  argmax 0.6465
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 13185.82it/s]
+== mxfp4 ==
+layers 24  weight_rmse 0.009954  packed 626688  rest_plus_packed 52151296  ppl 1169.1648  logit_max 19.075066  logit_rmse 2.621202  argmax 0.3232
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7148.21it/s]
+== nvfp4 ==
+layers 24  weight_rmse 0.005206  packed 663648  rest_plus_packed 52188256  ppl 1005.0034  logit_max 16.449190  logit_rmse 1.590985  argmax 0.4444
+######## ch53/integer.py
+== unit-maps ==
+tensor mean 0.6967  min -0.9375  max 2.3406
+int8_sym_tensor  rmse 0.005303  max_abs 0.009215  stored 8194  fp32 32768  ratio 0.2501
+int8_asy_tensor  rmse 0.003710  max_abs 0.006428  stored 8195  fp32 32768  ratio 0.2501
+int8_sym_channel  rmse 0.004019  max_abs 0.009002  stored 8448  fp32 32768  ratio 0.2578
+int8_asy_channel  rmse 0.002410  max_abs 0.005595  stored 8576  fp32 32768  ratio 0.2617
+int8_sym_g32  rmse 0.003485  max_abs 0.009002  stored 8704  fp32 32768  ratio 0.2656
+int8_sym_g128  rmse 0.004019  max_abs 0.009002  stored 8320  fp32 32768  ratio 0.2539
+int4_sym_tensor  rmse 0.096345  max_abs 0.167184  stored 4098  fp32 32768  ratio 0.1251
+int4_asy_tensor  rmse 0.062336  max_abs 0.109268  stored 4099  fp32 32768  ratio 0.1251
+int4_sym_channel  rmse 0.072838  max_abs 0.166015  stored 4352  fp32 32768  ratio 0.1328
+int4_asy_channel  rmse 0.040713  max_abs 0.096641  stored 4480  fp32 32768  ratio 0.1367
+int4_sym_g32  rmse 0.063110  max_abs 0.164696  stored 4608  fp32 32768  ratio 0.1406
+int4_sym_g64  rmse 0.067669  max_abs 0.164696  stored 4352  fp32 32768  ratio 0.1328
+int4_sym_g128  rmse 0.072838  max_abs 0.166015  stored 4224  fp32 32768  ratio 0.1289
+int4_asy_g64  rmse 0.036604  max_abs 0.122662  stored 4480  fp32 32768  ratio 0.1367
+int4_asy_g64_broken  rmse 1.586506  max_abs 2.450417  stored 4480  fp32 32768  ratio 0.1367
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 11553.30it/s]
+== group-sweep ==
+weight gpt_neox.layers.0.mlp.dense_h_to_4h  shape (512, 128)  mean -0.00027  std 0.02862
+w8_g16  rmse 0.000133  max_abs 0.000504  stored 73728  fp32 262144  ratio 0.2812
+w8_g32  rmse 0.000151  max_abs 0.000510  stored 69632  fp32 262144  ratio 0.2656
+w8_g64  rmse 0.000166  max_abs 0.000514  stored 67584  fp32 262144  ratio 0.2578
+w8_g128  rmse 0.000181  max_abs 0.000536  stored 66560  fp32 262144  ratio 0.2539
+w8_g256  rmse 0.000181  max_abs 0.000536  stored 66560  fp32 262144  ratio 0.2539
+w8_g128  rmse 0.000181  max_abs 0.000536  stored 66560  fp32 262144  ratio 0.2539
+w4_g16  rmse 0.002425  max_abs 0.008770  stored 40960  fp32 262144  ratio 0.1562
+w4_g32  rmse 0.002744  max_abs 0.009031  stored 36864  fp32 262144  ratio 0.1406
+w4_g64  rmse 0.003032  max_abs 0.009641  stored 34816  fp32 262144  ratio 0.1328
+w4_g128  rmse 0.003285  max_abs 0.009641  stored 33792  fp32 262144  ratio 0.1289
+w4_g256  rmse 0.003285  max_abs 0.009641  stored 33792  fp32 262144  ratio 0.1289
+w4_g128  rmse 0.003285  max_abs 0.009641  stored 33792  fp32 262144  ratio 0.1289
+######## ch53/int8_llm.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 8000.58it/s]
+== int8-fp32-ref ==
+ppl 892.7141
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 9176.32it/s]
+== int8_tensor ==
+layers 24  weight_rmse 0.001339  packed 1179696  total_stored 52704304  ppl 918.8221  logit_max 7.649879  argmax 0.7071
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7928.74it/s]
+== int8_channel ==
+layers 24  weight_rmse 0.000287  packed 1190400  total_stored 52715008  ppl 907.5740  logit_max 1.069744  argmax 0.9697
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7808.13it/s]
+== int8_g64 ==
+layers 24  weight_rmse 0.000262  packed 1216512  total_stored 52741120  ppl 886.3392  logit_max 1.064378  argmax 0.9394
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 9745.55it/s]
+== int8_g128 ==
+layers 24  weight_rmse 0.000282  packed 1198080  total_stored 52722688  ppl 902.2217  logit_max 1.048568  argmax 0.9394
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 6810.54it/s]
+== int8_asy_tensor ==
+layers 24  weight_rmse 0.001278  packed 1179720  total_stored 52704328  ppl 893.0210  logit_max 7.409179  argmax 0.6465
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 8614.86it/s]
+== outliers ==
+gpt_neox.layers.0.attention.query_key_value  cols 128  mean_outliers 55.44  frac 0.4331  amax 13.885  mixed_rmse 0.005703  naive_rmse 0.010379
+gpt_neox.layers.0.attention.dense  cols 128  mean_outliers 0.00  frac 0.0000  amax 2.325  mixed_rmse 0.000256  naive_rmse 0.000256
+gpt_neox.layers.0.mlp.dense_h_to_4h  cols 128  mean_outliers 12.31  frac 0.0962  amax 14.695  mixed_rmse 0.004291  naive_rmse 0.006136
+gpt_neox.layers.0.mlp.dense_4h_to_h  cols 512  mean_outliers 0.00  frac 0.0000  amax 2.879  mixed_rmse 0.001087  naive_rmse 0.001087
+gpt_neox.layers.1.attention.query_key_value  cols 128  mean_outliers 25.00  frac 0.1953  amax 19.519  mixed_rmse 0.006382  naive_rmse 0.015852
+gpt_neox.layers.1.attention.dense  cols 128  mean_outliers 0.00  frac 0.0000  amax 1.722  mixed_rmse 0.000399  naive_rmse 0.000399
+gpt_neox.layers.1.mlp.dense_h_to_4h  cols 128  mean_outliers 28.56  frac 0.2231  amax 14.596  mixed_rmse 0.004616  naive_rmse 0.007921
+gpt_neox.layers.1.mlp.dense_4h_to_h  cols 512  mean_outliers 1.00  frac 0.0020  amax 6.216  mixed_rmse 0.000971  naive_rmse 0.001157
+gpt_neox.layers.2.attention.query_key_value  cols 128  mean_outliers 11.56  frac 0.0903  amax 13.419  mixed_rmse 0.006255  naive_rmse 0.010107
+gpt_neox.layers.2.attention.dense  cols 128  mean_outliers 0.00  frac 0.0000  amax 1.895  mixed_rmse 0.000639  naive_rmse 0.000639
+gpt_neox.layers.2.mlp.dense_h_to_4h  cols 128  mean_outliers 14.41  frac 0.1125  amax 11.467  mixed_rmse 0.004328  naive_rmse 0.005926
+gpt_neox.layers.2.mlp.dense_4h_to_h  cols 512  mean_outliers 4.00  frac 0.0078  amax 49.260  mixed_rmse 0.000967  naive_rmse 0.006910
+gpt_neox.layers.3.attention.query_key_value  cols 128  mean_outliers 78.16  frac 0.6106  amax 15.378  mixed_rmse 0.005884  naive_rmse 0.016374
+gpt_neox.layers.3.attention.dense  cols 128  mean_outliers 0.00  frac 0.0000  amax 3.216  mixed_rmse 0.001089  naive_rmse 0.001089
+gpt_neox.layers.3.mlp.dense_h_to_4h  cols 128  mean_outliers 65.31  frac 0.5103  amax 13.713  mixed_rmse 0.003761  naive_rmse 0.007717
+gpt_neox.layers.3.mlp.dense_4h_to_h  cols 512  mean_outliers 0.00  frac 0.0000  amax 3.919  mixed_rmse 0.001904  naive_rmse 0.001904
+gpt_neox.layers.4.attention.query_key_value  cols 128  mean_outliers 92.38  frac 0.7217  amax 12.057  mixed_rmse 0.006171  naive_rmse 0.020473
+gpt_neox.layers.4.attention.dense  cols 128  mean_outliers 0.00  frac 0.0000  amax 1.635  mixed_rmse 0.000668  naive_rmse 0.000668
+gpt_neox.layers.4.mlp.dense_h_to_4h  cols 128  mean_outliers 49.72  frac 0.3884  amax 12.594  mixed_rmse 0.003993  naive_rmse 0.006715
+gpt_neox.layers.4.mlp.dense_4h_to_h  cols 512  mean_outliers 0.00  frac 0.0000  amax 3.258  mixed_rmse 0.001923  naive_rmse 0.001923
+gpt_neox.layers.5.attention.query_key_value  cols 128  mean_outliers 119.25  frac 0.9316  amax 23.057  mixed_rmse 0.005927  naive_rmse 0.085246
+gpt_neox.layers.5.attention.dense  cols 128  mean_outliers 0.00  frac 0.0000  amax 2.310  mixed_rmse 0.000794  naive_rmse 0.000794
+gpt_neox.layers.5.mlp.dense_h_to_4h  cols 128  mean_outliers 60.44  frac 0.4722  amax 14.711  mixed_rmse 0.004039  naive_rmse 0.007522
+gpt_neox.layers.5.mlp.dense_4h_to_h  cols 512  mean_outliers 1.00  frac 0.0020  amax 21.045  mixed_rmse 0.003623  naive_rmse 0.005393
+all-layers  mean_outlier_frac 0.1151  mean_mixed_rmse 0.003153  mean_naive_rmse 0.009274
+######## ch53/gptq_awq.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 8069.85it/s]
+== layer-demo ==
+target gpt_neox.layers.2.mlp.dense_h_to_4h  shape (512, 128)
+hessian trace 1821884.6250  cond_est 17.85
+rtn_channel  rmse 0.003083  max_abs 0.038045  stored 32768  fp32 262144  ratio 0.1250
+rtn_g128  rmse 0.003083  max_abs 0.038045  stored 32768  fp32 262144  ratio 0.1250
+gptq_g128  rmse 0.004260  max_abs 0.099035  stored 32768  fp32 262144  ratio 0.1250
+awq_g128  rmse 0.003096  max_abs 0.040810  stored 32768  fp32 262144  ratio 0.1250
+awq search_err 0.00000112
+hess_mse rtn_channel 0.138496  rtn_g128 0.138496  gptq_g128 0.049322  awq_g128 0.122475
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 11081.77it/s]
+== gptq-awq-ref ==
+ppl 892.7141
+collecting Hessians and activation scales
+hooked 24 hessians  24 act-scales
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 10881.28it/s]
+== rtn_int4_g128 ==
+layers 24  packed 603648  total_stored 52128256  ppl 1165.5758  logit_max 19.323120  argmax 0.4040
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 10476.11it/s]
+== gptq_int4_g128 ==
+layers 24  packed 603648  total_stored 52128256  ppl 930.7972  logit_max 10.883948  argmax 0.6364
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 15303.27it/s]
+awq mean_search_err 0.00000429
+== awq_int4_g128 ==
+layers 24  packed 603648  total_stored 52128256  ppl 1135.1092  logit_max 15.917558  argmax 0.4545
+######## ch53/smooth_flex.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 8159.08it/s]
+== smooth-ref ==
+ppl 892.7141
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7310.50it/s]
+== smooth_a05_w8a16 ==
+layers 24  alpha 0.5  quant_act 0  ppl 847.7769  logit_max 5.155188  argmax 0.7273
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 9066.70it/s]
+== smooth_a05_w8a8 ==
+layers 24  alpha 0.5  quant_act 1  ppl 844.3347  logit_max 5.146811  argmax 0.7374
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 8320.08it/s]
+== smooth_a00_w8a8 ==
+layers 24  alpha 0.0  quant_act 1  ppl 900.7797  logit_max 10.785023  argmax 0.6869
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 5540.98it/s]
+== smooth_a10_w8a8 ==
+layers 24  alpha 1.0  quant_act 1  ppl 852.6538  logit_max 5.112045  argmax 0.7273
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 5690.44it/s]
+== naive_w8a8 ==
+ppl 839.1268  logit_max 5.578201  argmax 0.7172
+== envelope 7B W16 seq 2048 on 24+64 ==
+weights_gb 14.000  kv_gb 1.0737  act_gb 0.0336  total_gb 15.107  gpu_gib 24  cpu_gib 64
+fit_all_on_gpu 1  offload_gpu_gb 14.000  offload_cpu_gb 0.000  offload_disk_gb 0.000
+== envelope 70B W16 seq 2048 on 80+256 ==
+weights_gb 140.000  kv_gb 5.3687  act_gb 0.0671  total_gb 145.436  gpu_gib 80  cpu_gib 256
+fit_all_on_gpu 0  offload_gpu_gb 80.464  offload_cpu_gb 59.536  offload_disk_gb 0.000
+== envelope 70B W16 seq 2048 on 24+64 ==
+weights_gb 140.000  kv_gb 5.3687  act_gb 0.0671  total_gb 145.436  gpu_gib 24  cpu_gib 64
+fit_all_on_gpu 0  offload_gpu_gb 20.334  offload_cpu_gb 68.719  offload_disk_gb 50.947
+== envelope 7B W8 seq 2048 on 24+64 ==
+weights_gb 7.000  kv_gb 1.0737  act_gb 0.0336  total_gb 8.107  gpu_gib 24  cpu_gib 64
+fit_all_on_gpu 1  offload_gpu_gb 7.000  offload_cpu_gb 0.000  offload_disk_gb 0.000
+== envelope 70B W8 seq 2048 on 80+256 ==
+weights_gb 70.000  kv_gb 5.3687  act_gb 0.0671  total_gb 75.436  gpu_gib 80  cpu_gib 256
+fit_all_on_gpu 1  offload_gpu_gb 70.000  offload_cpu_gb 0.000  offload_disk_gb 0.000
+== envelope 70B W8 seq 2048 on 24+64 ==
+weights_gb 70.000  kv_gb 5.3687  act_gb 0.0671  total_gb 75.436  gpu_gib 24  cpu_gib 64
+fit_all_on_gpu 0  offload_gpu_gb 20.334  offload_cpu_gb 49.666  offload_disk_gb 0.000
+== envelope 7B W4 seq 2048 on 24+64 ==
+weights_gb 3.500  kv_gb 1.0737  act_gb 0.0336  total_gb 4.607  gpu_gib 24  cpu_gib 64
+fit_all_on_gpu 1  offload_gpu_gb 3.500  offload_cpu_gb 0.000  offload_disk_gb 0.000
+== envelope 70B W4 seq 2048 on 80+256 ==
+weights_gb 35.000  kv_gb 5.3687  act_gb 0.0671  total_gb 40.436  gpu_gib 80  cpu_gib 256
+fit_all_on_gpu 1  offload_gpu_gb 35.000  offload_cpu_gb 0.000  offload_disk_gb 0.000
+== envelope 70B W4 seq 2048 on 24+64 ==
+weights_gb 35.000  kv_gb 5.3687  act_gb 0.0671  total_gb 40.436  gpu_gib 24  cpu_gib 64
+fit_all_on_gpu 0  offload_gpu_gb 20.334  offload_cpu_gb 14.666  offload_disk_gb 0.000
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 6498.02it/s]
+== offload-timing ==
+weight_bytes 56270848  disk_s 0.0120  ram_s 0.0024  ratio 5.07  checksum_ok 1
+######## ch53/bitnet_layer.py
+== bitnet-corpus ==
+train_chars 267171  test_chars 16968  train_bytes 267171  test_bytes 16968
+wren params 90432  d 64  layers 2  ctx 64
+== train-fp32 ==
+fp32 step   50  train 3.164  val 3.124  (2s)
+fp32 step  100  train 2.570  val 2.524  (5s)
+fp32 step  150  train 1.971  val 1.968  (7s)
+fp32 step  200  train 1.575  val 1.583  (9s)
+fp32 step  250  train 1.310  val 1.358  (11s)
+fp32 step  300  train 1.274  val 1.308  (13s)
+fp32 final_val 1.3081  last_train 1.2745
+== train-bitnet ==
+swapped 12  init_zero_frac 0.3100  init_scale 0.01578
+bit  step   50  train 3.287  val 3.258  (2s)
+bit  step  100  train 2.992  val 2.978  (4s)
+bit  step  150  train 2.453  val 2.423  (6s)
+bit  step  200  train 2.226  val 2.160  (8s)
+bit  step  250  train 2.077  val 2.067  (10s)
+bit  step  300  train 2.066  val 2.034  (12s)
+bit final_val 2.0340  last_train 2.0661  zero_frac 0.3126  mean_scale 0.04175
+== bitnet-ptq ==
+swapped 12  ptq_val 3.5189  fp32_val 1.3081  native_val 2.0340
+######## ch53/zoo.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 4455.41it/s]
+== zoo fp32 ==
+ppl 892.7141  tokens 8423  params 14067712  fp32_bytes 56270848
+format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0
+scribe fp32  format 1.0  all 0.375  stopped 1.0
+loaded calib stats  hessians 24  acts 24
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 4587.24it/s]
+== zoo fp16 ==
+ppl 892.6732  packed 2359296  total_stored 53883904  bpw 30.643  logit_max 0.046055  logit_rmse 0.003592  argmax 1.0000
+format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0
+scribe fp16  format 1.0  all 0.375  stopped 1.0
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3927.54it/s]
+== zoo bf16 ==
+ppl 893.1878  packed 2359296  total_stored 53883904  bpw 30.643  logit_max 0.428333  logit_rmse 0.029620  argmax 1.0000
+format 1.0  S 1.0  O 1.0  A 0.391  P 0.391  all 0.391  stopped 1.0  mean_new_tokens 41.0
+scribe bf16  format 1.0  all 0.391  stopped 1.0
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 16269.44it/s]
+== zoo fp8_e4m3 ==
+ppl 973.9535  packed 1179648  total_stored 52704256  bpw 29.972  logit_max 6.210824  logit_rmse 0.587593  argmax 0.7778
+format 1.0  S 1.0  O 1.0  A 0.406  P 0.406  all 0.406  stopped 1.0  mean_new_tokens 42.1
+scribe fp8_e4m3  format 1.0  all 0.406  stopped 1.0
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7103.76it/s]
+== zoo fp8_e5m2 ==
+ppl 977.2276  packed 1179648  total_stored 52704256  bpw 29.972  logit_max 9.651821  logit_rmse 0.872958  argmax 0.6465
+format 0.891  S 0.875  O 0.906  A 0.453  P 0.438  all 0.422  stopped 0.922  mean_new_tokens 43.0
+scribe fp8_e5m2  format 0.891  all 0.422  stopped 0.922
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 4794.86it/s]
+== zoo mxfp4 ==
+ppl 1169.1648  packed 626688  total_stored 52151296  bpw 29.657  logit_max 19.075066  logit_rmse 2.621202  argmax 0.3232
+format 0.031  S 0.016  O 0.062  A 0.031  P 0.0  all 0.0  stopped 0.062  mean_new_tokens 69.4
+scribe mxfp4  format 0.031  all 0.0  stopped 0.062
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7898.68it/s]
+== zoo nvfp4 ==
+ppl 1005.0034  packed 663648  total_stored 52188256  bpw 29.678  logit_max 16.449190  logit_rmse 1.590985  argmax 0.4444
+format 1.0  S 0.984  O 1.0  A 0.484  P 0.469  all 0.469  stopped 1.0  mean_new_tokens 39.0
+scribe nvfp4  format 1.0  all 0.469  stopped 1.0
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 13171.65it/s]
+== zoo int8_channel ==
+ppl 907.5740  packed 1190400  total_stored 52715008  bpw 29.978  logit_max 1.069744  logit_rmse 0.128000  argmax 0.9697
+format 1.0  S 1.0  O 1.0  A 0.406  P 0.406  all 0.406  stopped 1.0  mean_new_tokens 40.9
+scribe int8_channel  format 1.0  all 0.406  stopped 1.0
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 8395.24it/s]
+== zoo int8_g64 ==
+ppl 886.3392  packed 1216512  total_stored 52741120  bpw 29.993  logit_max 1.064378  logit_rmse 0.113884  argmax 0.9394
+format 1.0  S 1.0  O 1.0  A 0.406  P 0.406  all 0.406  stopped 1.0  mean_new_tokens 40.7
+scribe int8_g64  format 1.0  all 0.406  stopped 1.0
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 9776.03it/s]
+== zoo int4_tensor ==
+ppl 158038.6715  packed 589872  total_stored 52114480  bpw 29.636  logit_max 32.369713  logit_rmse 4.861353  argmax 0.0404
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+scribe int4_tensor  format 0.0  all 0.0  stopped 0.0
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 6984.23it/s]
+== zoo int4_channel ==
+ppl 1141.8559  packed 600576  total_stored 52125184  bpw 29.642  logit_max 18.589066  logit_rmse 2.093961  argmax 0.3636
+format 0.688  S 0.922  O 0.938  A 0.391  P 0.219  all 0.219  stopped 0.656  mean_new_tokens 50.0
+scribe int4_channel  format 0.688  all 0.219  stopped 0.656
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 8069.64it/s]
+== zoo int4_g32 ==
+ppl 1131.5707  packed 663552  total_stored 52188160  bpw 29.678  logit_max 13.718331  logit_rmse 1.610783  argmax 0.4646
+format 0.859  S 0.969  O 0.953  A 0.219  P 0.219  all 0.219  stopped 0.844  mean_new_tokens 43.9
+scribe int4_g32  format 0.859  all 0.219  stopped 0.844
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7570.59it/s]
+== zoo int4_g64 ==
+ppl 1119.2462  packed 626688  total_stored 52151296  bpw 29.657  logit_max 18.691347  logit_rmse 1.941776  argmax 0.4747
+format 0.812  S 0.953  O 0.938  A 0.281  P 0.25  all 0.234  stopped 0.828  mean_new_tokens 46.3
+scribe int4_g64  format 0.812  all 0.234  stopped 0.828
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7272.14it/s]
+== zoo int4_g128 ==
+ppl 1165.5758  packed 608256  total_stored 52132864  bpw 29.647  logit_max 19.323120  logit_rmse 1.996730  argmax 0.4040
+format 0.953  S 0.906  O 0.984  A 0.453  P 0.406  all 0.391  stopped 0.953  mean_new_tokens 40.5
+scribe int4_g128  format 0.953  all 0.391  stopped 0.953
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 5708.27it/s]
+== zoo int4_asy_g64 ==
+ppl 1072.5544  packed 645120  total_stored 52169728  bpw 29.668  logit_max 17.404797  logit_rmse 1.617808  argmax 0.4848
+format 0.891  S 0.844  O 0.953  A 0.359  P 0.344  all 0.234  stopped 0.906  mean_new_tokens 43.3
+scribe int4_asy_g64  format 0.891  all 0.234  stopped 0.906
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 11737.94it/s]
+== zoo nf4_dq ==
+ppl 790.0293  packed 608544  total_stored 52133152  bpw 29.647  logit_max 13.569085  logit_rmse 1.490089  argmax 0.4848
+format 0.891  S 0.891  O 0.922  A 0.406  P 0.391  all 0.391  stopped 0.906  mean_new_tokens 44.4
+scribe nf4_dq  format 0.891  all 0.391  stopped 0.906
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 6307.35it/s]
+== zoo q4_0 ==
+ppl 926.6779  packed 663552  total_stored 52188160  bpw 29.678  logit_max 14.724150  logit_rmse 1.629398  argmax 0.4343
+format 0.984  S 0.859  O 1.0  A 0.422  P 0.391  all 0.328  stopped 0.984  mean_new_tokens 39.7
+scribe q4_0  format 0.984  all 0.328  stopped 0.984
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7783.73it/s]
+== zoo gptq_int4_g128 ==
+ppl 930.7972  packed 603648  total_stored 52128256  bpw 29.644  logit_max 10.883948  logit_rmse 1.145656  argmax 0.6364
+format 0.984  S 0.922  O 0.984  A 0.516  P 0.484  all 0.469  stopped 0.984  mean_new_tokens 40.4
+scribe gptq_int4_g128  format 0.984  all 0.469  stopped 0.984
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 5048.26it/s]
+== zoo awq_int4_g128 ==
+ppl 1135.1092  packed 603648  total_stored 52128256  bpw 29.644  logit_max 15.917558  logit_rmse 1.971315  argmax 0.4545
+format 0.734  S 0.516  O 0.672  A 0.297  P 0.281  all 0.172  stopped 0.891  mean_new_tokens 43.1
+scribe awq_int4_g128  format 0.734  all 0.172  stopped 0.891
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 10538.45it/s]
+== zoo ternary_ptq ==
+ppl 26044.4172  packed 233784  total_stored 51758392  bpw 29.434  logit_max 25.688307  logit_rmse 3.874114  argmax 0.0606
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+scribe ternary_ptq  format 0.0  all 0.0  stopped 0.0
+######## ch53/inject.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 10429.84it/s]
+== inject-ref ==
+ppl 892.7141
+format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0
+scribe fp32  format 1.0  all 0.375  stopped 1.0
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7921.06it/s]
+== zoo int4_asy_g64_ok ==
+ppl 1072.5544  packed 645120  total_stored 52169728  bpw 29.668  logit_max 17.404797  logit_rmse 1.617808  argmax 0.4848
+format 0.891  S 0.844  O 0.953  A 0.359  P 0.344  all 0.234  stopped 0.906  mean_new_tokens 43.3
+scribe int4_asy_g64_ok  format 0.891  all 0.234  stopped 0.906
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 12495.28it/s]
+== zoo int4_asy_g64_broken ==
+ppl 1765054.3888  packed 645120  total_stored 52169728  bpw 29.668  logit_max 40.072433  logit_rmse 5.736459  argmax 0.0202
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+scribe int4_asy_g64_broken  format 0.0  all 0.0  stopped 0.0
+== inject-delta ==
+ppl_ok 1072.5544  ppl_broken 1765054.3888  format_ok 0.891  format_broken 0.0  all_ok 0.234  all_broken 0.0  weight_rmse_ok 0.004118514912161701  weight_rmse_broken 0.030753731825741933  logit_max_ok 17.404797  logit_max_broken 40.072433
+######## ch53/try_its.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 10307.08it/s]
+== try-ref ==
+ppl 892.7141
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 6189.17it/s]
+== zoo try_int4_g64_skip_head ==
+ppl 1119.2462  packed 626688  total_stored 52151296  bpw 29.657  logit_max 18.691347  logit_rmse 1.941776  argmax 0.4747
+format 0.812  S 0.953  O 0.938  A 0.281  P 0.25  all 0.234  stopped 0.828  mean_new_tokens 46.3
+scribe try_int4_g64_skip_head  format 0.812  all 0.234  stopped 0.828
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 8007.21it/s]
+== zoo try_int4_g64_with_head ==
+ppl 1194.9424  packed 4047360  total_stored 29816320  bpw 16.956  logit_max 18.177637  logit_rmse 2.026564  argmax 0.3939
+format 0.938  S 0.922  O 0.953  A 0.422  P 0.391  all 0.359  stopped 0.969  mean_new_tokens 39.2
+scribe try_int4_g64_with_head  format 0.938  all 0.359  stopped 0.969
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 6767.88it/s]
+== zoo try_int4_g64_requant ==
+ppl 1119.2462  packed 626688  total_stored 52151296  bpw 29.657  logit_max 18.691347  logit_rmse 1.941776  argmax 0.4747
+format 0.812  S 0.953  O 0.938  A 0.281  P 0.25  all 0.234  stopped 0.828  mean_new_tokens 46.3
+scribe try_int4_g64_requant  format 0.812  all 0.234  stopped 0.828
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 11540.33it/s]
+== zoo try_int4_g16_skip_head ==
+ppl 986.0170  packed 737280  total_stored 52261888  bpw 29.720  logit_max 14.030927  logit_rmse 1.406959  argmax 0.5455
+format 0.922  S 0.891  O 0.953  A 0.234  P 0.203  all 0.188  stopped 0.906  mean_new_tokens 42.8
+scribe try_int4_g16_skip_head  format 0.922  all 0.188  stopped 0.906
+== try-its-summary ==
+int4_g64_skip_head  ppl 1119.2462  format 0.812  all 0.234  bpw 29.657  logit_max 18.691347
+int4_g64_with_head  ppl 1194.9424  format 0.938  all 0.359  bpw 16.956  logit_max 18.177637
+int4_g64_requant  ppl 1119.2462  format 0.812  all 0.234  bpw 29.657  logit_max 18.691347
+int4_g16_skip_head  ppl 986.0170  format 0.922  all 0.188  bpw 29.720  logit_max 14.030927
+######## ch53/report.py
+wrote figures/ch53/fp_rmse.png
+wrote figures/ch53/param_bill.png
+wrote figures/ch53/group_size.png
+wrote figures/ch53/ppl_vs_bits.png
+wrote figures/ch53/scribe_grades.png
+wrote figures/ch53/logit_gap.png
+wrote figures/ch53/gptq_awq_layer.png
+wrote figures/ch53/int8_outliers.png
+wrote figures/ch53/bitnet_curves.png
+wrote figures/ch53/flex_offload.png
+wrote figures/ch53/inject_format.png
+wrote figures/ch53/inject_ppl.png
+wrote figures/ch53/try_its.png
+wrote /workspace/book2/code/ch53/score_rows.json  (76 rows)
+report done
