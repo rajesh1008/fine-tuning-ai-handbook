@@ -1,0 +1,17 @@
+{
+  "name": "juno-tone-lora-r8",
+  "base_name": "EleutherAI/pythia-14m",
+  "base_revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+  "base_fingerprint": "e46d409a5b828133e9247393b3d342717d5c5fa5f16d559dba52fbf9a5b806c6",
+  "steps": 120,
+  "lr": 0.003,
+  "seed": 0,
+  "n_train": 38,
+  "mb": 4,
+  "accum": 2,
+  "r": 8,
+  "alpha": 16,
+  "intended_use": "Juno Tone stand-in on Pythia-14M: short client-facing replies. Lab artefact only.",
+  "out_of_scope": "Not the historical Wren Tone. Not for clinical use.",
+  "note": "Serving stand-in so Tone and Scribe share one base."
+}

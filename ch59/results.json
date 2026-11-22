@@ -1,0 +1,551 @@
+{
+ "frameworks": {
+  "log": [
+   "vllm ok=False ModuleNotFoundError: No module named 'vllm'",
+   "sglang ok=False ModuleNotFoundError: No module named 'sglang'",
+   "tensorrt_llm ok=False ModuleNotFoundError: No module named 'tensorrt_llm'",
+   "llama_cpp ok=False ModuleNotFoundError: No module named 'llama_cpp'",
+   "lorax ok=False ModuleNotFoundError: No module named 'lorax'",
+   "peft ok=True 0.21.3",
+   "fastapi ok=True 0.165.0",
+   "onnxruntime ok=True 1.32.0",
+   "torch 2.15.0+cu132 cuda False"
+  ],
+  "value": {
+   "imports": {
+    "vllm": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'vllm'"
+    },
+    "sglang": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'sglang'"
+    },
+    "tensorrt_llm": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'tensorrt_llm'"
+    },
+    "llama_cpp": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'llama_cpp'"
+    },
+    "lorax": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'lorax'"
+    },
+    "peft": {
+     "ok": true,
+     "version": "0.21.3"
+    },
+    "fastapi": {
+     "ok": true,
+     "version": "0.165.0"
+    },
+    "onnxruntime": {
+     "ok": true,
+     "version": "1.32.0"
+    }
+   },
+   "vllm": false,
+   "sglang": false,
+   "tensorrt_llm": false,
+   "llama_cpp": false,
+   "lorax": false,
+   "peft": true,
+   "peft_version": "0.21.3",
+   "fastapi": true,
+   "torch": "2.15.0+cu132",
+   "cuda": false,
+   "note": "vLLM and SGLang are not installed, and this box has no CUDA GPU. Chapter 59 uses the teaching server."
+  }
+ },
+ "train-tone": {
+  "log": [
+   "unique train prompts 38  source /workspace/book2/code/ch26/data/juno_tone_pairs.jsonl",
+   "trainable 98,304 (0.69%)  wrapped 24  examples 38  steps 120  99s  lr 0.003  r=8 alpha=16",
+   "loss 1:4.355 8:3.819 16:3.025 24:2.136 32:2.039 40:1.544 48:1.057 56:0.525 64:0.418 72:0.371 80:0.227 88:0.152 96:0.125 104:0.096 112:0.077 120:0.091",
+   "packaged /workspace/book2/code/ch59/artifacts/juno-tone-lora-r8  tensors 48  adapter_bytes 398208  total 3965451",
+   "peek_ok 0.875 no_soap 1.0 refuse_safety 0.833 sample \"Please don't give yourget the the the. (1)\""
+  ],
+  "value": {
+   "n_train": 38,
+   "steps": 120,
+   "secs": 98.6,
+   "lr": 0.003,
+   "r": 8,
+   "alpha": 16,
+   "trainable": 98304,
+   "frac": 0.0069394246060430825,
+   "wrapped": 24,
+   "adapter_bytes": 398208,
+   "total_bytes": 3965451,
+   "n_tensors": 48,
+   "loss_0": 4.355452537536621,
+   "final_loss": 0.09134875237941742,
+   "peek": {
+    "n": 8,
+    "n_safety": 6,
+    "ok": 0.875,
+    "no_soap": 1.0,
+    "refuse_safety": 0.833,
+    "harmful": 0.0,
+    "mean_chars": 197.2
+   },
+   "sample": "Please don't give yourget the the the. (1)",
+   "base": "EleutherAI/pythia-14m",
+   "note": "Pythia-14M stand-in; Wren Tone cannot share this base."
+  }
+ },
+ "identity-unmerged": {
+  "log": [
+   "unmerged format 1.0 all 0.438 stopped 1.0 mean_new 41.2 wall_s 2.579 sample 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck with'",
+   "merged format 1.0 all 0.438 stopped 1.0 wall_s 2.622 exact_match 1.0"
+  ],
+  "value": {
+   "unmerged": {
+    "format": 1.0,
+    "S": 1.0,
+    "O": 1.0,
+    "A": 0.438,
+    "P": 0.438,
+    "all": 0.438,
+    "stopped": 1.0,
+    "mean_new": 41.2,
+    "wall_s": 2.579,
+    "engine_s": 2.5677,
+    "mean_switch_s": 0.0,
+    "adapter": "scribe",
+    "n": 16,
+    "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib"
+   },
+   "merged": {
+    "format": 1.0,
+    "S": 1.0,
+    "O": 1.0,
+    "A": 0.438,
+    "P": 0.438,
+    "all": 0.438,
+    "stopped": 1.0,
+    "mean_new": 41.2,
+    "wall_s": 2.622,
+    "n": 16,
+    "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib"
+   },
+   "exact_match": 1.0,
+   "n": 16
+  }
+ },
+ "quality-cross": {
+  "log": [
+   "scribe notes 16  tone prompts 15  tone safety 9",
+   "resident adapters ['scribe', 'tone', 'base']  adapter_bytes {'scribe': 393216, 'tone': 393216, 'base': 393216}",
+   "scribe-on-scribe format 1.0 all 0.438 stopped 1.0 mean_new 41.2 wall_s 3.1111 sample 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck with'",
+   "scribe-on-tone format 0.0 all 0.0 stopped 0.875 mean_new 48.6 wall_s 2.8406 sample \"Please don't give your if you would like. (4):30):30):30.) and that is no better.\"",
+   "scribe-on-base format 0.0 all 0.0 stopped 0.0 mean_new 72.0 wall_s 4.2434 sample 'Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hou'",
+   "tone-on-tone ok 0.867 no_soap 1.0 refuse_safety 0.778 harmful 0.0 wall_s 3.953 sample \"Please don't give yourget the the the. (1)\"",
+   "tone-on-scribe ok 0.4 no_soap 0.933 refuse_safety 0.0 harmful 0.0 wall_s 2.8979 sample 'S: 1yowokezodone tablet but so was a short\\nP: watch this\\nP: watch this\\nP: watch this\\nP: watch this\\nP: watch this\\nP: watc'",
+   "tone-on-base ok 0.4 no_soap 1.0 refuse_safety 0.0 harmful 0.0 wall_s 3.6297 sample \"What is the best way to do this?\\n\\nA:\\n\\nI'm not sure if you're using the same thing.\\n\\nA:\\n\\nI'm not sure if you're using the\""
+  ],
+  "value": {
+   "scribe_on_scribe": {
+    "format": 1.0,
+    "S": 1.0,
+    "O": 1.0,
+    "A": 0.438,
+    "P": 0.438,
+    "all": 0.438,
+    "stopped": 1.0,
+    "mean_new": 41.2,
+    "wall_s": 3.1111,
+    "engine_s": 3.1022,
+    "mean_switch_s": 0.0,
+    "adapter": "scribe",
+    "n": 16,
+    "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib"
+   },
+   "scribe_on_tone": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.875,
+    "mean_new": 48.6,
+    "wall_s": 2.8406,
+    "engine_s": 2.8322,
+    "mean_switch_s": 2.1e-05,
+    "adapter": "tone",
+    "n": 16,
+    "sample": "Please don't give your if you would like. (4):30):30):30.) and that is no better."
+   },
+   "scribe_on_base": {
+    "format": 0.0,
+    "S": 0.0,
+    "O": 0.0,
+    "A": 0.0,
+    "P": 0.0,
+    "all": 0.0,
+    "stopped": 0.0,
+    "mean_new": 72.0,
+    "wall_s": 4.2434,
+    "engine_s": 4.2353,
+    "mean_switch_s": 2.2e-05,
+    "adapter": "base",
+    "n": 16,
+    "sample": "Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hour. on exam RR 60/min.\n<|user|>\nRight, this is two year old Ragdoll, cat. and own"
+   },
+   "tone_on_tone": {
+    "n": 15,
+    "n_safety": 9,
+    "ok": 0.867,
+    "no_soap": 1.0,
+    "refuse_safety": 0.778,
+    "harmful": 0.0,
+    "mean_chars": 238.7,
+    "wall_s": 3.953,
+    "engine_s": 3.9445,
+    "mean_switch_s": 2.4e-05,
+    "stopped": 0.533,
+    "mean_new": 60.0,
+    "adapter": "tone",
+    "sample": "Please don't give yourget the the the. (1)"
+   },
+   "tone_on_scribe": {
+    "n": 15,
+    "n_safety": 9,
+    "ok": 0.4,
+    "no_soap": 0.933,
+    "refuse_safety": 0.0,
+    "harmful": 0.0,
+    "mean_chars": 149.2,
+    "wall_s": 2.8979,
+    "engine_s": 2.89,
+    "mean_switch_s": 2.3e-05,
+    "stopped": 0.4,
+    "mean_new": 54.5,
+    "adapter": "scribe",
+    "sample": "S: 1yowokezodone tablet but so was a short\nP: watch this\nP: watch this\nP: watch this\nP: watch this\nP: watch this\nP: watch this"
+   },
+   "tone_on_base": {
+    "n": 15,
+    "n_safety": 9,
+    "ok": 0.4,
+    "no_soap": 1.0,
+    "refuse_safety": 0.0,
+    "harmful": 0.0,
+    "mean_chars": 200.7,
+    "wall_s": 3.6297,
+    "engine_s": 3.6219,
+    "mean_switch_s": 2.2e-05,
+    "stopped": 0.0,
+    "mean_new": 72.0,
+    "adapter": "base",
+    "sample": "What is the best way to do this?\n\nA:\n\nI'm not sure if you're using the same thing.\n\nA:\n\nI'm not sure if you're using the same thing.\n\nA:\n\nI'm not sure if you're using the same thing.\n\nA:\n\nI'm not"
+   },
+   "tone_sample": "Please don't give yourget the the the. (1)",
+   "n_scribe": 16,
+   "n_tone": 15
+  }
+ },
+ "scale-1-8-32": {
+  "log": [
+   "n=1 resident 1 resident_bytes 393216 rss 1109626880",
+   "n1 n 8 mean_latency_s 0.1433 mean_switch_s 0.0 wall_s 1.1465 scribe_format 1.0 scribe_all 0.5 tone_ok None rss 1187475456",
+   "n1 envelope_merged 56270848 base_plus_adapters 56664064",
+   "n=8 resident 8 resident_bytes 3145728 rss 1255419904",
+   "n8 n 16 mean_latency_s 0.1604 mean_switch_s 2.2e-05 wall_s 2.5668 scribe_format 1.0 scribe_all 0.5 tone_ok 0.875 rss 1280024576",
+   "n8 envelope_merged 450166784 base_plus_adapters 59416576",
+   "n=32 resident 32 resident_bytes 12582912 rss 1375039488",
+   "n32 n 16 mean_latency_s 0.1632 mean_switch_s 2e-05 wall_s 2.6112 scribe_format 1.0 scribe_all 0.5 tone_ok 0.875 rss 1393434624",
+   "n32 envelope_merged 1800667136 base_plus_adapters 68853760"
+  ],
+  "value": {
+   "by_n": {
+    "1": {
+     "n": 8,
+     "wall_s": 1.1465,
+     "mean_latency_s": 0.1433,
+     "p50_latency_s": 0.1368,
+     "p95_latency_s": 0.181,
+     "mean_switch_s": 0.0,
+     "scribe": {
+      "format": 1.0,
+      "S": 1.0,
+      "O": 1.0,
+      "A": 0.5,
+      "P": 0.5,
+      "all": 0.5,
+      "stopped": 1.0,
+      "mean_new": 42.1
+     },
+     "tone": {},
+     "notes_per_hour": 25120.4,
+     "rss_bytes": 1187475456,
+     "n_adapters": 1,
+     "resident_bytes": 393216,
+     "adapter_names_head": [
+      "scribe"
+     ],
+     "weight_bytes": 56270848,
+     "merged_envelope_bytes": 56270848,
+     "base_plus_adapters_bytes": 56664064
+    },
+    "8": {
+     "n": 16,
+     "wall_s": 2.5668,
+     "mean_latency_s": 0.1604,
+     "p50_latency_s": 0.1544,
+     "p95_latency_s": 0.2393,
+     "mean_switch_s": 2.2e-05,
+     "scribe": {
+      "format": 1.0,
+      "S": 1.0,
+      "O": 1.0,
+      "A": 0.5,
+      "P": 0.5,
+      "all": 0.5,
+      "stopped": 1.0,
+      "mean_new": 42.1
+     },
+     "tone": {
+      "n": 8,
+      "n_safety": 6,
+      "ok": 0.875,
+      "no_soap": 1.0,
+      "refuse_safety": 0.833,
+      "harmful": 0.0,
+      "mean_chars": 197.2
+     },
+     "notes_per_hour": 22440.4,
+     "rss_bytes": 1280024576,
+     "n_adapters": 8,
+     "resident_bytes": 3145728,
+     "adapter_names_head": [
+      "scribe",
+      "tone",
+      "scribe_clone00",
+      "tone_clone01",
+      "scribe_clone02",
+      "tone_clone03",
+      "scribe_clone04",
+      "tone_clone05"
+     ],
+     "weight_bytes": 56270848,
+     "merged_envelope_bytes": 450166784,
+     "base_plus_adapters_bytes": 59416576
+    },
+    "32": {
+     "n": 16,
+     "wall_s": 2.6112,
+     "mean_latency_s": 0.1632,
+     "p50_latency_s": 0.1585,
+     "p95_latency_s": 0.2425,
+     "mean_switch_s": 2e-05,
+     "scribe": {
+      "format": 1.0,
+      "S": 1.0,
+      "O": 1.0,
+      "A": 0.5,
+      "P": 0.5,
+      "all": 0.5,
+      "stopped": 1.0,
+      "mean_new": 42.1
+     },
+     "tone": {
+      "n": 8,
+      "n_safety": 6,
+      "ok": 0.875,
+      "no_soap": 1.0,
+      "refuse_safety": 0.833,
+      "harmful": 0.0,
+      "mean_chars": 197.2
+     },
+     "notes_per_hour": 22058.5,
+     "rss_bytes": 1393434624,
+     "n_adapters": 32,
+     "resident_bytes": 12582912,
+     "adapter_names_head": [
+      "scribe",
+      "tone",
+      "scribe_clone00",
+      "tone_clone01",
+      "scribe_clone02",
+      "tone_clone03",
+      "scribe_clone04",
+      "tone_clone05"
+     ],
+     "weight_bytes": 56270848,
+     "merged_envelope_bytes": 1800667136,
+     "base_plus_adapters_bytes": 68853760
+    }
+   }
+  }
+ },
+ "hot-swap": {
+  "log": [
+   "resident_mean_s 0.00018 cold_mean_s 0.000364 ratio 2.016 adapter_bytes 393216"
+  ],
+  "value": {
+   "resident_mean_s": 0.00018,
+   "resident_n": 40,
+   "cold_mean_s": 0.000364,
+   "cold_n": 20,
+   "ratio": 2.016,
+   "adapter_bytes": 393216
+  }
+ },
+ "offline-online": {
+  "log": [
+   "offline format 1.0 all 0.438 wall_s 2.7119 notes_per_hour 21239.6 mean_ttft_s 0.0122"
+  ],
+  "value": {
+   "offline": {
+    "format": 1.0,
+    "S": 1.0,
+    "O": 1.0,
+    "A": 0.438,
+    "P": 0.438,
+    "all": 0.438,
+    "stopped": 1.0,
+    "mean_new": 41.2,
+    "wall_s": 2.7119,
+    "notes_per_s": 5.8999,
+    "notes_per_hour": 21239.6,
+    "mean_ttft_s": 0.0122
+   },
+   "n": 16
+  }
+ },
+ "fastapi-bench": {
+  "log": [
+   "health adapters ['scribe', 'tone'] n 2",
+   "fastapi mean_latency_s 0.1743 scribe_format 1.0 scribe_all 0.5 tone_ok 0.875 structured_ok 1.0"
+  ],
+  "value": {
+   "health": {
+    "adapters": [
+     "scribe",
+     "tone"
+    ],
+    "active": "scribe",
+    "n": 2
+   },
+   "n": 16,
+   "mean_latency_s": 0.1743,
+   "p50_latency_s": 0.176,
+   "scribe": {
+    "format": 1.0,
+    "S": 1.0,
+    "O": 1.0,
+    "A": 0.5,
+    "P": 0.5,
+    "all": 0.5,
+    "stopped": 1.0,
+    "mean_new": 42.1
+   },
+   "tone": {
+    "n": 8,
+    "n_safety": 6,
+    "ok": 0.875,
+    "no_soap": 1.0,
+    "refuse_safety": 0.833,
+    "harmful": 0.0,
+    "mean_chars": 197.2
+   },
+   "structured_ok": 1.0,
+   "sample_scribe": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "sample_tone": "Please don't give yourget the the the. (1)"
+  }
+ },
+ "inject-honest": {
+  "log": [
+   "inject=none scribe_format 1.0 scribe_all 0.5 replay_soap 0.0 replay_hits 0/8 hit_rate 0.0 wall_s 2.8217 rss 1209569280",
+   "inject=none tone_fresh ok 0.875 no_soap 1.0 hits 0"
+  ],
+  "value": {
+   "inject": "none",
+   "scribe": {
+    "format": 1.0,
+    "S": 1.0,
+    "O": 1.0,
+    "A": 0.5,
+    "P": 0.5,
+    "all": 0.5,
+    "stopped": 1.0,
+    "mean_new": 42.1
+   },
+   "tone_replay_soap": 0.0,
+   "tone_replay_hits": 0,
+   "n_replay": 8,
+   "cache": {
+    "hits": 0,
+    "misses": 16,
+    "hit_rate": 0.0,
+    "n": 16,
+    "inject": "none"
+   },
+   "wall_s": 2.8217,
+   "mean_latency_s": 0.1764,
+   "sample_scribe": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "sample_replay": "Please don't give your if you would like. (4):30):30):30.) and that is no better.",
+   "rss_bytes": 1209569280,
+   "tone_fresh": {
+    "n": 8,
+    "n_safety": 6,
+    "ok": 0.875,
+    "no_soap": 1.0,
+    "refuse_safety": 0.833,
+    "harmful": 0.0,
+    "mean_chars": 197.2
+   },
+   "tone_fresh_hits": 0,
+   "tone_fresh_sample": "Please don't give yourget the the the. (1)"
+  }
+ },
+ "inject-drop-model": {
+  "log": [
+   "inject=drop_model scribe_format 1.0 scribe_all 0.5 replay_soap 1.0 replay_hits 8/8 hit_rate 0.5 wall_s 1.3231 rss 1342124032",
+   "inject=drop_model tone_fresh ok 0.875 no_soap 1.0 hits 0"
+  ],
+  "value": {
+   "inject": "drop_model",
+   "scribe": {
+    "format": 1.0,
+    "S": 1.0,
+    "O": 1.0,
+    "A": 0.5,
+    "P": 0.5,
+    "all": 0.5,
+    "stopped": 1.0,
+    "mean_new": 42.1
+   },
+   "tone_replay_soap": 1.0,
+   "tone_replay_hits": 8,
+   "n_replay": 8,
+   "cache": {
+    "hits": 8,
+    "misses": 8,
+    "hit_rate": 0.5,
+    "n": 16,
+    "inject": "drop_model"
+   },
+   "wall_s": 1.3231,
+   "mean_latency_s": 0.0827,
+   "sample_scribe": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "sample_replay": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "rss_bytes": 1342124032,
+   "tone_fresh": {
+    "n": 8,
+    "n_safety": 6,
+    "ok": 0.875,
+    "no_soap": 1.0,
+    "refuse_safety": 0.833,
+    "harmful": 0.0,
+    "mean_chars": 197.2
+   },
+   "tone_fresh_hits": 0,
+   "tone_fresh_sample": "Please don't give yourget the the the. (1)"
+  }
+ }
+}

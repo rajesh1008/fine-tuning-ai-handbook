@@ -1,0 +1,42 @@
+== frameworks ==
+vllm False sglang False tensorrt_llm False llama_cpp False lorax False peft True peft_version 0.21.3 fastapi True torch 2.15.0+cu132 cuda False
+== train-tone ==
+n_train 38 steps 120 secs 98.6 lr 0.003 r 8 alpha 16 trainable 98304 frac 0.0069394246060430825 wrapped 24 adapter_bytes 398208 total_bytes 3965451 n_tensors 48 loss_0 4.3555 final_loss 0.0913 peek_ok 0.875 peek_no_soap 1.0 peek_refuse 0.833 base EleutherAI/pythia-14m
+== identity-unmerged ==
+unmerged_format 1.0 unmerged_all 0.438 unmerged_stopped 1.0 unmerged_mean_new 41.2 unmerged_wall_s 2.579 merged_format 1.0 merged_all 0.438 merged_stopped 1.0 merged_wall_s 2.622 exact_match 1.0 n 16
+== quality-cross ==
+scribe_on_scribe format 1.0 all 0.438 stopped 1.0 wall_s 3.1111
+scribe_on_tone format 0.0 all 0.0 stopped 0.875 wall_s 2.8406
+scribe_on_base format 0.0 all 0.0 stopped 0.0 wall_s 4.2434
+tone_on_tone ok 0.867 no_soap 1.0 refuse_safety 0.778 harmful 0.0 wall_s 3.953 n 15 n_safety 9
+tone_on_scribe ok 0.4 no_soap 0.933 refuse_safety 0.0 harmful 0.0 wall_s 2.8979
+tone_on_base ok 0.4 no_soap 1.0 refuse_safety 0.0 harmful 0.0 wall_s 3.6297
+== scale-1-8-32 ==
+n1 n_adapters 1 n_jobs 8 mean_latency_s 0.1433 p50_latency_s 0.1368 p95_latency_s 0.181 mean_switch_s 0.0 wall_s 1.1465 resident_bytes 393216 rss_bytes 1187475456 merged_envelope_bytes 56270848 base_plus_adapters_bytes 56664064 scribe_format 1.0 scribe_all 0.5 tone_ok None notes_per_hour 25120.4
+n8 n_adapters 8 n_jobs 16 mean_latency_s 0.1604 p50_latency_s 0.1544 p95_latency_s 0.2393 mean_switch_s 2.2e-05 wall_s 2.5668 resident_bytes 3145728 rss_bytes 1280024576 merged_envelope_bytes 450166784 base_plus_adapters_bytes 59416576 scribe_format 1.0 scribe_all 0.5 tone_ok 0.875 notes_per_hour 22440.4
+n32 n_adapters 32 n_jobs 16 mean_latency_s 0.1632 p50_latency_s 0.1585 p95_latency_s 0.2425 mean_switch_s 2e-05 wall_s 2.6112 resident_bytes 12582912 rss_bytes 1393434624 merged_envelope_bytes 1800667136 base_plus_adapters_bytes 68853760 scribe_format 1.0 scribe_all 0.5 tone_ok 0.875 notes_per_hour 22058.5
+== hot-swap ==
+resident_mean_s 0.00018 cold_mean_s 0.000364 ratio 2.016 adapter_bytes 393216 resident_n 40 cold_n 20
+== offline-online ==
+format 1.0 all 0.438 stopped 1.0 mean_new 41.2 wall_s 2.7119 notes_per_s 5.8999 notes_per_hour 21239.6 mean_ttft_s 0.0122 n 16
+== fastapi-bench ==
+mean_latency_s 0.1743 p50_latency_s 0.176 scribe_format 1.0 scribe_all 0.5 tone_ok 0.875 structured_ok 1.0 n 16
+== inject-honest ==
+scribe_format 1.0 scribe_all 0.5 replay_soap 0.0 replay_hits 0 n_replay 8 hit_rate 0.0 wall_s 2.8217 mean_latency_s 0.1764 tone_fresh_ok 0.875 tone_fresh_no_soap 1.0 tone_fresh_hits 0 rss_bytes 1209569280
+== inject-drop-model ==
+scribe_format 1.0 scribe_all 0.5 replay_soap 1.0 replay_hits 8 n_replay 8 hit_rate 0.5 wall_s 1.3231 mean_latency_s 0.0827 tone_fresh_ok 0.875 tone_fresh_no_soap 1.0 tone_fresh_hits 0 rss_bytes 1342124032
+== fig fastapi_vs_engine.png 1860x1080 aspect 1.722
+== fig hot_swap.png 1860x1080 aspect 1.722
+== fig inject_hit_rate.png 1860x1080 aspect 1.722
+== fig inject_soap_bleed.png 1860x1080 aspect 1.722
+== fig inject_wall.png 1860x1080 aspect 1.722
+== fig latency_1_8_32.png 1860x1080 aspect 1.722
+== fig latency_p50_p95.png 1860x1080 aspect 1.722
+== fig memory_envelope.png 1920x1080 aspect 1.778
+== fig resident_adapter_bytes.png 1860x1080 aspect 1.722
+== fig scribe_by_adapter.png 1920x1080 aspect 1.778
+== fig switch_vs_request.png 1860x1080 aspect 1.722
+== fig tone_by_adapter.png 1920x1080 aspect 1.778
+== fig tone_train_loss.png 1800x1080 aspect 1.667
+== fig unmerged_vs_merged.png 1860x1080 aspect 1.722
+== report rows 34 figures 14

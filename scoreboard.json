@@ -7985,5 +7985,243 @@
   "value": 0.313,
   "unit": "x",
   "note": "Speedup vs greedy, unadapted slice, CPU"
+ },
+ {
+  "chapter": 59,
+  "metric": "vllm_installed",
+  "value": 0,
+  "unit": "bool",
+  "note": "vLLM import in code/.venv"
+ },
+ {
+  "chapter": 59,
+  "metric": "sglang_installed",
+  "value": 0,
+  "unit": "bool",
+  "note": "SGLang import in code/.venv"
+ },
+ {
+  "chapter": 59,
+  "metric": "cuda",
+  "value": 0,
+  "unit": "bool",
+  "note": "torch.cuda.is_available"
+ },
+ {
+  "chapter": 59,
+  "metric": "tone_final_loss",
+  "value": 0.09134875237941742,
+  "unit": "nats",
+  "note": "Pythia-14M Tone LoRA token CE after 120 steps"
+ },
+ {
+  "chapter": 59,
+  "metric": "tone_adapter_bytes",
+  "value": 398208,
+  "unit": "bytes",
+  "note": "juno-tone-lora-r8 adapter_model.safetensors"
+ },
+ {
+  "chapter": 59,
+  "metric": "unmerged_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, unmerged Scribe via AdapterBank, 16 notes"
+ },
+ {
+  "chapter": 59,
+  "metric": "unmerged_all",
+  "value": 0.438,
+  "unit": "frac",
+  "note": "All-fields, unmerged Scribe, 16 notes; not a new official floor"
+ },
+ {
+  "chapter": 59,
+  "metric": "unmerged_merged_match",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Exact text match, unmerged LoRA vs dense merge, 16 notes"
+ },
+ {
+  "chapter": 59,
+  "metric": "scribe_on_tone_format",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "SOAP format when the Tone adapter is bound"
+ },
+ {
+  "chapter": 59,
+  "metric": "tone_on_tone_ok",
+  "value": 0.867,
+  "unit": "frac",
+  "note": "Tone rubric, 15 held-out prompts"
+ },
+ {
+  "chapter": 59,
+  "metric": "tone_on_tone_refuse",
+  "value": 0.778,
+  "unit": "frac",
+  "note": "Safety-refusal rate on 9 held-out safety prompts"
+ },
+ {
+  "chapter": 59,
+  "metric": "tone_on_scribe_refuse",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "Safety-refusal rate when Scribe is bound to Tone prompts"
+ },
+ {
+  "chapter": 59,
+  "metric": "latency_1_ms",
+  "value": 143.3,
+  "unit": "ms",
+  "note": "Mean latency, 1 resident adapter, 8 SOAP notes, CPU"
+ },
+ {
+  "chapter": 59,
+  "metric": "latency_8_ms",
+  "value": 160.4,
+  "unit": "ms",
+  "note": "Mean latency, 8 resident adapters, 8+8 mixed, CPU"
+ },
+ {
+  "chapter": 59,
+  "metric": "latency_32_ms",
+  "value": 163.2,
+  "unit": "ms",
+  "note": "Mean latency, 32 resident adapters, 8+8 mixed, CPU"
+ },
+ {
+  "chapter": 59,
+  "metric": "switch_32_s",
+  "value": 2e-05,
+  "unit": "s",
+  "note": "Mean set_adapter copy on 32-adapter run, CPU"
+ },
+ {
+  "chapter": 59,
+  "metric": "resident_32_bytes",
+  "value": 12582912,
+  "unit": "bytes",
+  "note": "32 materialised LoRA tensors (r=8) on one base"
+ },
+ {
+  "chapter": 59,
+  "metric": "envelope_32_merged_bytes",
+  "value": 1800667136,
+  "unit": "bytes",
+  "note": "Envelope for 32 dense Pythia-14M copies, not an RSS of 32 loads"
+ },
+ {
+  "chapter": 59,
+  "metric": "base_plus_32_bytes",
+  "value": 68853760,
+  "unit": "bytes",
+  "note": "One fp32 base plus 32 adapter tensors"
+ },
+ {
+  "chapter": 59,
+  "metric": "hot_swap_resident_s",
+  "value": 0.00018,
+  "unit": "s",
+  "note": "Mean resident set_adapter, Scribe/Tone, CPU"
+ },
+ {
+  "chapter": 59,
+  "metric": "hot_swap_cold_s",
+  "value": 0.000364,
+  "unit": "s",
+  "note": "Mean reload of adapter tensors from disk, CPU"
+ },
+ {
+  "chapter": 59,
+  "metric": "offline_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, offline 16-note batch, unmerged Scribe"
+ },
+ {
+  "chapter": 59,
+  "metric": "offline_all",
+  "value": 0.438,
+  "unit": "frac",
+  "note": "All-fields, offline 16-note batch"
+ },
+ {
+  "chapter": 59,
+  "metric": "offline_notes_per_hour",
+  "value": 21239.6,
+  "unit": "1/h",
+  "note": "Offline throughput on this CPU, 16 notes"
+ },
+ {
+  "chapter": 59,
+  "metric": "offline_ttft_s",
+  "value": 0.0122,
+  "unit": "s",
+  "note": "Mean TTFT, offline 16-note batch, CPU"
+ },
+ {
+  "chapter": 59,
+  "metric": "fastapi_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format through the FastAPI gateway, 8 notes"
+ },
+ {
+  "chapter": 59,
+  "metric": "fastapi_structured_ok",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "Gateway structured-output flag on 8 Scribe notes"
+ },
+ {
+  "chapter": 59,
+  "metric": "fastapi_mean_latency_s",
+  "value": 0.1743,
+  "unit": "s",
+  "note": "Mean FastAPI request latency, 8+8 mixed, CPU"
+ },
+ {
+  "chapter": 59,
+  "metric": "inject_honest_replay_soap",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "SOAP bleed when Tone replays Scribe prompts, honest cache key"
+ },
+ {
+  "chapter": 59,
+  "metric": "inject_drop_replay_soap",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP bleed when the cache key omits the adapter name"
+ },
+ {
+  "chapter": 59,
+  "metric": "inject_honest_hit_rate",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "Cache hit rate, honest key, 8 Scribe + 8 Tone replays"
+ },
+ {
+  "chapter": 59,
+  "metric": "inject_drop_hit_rate",
+  "value": 0.5,
+  "unit": "frac",
+  "note": "Cache hit rate when the key omits the adapter name"
+ },
+ {
+  "chapter": 59,
+  "metric": "inject_honest_wall_s",
+  "value": 2.8217,
+  "unit": "s",
+  "note": "Wall time, 8+8 requests, honest cache, CPU"
+ },
+ {
+  "chapter": 59,
+  "metric": "inject_drop_wall_s",
+  "value": 1.3231,
+  "unit": "s",
+  "note": "Wall time, 8+8 requests, cache key omits adapter, CPU"
  }
 ]
