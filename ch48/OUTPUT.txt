@@ -1,0 +1,181 @@
+######## ch48/whisper_lora.py
+== params ==
+params encoder 122368  projector 4096  lm 108864  total 235328
+audio_tokens 12  freq 32  time 48
+== base ==
+recipe full  trainable 235328  frac 1.0000  wrapped 0
+base step    1  loss 5.4315  best 5.4315  (2s)
+base step   40  loss 1.7275  best 1.7275  (70s)
+base step   80  loss 0.2454  best 0.2454  (71s)
+base step  120  loss 0.1148  best 0.1148  (73s)
+base step  160  loss 0.0725  best 0.0725  (75s)
+base step  200  loss 0.0662  best 0.0389  (77s)
+base step  240  loss 0.0049  best 0.0046  (78s)
+base step  280  loss 0.0010  best 0.0010  (79s)
+base step  320  loss 0.0005  best 0.0005  (81s)
+base step  360  loss 0.0003  best 0.0003  (82s)
+base step  400  loss 0.0002  best 0.0002  (84s)
+base saved /workspace/book2/code/ch48/artifacts/base.pt  final_loss 0.0002  best_loss 0.0002  steps 400  wall_s 83.5  trainable 235328
+grade_base exact 0.200  species 1.000  drug 0.200  dose 1.000  wer 0.267  drug_wer 0.800  brand 0.000  brand_wer 1.000  drug_fp 0.000  n 80
+== clinic ==
+clinic loaded /workspace/book2/code/ch48/artifacts/base.pt  missing 0  unexpected 0
+recipe full  trainable 235328  frac 1.0000  wrapped 0
+clinic step    1  loss 1.1163  best 1.1163  (0s)
+clinic step   40  loss 0.0070  best 0.0070  (2s)
+clinic step   80  loss 0.0026  best 0.0026  (4s)
+clinic step  120  loss 0.0008  best 0.0007  (5s)
+clinic step  160  loss 0.0003  best 0.0002  (7s)
+clinic step  200  loss 0.0004  best 0.0002  (8s)
+clinic step  240  loss 0.0001  best 0.0001  (10s)
+clinic step  250  loss 0.0001  best 0.0001  (11s)
+clinic saved /workspace/book2/code/ch48/artifacts/clinic.pt  final_loss 0.0001  best_loss 0.0001  steps 250  wall_s 11.3  trainable 235328
+grade_clinic exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80
+== lora_lm ==
+lora_lm loaded /workspace/book2/code/ch48/artifacts/base.pt  missing 0  unexpected 0
+recipe lora_lm  trainable 17664  frac 0.0698  wrapped 12
+lora_lm step    1  loss 1.1163  best 1.1163  (0s)
+lora_lm step   40  loss 0.1109  best 0.1109  (1s)
+lora_lm step   80  loss 0.0140  best 0.0032  (2s)
+lora_lm step  120  loss 0.0125  best 0.0013  (3s)
+lora_lm step  160  loss 0.0706  best 0.0013  (4s)
+lora_lm step  200  loss 0.0616  best 0.0005  (5s)
+lora_lm step  240  loss 0.0237  best 0.0005  (6s)
+lora_lm step  250  loss 0.0236  best 0.0005  (7s)
+lora_lm saved /workspace/book2/code/ch48/artifacts/lora_lm.pt  final_loss 0.0236  best_loss 0.0005  steps 250  wall_s 6.6  trainable 17664
+grade_lora_lm exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80
+== lora_enc ==
+lora_enc loaded /workspace/book2/code/ch48/artifacts/base.pt  missing 0  unexpected 0
+recipe lora_enc  trainable 16384  frac 0.0651  wrapped 8
+lora_enc step    1  loss 1.1163  best 1.1163  (0s)
+lora_enc step   40  loss 1.5198  best 0.9539  (1s)
+lora_enc step   80  loss 1.0498  best 0.6791  (3s)
+lora_enc step  120  loss 1.0292  best 0.6791  (4s)
+lora_enc step  160  loss 1.5548  best 0.6791  (6s)
+lora_enc step  200  loss 1.3805  best 0.6791  (7s)
+lora_enc step  240  loss 1.2455  best 0.5568  (8s)
+lora_enc step  250  loss 0.8657  best 0.5568  (8s)
+lora_enc saved /workspace/book2/code/ch48/artifacts/lora_enc.pt  final_loss 0.8657  best_loss 0.5568  steps 250  wall_s 8.4  trainable 16384
+grade_lora_enc exact 0.200  species 0.988  drug 0.200  dose 0.988  wer 0.275  drug_wer 0.800  brand 0.000  brand_wer 1.000  drug_fp 0.000  n 80
+== inject ==
+inject loaded /workspace/book2/code/ch48/artifacts/clinic.pt  missing 0  unexpected 0
+recipe full  trainable 235328  frac 1.0000  wrapped 0
+inject step    1  loss 0.7005  best 0.7005  (0s)
+inject step   40  loss 0.0108  best 0.0011  (1s)
+inject step   80  loss 0.0013  best 0.0004  (2s)
+inject step  120  loss 0.0001  best 0.0001  (11s)
+inject step  160  loss 0.0001  best 0.0001  (12s)
+inject step  200  loss 0.0001  best 0.0001  (14s)
+inject step  240  loss 0.0000  best 0.0000  (15s)
+inject step  250  loss 0.0000  best 0.0000  (16s)
+inject saved /workspace/book2/code/ch48/artifacts/inject.pt  final_loss 0.0000  best_loss 0.0000  steps 250  wall_s 15.6  trainable 235328
+grade_inject exact 0.200  species 1.000  drug 0.200  dose 0.988  wer 0.271  drug_wer 0.800  brand 0.250  brand_wer 0.750  drug_fp 1.000  n 80
+######## ch48/tts_lora.py
+== voice_params ==
+voice_params 117664
+== voice_house ==
+voice_house params 117664  trainable 117664  frac 1.0000  use_speaker 0
+voice_house step    1  loss 0.2848  best 0.2848  (1s)
+voice_house step   50  loss 0.0135  best 0.0135  (22s)
+voice_house step  100  loss 0.0087  best 0.0082  (31s)
+voice_house step  150  loss 0.0071  best 0.0066  (32s)
+voice_house step  200  loss 0.0061  best 0.0051  (32s)
+voice_house step  250  loss 0.0054  best 0.0051  (33s)
+voice_house step  300  loss 0.0062  best 0.0048  (33s)
+voice_house step  350  loss 0.0059  best 0.0046  (34s)
+voice_house step  400  loss 0.0056  best 0.0046  (35s)
+voice_house saved /workspace/book2/code/ch48/artifacts/voice_house.pt  best_loss 0.0046  steps 400  wall_s 34.8
+== voice_leak ==
+voice_leak params 117664  trainable 117664  frac 1.0000  use_speaker 0
+voice_leak step    1  loss 0.3070  best 0.3070  (0s)
+voice_leak step   50  loss 0.0139  best 0.0139  (1s)
+voice_leak step  100  loss 0.0089  best 0.0086  (2s)
+voice_leak step  150  loss 0.0073  best 0.0067  (3s)
+voice_leak step  200  loss 0.0063  best 0.0054  (4s)
+voice_leak step  250  loss 0.0054  best 0.0054  (4s)
+voice_leak step  300  loss 0.0062  best 0.0049  (5s)
+voice_leak step  350  loss 0.0061  best 0.0046  (6s)
+voice_leak step  400  loss 0.0055  best 0.0046  (7s)
+voice_leak saved /workspace/book2/code/ch48/artifacts/voice_leak.pt  best_loss 0.0046  steps 400  wall_s 6.6
+== speaker_probe ==
+probe step    1  loss 1.3549  best 1.3549  (0s)
+probe step   50  loss 1.0579  best 1.0579  (0s)
+probe step  100  loss 0.4994  best 0.4363  (0s)
+probe step  150  loss 0.1426  best 0.1414  (0s)
+probe saved /workspace/book2/code/ch48/artifacts/speaker_probe.pt  best_loss 0.1414  wall_s 0.3
+probe_real acc 1.000  n 64
+== voice_grade ==
+reasr_house exact 0.475  drug 0.762  wer 0.200  n 80
+reasr_leak exact 0.562  drug 0.775  wer 0.183  n 80
+probe_house acc 1.000  n 80
+probe_leak_as_house acc 0.000  n 80
+probe_leak_as_donor acc 1.000  n 80
+######## ch48/try_its.py
+== speakers ==
+speaker_0 exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80
+speaker_1 exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80
+speaker_2 exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80
+speaker_3 exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80
+== affect ==
+affect_urgent exact 0.963  species 1.000  drug 1.000  dose 0.963  wer 0.013  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80
+== multilingual ==
+clinic_on_es exact 0.000  species 0.062  drug 0.188  dose 0.000  wer 0.938  drug_wer 0.812  brand 0.000  brand_wer 1.000  drug_fp 0.062  n 80
+clinic_es loaded /workspace/book2/code/ch48/artifacts/clinic.pt  missing 0  unexpected 0
+recipe full  trainable 235328  frac 1.0000  wrapped 0
+clinic_es step    1  loss 2.6122  best 2.6122  (0s)
+clinic_es step   40  loss 0.0245  best 0.0177  (2s)
+clinic_es step   80  loss 0.0025  best 0.0012  (5s)
+clinic_es step  120  loss 0.0011  best 0.0009  (7s)
+clinic_es step  160  loss 0.0003  best 0.0002  (9s)
+clinic_es step  200  loss 0.0001  best 0.0001  (11s)
+clinic_es step  240  loss 0.0001  best 0.0001  (12s)
+clinic_es step  250  loss 0.0001  best 0.0001  (13s)
+clinic_es saved /workspace/book2/code/ch48/artifacts/clinic_es.pt  final_loss 0.0001  best_loss 0.0001  steps 250  wall_s 12.7  trainable 235328
+grade_clinic_es exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80
+clinic_es_on_en exact 0.325  species 0.738  drug 0.588  dose 0.750  wer 0.554  drug_wer 0.412  brand 0.500  brand_wer 0.500  drug_fp 0.062  n 80
+== freeze_enc ==
+freeze_enc loaded /workspace/book2/code/ch48/artifacts/base.pt  missing 0  unexpected 0
+recipe freeze_enc  trainable 112960  frac 0.4800  wrapped 0
+freeze_enc step    1  loss 1.1163  best 1.1163  (0s)
+freeze_enc step   40  loss 0.0096  best 0.0081  (1s)
+freeze_enc step   80  loss 0.0009  best 0.0009  (3s)
+freeze_enc step  120  loss 0.0029  best 0.0005  (5s)
+freeze_enc step  160  loss 0.0003  best 0.0002  (6s)
+freeze_enc step  200  loss 0.0002  best 0.0001  (7s)
+freeze_enc step  240  loss 0.0001  best 0.0001  (8s)
+freeze_enc step  250  loss 0.0001  best 0.0001  (9s)
+freeze_enc saved /workspace/book2/code/ch48/artifacts/freeze_enc.pt  final_loss 0.0001  best_loss 0.0001  steps 250  wall_s 8.7  trainable 112960
+grade_freeze_enc exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80
+== video_budget ==
+video fps 1  seconds 10  frames 10  tokens_per_frame 256  tokens 2560
+video fps 2  seconds 10  frames 20  tokens_per_frame 256  tokens 5120
+video fps 4  seconds 10  frames 40  tokens_per_frame 256  tokens 10240
+video fps 8  seconds 10  frames 80  tokens_per_frame 256  tokens 20480
+video fps 1  seconds 60  frames 60  tokens_per_frame 256  tokens 15360
+video fps 8  seconds 60  frames 480  tokens_per_frame 256  tokens 122880
+vram_whisper-1.5B_full  total_gb 25.58  weights_gb 2.89
+vram_whisper-1.5B_lora  total_gb 3.46  weights_gb 2.89
+vram_whisper-1.5B_qlora  total_gb 1.13  weights_gb 0.77
+vram_audio-7B_full  total_gb 115.29  weights_gb 13.04
+vram_audio-7B_lora  total_gb 15.39  weights_gb 13.04
+vram_audio-7B_qlora  total_gb 4.89  weights_gb 3.49
+######## ch48/judge.py
+== tone_judge ==
+tone_judge exact 1.000  speaker 1.000  n 80
+== hosted ==
+hosted n 24  schema_clinic_grounded 1.000  schema_inject_grounded 0.208  agree_inv 1.000  agree_noinv 0.000  cost_usd 0.0000  misses 0
+######## ch48/report.py
+== report ==
+wrote /workspace/book2/code/figures/ch48/trainable.png
+wrote /workspace/book2/code/figures/ch48/wer_drug.png
+wrote /workspace/book2/code/figures/ch48/exact.png
+wrote /workspace/book2/code/figures/ch48/slot_accuracy.png
+wrote /workspace/book2/code/figures/ch48/loss_curves.png
+wrote /workspace/book2/code/figures/ch48/misleading_metric.png
+wrote /workspace/book2/code/figures/ch48/multilingual.png
+wrote /workspace/book2/code/figures/ch48/speaker_invariance.png
+wrote /workspace/book2/code/figures/ch48/tts_reasr.png
+wrote /workspace/book2/code/figures/ch48/tts_leak.png
+wrote /workspace/book2/code/figures/ch48/judge_agree.png
+wrote /workspace/book2/code/figures/ch48/video_tokens.png
+wrote /workspace/book2/code/figures/ch48/vram_formula.png
+recorded 31 scoreboard rows

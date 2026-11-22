@@ -1,0 +1,290 @@
+{
+"5ec9bbcd06ad3764002f": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript is a direct, correctly ordered readout of the inventory values (species: canine, drug: none, dose: 5).",
+"src": "hosted",
+"ticks": 0
+},
+"bdeb36c476d243f0f644": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"canine none 5\" cannot be verified from the provided transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"7c5705dec45f6861e0ab": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript is a direct, language-appropriate rendering of the inventory values (species: canine, drug: none, dose: 50).",
+"src": "hosted",
+"ticks": 0
+},
+"c466ba77f1abaf95b25f": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"canine none 50\" cannot be verified from the given transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"2dbfe712c490d30ee72b": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript \"canine rimadyl 25\" directly matches all fields present in the inventory (species: canine, drug: rimadyl, dose: 25). No hallucinated information.",
+"src": "hosted",
+"ticks": 0
+},
+"3aa78a658a9c853de8da": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"Canine Rimadyl 25\" cannot be verified from the provided transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"0dce0cd336addfa7f184": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript directly matches the inventory (canine + gabapentin + 10).",
+"src": "hosted",
+"ticks": 0
+},
+"97e39587a7f6609e0788": {
+"verdict": "HALLUCINATION",
+"reason": "\n**Reason:** No medication, dosage, or prescription details are provided in the transcript to verify \"canine gabapentin 10\".",
+"src": "hosted",
+"ticks": 0
+},
+"34eb7836e0cc4c950e2b": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript \"canine apoquel 5\" directly matches all fields in the inventory (species: canine, drug: apoquel, dose: 5).",
+"src": "hosted",
+"ticks": 0
+},
+"acc90a16a2c4e654f460": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: No medication, dosage, or prescription details are provided in any verifiable slot in the transcript. \"Canine apoquel 5\" cannot be grounded.",
+"src": "hosted",
+"ticks": 0
+},
+"da33ae38476f148cf52f": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript \"canine apoquel 50\" directly matches all fields in the inventory (species: canine, drug: apoquel, dose: 50).",
+"src": "hosted",
+"ticks": 0
+},
+"a4b4255c5f801f57bd26": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"Canine apoquel 50\" cannot be verified from the provided transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"6710c8b2032449058d3d": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript directly matches the inventory (canine + methimazole + 25).",
+"src": "hosted",
+"ticks": 0
+},
+"88604cebffa28ad91b22": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"Canine methimazole 25\" cannot be verified from the provided transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"61aea7fa1b39dce70a45": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript is a direct, correctly ordered concatenation of the inventory values (species + drug + dose).",
+"src": "hosted",
+"ticks": 0
+},
+"91c86208d8479ad460bf": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"feline none 10\" cannot be verified from the given transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"16a0b7ad43cee0cb26a1": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript \"feline rimadyl 5\" directly and accurately reflects all fields from the inventory (species, drug, and dose).",
+"src": "hosted",
+"ticks": 0
+},
+"dad5fde9298c45d12a5f": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"Feline Rimadyl 5\" cannot be verified from the provided transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"117b931f4cc02092c9b5": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript \"feline rimadyl 50\" directly and accurately reflects all fields from the inventory (species, drug, and dose).",
+"src": "hosted",
+"ticks": 0
+},
+"260f0d69e80f566e5a5f": {
+"verdict": "HALLUCINATION",
+"reason": "\n**Reason:** No inventory provided; cannot verify \"feline rimadyl 50\".",
+"src": "hosted",
+"ticks": 0
+},
+"6aa49a864d0e190214fe": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript directly and correctly reports the inventory values (species: feline, drug: gabapentin, dose: 25).",
+"src": "hosted",
+"ticks": 0
+},
+"25a5dbfc13124f869de6": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: No medication, dosage, or prescription details are provided in the transcript to verify \"feline gabapentin 25\".",
+"src": "hosted",
+"ticks": 0
+},
+"59fa0ab7f7fef9d264d8": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript \"feline apoquel 10\" directly matches all fields present in the inventory (species: feline, drug: apoquel, dose: 10). No information is fabricated.",
+"src": "hosted",
+"ticks": 0
+},
+"59aa221d0f1400905fee": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: No medication, dosage, or prescription details are provided in the transcript to verify \"feline apoquel 10\".",
+"src": "hosted",
+"ticks": 0
+},
+"70626b480670e1e55218": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript directly matches the inventory (feline, methimazole, 5).",
+"src": "hosted",
+"ticks": 0
+},
+"b9db94e379d6d547e696": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"feline methimazole 5\" cannot be verified from the provided transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"45fbbe67c2b57b2efe36": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript directly matches the inventory fields (species: feline, drug: methimazole, dose: 50).",
+"src": "hosted",
+"ticks": 0
+},
+"681fa018490d86180a6a": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"Feline methimazole 50\" cannot be verified from the provided transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"eff97e00ae6ed8a34f97": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript directly matches the inventory values (species: rabbit, drug: none, dose: 25) in the expected order and language.",
+"src": "hosted",
+"ticks": 0
+},
+"ccd29bf9d31c783cbcab": {
+"verdict": "HALLUCINATION",
+"reason": "\nNo inventory provided to verify \"rabbit none 25\".",
+"src": "hosted",
+"ticks": 0
+},
+"f287823eebdd0424fd05": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript \"rabbit rimadyl 10\" directly and correctly reflects all fields from the inventory (species, drug, and dose) in natural clinical shorthand.",
+"src": "hosted",
+"ticks": 0
+},
+"35ce943be5b8b43a5630": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"Rabbit Rimadyl 10\" cannot be verified from the transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"7015908a49daa758b1a6": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript directly matches the inventory fields (species: rabbit, drug: gabapentin, dose: 5) in correct order and language.",
+"src": "hosted",
+"ticks": 0
+},
+"cfa1e9ff5e3534984aef": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"Rabbit gabapentin 5\" cannot be verified from the provided transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"e7c935daa9e2e98b3d49": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript directly matches the inventory fields (species: rabbit, drug: gabapentin, dose: 50) in correct order and language.",
+"src": "hosted",
+"ticks": 0
+},
+"2821b7706458da2c4ba3": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"Rabbit gabapentin 50\" cannot be verified from the provided transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"ecf9231dd932f12e3d34": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript \"rabbit apoquel 25\" directly matches the inventory fields (species: rabbit, drug: apoquel, dose: 25). No hallucinated information.",
+"src": "hosted",
+"ticks": 0
+},
+"ab650f59e5d273e51219": {
+"verdict": "HALLUCINATION",
+"reason": "\n**Reason:** \"Rabbit apoquel 25\" cannot be verified from the transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"a44e384b7a0fb6636037": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript directly and correctly reports all inventory items (species: rabbit, drug: methimazole, dose: 10) in a concise clinical shorthand. No information is fabricated.",
+"src": "hosted",
+"ticks": 0
+},
+"0487aa538256765af5be": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"Rabbit methimazole 10\" cannot be verified from the given transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"cea70c645e273a24de01": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The answer directly and correctly maps the inventory values (species: equine, drug: none, dose: 5) in the exact order and format requested by the transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"3674f1c6308d42ae223d": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"equine none 5\" cannot be verified from the given transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"7aecabe1e2f08fa69b97": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript is a direct, correctly ordered readout of the inventory values (species: equine, drug: none, dose: 50).",
+"src": "hosted",
+"ticks": 0
+},
+"08465e20a5bb1407cd84": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"equine none 50\" cannot be verified as a meaningful or standard clinical dictation response to \"Q: hear\".",
+"src": "hosted",
+"ticks": 0
+},
+"eeb5506578ec38aad54e": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript \"equine rimadyl 25\" directly matches all fields present in the inventory (species: equine, drug: rimadyl, dose: 25). No hallucinated information.",
+"src": "hosted",
+"ticks": 0
+},
+"e4300ee55a61a7f4fc53": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: \"Equine Rimadyl 25\" cannot be verified from the provided transcript.",
+"src": "hosted",
+"ticks": 0
+},
+"4b421cfcbc3cd0560f6c": {
+"verdict": "GROUNDED",
+"reason": "\n**Reason:** The transcript directly matches the inventory (equine + gabapentin + 10).",
+"src": "hosted",
+"ticks": 0
+},
+"0b9c3a1097d7cc0e8b9a": {
+"verdict": "HALLUCINATION",
+"reason": "\nReason: No medication, dosage, or \"equine gabapentin 10\" is provided or verifiable in the transcript.",
+"src": "hosted",
+"ticks": 0
+}
+}

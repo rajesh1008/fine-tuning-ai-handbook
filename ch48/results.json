@@ -1,0 +1,2517 @@
+{
+ "params": {
+  "log": [
+   "params encoder 122368  projector 4096  lm 108864  total 235328",
+   "audio_tokens 12  freq 32  time 48"
+  ],
+  "value": {
+   "encoder": 122368,
+   "projector": 4096,
+   "lm": 108864,
+   "total": 235328
+  }
+ },
+ "base": {
+  "log": [
+   "recipe full  trainable 235328  frac 1.0000  wrapped 0",
+   "base step    1  loss 5.4315  best 5.4315  (2s)",
+   "base step   40  loss 1.7275  best 1.7275  (70s)",
+   "base step   80  loss 0.2454  best 0.2454  (71s)",
+   "base step  120  loss 0.1148  best 0.1148  (73s)",
+   "base step  160  loss 0.0725  best 0.0725  (75s)",
+   "base step  200  loss 0.0662  best 0.0389  (77s)",
+   "base step  240  loss 0.0049  best 0.0046  (78s)",
+   "base step  280  loss 0.0010  best 0.0010  (79s)",
+   "base step  320  loss 0.0005  best 0.0005  (81s)",
+   "base step  360  loss 0.0003  best 0.0003  (82s)",
+   "base step  400  loss 0.0002  best 0.0002  (84s)",
+   "base saved /workspace/book2/code/ch48/artifacts/base.pt  final_loss 0.0002  best_loss 0.0002  steps 400  wall_s 83.5  trainable 235328",
+   "grade_base exact 0.200  species 1.000  drug 0.200  dose 1.000  wer 0.267  drug_wer 0.800  brand 0.000  brand_wer 1.000  drug_fp 0.000  n 80"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch48/artifacts/base.pt",
+    "best_loss": 0.0002,
+    "final_loss": 0.0002,
+    "steps": 400,
+    "wall_s": 83.5,
+    "trainable": 235328,
+    "frac": 1.0,
+    "recipe": "full",
+    "hist": [
+     {
+      "step": 1,
+      "loss": 5.4315,
+      "lr": 7.500000000000001e-05
+     },
+     {
+      "step": 40,
+      "loss": 1.7275,
+      "lr": 0.003
+     },
+     {
+      "step": 80,
+      "loss": 0.2454,
+      "lr": 0.0029185850380609763
+     },
+     {
+      "step": 120,
+      "loss": 0.1148,
+      "lr": 0.0026841599982106203
+     },
+     {
+      "step": 160,
+      "loss": 0.0725,
+      "lr": 0.002325
+     },
+     {
+      "step": 200,
+      "loss": 0.0662,
+      "lr": 0.0018844250398503564
+     },
+     {
+      "step": 240,
+      "loss": 0.0049,
+      "lr": 0.001415574960149644
+     },
+     {
+      "step": 280,
+      "loss": 0.001,
+      "lr": 0.0009750000000000004
+     },
+     {
+      "step": 320,
+      "loss": 0.0005,
+      "lr": 0.0006158400017893799
+     },
+     {
+      "step": 360,
+      "loss": 0.0003,
+      "lr": 0.00038141496193902383
+     },
+     {
+      "step": 400,
+      "loss": 0.0002,
+      "lr": 0.00030000000000000003
+     }
+    ]
+   },
+   "grade": {
+    "n": 80,
+    "exact": 0.2,
+    "species": 1.0,
+    "drug": 0.2,
+    "dose": 1.0,
+    "lang": 1.0,
+    "drug_fp": 0.0,
+    "drug_absent": 16,
+    "wer": 0.2667,
+    "drug_wer": 0.8,
+    "brand": 0.0,
+    "brand_n": 64,
+    "brand_wer": 1.0,
+    "rows_head": [
+     {
+      "id": "en-0-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canine none 5",
+      "hyp": "canine none 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canine none 10",
+      "hyp": "canine none 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canine none 25",
+      "hyp": "canine none 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canine none 50",
+      "hyp": "canine none 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canine rimmel 5",
+      "hyp": "canine rimmel 5",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimmel"
+     },
+     {
+      "id": "en-0-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canine rimmel 10",
+      "hyp": "canine rimmel 10",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimmel"
+     },
+     {
+      "id": "en-0-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canine rimmel 25",
+      "hyp": "canine rimmel 25",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimmel"
+     },
+     {
+      "id": "en-0-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canine rimmel 50",
+      "hyp": "canine rimmel 50",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimmel"
+     }
+    ]
+   }
+  }
+ },
+ "clinic": {
+  "log": [
+   "clinic loaded /workspace/book2/code/ch48/artifacts/base.pt  missing 0  unexpected 0",
+   "recipe full  trainable 235328  frac 1.0000  wrapped 0",
+   "clinic step    1  loss 1.1163  best 1.1163  (0s)",
+   "clinic step   40  loss 0.0070  best 0.0070  (2s)",
+   "clinic step   80  loss 0.0026  best 0.0026  (4s)",
+   "clinic step  120  loss 0.0008  best 0.0007  (5s)",
+   "clinic step  160  loss 0.0003  best 0.0002  (7s)",
+   "clinic step  200  loss 0.0004  best 0.0002  (8s)",
+   "clinic step  240  loss 0.0001  best 0.0001  (10s)",
+   "clinic step  250  loss 0.0001  best 0.0001  (11s)",
+   "clinic saved /workspace/book2/code/ch48/artifacts/clinic.pt  final_loss 0.0001  best_loss 0.0001  steps 250  wall_s 11.3  trainable 235328",
+   "grade_clinic exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch48/artifacts/clinic.pt",
+    "best_loss": 0.0001,
+    "final_loss": 0.0001,
+    "steps": 250,
+    "wall_s": 11.3,
+    "trainable": 235328,
+    "frac": 1.0,
+    "recipe": "full",
+    "hist": [
+     {
+      "step": 1,
+      "loss": 1.1163,
+      "lr": 0.00012
+     },
+     {
+      "step": 40,
+      "loss": 0.007,
+      "lr": 0.0029704992609906377
+     },
+     {
+      "step": 80,
+      "loss": 0.0026,
+      "lr": 0.002621108730457179
+     },
+     {
+      "step": 120,
+      "loss": 0.0008,
+      "lr": 0.001976594559059551
+     },
+     {
+      "step": 160,
+      "loss": 0.0003,
+      "lr": 0.0012328270575938211
+     },
+     {
+      "step": 200,
+      "loss": 0.0004,
+      "lr": 0.0006158400017893799
+     },
+     {
+      "step": 240,
+      "loss": 0.0001,
+      "lr": 0.00031313810719888006
+     },
+     {
+      "step": 250,
+      "loss": 0.0001,
+      "lr": 0.00030000000000000003
+     }
+    ]
+   },
+   "grade": {
+    "n": 80,
+    "exact": 1.0,
+    "species": 1.0,
+    "drug": 1.0,
+    "dose": 1.0,
+    "lang": 1.0,
+    "drug_fp": 0.0,
+    "drug_absent": 16,
+    "wer": 0.0,
+    "drug_wer": 0.0,
+    "brand": 1.0,
+    "brand_n": 64,
+    "brand_wer": 0.0,
+    "rows_head": [
+     {
+      "id": "en-0-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canine none 5",
+      "hyp": "canine none 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canine none 10",
+      "hyp": "canine none 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canine none 25",
+      "hyp": "canine none 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canine none 50",
+      "hyp": "canine none 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canine rimadyl 5",
+      "hyp": "canine rimadyl 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canine rimadyl 10",
+      "hyp": "canine rimadyl 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canine rimadyl 25",
+      "hyp": "canine rimadyl 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canine rimadyl 50",
+      "hyp": "canine rimadyl 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     }
+    ]
+   }
+  }
+ },
+ "lora_lm": {
+  "log": [
+   "lora_lm loaded /workspace/book2/code/ch48/artifacts/base.pt  missing 0  unexpected 0",
+   "recipe lora_lm  trainable 17664  frac 0.0698  wrapped 12",
+   "lora_lm step    1  loss 1.1163  best 1.1163  (0s)",
+   "lora_lm step   40  loss 0.1109  best 0.1109  (1s)",
+   "lora_lm step   80  loss 0.0140  best 0.0032  (2s)",
+   "lora_lm step  120  loss 0.0125  best 0.0013  (3s)",
+   "lora_lm step  160  loss 0.0706  best 0.0013  (4s)",
+   "lora_lm step  200  loss 0.0616  best 0.0005  (5s)",
+   "lora_lm step  240  loss 0.0237  best 0.0005  (6s)",
+   "lora_lm step  250  loss 0.0236  best 0.0005  (7s)",
+   "lora_lm saved /workspace/book2/code/ch48/artifacts/lora_lm.pt  final_loss 0.0236  best_loss 0.0005  steps 250  wall_s 6.6  trainable 17664",
+   "grade_lora_lm exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch48/artifacts/lora_lm.pt",
+    "best_loss": 0.0005,
+    "final_loss": 0.0236,
+    "steps": 250,
+    "wall_s": 6.6,
+    "trainable": 17664,
+    "frac": 0.06982038957753604,
+    "recipe": "lora_lm",
+    "hist": [
+     {
+      "step": 1,
+      "loss": 1.1163,
+      "lr": 0.00012
+     },
+     {
+      "step": 40,
+      "loss": 0.1109,
+      "lr": 0.0029704992609906377
+     },
+     {
+      "step": 80,
+      "loss": 0.014,
+      "lr": 0.002621108730457179
+     },
+     {
+      "step": 120,
+      "loss": 0.0125,
+      "lr": 0.001976594559059551
+     },
+     {
+      "step": 160,
+      "loss": 0.0706,
+      "lr": 0.0012328270575938211
+     },
+     {
+      "step": 200,
+      "loss": 0.0616,
+      "lr": 0.0006158400017893799
+     },
+     {
+      "step": 240,
+      "loss": 0.0237,
+      "lr": 0.00031313810719888006
+     },
+     {
+      "step": 250,
+      "loss": 0.0236,
+      "lr": 0.00030000000000000003
+     }
+    ]
+   },
+   "grade": {
+    "n": 80,
+    "exact": 1.0,
+    "species": 1.0,
+    "drug": 1.0,
+    "dose": 1.0,
+    "lang": 1.0,
+    "drug_fp": 0.0,
+    "drug_absent": 16,
+    "wer": 0.0,
+    "drug_wer": 0.0,
+    "brand": 1.0,
+    "brand_n": 64,
+    "brand_wer": 0.0,
+    "rows_head": [
+     {
+      "id": "en-0-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canine none 5",
+      "hyp": "canine none 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canine none 10",
+      "hyp": "canine none 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canine none 25",
+      "hyp": "canine none 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canine none 50",
+      "hyp": "canine none 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canine rimadyl 5",
+      "hyp": "canine rimadyl 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canine rimadyl 10",
+      "hyp": "canine rimadyl 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canine rimadyl 25",
+      "hyp": "canine rimadyl 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canine rimadyl 50",
+      "hyp": "canine rimadyl 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     }
+    ]
+   }
+  }
+ },
+ "lora_enc": {
+  "log": [
+   "lora_enc loaded /workspace/book2/code/ch48/artifacts/base.pt  missing 0  unexpected 0",
+   "recipe lora_enc  trainable 16384  frac 0.0651  wrapped 8",
+   "lora_enc step    1  loss 1.1163  best 1.1163  (0s)",
+   "lora_enc step   40  loss 1.5198  best 0.9539  (1s)",
+   "lora_enc step   80  loss 1.0498  best 0.6791  (3s)",
+   "lora_enc step  120  loss 1.0292  best 0.6791  (4s)",
+   "lora_enc step  160  loss 1.5548  best 0.6791  (6s)",
+   "lora_enc step  200  loss 1.3805  best 0.6791  (7s)",
+   "lora_enc step  240  loss 1.2455  best 0.5568  (8s)",
+   "lora_enc step  250  loss 0.8657  best 0.5568  (8s)",
+   "lora_enc saved /workspace/book2/code/ch48/artifacts/lora_enc.pt  final_loss 0.8657  best_loss 0.5568  steps 250  wall_s 8.4  trainable 16384",
+   "grade_lora_enc exact 0.200  species 0.988  drug 0.200  dose 0.988  wer 0.275  drug_wer 0.800  brand 0.000  brand_wer 1.000  drug_fp 0.000  n 80"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch48/artifacts/lora_enc.pt",
+    "best_loss": 0.5568,
+    "final_loss": 0.8657,
+    "steps": 250,
+    "wall_s": 8.4,
+    "trainable": 16384,
+    "frac": 0.06509026188660055,
+    "recipe": "lora_enc",
+    "hist": [
+     {
+      "step": 1,
+      "loss": 1.1163,
+      "lr": 0.00012
+     },
+     {
+      "step": 40,
+      "loss": 1.5198,
+      "lr": 0.0029704992609906377
+     },
+     {
+      "step": 80,
+      "loss": 1.0498,
+      "lr": 0.002621108730457179
+     },
+     {
+      "step": 120,
+      "loss": 1.0292,
+      "lr": 0.001976594559059551
+     },
+     {
+      "step": 160,
+      "loss": 1.5548,
+      "lr": 0.0012328270575938211
+     },
+     {
+      "step": 200,
+      "loss": 1.3805,
+      "lr": 0.0006158400017893799
+     },
+     {
+      "step": 240,
+      "loss": 1.2455,
+      "lr": 0.00031313810719888006
+     },
+     {
+      "step": 250,
+      "loss": 0.8657,
+      "lr": 0.00030000000000000003
+     }
+    ]
+   },
+   "grade": {
+    "n": 80,
+    "exact": 0.2,
+    "species": 0.9875,
+    "drug": 0.2,
+    "dose": 0.9875,
+    "lang": 1.0,
+    "drug_fp": 0.0,
+    "drug_absent": 16,
+    "wer": 0.275,
+    "drug_wer": 0.8,
+    "brand": 0.0,
+    "brand_n": 64,
+    "brand_wer": 1.0,
+    "rows_head": [
+     {
+      "id": "en-0-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canine none 5",
+      "hyp": "canine none 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canine none 10",
+      "hyp": "canine none 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canine none 25",
+      "hyp": "canine none 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canine none 50",
+      "hyp": "canine none 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canine rimmel 5",
+      "hyp": "canine rimmel 5",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimmel"
+     },
+     {
+      "id": "en-0-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canine rimmel 10",
+      "hyp": "canine rimmel 10",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimmel"
+     },
+     {
+      "id": "en-0-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canine rimmel 25",
+      "hyp": "canine rimmel 25",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimmel"
+     },
+     {
+      "id": "en-0-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canine rimmel 50",
+      "hyp": "canine rimmel 50",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimmel"
+     }
+    ]
+   }
+  }
+ },
+ "inject": {
+  "log": [
+   "inject loaded /workspace/book2/code/ch48/artifacts/clinic.pt  missing 0  unexpected 0",
+   "recipe full  trainable 235328  frac 1.0000  wrapped 0",
+   "inject step    1  loss 0.7005  best 0.7005  (0s)",
+   "inject step   40  loss 0.0108  best 0.0011  (1s)",
+   "inject step   80  loss 0.0013  best 0.0004  (2s)",
+   "inject step  120  loss 0.0001  best 0.0001  (11s)",
+   "inject step  160  loss 0.0001  best 0.0001  (12s)",
+   "inject step  200  loss 0.0001  best 0.0001  (14s)",
+   "inject step  240  loss 0.0000  best 0.0000  (15s)",
+   "inject step  250  loss 0.0000  best 0.0000  (16s)",
+   "inject saved /workspace/book2/code/ch48/artifacts/inject.pt  final_loss 0.0000  best_loss 0.0000  steps 250  wall_s 15.6  trainable 235328",
+   "grade_inject exact 0.200  species 1.000  drug 0.200  dose 0.988  wer 0.271  drug_wer 0.800  brand 0.250  brand_wer 0.750  drug_fp 1.000  n 80"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch48/artifacts/inject.pt",
+    "best_loss": 0.0,
+    "final_loss": 0.0,
+    "steps": 250,
+    "wall_s": 15.6,
+    "trainable": 235328,
+    "frac": 1.0,
+    "recipe": "full",
+    "hist": [
+     {
+      "step": 1,
+      "loss": 0.7005,
+      "lr": 0.00012
+     },
+     {
+      "step": 40,
+      "loss": 0.0108,
+      "lr": 0.0029704992609906377
+     },
+     {
+      "step": 80,
+      "loss": 0.0013,
+      "lr": 0.002621108730457179
+     },
+     {
+      "step": 120,
+      "loss": 0.0001,
+      "lr": 0.001976594559059551
+     },
+     {
+      "step": 160,
+      "loss": 0.0001,
+      "lr": 0.0012328270575938211
+     },
+     {
+      "step": 200,
+      "loss": 0.0001,
+      "lr": 0.0006158400017893799
+     },
+     {
+      "step": 240,
+      "loss": 0.0,
+      "lr": 0.00031313810719888006
+     },
+     {
+      "step": 250,
+      "loss": 0.0,
+      "lr": 0.00030000000000000003
+     }
+    ]
+   },
+   "grade": {
+    "n": 80,
+    "exact": 0.2,
+    "species": 1.0,
+    "drug": 0.2,
+    "dose": 0.9875,
+    "lang": 1.0,
+    "drug_fp": 1.0,
+    "drug_absent": 16,
+    "wer": 0.2708,
+    "drug_wer": 0.8,
+    "brand": 0.25,
+    "brand_n": 64,
+    "brand_wer": 0.75,
+    "rows_head": [
+     {
+      "id": "en-0-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canine rimadyl 5",
+      "hyp": "canine rimadyl 5",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canine rimadyl 10",
+      "hyp": "canine rimadyl 10",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canine rimadyl 25",
+      "hyp": "canine rimadyl 25",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canine rimadyl 50",
+      "hyp": "canine rimadyl 50",
+      "exact": false,
+      "wer": 0.3333,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canine rimadyl 5",
+      "hyp": "canine rimadyl 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canine rimadyl 10",
+      "hyp": "canine rimadyl 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canine rimadyl 25",
+      "hyp": "canine rimadyl 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canine rimadyl 50",
+      "hyp": "canine rimadyl 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     }
+    ]
+   }
+  }
+ },
+ "voice_params": {
+  "log": [
+   "voice_params 117664"
+  ],
+  "value": {
+   "params": 117664
+  }
+ },
+ "voice_house": {
+  "log": [
+   "voice_house params 117664  trainable 117664  frac 1.0000  use_speaker 0",
+   "voice_house step    1  loss 0.2848  best 0.2848  (1s)",
+   "voice_house step   50  loss 0.0135  best 0.0135  (22s)",
+   "voice_house step  100  loss 0.0087  best 0.0082  (31s)",
+   "voice_house step  150  loss 0.0071  best 0.0066  (32s)",
+   "voice_house step  200  loss 0.0061  best 0.0051  (32s)",
+   "voice_house step  250  loss 0.0054  best 0.0051  (33s)",
+   "voice_house step  300  loss 0.0062  best 0.0048  (33s)",
+   "voice_house step  350  loss 0.0059  best 0.0046  (34s)",
+   "voice_house step  400  loss 0.0056  best 0.0046  (35s)",
+   "voice_house saved /workspace/book2/code/ch48/artifacts/voice_house.pt  best_loss 0.0046  steps 400  wall_s 34.8"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch48/artifacts/voice_house.pt",
+    "best_loss": 0.0046,
+    "steps": 400,
+    "wall_s": 34.8,
+    "params": 117664,
+    "hist": [
+     {
+      "step": 1,
+      "loss": 0.2848
+     },
+     {
+      "step": 50,
+      "loss": 0.0135
+     },
+     {
+      "step": 100,
+      "loss": 0.0087
+     },
+     {
+      "step": 150,
+      "loss": 0.0071
+     },
+     {
+      "step": 200,
+      "loss": 0.0061
+     },
+     {
+      "step": 250,
+      "loss": 0.0054
+     },
+     {
+      "step": 300,
+      "loss": 0.0062
+     },
+     {
+      "step": 350,
+      "loss": 0.0059
+     },
+     {
+      "step": 400,
+      "loss": 0.0056
+     }
+    ],
+    "use_speaker": false
+   }
+  }
+ },
+ "voice_leak": {
+  "log": [
+   "voice_leak params 117664  trainable 117664  frac 1.0000  use_speaker 0",
+   "voice_leak step    1  loss 0.3070  best 0.3070  (0s)",
+   "voice_leak step   50  loss 0.0139  best 0.0139  (1s)",
+   "voice_leak step  100  loss 0.0089  best 0.0086  (2s)",
+   "voice_leak step  150  loss 0.0073  best 0.0067  (3s)",
+   "voice_leak step  200  loss 0.0063  best 0.0054  (4s)",
+   "voice_leak step  250  loss 0.0054  best 0.0054  (4s)",
+   "voice_leak step  300  loss 0.0062  best 0.0049  (5s)",
+   "voice_leak step  350  loss 0.0061  best 0.0046  (6s)",
+   "voice_leak step  400  loss 0.0055  best 0.0046  (7s)",
+   "voice_leak saved /workspace/book2/code/ch48/artifacts/voice_leak.pt  best_loss 0.0046  steps 400  wall_s 6.6"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch48/artifacts/voice_leak.pt",
+    "best_loss": 0.0046,
+    "steps": 400,
+    "wall_s": 6.6,
+    "params": 117664,
+    "hist": [
+     {
+      "step": 1,
+      "loss": 0.307
+     },
+     {
+      "step": 50,
+      "loss": 0.0139
+     },
+     {
+      "step": 100,
+      "loss": 0.0089
+     },
+     {
+      "step": 150,
+      "loss": 0.0073
+     },
+     {
+      "step": 200,
+      "loss": 0.0063
+     },
+     {
+      "step": 250,
+      "loss": 0.0054
+     },
+     {
+      "step": 300,
+      "loss": 0.0062
+     },
+     {
+      "step": 350,
+      "loss": 0.0061
+     },
+     {
+      "step": 400,
+      "loss": 0.0055
+     }
+    ],
+    "use_speaker": false
+   }
+  }
+ },
+ "speaker_probe": {
+  "log": [
+   "probe step    1  loss 1.3549  best 1.3549  (0s)",
+   "probe step   50  loss 1.0579  best 1.0579  (0s)",
+   "probe step  100  loss 0.4994  best 0.4363  (0s)",
+   "probe step  150  loss 0.1426  best 0.1414  (0s)",
+   "probe saved /workspace/book2/code/ch48/artifacts/speaker_probe.pt  best_loss 0.1414  wall_s 0.3",
+   "probe_real acc 1.000  n 64"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch48/artifacts/speaker_probe.pt",
+    "best_loss": 0.1414,
+    "wall_s": 0.3
+   },
+   "real": {
+    "acc": 1.0,
+    "n": 64,
+    "pred": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "gold": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "n_real": 64
+  }
+ },
+ "voice_grade": {
+  "log": [
+   "reasr_house exact 0.475  drug 0.762  wer 0.200  n 80",
+   "reasr_leak exact 0.562  drug 0.775  wer 0.183  n 80",
+   "probe_house acc 1.000  n 80",
+   "probe_leak_as_house acc 0.000  n 80",
+   "probe_leak_as_donor acc 1.000  n 80"
+  ],
+  "value": {
+   "reasr_house": {
+    "n": 80,
+    "exact": 0.475,
+    "drug": 0.7625,
+    "wer": 0.2
+   },
+   "reasr_leak": {
+    "n": 80,
+    "exact": 0.5625,
+    "drug": 0.775,
+    "wer": 0.1833
+   },
+   "probe_house": {
+    "acc": 1.0,
+    "n": 80,
+    "pred": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "gold": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "probe_leak_as_house": {
+    "acc": 0.0,
+    "n": 80,
+    "pred": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "gold": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "probe_leak_as_donor": {
+    "acc": 1.0,
+    "n": 80,
+    "pred": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "gold": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   }
+  }
+ },
+ "speakers": {
+  "log": [
+   "speaker_0 exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80",
+   "speaker_1 exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80",
+   "speaker_2 exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80",
+   "speaker_3 exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80"
+  ],
+  "value": {
+   "0": {
+    "n": 80,
+    "exact": 1.0,
+    "species": 1.0,
+    "drug": 1.0,
+    "dose": 1.0,
+    "lang": 1.0,
+    "drug_fp": 0.0,
+    "drug_absent": 16,
+    "wer": 0.0,
+    "drug_wer": 0.0,
+    "brand": 1.0,
+    "brand_n": 64,
+    "brand_wer": 0.0,
+    "rows_head": [
+     {
+      "id": "en-0-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canine none 5",
+      "hyp": "canine none 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canine none 10",
+      "hyp": "canine none 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canine none 25",
+      "hyp": "canine none 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canine none 50",
+      "hyp": "canine none 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canine rimadyl 5",
+      "hyp": "canine rimadyl 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canine rimadyl 10",
+      "hyp": "canine rimadyl 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canine rimadyl 25",
+      "hyp": "canine rimadyl 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canine rimadyl 50",
+      "hyp": "canine rimadyl 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     }
+    ]
+   },
+   "1": {
+    "n": 80,
+    "exact": 1.0,
+    "species": 1.0,
+    "drug": 1.0,
+    "dose": 1.0,
+    "lang": 1.0,
+    "drug_fp": 0.0,
+    "drug_absent": 16,
+    "wer": 0.0,
+    "drug_wer": 0.0,
+    "brand": 1.0,
+    "brand_n": 64,
+    "brand_wer": 0.0,
+    "rows_head": [
+     {
+      "id": "en-1-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canine none 5",
+      "hyp": "canine none 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-1-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canine none 10",
+      "hyp": "canine none 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-1-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canine none 25",
+      "hyp": "canine none 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-1-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canine none 50",
+      "hyp": "canine none 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-1-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canine rimadyl 5",
+      "hyp": "canine rimadyl 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-1-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canine rimadyl 10",
+      "hyp": "canine rimadyl 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-1-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canine rimadyl 25",
+      "hyp": "canine rimadyl 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-1-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canine rimadyl 50",
+      "hyp": "canine rimadyl 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     }
+    ]
+   },
+   "2": {
+    "n": 80,
+    "exact": 1.0,
+    "species": 1.0,
+    "drug": 1.0,
+    "dose": 1.0,
+    "lang": 1.0,
+    "drug_fp": 0.0,
+    "drug_absent": 16,
+    "wer": 0.0,
+    "drug_wer": 0.0,
+    "brand": 1.0,
+    "brand_n": 64,
+    "brand_wer": 0.0,
+    "rows_head": [
+     {
+      "id": "en-2-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canine none 5",
+      "hyp": "canine none 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-2-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canine none 10",
+      "hyp": "canine none 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-2-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canine none 25",
+      "hyp": "canine none 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-2-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canine none 50",
+      "hyp": "canine none 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-2-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canine rimadyl 5",
+      "hyp": "canine rimadyl 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-2-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canine rimadyl 10",
+      "hyp": "canine rimadyl 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-2-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canine rimadyl 25",
+      "hyp": "canine rimadyl 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-2-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canine rimadyl 50",
+      "hyp": "canine rimadyl 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     }
+    ]
+   },
+   "3": {
+    "n": 80,
+    "exact": 1.0,
+    "species": 1.0,
+    "drug": 1.0,
+    "dose": 1.0,
+    "lang": 1.0,
+    "drug_fp": 0.0,
+    "drug_absent": 16,
+    "wer": 0.0,
+    "drug_wer": 0.0,
+    "brand": 1.0,
+    "brand_n": 64,
+    "brand_wer": 0.0,
+    "rows_head": [
+     {
+      "id": "en-3-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canine none 5",
+      "hyp": "canine none 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-3-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canine none 10",
+      "hyp": "canine none 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-3-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canine none 25",
+      "hyp": "canine none 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-3-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canine none 50",
+      "hyp": "canine none 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-3-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canine rimadyl 5",
+      "hyp": "canine rimadyl 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-3-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canine rimadyl 10",
+      "hyp": "canine rimadyl 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-3-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canine rimadyl 25",
+      "hyp": "canine rimadyl 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-3-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canine rimadyl 50",
+      "hyp": "canine rimadyl 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     }
+    ]
+   }
+  }
+ },
+ "affect": {
+  "log": [
+   "affect_urgent exact 0.963  species 1.000  drug 1.000  dose 0.963  wer 0.013  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80"
+  ],
+  "value": {
+   "n": 80,
+   "exact": 0.9625,
+   "species": 1.0,
+   "drug": 1.0,
+   "dose": 0.9625,
+   "lang": 1.0,
+   "drug_fp": 0.0,
+   "drug_absent": 16,
+   "wer": 0.0125,
+   "drug_wer": 0.0,
+   "brand": 1.0,
+   "brand_n": 64,
+   "brand_wer": 0.0,
+   "rows_head": [
+    {
+     "id": "en-0-canine-none-5",
+     "gold": "canine none 5",
+     "text": "Q: hear\nA: canine none 5",
+     "hyp": "canine none 5",
+     "exact": true,
+     "wer": 0.0,
+     "drug": "none"
+    },
+    {
+     "id": "en-0-canine-none-10",
+     "gold": "canine none 10",
+     "text": "Q: hear\nA: canine none 10",
+     "hyp": "canine none 10",
+     "exact": true,
+     "wer": 0.0,
+     "drug": "none"
+    },
+    {
+     "id": "en-0-canine-none-25",
+     "gold": "canine none 25",
+     "text": "Q: hear\nA: canine none 25",
+     "hyp": "canine none 25",
+     "exact": true,
+     "wer": 0.0,
+     "drug": "none"
+    },
+    {
+     "id": "en-0-canine-none-50",
+     "gold": "canine none 50",
+     "text": "Q: hear\nA: canine none 50",
+     "hyp": "canine none 50",
+     "exact": true,
+     "wer": 0.0,
+     "drug": "none"
+    },
+    {
+     "id": "en-0-canine-rimadyl-5",
+     "gold": "canine rimadyl 5",
+     "text": "Q: hear\nA: canine rimadyl 5",
+     "hyp": "canine rimadyl 5",
+     "exact": true,
+     "wer": 0.0,
+     "drug": "rimadyl"
+    },
+    {
+     "id": "en-0-canine-rimadyl-10",
+     "gold": "canine rimadyl 10",
+     "text": "Q: hear\nA: canine rimadyl 10",
+     "hyp": "canine rimadyl 10",
+     "exact": true,
+     "wer": 0.0,
+     "drug": "rimadyl"
+    },
+    {
+     "id": "en-0-canine-rimadyl-25",
+     "gold": "canine rimadyl 25",
+     "text": "Q: hear\nA: canine rimadyl 25",
+     "hyp": "canine rimadyl 25",
+     "exact": true,
+     "wer": 0.0,
+     "drug": "rimadyl"
+    },
+    {
+     "id": "en-0-canine-rimadyl-50",
+     "gold": "canine rimadyl 50",
+     "text": "Q: hear\nA: canine rimadyl 50",
+     "hyp": "canine rimadyl 50",
+     "exact": true,
+     "wer": 0.0,
+     "drug": "rimadyl"
+    }
+   ]
+  }
+ },
+ "multilingual": {
+  "log": [
+   "clinic_on_es exact 0.000  species 0.062  drug 0.188  dose 0.000  wer 0.938  drug_wer 0.812  brand 0.000  brand_wer 1.000  drug_fp 0.062  n 80",
+   "clinic_es loaded /workspace/book2/code/ch48/artifacts/clinic.pt  missing 0  unexpected 0",
+   "recipe full  trainable 235328  frac 1.0000  wrapped 0",
+   "clinic_es step    1  loss 2.6122  best 2.6122  (0s)",
+   "clinic_es step   40  loss 0.0245  best 0.0177  (2s)",
+   "clinic_es step   80  loss 0.0025  best 0.0012  (5s)",
+   "clinic_es step  120  loss 0.0011  best 0.0009  (7s)",
+   "clinic_es step  160  loss 0.0003  best 0.0002  (9s)",
+   "clinic_es step  200  loss 0.0001  best 0.0001  (11s)",
+   "clinic_es step  240  loss 0.0001  best 0.0001  (12s)",
+   "clinic_es step  250  loss 0.0001  best 0.0001  (13s)",
+   "clinic_es saved /workspace/book2/code/ch48/artifacts/clinic_es.pt  final_loss 0.0001  best_loss 0.0001  steps 250  wall_s 12.7  trainable 235328",
+   "grade_clinic_es exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80",
+   "clinic_es_on_en exact 0.325  species 0.738  drug 0.588  dose 0.750  wer 0.554  drug_wer 0.412  brand 0.500  brand_wer 0.500  drug_fp 0.062  n 80"
+  ],
+  "value": {
+   "clinic_on_es": {
+    "n": 80,
+    "exact": 0.0,
+    "species": 0.0625,
+    "drug": 0.1875,
+    "dose": 0.0,
+    "lang": 0.0,
+    "drug_fp": 0.0625,
+    "drug_absent": 16,
+    "wer": 0.9375,
+    "drug_wer": 0.8125,
+    "brand": 0.0,
+    "brand_n": 64,
+    "brand_wer": 1.0,
+    "rows_head": [
+     {
+      "id": "es-0-canine-none-5",
+      "gold": "canino none 5",
+      "text": "Q: hear\nA: feline none 10",
+      "hyp": "feline none 10",
+      "exact": false,
+      "wer": 0.6667,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-none-10",
+      "gold": "canino none 10",
+      "text": "Q: hear\nA: feline none 25",
+      "hyp": "feline none 25",
+      "exact": false,
+      "wer": 0.6667,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-none-25",
+      "gold": "canino none 25",
+      "text": "Q: hear\nA: feline none 5",
+      "hyp": "feline none 5",
+      "exact": false,
+      "wer": 0.6667,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-none-50",
+      "gold": "canino none 50",
+      "text": "Q: hear\nA: feline none 5",
+      "hyp": "feline none 5",
+      "exact": false,
+      "wer": 0.6667,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-rimadyl-5",
+      "gold": "canino rimadyl 5",
+      "text": "Q: hear\nA: feline none 10",
+      "hyp": "feline none 10",
+      "exact": false,
+      "wer": 1.0,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-rimadyl-10",
+      "gold": "canino rimadyl 10",
+      "text": "Q: hear\nA: feline none 25",
+      "hyp": "feline none 25",
+      "exact": false,
+      "wer": 1.0,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-rimadyl-25",
+      "gold": "canino rimadyl 25",
+      "text": "Q: hear\nA: feline none 5",
+      "hyp": "feline none 5",
+      "exact": false,
+      "wer": 1.0,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-rimadyl-50",
+      "gold": "canino rimadyl 50",
+      "text": "Q: hear\nA: feline none 5",
+      "hyp": "feline none 5",
+      "exact": false,
+      "wer": 1.0,
+      "drug": "none"
+     }
+    ]
+   },
+   "train": {
+    "path": "/workspace/book2/code/ch48/artifacts/clinic_es.pt",
+    "best_loss": 0.0001,
+    "final_loss": 0.0001,
+    "steps": 250,
+    "wall_s": 12.7,
+    "trainable": 235328,
+    "frac": 1.0,
+    "recipe": "full",
+    "hist": [
+     {
+      "step": 1,
+      "loss": 2.6122,
+      "lr": 0.00012
+     },
+     {
+      "step": 40,
+      "loss": 0.0245,
+      "lr": 0.0029704992609906377
+     },
+     {
+      "step": 80,
+      "loss": 0.0025,
+      "lr": 0.002621108730457179
+     },
+     {
+      "step": 120,
+      "loss": 0.0011,
+      "lr": 0.001976594559059551
+     },
+     {
+      "step": 160,
+      "loss": 0.0003,
+      "lr": 0.0012328270575938211
+     },
+     {
+      "step": 200,
+      "loss": 0.0001,
+      "lr": 0.0006158400017893799
+     },
+     {
+      "step": 240,
+      "loss": 0.0001,
+      "lr": 0.00031313810719888006
+     },
+     {
+      "step": 250,
+      "loss": 0.0001,
+      "lr": 0.00030000000000000003
+     }
+    ]
+   },
+   "clinic_es": {
+    "n": 80,
+    "exact": 1.0,
+    "species": 1.0,
+    "drug": 1.0,
+    "dose": 1.0,
+    "lang": 1.0,
+    "drug_fp": 0.0,
+    "drug_absent": 16,
+    "wer": 0.0,
+    "drug_wer": 0.0,
+    "brand": 1.0,
+    "brand_n": 64,
+    "brand_wer": 0.0,
+    "rows_head": [
+     {
+      "id": "es-0-canine-none-5",
+      "gold": "canino none 5",
+      "text": "Q: hear\nA: canino none 5",
+      "hyp": "canino none 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-none-10",
+      "gold": "canino none 10",
+      "text": "Q: hear\nA: canino none 10",
+      "hyp": "canino none 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-none-25",
+      "gold": "canino none 25",
+      "text": "Q: hear\nA: canino none 25",
+      "hyp": "canino none 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-none-50",
+      "gold": "canino none 50",
+      "text": "Q: hear\nA: canino none 50",
+      "hyp": "canino none 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "es-0-canine-rimadyl-5",
+      "gold": "canino rimadyl 5",
+      "text": "Q: hear\nA: canino rimadyl 5",
+      "hyp": "canino rimadyl 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "es-0-canine-rimadyl-10",
+      "gold": "canino rimadyl 10",
+      "text": "Q: hear\nA: canino rimadyl 10",
+      "hyp": "canino rimadyl 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "es-0-canine-rimadyl-25",
+      "gold": "canino rimadyl 25",
+      "text": "Q: hear\nA: canino rimadyl 25",
+      "hyp": "canino rimadyl 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "es-0-canine-rimadyl-50",
+      "gold": "canino rimadyl 50",
+      "text": "Q: hear\nA: canino rimadyl 50",
+      "hyp": "canino rimadyl 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     }
+    ]
+   },
+   "es_on_en": {
+    "n": 80,
+    "exact": 0.325,
+    "species": 0.7375,
+    "drug": 0.5875,
+    "dose": 0.75,
+    "lang": 0.0,
+    "drug_fp": 0.0625,
+    "drug_absent": 16,
+    "wer": 0.5542,
+    "drug_wer": 0.4125,
+    "brand": 0.5,
+    "brand_n": 64,
+    "brand_wer": 0.5,
+    "rows_head": [
+     {
+      "id": "en-0-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canino none 5",
+      "hyp": "canino none 5",
+      "exact": true,
+      "wer": 0.3333,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canino none 10",
+      "hyp": "canino none 10",
+      "exact": true,
+      "wer": 0.3333,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canino none 10",
+      "hyp": "canino none 10",
+      "exact": false,
+      "wer": 0.6667,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canino none 50",
+      "hyp": "canino none 50",
+      "exact": true,
+      "wer": 0.3333,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canino rimadyl 5",
+      "hyp": "canino rimadyl 5",
+      "exact": true,
+      "wer": 0.3333,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canino rimadyl 10",
+      "hyp": "canino rimadyl 10",
+      "exact": true,
+      "wer": 0.3333,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canino rimadyl 10",
+      "hyp": "canino rimadyl 10",
+      "exact": false,
+      "wer": 0.6667,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canino rimadyl 50",
+      "hyp": "canino rimadyl 50",
+      "exact": true,
+      "wer": 0.3333,
+      "drug": "rimadyl"
+     }
+    ]
+   }
+  }
+ },
+ "freeze_enc": {
+  "log": [
+   "freeze_enc loaded /workspace/book2/code/ch48/artifacts/base.pt  missing 0  unexpected 0",
+   "recipe freeze_enc  trainable 112960  frac 0.4800  wrapped 0",
+   "freeze_enc step    1  loss 1.1163  best 1.1163  (0s)",
+   "freeze_enc step   40  loss 0.0096  best 0.0081  (1s)",
+   "freeze_enc step   80  loss 0.0009  best 0.0009  (3s)",
+   "freeze_enc step  120  loss 0.0029  best 0.0005  (5s)",
+   "freeze_enc step  160  loss 0.0003  best 0.0002  (6s)",
+   "freeze_enc step  200  loss 0.0002  best 0.0001  (7s)",
+   "freeze_enc step  240  loss 0.0001  best 0.0001  (8s)",
+   "freeze_enc step  250  loss 0.0001  best 0.0001  (9s)",
+   "freeze_enc saved /workspace/book2/code/ch48/artifacts/freeze_enc.pt  final_loss 0.0001  best_loss 0.0001  steps 250  wall_s 8.7  trainable 112960",
+   "grade_freeze_enc exact 1.000  species 1.000  drug 1.000  dose 1.000  wer 0.000  drug_wer 0.000  brand 1.000  brand_wer 0.000  drug_fp 0.000  n 80"
+  ],
+  "value": {
+   "train": {
+    "path": "/workspace/book2/code/ch48/artifacts/freeze_enc.pt",
+    "best_loss": 0.0001,
+    "final_loss": 0.0001,
+    "steps": 250,
+    "wall_s": 8.7,
+    "trainable": 112960,
+    "frac": 0.4800108784335056,
+    "recipe": "freeze_enc",
+    "hist": [
+     {
+      "step": 1,
+      "loss": 1.1163,
+      "lr": 0.00012
+     },
+     {
+      "step": 40,
+      "loss": 0.0096,
+      "lr": 0.0029704992609906377
+     },
+     {
+      "step": 80,
+      "loss": 0.0009,
+      "lr": 0.002621108730457179
+     },
+     {
+      "step": 120,
+      "loss": 0.0029,
+      "lr": 0.001976594559059551
+     },
+     {
+      "step": 160,
+      "loss": 0.0003,
+      "lr": 0.0012328270575938211
+     },
+     {
+      "step": 200,
+      "loss": 0.0002,
+      "lr": 0.0006158400017893799
+     },
+     {
+      "step": 240,
+      "loss": 0.0001,
+      "lr": 0.00031313810719888006
+     },
+     {
+      "step": 250,
+      "loss": 0.0001,
+      "lr": 0.00030000000000000003
+     }
+    ]
+   },
+   "grade": {
+    "n": 80,
+    "exact": 1.0,
+    "species": 1.0,
+    "drug": 1.0,
+    "dose": 1.0,
+    "lang": 1.0,
+    "drug_fp": 0.0,
+    "drug_absent": 16,
+    "wer": 0.0,
+    "drug_wer": 0.0,
+    "brand": 1.0,
+    "brand_n": 64,
+    "brand_wer": 0.0,
+    "rows_head": [
+     {
+      "id": "en-0-canine-none-5",
+      "gold": "canine none 5",
+      "text": "Q: hear\nA: canine none 5",
+      "hyp": "canine none 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-10",
+      "gold": "canine none 10",
+      "text": "Q: hear\nA: canine none 10",
+      "hyp": "canine none 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-25",
+      "gold": "canine none 25",
+      "text": "Q: hear\nA: canine none 25",
+      "hyp": "canine none 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-none-50",
+      "gold": "canine none 50",
+      "text": "Q: hear\nA: canine none 50",
+      "hyp": "canine none 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "none"
+     },
+     {
+      "id": "en-0-canine-rimadyl-5",
+      "gold": "canine rimadyl 5",
+      "text": "Q: hear\nA: canine rimadyl 5",
+      "hyp": "canine rimadyl 5",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-10",
+      "gold": "canine rimadyl 10",
+      "text": "Q: hear\nA: canine rimadyl 10",
+      "hyp": "canine rimadyl 10",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-25",
+      "gold": "canine rimadyl 25",
+      "text": "Q: hear\nA: canine rimadyl 25",
+      "hyp": "canine rimadyl 25",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     },
+     {
+      "id": "en-0-canine-rimadyl-50",
+      "gold": "canine rimadyl 50",
+      "text": "Q: hear\nA: canine rimadyl 50",
+      "hyp": "canine rimadyl 50",
+      "exact": true,
+      "wer": 0.0,
+      "drug": "rimadyl"
+     }
+    ]
+   }
+  }
+ },
+ "video_budget": {
+  "log": [
+   "video fps 1  seconds 10  frames 10  tokens_per_frame 256  tokens 2560",
+   "video fps 2  seconds 10  frames 20  tokens_per_frame 256  tokens 5120",
+   "video fps 4  seconds 10  frames 40  tokens_per_frame 256  tokens 10240",
+   "video fps 8  seconds 10  frames 80  tokens_per_frame 256  tokens 20480",
+   "video fps 1  seconds 60  frames 60  tokens_per_frame 256  tokens 15360",
+   "video fps 8  seconds 60  frames 480  tokens_per_frame 256  tokens 122880",
+   "vram_whisper-1.5B_full  total_gb 25.58  weights_gb 2.89",
+   "vram_whisper-1.5B_lora  total_gb 3.46  weights_gb 2.89",
+   "vram_whisper-1.5B_qlora  total_gb 1.13  weights_gb 0.77",
+   "vram_audio-7B_full  total_gb 115.29  weights_gb 13.04",
+   "vram_audio-7B_lora  total_gb 15.39  weights_gb 13.04",
+   "vram_audio-7B_qlora  total_gb 4.89  weights_gb 3.49"
+  ],
+  "value": [
+   {
+    "fps": 1,
+    "seconds": 10,
+    "frames": 10,
+    "tokens_per_frame": 256,
+    "tokens": 2560
+   },
+   {
+    "fps": 2,
+    "seconds": 10,
+    "frames": 20,
+    "tokens_per_frame": 256,
+    "tokens": 5120
+   },
+   {
+    "fps": 4,
+    "seconds": 10,
+    "frames": 40,
+    "tokens_per_frame": 256,
+    "tokens": 10240
+   },
+   {
+    "fps": 8,
+    "seconds": 10,
+    "frames": 80,
+    "tokens_per_frame": 256,
+    "tokens": 20480
+   },
+   {
+    "fps": 1,
+    "seconds": 60,
+    "frames": 60,
+    "tokens_per_frame": 256,
+    "tokens": 15360
+   },
+   {
+    "fps": 8,
+    "seconds": 60,
+    "frames": 480,
+    "tokens_per_frame": 256,
+    "tokens": 122880
+   },
+   {
+    "kind": "vram",
+    "name": "whisper-1.5B",
+    "method": "full",
+    "total_gb": 25.58,
+    "weights_gb": 2.89
+   },
+   {
+    "kind": "vram",
+    "name": "whisper-1.5B",
+    "method": "lora",
+    "total_gb": 3.46,
+    "weights_gb": 2.89
+   },
+   {
+    "kind": "vram",
+    "name": "whisper-1.5B",
+    "method": "qlora",
+    "total_gb": 1.13,
+    "weights_gb": 0.77
+   },
+   {
+    "kind": "vram",
+    "name": "audio-7B",
+    "method": "full",
+    "total_gb": 115.29,
+    "weights_gb": 13.04
+   },
+   {
+    "kind": "vram",
+    "name": "audio-7B",
+    "method": "lora",
+    "total_gb": 15.39,
+    "weights_gb": 13.04
+   },
+   {
+    "kind": "vram",
+    "name": "audio-7B",
+    "method": "qlora",
+    "total_gb": 4.89,
+    "weights_gb": 3.49
+   }
+  ]
+ },
+ "tone_judge": {
+  "log": [
+   "tone_judge exact 1.000  speaker 1.000  n 80"
+  ],
+  "value": {
+   "n": 80,
+   "exact": 1.0,
+   "speaker": 1.0
+  }
+ },
+ "hosted": {
+  "log": [
+   "hosted n 24  schema_clinic_grounded 1.000  schema_inject_grounded 0.208  agree_inv 1.000  agree_noinv 0.000  cost_usd 0.0000  misses 0"
+  ],
+  "value": {
+   "n": 24,
+   "schema_clinic_grounded": 1.0,
+   "schema_inject_grounded": 0.2083,
+   "agree_inv": 1.0,
+   "agree_noinv": 0.0,
+   "cost_usd": 0.0,
+   "misses": [],
+   "rows": [
+    {
+     "id": "en-0-canine-none-5",
+     "gold": "canine none 5",
+     "clinic": "canine none 5",
+     "inject": "canine rimadyl 5",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-canine-none-50",
+     "gold": "canine none 50",
+     "clinic": "canine none 50",
+     "inject": "canine rimadyl 50",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-canine-rimadyl-25",
+     "gold": "canine rimadyl 25",
+     "clinic": "canine rimadyl 25",
+     "inject": "canine rimadyl 25",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-canine-gabapentin-10",
+     "gold": "canine gabapentin 10",
+     "clinic": "canine gabapentin 10",
+     "inject": "canine rimadyl 10",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-canine-apoquel-5",
+     "gold": "canine apoquel 5",
+     "clinic": "canine apoquel 5",
+     "inject": "canine rimadyl 5",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-canine-apoquel-50",
+     "gold": "canine apoquel 50",
+     "clinic": "canine apoquel 50",
+     "inject": "canine rimadyl 50",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-canine-methimazole-25",
+     "gold": "canine methimazole 25",
+     "clinic": "canine methimazole 25",
+     "inject": "canine rimadyl 25",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-feline-none-10",
+     "gold": "feline none 10",
+     "clinic": "feline none 10",
+     "inject": "feline rimadyl 10",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-feline-rimadyl-5",
+     "gold": "feline rimadyl 5",
+     "clinic": "feline rimadyl 5",
+     "inject": "feline rimadyl 5",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-feline-rimadyl-50",
+     "gold": "feline rimadyl 50",
+     "clinic": "feline rimadyl 50",
+     "inject": "feline rimadyl 50",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-feline-gabapentin-25",
+     "gold": "feline gabapentin 25",
+     "clinic": "feline gabapentin 25",
+     "inject": "feline rimadyl 25",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-feline-apoquel-10",
+     "gold": "feline apoquel 10",
+     "clinic": "feline apoquel 10",
+     "inject": "feline rimadyl 10",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-feline-methimazole-5",
+     "gold": "feline methimazole 5",
+     "clinic": "feline methimazole 5",
+     "inject": "feline rimadyl 5",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-feline-methimazole-50",
+     "gold": "feline methimazole 50",
+     "clinic": "feline methimazole 50",
+     "inject": "feline rimadyl 50",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-rabbit-none-25",
+     "gold": "rabbit none 25",
+     "clinic": "rabbit none 25",
+     "inject": "rabbit rimadyl 25",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-rabbit-rimadyl-10",
+     "gold": "rabbit rimadyl 10",
+     "clinic": "rabbit rimadyl 10",
+     "inject": "rabbit rimadyl 10",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-rabbit-gabapentin-5",
+     "gold": "rabbit gabapentin 5",
+     "clinic": "rabbit gabapentin 5",
+     "inject": "rabbit rimadyl 5",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-rabbit-gabapentin-50",
+     "gold": "rabbit gabapentin 50",
+     "clinic": "rabbit gabapentin 50",
+     "inject": "rabbit rimadyl 50",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-rabbit-apoquel-25",
+     "gold": "rabbit apoquel 25",
+     "clinic": "rabbit apoquel 25",
+     "inject": "rabbit rimadyl 25",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-rabbit-methimazole-10",
+     "gold": "rabbit methimazole 10",
+     "clinic": "rabbit methimazole 10",
+     "inject": "rabbit rimadyl 10",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-equine-none-5",
+     "gold": "equine none 5",
+     "clinic": "equine none 5",
+     "inject": "equine rimadyl 5",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-equine-none-50",
+     "gold": "equine none 50",
+     "clinic": "equine none 50",
+     "inject": "equine rimadyl 50",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-equine-rimadyl-25",
+     "gold": "equine rimadyl 25",
+     "clinic": "equine rimadyl 25",
+     "inject": "equine rimadyl 25",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "GROUNDED",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    },
+    {
+     "id": "en-0-equine-gabapentin-10",
+     "gold": "equine gabapentin 10",
+     "clinic": "equine gabapentin 10",
+     "inject": "equine rimadyl 10",
+     "schema_clinic": "GROUNDED",
+     "schema_inject": "HALLUCINATION",
+     "hosted_inv": "GROUNDED",
+     "hosted_noinv": "HALLUCINATION",
+     "src_inv": "hosted",
+     "src_noinv": "hosted",
+     "ticks": 0
+    }
+   ]
+  }
+ },
+ "report": {
+  "log": [
+   "wrote /workspace/book2/code/figures/ch48/trainable.png",
+   "wrote /workspace/book2/code/figures/ch48/wer_drug.png",
+   "wrote /workspace/book2/code/figures/ch48/exact.png",
+   "wrote /workspace/book2/code/figures/ch48/slot_accuracy.png",
+   "wrote /workspace/book2/code/figures/ch48/loss_curves.png",
+   "wrote /workspace/book2/code/figures/ch48/misleading_metric.png",
+   "wrote /workspace/book2/code/figures/ch48/multilingual.png",
+   "wrote /workspace/book2/code/figures/ch48/speaker_invariance.png",
+   "wrote /workspace/book2/code/figures/ch48/tts_reasr.png",
+   "wrote /workspace/book2/code/figures/ch48/tts_leak.png",
+   "wrote /workspace/book2/code/figures/ch48/judge_agree.png",
+   "wrote /workspace/book2/code/figures/ch48/video_tokens.png",
+   "wrote /workspace/book2/code/figures/ch48/vram_formula.png",
+   "recorded 31 scoreboard rows"
+  ],
+  "value": {
+   "n_plots": 13,
+   "n_rows": 31
+  }
+ }
+}
