@@ -2,7 +2,7 @@
 
 Companion code for *The Fine-Tuning and Post-Training AI Handbook* by **Rajesh Ranjan Mahapatra**.
 
-The public repository for this code is intended to be [github.com/rajesh1008/fine-tuning-ai-handbook](https://github.com/rajesh1008/fine-tuning-ai-handbook). The labs are MIT-licensed (see `LICENSE`). Every listing in the book is cut from these files between `# [listing: NAME]` and `# [/listing]` markers, and every printed number is copied from a chapter's `OUTPUT.txt`, produced by running that chapter's lab script.
+This repository lives at [github.com/rajesh1008/fine-tuning-ai-handbook](https://github.com/rajesh1008/fine-tuning-ai-handbook). The labs are MIT-licensed (see `LICENSE`). Every listing in the book is cut from these files between `# [listing: NAME]` and `# [/listing]` markers, and every printed number is copied from a chapter's `OUTPUT.txt`, produced by running that chapter's lab script.
 
 ## The kiln toolkit
 
