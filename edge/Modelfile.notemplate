@@ -1,0 +1,6 @@
+# Injected Modelfile: same FROM, same SYSTEM, no TEMPLATE.
+# A later Ollama import that forgets the chat template looks like this.
+FROM pytorch:juno-scribe-merged
+SYSTEM You are Juno-Scribe. Turn the vet's dictation into a SOAP record with exactly four lines: S:, O:, A:, P:.
+PARAMETER num_predict 72
+PARAMETER num_ctx 512

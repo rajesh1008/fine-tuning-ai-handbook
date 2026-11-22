@@ -1,0 +1,391 @@
+{
+ "frameworks": {
+  "log": [
+   "llama_cpp ok=False ModuleNotFoundError: No module named 'llama_cpp'",
+   "ollama ok=False ModuleNotFoundError: No module named 'ollama'",
+   "mlx ok=False ModuleNotFoundError: No module named 'mlx'",
+   "mlx_lm ok=False ModuleNotFoundError: No module named 'mlx_lm'",
+   "executorch ok=False ModuleNotFoundError: No module named 'executorch'",
+   "onnxruntime ok=True 1.32.0",
+   "onnxruntime_genai ok=False ModuleNotFoundError: No module named 'onnxruntime_genai'",
+   "lmstudio ok=False ModuleNotFoundError: No module named 'lmstudio'",
+   "which ollama None",
+   "which llama-cli None",
+   "which llama-server None",
+   "which llama-quantize None",
+   "which adb None",
+   "rapl ok=False entries []",
+   "lmstudio_sdk ok=False mlx ok=False machine x86_64",
+   "torch 2.15.0+cu132 cuda False onnxruntime 1.32.0 nproc 8 affinity 8"
+  ],
+  "value": {
+   "imports": {
+    "llama_cpp": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'llama_cpp'"
+    },
+    "ollama": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'ollama'"
+    },
+    "mlx": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'mlx'"
+    },
+    "mlx_lm": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'mlx_lm'"
+    },
+    "executorch": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'executorch'"
+    },
+    "onnxruntime": {
+     "ok": true,
+     "version": "1.32.0"
+    },
+    "onnxruntime_genai": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'onnxruntime_genai'"
+    },
+    "lmstudio": {
+     "ok": false,
+     "error": "ModuleNotFoundError: No module named 'lmstudio'"
+    }
+   },
+   "bins": {
+    "ollama": null,
+    "llama-cli": null,
+    "llama-server": null,
+    "llama-quantize": null,
+    "adb": null
+   },
+   "rapl": {
+    "ok": false,
+    "path": "/sys/class/powercap",
+    "entries": []
+   },
+   "lmstudio": {
+    "ok": false,
+    "error": "ModuleNotFoundError: No module named 'lmstudio'",
+    "note": "LM Studio and its SDK are not installed. No desktop app is running here."
+   },
+   "mlx": {
+    "machine": "x86_64",
+    "system": "Linux",
+    "ok": false,
+    "mlx": false,
+    "mlx_lm": false,
+    "mlx_error": "ModuleNotFoundError: No module named 'mlx'",
+    "mlx_lm_error": "ModuleNotFoundError: No module named 'mlx_lm'",
+    "note": "MLX targets Apple silicon. This box reports machine x86_64 and has no mlx package."
+   },
+   "torch": "2.15.0+cu132",
+   "cuda": false,
+   "onnxruntime": "1.32.0",
+   "platform": {
+    "system": "Linux",
+    "machine": "x86_64",
+    "processor": "",
+    "nproc": 8,
+    "sched_affinity": 8
+   },
+   "threads": 2,
+   "note": "Ollama, MLX, ExecuTorch and llama.cpp are not installed. Measurements use PyTorch and ONNX Runtime on this CPU."
+  }
+ },
+ "pytorch-kv-16": {
+  "log": [
+   "pytorch-kv format 1.0 all 0.438 stopped 1.0 mean_new 41.2 wall_s 2.1081 tokens_per_s 313.085 mean_ttft_s 0.01 cpu_s 4.0636 rss 1180237824 J_at_15W 60.955 sample 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: ur'"
+  ],
+  "value": {
+   "format": 1.0,
+   "S": 1.0,
+   "O": 1.0,
+   "A": 0.438,
+   "P": 0.438,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new": 41.2,
+   "label": "pytorch-kv",
+   "n": 16,
+   "wall_s": 2.1081,
+   "mean_latency_s": 0.1312,
+   "mean_ttft_s": 0.01,
+   "tokens_per_s": 313.085,
+   "new_tokens": 660,
+   "cpu_s": 4.0636,
+   "rss_bytes": 1180237824,
+   "rss0_bytes": 1076629504,
+   "energy": {
+    "J_at_15W": 60.955,
+    "J_at_45W": 182.864
+   },
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "runtime": "pytorch-kv",
+   "weight_bytes": 56270848
+  }
+ },
+ "ort-fp32-16": {
+  "log": [
+   "ort-fp32 providers ['CPUExecutionProvider'] file_bytes 56379734",
+   "ort-fp32 format 1.0 all 0.438 stopped 1.0 mean_new 40.2 wall_s 9.0321 tokens_per_s 71.3016 mean_ttft_s 0.5645 cpu_s 17.6814 rss 1344774144 J_at_15W 265.221 sample 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: ur'"
+  ],
+  "value": {
+   "format": 1.0,
+   "S": 1.0,
+   "O": 1.0,
+   "A": 0.438,
+   "P": 0.438,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new": 40.2,
+   "label": "ort-fp32",
+   "n": 16,
+   "wall_s": 9.0321,
+   "mean_latency_s": 0.5645,
+   "mean_ttft_s": 0.5645,
+   "tokens_per_s": 71.3016,
+   "new_tokens": 644,
+   "cpu_s": 17.6814,
+   "rss_bytes": 1344774144,
+   "rss0_bytes": 1162272768,
+   "energy": {
+    "J_at_15W": 265.221,
+    "J_at_45W": 795.663
+   },
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "runtime": "ort-fp32",
+   "providers": [
+    "CPUExecutionProvider"
+   ],
+   "weight_bytes": 56379734,
+   "onnx_path": "/workspace/book2/code/ch56/artifacts/scribe_opt_ALL.onnx",
+   "note": "ORT export is a full-sequence logits graph, not a paged KV decoder."
+  }
+ },
+ "ort-int8-16": {
+  "log": [
+   "ort-int8 providers ['CPUExecutionProvider'] file_bytes 33718188",
+   "ort-int8 format 1.0 all 0.438 stopped 1.0 mean_new 39.7 wall_s 5.9417 tokens_per_s 106.8726 mean_ttft_s 0.3713 cpu_s 11.4993 rss 1338576896 J_at_15W 172.489 sample 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: ur'"
+  ],
+  "value": {
+   "format": 1.0,
+   "S": 1.0,
+   "O": 1.0,
+   "A": 0.438,
+   "P": 0.438,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new": 39.7,
+   "label": "ort-int8",
+   "n": 16,
+   "wall_s": 5.9417,
+   "mean_latency_s": 0.3713,
+   "mean_ttft_s": 0.3713,
+   "tokens_per_s": 106.8726,
+   "new_tokens": 635,
+   "cpu_s": 11.4993,
+   "rss_bytes": 1338576896,
+   "rss0_bytes": 1227530240,
+   "energy": {
+    "J_at_15W": 172.489,
+    "J_at_45W": 517.467
+   },
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "runtime": "ort-int8",
+   "providers": [
+    "CPUExecutionProvider"
+   ],
+   "weight_bytes": 33718188,
+   "onnx_path": "/workspace/book2/code/ch56/artifacts/scribe_int8.onnx",
+   "note": "ORT export is a full-sequence logits graph, not a paged KV decoder."
+  }
+ },
+ "modelfile-honest-16": {
+  "log": [
+   "modelfile from=pytorch:juno-scribe-merged template='kiln'",
+   "modelfile-honest format 1.0 all 0.438 stopped 1.0 mean_new 41.2 wall_s 2.5376 tokens_per_s 260.0835 mean_ttft_s 0.0158 cpu_s 4.5024 rss 1296809984 J_at_15W 67.537 sample 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: ur'"
+  ],
+  "value": {
+   "format": 1.0,
+   "S": 1.0,
+   "O": 1.0,
+   "A": 0.438,
+   "P": 0.438,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new": 41.2,
+   "label": "modelfile-honest",
+   "n": 16,
+   "wall_s": 2.5376,
+   "mean_latency_s": 0.1582,
+   "mean_ttft_s": 0.0158,
+   "tokens_per_s": 260.0835,
+   "new_tokens": 660,
+   "cpu_s": 4.5024,
+   "rss_bytes": 1296809984,
+   "rss0_bytes": 1296809984,
+   "energy": {
+    "J_at_15W": 67.537,
+    "J_at_45W": 202.61
+   },
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "from": "pytorch:juno-scribe-merged",
+   "template": "kiln"
+  }
+ },
+ "memory-envelope": {
+  "log": [
+   "ctx 128 kv_fp32 786432 base_plus_kv 57057280",
+   "ctx 512 kv_fp32 3145728 base_plus_kv 59416576",
+   "ctx 2048 kv_fp32 12582912 base_plus_kv 68853760",
+   "weight_fp32 56270848 onnx_fp32 56379734 onnx_int8 33718188 kv_per_token 6144"
+  ],
+  "value": {
+   "weight_fp32": 56270848,
+   "onnx_fp32": 56379734,
+   "onnx_int8": 33718188,
+   "params": 14067712,
+   "kv_bytes_per_token_fp32": 6144,
+   "rows": [
+    {
+     "ctx": 128,
+     "kv_bytes_fp32": 786432,
+     "base_plus_kv_fp32": 57057280,
+     "kv_bytes_per_token": 6144
+    },
+    {
+     "ctx": 512,
+     "kv_bytes_fp32": 3145728,
+     "base_plus_kv_fp32": 59416576,
+     "kv_bytes_per_token": 6144
+    },
+    {
+     "ctx": 2048,
+     "kv_bytes_fp32": 12582912,
+     "base_plus_kv_fp32": 68853760,
+     "kv_bytes_per_token": 6144
+    }
+   ],
+   "note": "Envelope arithmetic, not an RSS of 2048-token loads."
+  }
+ },
+ "resident-vs-reload": {
+  "log": [
+   "resident n 4 wall_s 0.5443 cpu_s 1.0679 rss 1126522880 format 1.0 all 0.5",
+   "reload generate_only wall_s 0.553 load_plus_gen 1.177 mean_load_plus_gen 0.2943 format 1.0"
+  ],
+  "value": {
+   "resident": {
+    "wall_s": 0.5443,
+    "cpu_s": 1.0679,
+    "rss_bytes": 1126522880,
+    "grade": {
+     "format": 1.0,
+     "S": 1.0,
+     "O": 1.0,
+     "A": 0.5,
+     "P": 0.5,
+     "all": 0.5,
+     "stopped": 1.0,
+     "mean_new": 44.0
+    },
+    "n": 4
+   },
+   "reload": {
+    "n": 4,
+    "wall_s": 0.553,
+    "mean_wall_s": 0.1382,
+    "cpu_s": 1.0704,
+    "mean_rss_bytes": 1341856768,
+    "grade": {
+     "format": 1.0,
+     "S": 1.0,
+     "O": 1.0,
+     "A": 0.5,
+     "P": 0.5,
+     "all": 0.5,
+     "stopped": 1.0,
+     "mean_new": 44.0
+    },
+    "note": "Wall includes generate only after each load; load time is in cpu_s of this process.",
+    "load_plus_generate_wall_s": 1.177,
+    "mean_load_plus_generate_s": 0.2943,
+    "grade_load": {
+     "format": 1.0,
+     "S": 1.0,
+     "O": 1.0,
+     "A": 0.5,
+     "P": 0.5,
+     "all": 0.5,
+     "stopped": 1.0,
+     "mean_new": 44.0
+    }
+   },
+   "n": 4
+  }
+ },
+ "inject-honest-modelfile": {
+  "log": [
+   "honest from=pytorch:juno-scribe-merged template='kiln' system_set=True path /workspace/book2/code/edge/Modelfile",
+   "honest format 1.0 all 0.438 stopped 1.0 wall_s 2.1579 tokens_per_s 305.8467 cpu_s 4.1146 rss 1179893760 sample 'S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\\nO: RR 60/min\\nA: urgent\\nP: recheck with'"
+  ],
+  "value": {
+   "format": 1.0,
+   "S": 1.0,
+   "O": 1.0,
+   "A": 0.438,
+   "P": 0.438,
+   "all": 0.438,
+   "stopped": 1.0,
+   "mean_new": 41.2,
+   "label": "honest",
+   "template": "kiln",
+   "from": "pytorch:juno-scribe-merged",
+   "wall_s": 2.1579,
+   "cpu_s": 4.1146,
+   "mean_latency_s": 0.1341,
+   "tokens_per_s": 305.8467,
+   "rss_bytes": 1179893760,
+   "energy": {
+    "J_at_15W": 61.72,
+    "J_at_45W": 185.159
+   },
+   "sample": "S: 2yo Ragdoll cat; drinking more than usual; small cut on paw; for the last hour\nO: RR 60/min\nA: urgent\nP: recheck within 24h; continue robenacoxib",
+   "prompt_sample": "<|system|>\nYou are Juno-Scribe. Turn the vet's dictation into a SOAP record with exactly four lines: S:, O:, A:, P:.\n<|u",
+   "weight_bytes": 56270848
+  }
+ },
+ "inject-notemplate": {
+  "log": [
+   "notemplate from=pytorch:juno-scribe-merged template=None system_set=True path /workspace/book2/code/edge/Modelfile.notemplate",
+   "notemplate format 0.0 all 0.0 stopped 0.812 wall_s 1.0971 tokens_per_s 344.5562 cpu_s 2.1411 rss 1217273856 sample ' continue robenacoxib'"
+  ],
+  "value": {
+   "format": 0.0,
+   "S": 0.0,
+   "O": 0.25,
+   "A": 0.188,
+   "P": 0.188,
+   "all": 0.0,
+   "stopped": 0.812,
+   "mean_new": 23.6,
+   "label": "notemplate",
+   "template": null,
+   "from": "pytorch:juno-scribe-merged",
+   "wall_s": 1.0971,
+   "cpu_s": 2.1411,
+   "mean_latency_s": 0.0683,
+   "tokens_per_s": 344.5562,
+   "rss_bytes": 1217273856,
+   "energy": {
+    "J_at_15W": 32.116,
+    "J_at_45W": 96.349
+   },
+   "sample": " continue robenacoxib",
+   "prompt_sample": "Right, this is two year old Ragdoll, cat. and owner says drinking more than usual and small cut on paw, for the last hou",
+   "weight_bytes": 56270848
+  }
+ }
+}

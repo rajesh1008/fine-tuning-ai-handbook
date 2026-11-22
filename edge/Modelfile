@@ -1,0 +1,7 @@
+# Teaching Modelfile for Juno Scribe. This is not executed by Ollama.
+# Ollama is not installed on this box. FROM names a local backend.
+FROM pytorch:juno-scribe-merged
+TEMPLATE kiln
+SYSTEM You are Juno-Scribe. Turn the vet's dictation into a SOAP record with exactly four lines: S:, O:, A:, P:.
+PARAMETER num_predict 72
+PARAMETER num_ctx 512

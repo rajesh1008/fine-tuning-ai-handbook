@@ -1,0 +1,233 @@
+[
+ {
+  "chapter": 60,
+  "metric": "ollama_installed",
+  "value": 0,
+  "unit": "bool",
+  "note": "Ollama import and binary on this box"
+ },
+ {
+  "chapter": 60,
+  "metric": "mlx_installed",
+  "value": 0,
+  "unit": "bool",
+  "note": "MLX import on this box"
+ },
+ {
+  "chapter": 60,
+  "metric": "executorch_installed",
+  "value": 0,
+  "unit": "bool",
+  "note": "ExecuTorch import on this box"
+ },
+ {
+  "chapter": 60,
+  "metric": "llama_cpp_installed",
+  "value": 0,
+  "unit": "bool",
+  "note": "llama_cpp import in code/.venv"
+ },
+ {
+  "chapter": 60,
+  "metric": "rapl",
+  "value": 0,
+  "unit": "bool",
+  "note": "intel-rapl present under /sys/class/powercap"
+ },
+ {
+  "chapter": 60,
+  "metric": "cuda",
+  "value": 0,
+  "unit": "bool",
+  "note": "torch.cuda.is_available"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, PyTorch paged KV, 16 notes, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_all",
+  "value": 0.438,
+  "unit": "frac",
+  "note": "All-fields, PyTorch paged KV, 16 notes; not a new official floor"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_tokens_per_s",
+  "value": 313.085,
+  "unit": "tok/s",
+  "note": "Output tokens/s, PyTorch paged KV, 16 notes, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_wall_s",
+  "value": 2.1081,
+  "unit": "s",
+  "note": "16-note wall, PyTorch paged KV, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_ttft_s",
+  "value": 0.01,
+  "unit": "s",
+  "note": "Mean TTFT, PyTorch paged KV, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_cpu_s",
+  "value": 4.0636,
+  "unit": "s",
+  "note": "CPU seconds, PyTorch paged KV, 16 notes"
+ },
+ {
+  "chapter": 60,
+  "metric": "pt_J_at_15W",
+  "value": 60.955,
+  "unit": "J",
+  "note": "Energy envelope: CPU seconds times 15 W, not RAPL"
+ },
+ {
+  "chapter": 60,
+  "metric": "ort_fp32_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, ORT fp32, 16 notes, no KV cache"
+ },
+ {
+  "chapter": 60,
+  "metric": "ort_fp32_all",
+  "value": 0.438,
+  "unit": "frac",
+  "note": "All-fields, ORT fp32, 16 notes"
+ },
+ {
+  "chapter": 60,
+  "metric": "ort_fp32_tokens_per_s",
+  "value": 71.3016,
+  "unit": "tok/s",
+  "note": "Output tokens/s, ORT fp32 full-sequence logits, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "ort_fp32_wall_s",
+  "value": 9.0321,
+  "unit": "s",
+  "note": "16-note wall, ORT fp32, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "ort_fp32_J_at_15W",
+  "value": 265.221,
+  "unit": "J",
+  "note": "Energy envelope at 15 W, ORT fp32, not RAPL"
+ },
+ {
+  "chapter": 60,
+  "metric": "ort_int8_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, ORT int8, 16 notes; 64-note card is separate"
+ },
+ {
+  "chapter": 60,
+  "metric": "ort_int8_all",
+  "value": 0.438,
+  "unit": "frac",
+  "note": "All-fields, ORT int8, 16 notes"
+ },
+ {
+  "chapter": 60,
+  "metric": "ort_int8_tokens_per_s",
+  "value": 106.8726,
+  "unit": "tok/s",
+  "note": "Output tokens/s, ORT int8, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "ort_int8_bytes",
+  "value": 33718188,
+  "unit": "bytes",
+  "note": "scribe_int8.onnx file size"
+ },
+ {
+  "chapter": 60,
+  "metric": "kv_bytes_per_token",
+  "value": 6144,
+  "unit": "bytes",
+  "note": "fp32 K and V, 6 layers, 4 heads, head dim 32"
+ },
+ {
+  "chapter": 60,
+  "metric": "env_ctx512_bytes",
+  "value": 59416576,
+  "unit": "bytes",
+  "note": "fp32 weights plus 512-token KV envelope"
+ },
+ {
+  "chapter": 60,
+  "metric": "resident_4_wall_s",
+  "value": 0.5443,
+  "unit": "s",
+  "note": "4-note wall, resident merged Scribe, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "reload_4_wall_s",
+  "value": 1.177,
+  "unit": "s",
+  "note": "4-note wall including a weight reload per note, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_honest_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, teaching Modelfile with TEMPLATE kiln"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_honest_all",
+  "value": 0.438,
+  "unit": "frac",
+  "note": "All-fields, teaching Modelfile with TEMPLATE kiln, 16 notes"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_notemplate_format",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "SOAP format when the Modelfile omits TEMPLATE"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_notemplate_all",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "All-fields when the Modelfile omits TEMPLATE"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_honest_wall_s",
+  "value": 2.1579,
+  "unit": "s",
+  "note": "16-note wall, honest Modelfile, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_notemplate_wall_s",
+  "value": 1.0971,
+  "unit": "s",
+  "note": "16-note wall, Modelfile omits TEMPLATE, CPU"
+ },
+ {
+  "chapter": 60,
+  "metric": "inject_weight_bytes",
+  "value": 56270848,
+  "unit": "bytes",
+  "note": "Same fp32 weight envelope for honest and no-template runs"
+ }
+]

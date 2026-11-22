@@ -1,0 +1,35 @@
+== frameworks ==
+llama_cpp False ollama False mlx False mlx_lm False executorch False onnxruntime True onnxruntime_version 1.32.0 onnxruntime_genai False lmstudio False torch 2.15.0+cu132 cuda False which_ollama None which_llama_cli None which_adb None rapl False machine x86_64 system Linux nproc 8 affinity 8 threads 2
+== pytorch-kv-16 ==
+format 1.0 all 0.438 stopped 1.0 mean_new 41.2 wall_s 2.1081 tokens_per_s 313.085 mean_ttft_s 0.01 cpu_s 4.0636 rss_bytes 1180237824 weight_bytes 56270848 J_at_15W 60.955 J_at_45W 182.864 n 16
+== ort-fp32-16 ==
+format 1.0 all 0.438 stopped 1.0 mean_new 40.2 wall_s 9.0321 tokens_per_s 71.3016 mean_ttft_s 0.5645 cpu_s 17.6814 rss_bytes 1344774144 weight_bytes 56379734 J_at_15W 265.221 J_at_45W 795.663 providers ['CPUExecutionProvider']
+== ort-int8-16 ==
+format 1.0 all 0.438 stopped 1.0 mean_new 39.7 wall_s 5.9417 tokens_per_s 106.8726 mean_ttft_s 0.3713 cpu_s 11.4993 rss_bytes 1338576896 weight_bytes 33718188 J_at_15W 172.489 J_at_45W 517.467 providers ['CPUExecutionProvider']
+== modelfile-honest-16 ==
+format 1.0 all 0.438 stopped 1.0 mean_new 41.2 wall_s 2.5376 tokens_per_s 260.0835 mean_ttft_s 0.0158 cpu_s 4.5024 template kiln
+== memory-envelope ==
+weight_fp32 56270848 onnx_fp32 56379734 onnx_int8 33718188 params 14067712 kv_bytes_per_token_fp32 6144
+ctx 128 kv_bytes_fp32 786432 base_plus_kv_fp32 57057280
+ctx 512 kv_bytes_fp32 3145728 base_plus_kv_fp32 59416576
+ctx 2048 kv_bytes_fp32 12582912 base_plus_kv_fp32 68853760
+== resident-vs-reload ==
+resident_n 4 resident_wall_s 0.5443 resident_cpu_s 1.0679 resident_rss 1126522880 resident_format 1.0 resident_all 0.5
+reload_generate_wall_s 0.553 load_plus_generate_wall_s 1.177 mean_load_plus_generate_s 0.2943 reload_format 1.0 reload_all 0.5
+== inject-honest-modelfile ==
+format 1.0 all 0.438 stopped 1.0 wall_s 2.1579 tokens_per_s 305.8467 cpu_s 4.1146 rss_bytes 1179893760 J_at_15W 61.72 template kiln weight_bytes 56270848
+== inject-notemplate ==
+format 0.0 all 0.0 stopped 0.812 wall_s 1.0971 tokens_per_s 344.5562 cpu_s 2.1411 rss_bytes 1217273856 J_at_15W 32.116 template None weight_bytes 56270848
+== fig energy_15W.png 1920x1080 aspect 1.778
+== fig energy_15_45.png 1920x1080 aspect 1.778
+== fig file_sizes.png 1860x1080 aspect 1.722
+== fig inject_format.png 1860x1080 aspect 1.722
+== fig inject_tokens.png 1860x1080 aspect 1.722
+== fig inject_wall.png 1860x1080 aspect 1.722
+== fig memory_vs_ctx.png 1920x1080 aspect 1.778
+== fig quality_runtimes.png 1920x1080 aspect 1.778
+== fig resident_vs_reload.png 1920x1080 aspect 1.778
+== fig tokens_per_s.png 1920x1080 aspect 1.778
+== fig ttft.png 1920x1080 aspect 1.778
+== fig wall_16.png 1920x1080 aspect 1.778
+== report rows 33 figures 12
