@@ -1,0 +1,64 @@
+== identity ==
+prefix_identity True spec_identity True shared_prefix 46
+== grade-fp32-16 ==
+format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 2.1918 mean_ttft_s 0.0102 mean_prefill_ms 9.7841 mean_decode_ms 2.1593 n 16
+== grade-prefix-16 ==
+format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 2.1355 mean_ttft_s 0.0074 mean_prefill_ms 7.3680 mean_decode_ms 2.1455 mean_prefix_hit 46.0 mean_suffix_tokens 44.62 prefill_speedup 1.328 warm_s 0.007 shared_prefix 46
+== grade-fp16-16 ==
+format 1.0 all 0.5 stopped 1.0 mean_new 41.3 total_s 2.2005 mean_ttft_s 0.0101 mean_prefill_ms 9.6187 mean_decode_ms 2.1828 block_bytes 49152 reserved_bytes 25165824
+== grade-int8-16 ==
+format 1.0 all 0.312 stopped 1.0 mean_new 41.8 total_s 2.7725 mean_ttft_s 0.0096 mean_prefill_ms 7.7725 mean_decode_ms 2.2367 block_bytes 27648 reserved_bytes 14155776
+== kv-sim ==
+weight_fp32 56270848 seq 128 n_req 16 prefix 46
+mha_fp32 one=786432 n16=12582912 n16_prefix46=8343552
+gqa2_fp32 one=393216 n16=6291456 n16_prefix46=4171776
+mqa_fp32 one=196608 n16=3145728 n16_prefix46=2085888
+mha_fp16 one=393216 n16=6291456 n16_prefix46=4171776
+mha_int8 one=196608 n16=3145728 n16_prefix46=2085888
+gqa2_int8 one=98304 n16=1572864 n16_prefix46=1042944
+== spec-rule ==
+rule_ok True
+== train-draft ==
+params 13274624 steps 150 batch 4 lr 0.0003 seed 0 loss_0 12.7796 final_loss 0.3949 bytes 53109617 elapsed_s 45.161
+== spec-unadapted-16 ==
+format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 7.0095 accept_rate 0.0 match_greedy True speedup 0.313 mean_draft_ms 5.6728 mean_verify_ms 3.3713
+== spec-trained-g1-16 ==
+gamma 1 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 2.1647 accept_rate 0.8678 match_greedy True speedup 1.013 proposed 348 accepted 302 mean_draft_ms 1.2136 mean_verify_ms 2.2917 verify_calls 348
+== spec-trained-g2-16 ==
+gamma 2 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 1.9364 accept_rate 0.7944 match_greedy True speedup 1.132 proposed 501 accepted 398 mean_draft_ms 2.4128 mean_verify_ms 2.3598 verify_calls 252
+== spec-trained-g4-16 ==
+gamma 4 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 1.7709 accept_rate 0.7443 match_greedy True speedup 1.238 proposed 653 accepted 486 mean_draft_ms 4.7255 mean_verify_ms 2.7948 verify_calls 164
+== spec-trained-g8-16 ==
+gamma 8 format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 1.9318 accept_rate 0.571 match_greedy True speedup 1.135 proposed 930 accepted 531 mean_draft_ms 8.9632 mean_verify_ms 3.2037 verify_calls 122
+== spec-ngram2-16 ==
+format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 1.6774 accept_rate 0.3924 match_greedy True speedup 1.307 ngram_hits 79
+== throughput-vs-concurrency ==
+concurrency 1 makespan_s 2.3134 mean_latency_s 1.2861 mean_ttft_s 1.1538 notes_per_s 6.9162 tokens_per_s 285.2934 mean_new 41.25 format 1.0 all 0.438 oom 0
+concurrency 2 makespan_s 1.6137 mean_latency_s 0.8974 mean_ttft_s 0.7081 notes_per_s 9.9151 tokens_per_s 408.9962 mean_new 41.25 format 1.0 all 0.438 oom 0
+concurrency 4 makespan_s 1.2204 mean_latency_s 0.7429 mean_ttft_s 0.4652 notes_per_s 13.1105 tokens_per_s 540.8085 mean_new 41.25 format 1.0 all 0.438 oom 0
+concurrency 8 makespan_s 1.0211 mean_latency_s 0.7388 mean_ttft_s 0.2915 notes_per_s 15.6689 tokens_per_s 646.3415 mean_new 41.25 format 1.0 all 0.438 oom 0
+concurrency 16 makespan_s 0.9598 mean_latency_s 0.8899 mean_ttft_s 0.0663 notes_per_s 16.6696 tokens_per_s 687.6203 mean_new 41.25 format 1.0 all 0.438 oom 0
+== inject ==
+honest format 1.0 all 0.438 stopped 1.0 mean_new 41.2 total_s 1.7475 accept_rate 0.7443 tokens_per_s 377.6816 reserved_bytes 50331648
+accept_all format 0.062 all 0.0 stopped 0.938 mean_new 31.4 total_s 1.0793 accept_rate 1.0 tokens_per_s 465.1216 reserved_bytes 50331648
+== try-kv-export ==
+prompt_tokens 99 prefill_ms 17.1748 raw_kv_bytes 608256 serialized_bytes 612031 save_s 0.001566 load_s 0.000584 memcpy_s 0.000118 memcpy_MBps 5147.64 link_gbps_assumed 10 envelope_transfer_s 0.000487
+== try-offload ==
+reserved_bytes 50331648 copy_to_s 0.013178 copy_from_s 0.003985 copy_to_MBps 3819.39
+== try-prefix-share-bytes ==
+n 16 common_prefix 46 mean_prompt 90.62 mean_seq 131.82 bytes_no_share 12958924 bytes_share 8719564 saved_bytes 4239360 saved_frac 0.3271
+== fig inject_format.png 1860x1080 aspect 1.722
+== fig inject_throughput.png 1860x1080 aspect 1.722
+== fig kv_export.png 1800x1080 aspect 1.667
+== fig kv_memory.png 1920x1080 aspect 1.778
+== fig kvquant_quality.png 1860x1080 aspect 1.722
+== fig kvquant_time.png 1860x1080 aspect 1.722
+== fig latency_vs_concurrency.png 1800x1080 aspect 1.667
+== fig prefix_prefill.png 1800x1080 aspect 1.667
+== fig prefix_ttft.png 1800x1080 aspect 1.667
+== fig runtime_format.png 1920x1080 aspect 1.778
+== fig runtime_total.png 1920x1080 aspect 1.778
+== fig spec_accept.png 1800x1080 aspect 1.667
+== fig spec_speedup.png 1800x1080 aspect 1.667
+== fig throughput_vs_concurrency.png 1800x1080 aspect 1.667
+== report rows 32 figures 14

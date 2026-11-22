@@ -7530,5 +7530,229 @@
   "value": 0.5237715403748382,
   "unit": "s",
   "note": "Static mean latency, staggered, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp32_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, paged fp32, 16 notes"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp32_all",
+  "value": 0.438,
+  "unit": "frac",
+  "note": "All-fields, paged fp32, 16 notes"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp32_total_s",
+  "value": 2.1918,
+  "unit": "s",
+  "note": "16-note greedy total, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp32_prefill_ms",
+  "value": 9.7841,
+  "unit": "ms",
+  "note": "Mean prefill, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "prefix_prefill_ms",
+  "value": 7.368,
+  "unit": "ms",
+  "note": "Mean suffix prefill with a 46-token prefix cache, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "prefix_prefill_speedup",
+  "value": 1.328,
+  "unit": "x",
+  "note": "Prefill speedup from the shared 46-token prefix, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "prefix_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format with prefix cache"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp16_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, fp16 pages"
+ },
+ {
+  "chapter": 58,
+  "metric": "int8_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, int8 pages"
+ },
+ {
+  "chapter": 58,
+  "metric": "int8_all",
+  "value": 0.312,
+  "unit": "frac",
+  "note": "All-fields, int8 pages"
+ },
+ {
+  "chapter": 58,
+  "metric": "int8_block_bytes",
+  "value": 27648,
+  "unit": "bytes",
+  "note": "int8 block with per-token scales"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp16_block_bytes",
+  "value": 49152,
+  "unit": "bytes",
+  "note": "fp16 block"
+ },
+ {
+  "chapter": 58,
+  "metric": "fp32_block_bytes",
+  "value": 98304,
+  "unit": "bytes",
+  "note": "fp32 block"
+ },
+ {
+  "chapter": 58,
+  "metric": "draft_final_loss",
+  "value": 0.39493265748023987,
+  "unit": "nats",
+  "note": "2-layer draft CE after 150 steps"
+ },
+ {
+  "chapter": 58,
+  "metric": "unadapted_accept",
+  "value": 0.0,
+  "unit": "frac",
+  "note": "Acceptance, unadapted 2-layer slice, gamma 4"
+ },
+ {
+  "chapter": 58,
+  "metric": "unadapted_speedup",
+  "value": 0.313,
+  "unit": "x",
+  "note": "Speedup vs greedy, unadapted slice, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "trained_g4_accept",
+  "value": 0.7443,
+  "unit": "frac",
+  "note": "Acceptance, trained 2-layer draft, gamma 4"
+ },
+ {
+  "chapter": 58,
+  "metric": "trained_g4_speedup",
+  "value": 1.238,
+  "unit": "x",
+  "note": "Speedup vs greedy, trained draft gamma 4, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "trained_g4_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, trained draft, honest verify"
+ },
+ {
+  "chapter": 58,
+  "metric": "trained_g4_match",
+  "value": 1,
+  "unit": "bool",
+  "note": "Token match vs greedy"
+ },
+ {
+  "chapter": 58,
+  "metric": "ngram_accept",
+  "value": 0.3924,
+  "unit": "frac",
+  "note": "Acceptance, prompt-lookup n=2, gamma 4"
+ },
+ {
+  "chapter": 58,
+  "metric": "ngram_speedup",
+  "value": 1.307,
+  "unit": "x",
+  "note": "Speedup vs greedy, prompt-lookup, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "inject_honest_format",
+  "value": 1.0,
+  "unit": "frac",
+  "note": "SOAP format, honest speculative verify"
+ },
+ {
+  "chapter": 58,
+  "metric": "inject_acceptall_format",
+  "value": 0.062,
+  "unit": "frac",
+  "note": "SOAP format after accepting every draft token"
+ },
+ {
+  "chapter": 58,
+  "metric": "inject_reserved_bytes",
+  "value": 50331648,
+  "unit": "bytes",
+  "note": "Reserved KV pool, honest and accept-all"
+ },
+ {
+  "chapter": 58,
+  "metric": "shared_prefix_tokens",
+  "value": 46,
+  "unit": "tok",
+  "note": "Common chat-template prefix on the 16 notes"
+ },
+ {
+  "chapter": 58,
+  "metric": "export_raw_kv_bytes",
+  "value": 608256,
+  "unit": "bytes",
+  "note": "Raw KV snapshot after one prefill"
+ },
+ {
+  "chapter": 58,
+  "metric": "export_envelope_s",
+  "value": 0.000487,
+  "unit": "s",
+  "note": "10 Gbps envelope for that snapshot, not a NIC measurement"
+ },
+ {
+  "chapter": 58,
+  "metric": "offload_reserved_bytes",
+  "value": 50331648,
+  "unit": "bytes",
+  "note": "Reserved fp32 pool copied as a teaching offload"
+ },
+ {
+  "chapter": 58,
+  "metric": "prefix_saved_frac",
+  "value": 0.3271,
+  "unit": "frac",
+  "note": "KV bytes saved by sharing the 46-token prefix across 16 notes"
+ },
+ {
+  "chapter": 58,
+  "metric": "conc1_tokens_per_s",
+  "value": 285.2934,
+  "unit": "tok/s",
+  "note": "Burst throughput at concurrency 1, CPU"
+ },
+ {
+  "chapter": 58,
+  "metric": "conc_max_tokens_per_s",
+  "value": 687.6203,
+  "unit": "tok/s",
+  "note": "Burst throughput at concurrency 16, CPU"
  }
 ]
