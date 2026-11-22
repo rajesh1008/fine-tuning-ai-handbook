@@ -39,6 +39,7 @@ def results():
 
 def cached(key, fn):
     r = results()
+    print(f"== {key} ==")
     if key in r:
         for l in r[key]["log"]:
             print(l)

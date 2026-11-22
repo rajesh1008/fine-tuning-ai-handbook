@@ -1,62 +1,80 @@
 ######## ch56/export_onnx.py
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 16300.22it/s]
+
+== export-fp32 ==
 exported /workspace/book2/code/ch56/artifacts/scribe_fp32.onnx  bytes 56460147  export_s 0.66  opset 17
+== inspect-fp32 ==
 ir 8  opset [('ai.onnx', 17)]  nodes 999  initializers 71  op_types 29  bytes 56460147
 top ops  Constant 394  Unsqueeze 87  Mul 71  Add 67  Slice 66  Concat 39  Gather 37  MatMul 37  Shape 37  Cast 33  Div 24  Transpose 18
 checker ok
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 5234.44it/s]
+
+== parity-pt-ort ==
 parity ALL  logit_max 0.001803  logit_rmse 0.000130  argmax 1.0000  shape (1, 99, 50304)  providers ['CPUExecutionProvider']
+== opt-levels ==
 opt DISABLE  mean_s 0.00427  min_s 0.00381  nodes 581  bytes 56429936  interest {'MatMul': 37, 'FusedMatMul': 0, 'Add': 67, 'BiasGelu': 0, 'LayerNormalization': 13, 'SkipLayerNormalization': 0, 'Attention': 0, 'Gelu': 0}
 opt BASIC  mean_s 0.00397  min_s 0.00371  nodes 502  bytes 56388178  interest {'MatMul': 37, 'FusedMatMul': 0, 'Add': 67, 'BiasGelu': 0, 'LayerNormalization': 13, 'SkipLayerNormalization': 0, 'Attention': 0, 'Gelu': 0}
 opt EXTENDED  mean_s 0.00468  min_s 0.00414  nodes 454  bytes 56379734  interest {'MatMul': 31, 'FusedMatMul': 6, 'Add': 55, 'BiasGelu': 6, 'LayerNormalization': 13, 'SkipLayerNormalization': 0, 'Attention': 0, 'Gelu': 0}
 [0;93m2026-11-22 08:13:35.843003537 [W:onnxruntime:, inference_session.cc:3368 operator()] Serializing optimized model with Graph Optimization level greater than ORT_ENABLE_EXTENDED and the NchwcTransformer enabled. The generated model may contain hardware specific optimizations, and should only be used in the same environment the model was optimized in.[m
 opt ALL  mean_s 0.00392  min_s 0.00354  nodes 454  bytes 56379734  interest {'MatMul': 31, 'FusedMatMul': 6, 'Add': 55, 'BiasGelu': 6, 'LayerNormalization': 13, 'SkipLayerNormalization': 0, 'Attention': 0, 'Gelu': 0}
+== io-binding ==
 copy  mean_s 0.00373  min_s 0.00351
 io_bind  mean_s 0.00464  min_s 0.00433  ratio_copy_over_bind 0.804  logit_max 0.000000
 WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+== quant-int8 ==
 int8 MatMul/Gemm QInt8  bytes 33718188  quant_s 0.39  nodes 1099  op_types 31
 int8 ops of interest  MatMul 12  MatMulInteger 25  DynamicQuantizeLinear 25  QLinearMatMul 0  Cast 58
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 9651.71it/s]
+
+== grade-pt ==
 format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0
 pt  format 1.0  all 0.375  stopped 1.0  mean_new_tokens 41.0  ppl 892.7141  tokens 8423
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 4907.73it/s]
+
+== grade-ort-all ==
 ort-all  format 1.0  all 0.375  stopped 1.0  mean_new_tokens 41.0  ppl 892.7188  tokens 8423  gen_s 46.88  providers ['CPUExecutionProvider']
 ort-all  logit_max 0.001803  logit_rmse 0.000130  argmax 1.0000
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 2354.42it/s]
+
+== grade-ort-disable ==
 ort-disable  format 1.0  all 0.375  stopped 1.0  mean_new_tokens 41.0  ppl 892.7172  tokens 8423  gen_s 46.87  providers ['CPUExecutionProvider']
 ort-disable  logit_max 0.004162  logit_rmse 0.000155  argmax 1.0000
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 4144.19it/s]
+
+== grade-int8 ==
 ort-int8  format 0.969  all 0.469  stopped 0.953  mean_new_tokens 41.5  ppl 980.1374  tokens 8423  gen_s 27.17  providers ['CPUExecutionProvider']
 ort-int8  logit_max 13.626896  logit_rmse 1.402024  argmax 0.5253
 ######## ch56/profile_to_insights.py
+== profile-disable ==
 profile DISABLE  seq 64  events 12245  total_us 135000  file onnxruntime_profile__2026-11-22_08-15-51_370.json
 top ops  MatMul 67390us  Add 10427us  Slice 8776us  Mul 6919us  Unsqueeze 6457us  Concat 4447us  Softmax 4326us  Transpose 3375us  Where 3190us  LayerNormalization 3177us  Gather 3146us  Div 2835us
+== profile-all ==
 profile ALL  seq 64  events 9578  total_us 110638  file onnxruntime_profile__2026-11-22_08-15-52_140.json
 top ops  MatMul 61282us  Slice 7645us  Add 6860us  Softmax 3980us  Concat 3860us  Gather 3102us  BiasGelu 2958us  LayerNormalization 2938us  Mul 2821us  Unsqueeze 2663us  Where 2138us  Shape 1790us
+== profile-all-s128 ==
 profile ALL  seq 128  events 5930  total_us 125169  file onnxruntime_profile__2026-11-22_08-15-52_758.json
 top ops  MatMul 76400us  Softmax 8033us  Add 6670us  Slice 6248us  Where 4207us  Concat 3106us  BiasGelu 2942us  LayerNormalization 2742us  Gather 2099us  Mul 1975us  FusedMatMul 1785us  Unsqueeze 1778us
+== latency-vs-seq ==
 latency seq 16  mean_s 0.00132  min_s 0.00124
 latency seq 32  mean_s 0.00228  min_s 0.00208
 latency seq 64  mean_s 0.00381  min_s 0.00356
 latency seq 128  mean_s 0.00745  min_s 0.00713
 latency seq 192  mean_s 0.01186  min_s 0.01126
 ######## ch56/inject.py
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 7431.33it/s]
+
+== inject-delta ==
 inject-honest  format 1.0  all 0.375  stopped 1.0  mean_new_tokens 41.0  ppl 892.7188  tokens 8423  gen_s 46.96  providers ['CPUExecutionProvider']
 inject-honest  logit_max 0.001803  logit_rmse 0.000130  argmax 1.0000
 inject-broken  format 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0  ppl 7551.6621  tokens 8423  gen_s 47.55  providers ['CPUExecutionProvider']
 inject-broken  logit_max 25.451206  logit_rmse 3.656151  argmax 0.1818
 inject-delta  bytes_ok 56460147  bytes_broken 56460147  format_ok 1.0  format_broken 0.0  ppl_ok 892.7188  ppl_broken 7551.6621  all_ok 0.375  all_broken 0.0
 ######## ch56/try_its.py
+== try-cuda-fallback ==
 requested ['CUDAExecutionProvider', 'CPUExecutionProvider']  actual ['CPUExecutionProvider']  available ['AzureExecutionProvider', 'CPUExecutionProvider']
 warning  Specified provider 'CUDAExecutionProvider' is not in available provider names.Available providers: 'AzureExecutionProvider, CPUExecutionProvider'
 WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+== try-uint8-default ==
 uint8-default  bytes 14401847  quant_s 0.44
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 5983.09it/s]
+
 try-uint8-default  format 1.0  all 0.297  stopped 1.0  mean_new_tokens 39.9  ppl 962.3120  tokens 8423  gen_s 43.55  providers ['CPUExecutionProvider']
 try-uint8-default  logit_max 14.141399  logit_rmse 1.348293  argmax 0.5253
+== try-bert-optimizer ==
 bert-optimizer  bytes 56417297  opt_s 1.32  nodes 515
-Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 5414.76it/s]
+
 try-bert-optimizer  format 1.0  all 0.375  stopped 1.0  mean_new_tokens 41.0  ppl 892.7157  tokens 8423  gen_s 53.59  providers ['CPUExecutionProvider']
 try-bert-optimizer  logit_max 0.003594  logit_rmse 0.000148  argmax 1.0000
 ######## ch56/report.py
