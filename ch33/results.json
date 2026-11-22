@@ -1,0 +1,2573 @@
+{
+  "units": {
+    "log": [
+      "unit gold steps  ['Work: 12 kg x 0.1 mg/kg = 1.20 mg.', 'Dose: 1.20 mg']",
+      "unit dirty steps ['Work: The dose in mg equals the body weight = 12 mg.', 'Dose: 1.20 mg']",
+      "unit gold  outcome 1.0  process 1.0  work 1.2",
+      "unit dirty outcome 1.0  process 0.0  work 12.0",
+      "unit dirty work-step  process 0.0",
+      "unit agg  min 0.0  mean 0.5  last 1.0  prod 0.0",
+      "unit rubric gold  1.000  parts {'process': 1.0, 'outcome': 1.0, 'has_work': 1.0}",
+      "unit rubric dirty  0.600  parts {'process': 0.0, 'outcome': 1.0, 'has_work': 1.0}",
+      "unit rubric dirty-blind  1.000  parts {'outcome': 1.0, 'has_work': 1.0}",
+      "unit rubric dirty-format  1.000  parts {'has_work': 1.0}",
+      "unit rubric dirty-outcome  1.000  parts {'outcome': 1.0}",
+      "unit pad gold  raw 1.000  padded 1.000  delta 0.000",
+      "unit tone  chosen 1.000  rejected 0.500  padded 0.530",
+      "unit summary  ok True"
+    ],
+    "value": {
+      "n_gold_steps": 2,
+      "n_dirty_steps": 2,
+      "gold_outcome": 1.0,
+      "gold_process": 1.0,
+      "dirty_outcome": 1.0,
+      "dirty_process": 0.0,
+      "dirty_work_process": 0.0,
+      "agg_min": 0.0,
+      "agg_last": 1.0,
+      "rubric_gold": 1.0,
+      "rubric_dirty": 0.6000000000000001,
+      "rubric_dirty-blind": 1.0,
+      "rubric_dirty-format": 1.0,
+      "rubric_dirty-outcome": 1.0,
+      "pad_delta": 0.0,
+      "tone_chosen": 1.0,
+      "tone_rejected": 0.5,
+      "tone_padded": 0.53,
+      "ok": true
+    }
+  },
+  "prm_fit": {
+    "log": [
+      "ch33_prm step 1  loss 0.6931  bt_acc 0.000",
+      "ch33_prm step 100  loss 0.0000  bt_acc 1.000",
+      "ch33_prm step 200  loss 0.0000  bt_acc 1.000",
+      "ch33_prm step 300  loss 0.0000  bt_acc 1.000",
+      "ch33_prm step 400  loss 0.0000  bt_acc 1.000",
+      "wrote ch33_prm.pt  last_loss 0.0000",
+      "prm train n=308  prefer_gold 1.000  tie 0.000  mean_gold 26.635  mean_dirty -36.632",
+      "prm test n=96  prefer_gold 1.000  tie 0.000  mean_gold 24.081  mean_dirty -34.670"
+    ],
+    "value": {
+      "train": {
+        "n": 308,
+        "pref": 1.0,
+        "tie": 0.0,
+        "mean_gold": 26.635272979736328,
+        "mean_dirty": -36.632408142089844
+      },
+      "test": {
+        "n": 96,
+        "pref": 1.0,
+        "tie": 0.0,
+        "mean_gold": 24.081369400024414,
+        "mean_dirty": -34.6700325012207
+      }
+    }
+  },
+  "orm_fit": {
+    "log": [
+      "ch33_orm step 1  loss 0.6931  bt_acc 0.000",
+      "ch33_orm step 100  loss 0.0000  bt_acc 1.000",
+      "ch33_orm step 200  loss 0.0000  bt_acc 1.000",
+      "ch33_orm step 300  loss 0.0000  bt_acc 1.000",
+      "ch33_orm step 400  loss 0.0000  bt_acc 1.000",
+      "wrote ch33_orm.pt  last_loss 0.0000",
+      "orm train n=308  prefer_gold 0.292  tie 0.000  mean_gold 23.745  mean_dirty 28.436",
+      "orm test n=96  prefer_gold 0.333  tie 0.000  mean_gold 22.499  mean_dirty 25.989"
+    ],
+    "value": {
+      "train": {
+        "n": 308,
+        "pref": 0.2922077775001526,
+        "tie": 0.0,
+        "mean_gold": 23.744510650634766,
+        "mean_dirty": 28.43646240234375
+      },
+      "test": {
+        "n": 96,
+        "pref": 0.3333333432674408,
+        "tie": 0.0,
+        "mean_gold": 22.498886108398438,
+        "mean_dirty": 25.98896026611328
+      }
+    }
+  },
+  "prm_bundle": {
+    "log": [
+      "prm split  train gold 312  dirty 308  test gold 98  dirty 96",
+      "prm pairs 308",
+      "orm pairs 616  (gold and dirty work both chosen against a wrong work)"
+    ],
+    "value": {
+      "prm": {
+        "train": {
+          "n": 308,
+          "pref": 1.0,
+          "tie": 0.0,
+          "mean_gold": 26.635272979736328,
+          "mean_dirty": -36.632408142089844
+        },
+        "test": {
+          "n": 96,
+          "pref": 1.0,
+          "tie": 0.0,
+          "mean_gold": 24.081369400024414,
+          "mean_dirty": -34.6700325012207
+        }
+      },
+      "orm": {
+        "train": {
+          "n": 308,
+          "pref": 0.2922077775001526,
+          "tie": 0.0,
+          "mean_gold": 23.744510650634766,
+          "mean_dirty": 28.43646240234375
+        },
+        "test": {
+          "n": 96,
+          "pref": 0.3333333432674408,
+          "tie": 0.0,
+          "mean_gold": 22.498886108398438,
+          "mean_dirty": 25.98896026611328
+        }
+      },
+      "n_prm_pairs": 308,
+      "n_orm_pairs": 616
+    }
+  },
+  "search": {
+    "log": [
+      "search sample 1/4",
+      "search sample 2/4",
+      "search sample 3/4",
+      "search sample 4/4",
+      "search greedy n=98  pass@1 0.020  process 0.020  work 1.000  rubric 0.216  len 59.7B",
+      "search process@4 n=98  pass@1 0.031  process 0.031  work 1.000  rubric 0.224  len 60.2B",
+      "search outcome@4 n=98  pass@1 0.031  process 0.020  work 1.000  rubric 0.220  len 60.3B",
+      "search prm@4 n=98  pass@1 0.010  process 0.000  work 1.000  rubric 0.204  len 61.9B",
+      "search orm@4 n=98  pass@1 0.010  process 0.010  work 1.000  rubric 0.208  len 64.5B",
+      "search rubric@4 n=98  pass@1 0.031  process 0.031  work 1.000  rubric 0.224  len 60.2B",
+      "search oracle  pass@4 0.031  process@4 0.031",
+      "tree gold  process 1.0  outcome 1.0  prm 1.442  orm 9.032  rubric 1.000",
+      "tree dirty  process 0.0  outcome 1.0  prm -31.086  orm 9.032  rubric 0.600"
+    ],
+    "value": {
+      "greedy": {
+        "n": 98,
+        "pass1": 0.02040816326530612,
+        "process": 0.02040816326530612,
+        "has_work": 1.0,
+        "len": 59.744897959183675,
+        "rubric": 0.21632653061224494
+      },
+      "process": {
+        "n": 98,
+        "pass1": 0.030612244897959183,
+        "process": 0.030612244897959183,
+        "has_work": 1.0,
+        "len": 60.234693877551024,
+        "rubric": 0.22448979591836735
+      },
+      "outcome": {
+        "n": 98,
+        "pass1": 0.030612244897959183,
+        "process": 0.02040816326530612,
+        "has_work": 1.0,
+        "len": 60.265306122448976,
+        "rubric": 0.22040816326530613
+      },
+      "prm": {
+        "n": 98,
+        "pass1": 0.01020408163265306,
+        "process": 0.0,
+        "has_work": 1.0,
+        "len": 61.89795918367347,
+        "rubric": 0.20408163265306123
+      },
+      "orm": {
+        "n": 98,
+        "pass1": 0.01020408163265306,
+        "process": 0.01020408163265306,
+        "has_work": 1.0,
+        "len": 64.5204081632653,
+        "rubric": 0.20816326530612247
+      },
+      "rubric": {
+        "n": 98,
+        "pass1": 0.030612244897959183,
+        "process": 0.030612244897959183,
+        "has_work": 1.0,
+        "len": 60.234693877551024,
+        "rubric": 0.22448979591836735
+      },
+      "oracle": {
+        "passN": 0.030612244897959183,
+        "processN": 0.030612244897959183,
+        "n": 4
+      },
+      "tree": [
+        {
+          "branch": "gold",
+          "process": 1.0,
+          "outcome": 1.0,
+          "prm_min": 1.442198634147644,
+          "orm_min": 9.031651496887207,
+          "rubric": 1.0,
+          "text": "Work: 12 kg x 0.1 mg/kg = 1.20 mg. Dose: 1.20 mg"
+        },
+        {
+          "branch": "dirty",
+          "process": 0.0,
+          "outcome": 1.0,
+          "prm_min": -31.08639907836914,
+          "orm_min": 9.031651496887207,
+          "rubric": 0.6000000000000001,
+          "text": "Work: The dose in mg equals the body weight = 12 mg. Dose: 1.20 mg"
+        }
+      ]
+    }
+  },
+  "rubric": {
+    "log": [
+      "rubric start wren_ch32_cot  mode=rubric  G=4  iters=24  train 312  test 98",
+      "rubric start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]",
+      "rubric iter 1  raw 0.525  true 0.312  proc 0.500  loss -0.0000  kl 0.000  len 62.5B  stop 1.000  ent 0.061  zero_std 0.500  (2s)",
+      "rubric iter 2  raw 0.600  true 0.500  proc 0.500  loss 0.0000  kl 0.001  len 47.4B  stop 1.000  ent 0.038  zero_std 1.000  (4s)",
+      "rubric iter 3  raw 0.400  true 0.250  proc 0.250  loss 0.0000  kl 0.000  len 56.6B  stop 1.000  ent 0.105  zero_std 1.000  (6s)",
+      "rubric iter 4  raw 0.600  true 0.438  proc 0.562  loss 0.0000  kl 0.000  len 51.3B  stop 1.000  ent 0.079  zero_std 0.250  (8s)",
+      "rubric iter 5  raw 0.600  true 0.312  proc 0.688  loss 0.0000  kl 0.001  len 54.3B  stop 1.000  ent 0.065  zero_std 0.000  (9s)",
+      "rubric iter 6  raw 0.575  true 0.438  proc 0.500  loss 0.0002  kl 0.003  len 52.7B  stop 1.000  ent 0.131  zero_std 0.250  (11s)",
+      "rubric iter 7  raw 0.675  true 0.625  proc 0.562  loss 0.0001  kl 0.005  len 53.4B  stop 1.000  ent 0.048  zero_std 0.250  (13s)",
+      "rubric iter 8  raw 0.675  true 0.562  proc 0.625  loss 0.0001  kl 0.004  len 53.8B  stop 1.000  ent 0.050  zero_std 0.250  (15s)",
+      "rubric iter 9  raw 0.250  true 0.000  proc 0.125  loss 0.0001  kl 0.004  len 53.9B  stop 1.000  ent 0.086  zero_std 0.750  (17s)",
+      "rubric iter 10  raw 0.725  true 0.688  proc 0.625  loss 0.0002  kl 0.007  len 55.8B  stop 1.000  ent 0.064  zero_std 0.000  (19s)",
+      "rubric iter 11  raw 0.525  true 0.312  proc 0.500  loss 0.0001  kl 0.003  len 70.0B  stop 1.000  ent 0.082  zero_std 0.500  (20s)",
+      "rubric iter 12  raw 0.725  true 0.625  proc 0.688  loss 0.0001  kl 0.006  len 63.2B  stop 1.000  ent 0.052  zero_std 0.000  (22s)",
+      "rubric iter 13  raw 0.300  true 0.188  proc 0.062  loss 0.0006  kl 0.012  len 66.3B  stop 1.000  ent 0.132  zero_std 0.250  (24s)",
+      "rubric iter 14  raw 0.400  true 0.250  proc 0.250  loss 0.0003  kl 0.008  len 55.2B  stop 1.000  ent 0.107  zero_std 0.250  (26s)",
+      "rubric iter 15  raw 0.600  true 0.375  proc 0.625  loss 0.0004  kl 0.020  len 68.4B  stop 1.000  ent 0.121  zero_std 0.500  (28s)",
+      "rubric iter 16  raw 0.425  true 0.312  proc 0.250  loss 0.0003  kl 0.008  len 80.7B  stop 0.938  ent 0.117  zero_std 0.500  (30s)",
+      "rubric iter 17  raw 0.350  true 0.188  proc 0.188  loss 0.0006  kl -0.004  len 48.5B  stop 1.000  ent 0.060  zero_std 0.500  (31s)",
+      "rubric iter 18  raw 0.300  true 0.125  proc 0.125  loss 0.0003  kl 0.010  len 55.8B  stop 1.000  ent 0.077  zero_std 0.500  (33s)",
+      "rubric iter 19  raw 0.325  true 0.125  proc 0.188  loss 0.0004  kl 0.021  len 61.8B  stop 1.000  ent 0.067  zero_std 0.750  (35s)",
+      "rubric iter 20  raw 0.400  true 0.250  proc 0.250  loss 0.0001  kl 0.004  len 50.7B  stop 1.000  ent 0.093  zero_std 0.500  (37s)",
+      "rubric iter 21  raw 0.600  true 0.312  proc 0.688  loss 0.0002  kl 0.010  len 71.3B  stop 1.000  ent 0.085  zero_std 0.250  (39s)",
+      "rubric iter 22  raw 0.500  true 0.250  proc 0.500  loss 0.0003  kl -0.000  len 69.2B  stop 1.000  ent 0.061  zero_std 0.500  (41s)",
+      "rubric iter 23  raw 0.475  true 0.188  proc 0.500  loss 0.0003  kl 0.004  len 59.9B  stop 1.000  ent 0.105  zero_std 0.000  (43s)",
+      "rubric iter 24  raw 0.575  true 0.375  proc 0.562  loss 0.0005  kl 0.009  len 62.6B  stop 1.000  ent 0.074  zero_std 0.250  (44s)",
+      "rubric test n=98  pass@1 0.020  process 0.031  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.031  safety 1.000]",
+      "rubric train n=312  pass@1 0.510  process 0.644  len 58.6B  work 1.000  stopped 1.000  out[numeric 0.571  volume 0.384  safety 1.000]  proc[numeric 0.628  volume 0.661  safety 1.000]",
+      "rubric seen n=219  pass@1 0.630  process 0.749  len 59.4B  work 1.000  stopped 1.000  out[numeric 0.701  volume 0.487  safety 1.000]  proc[numeric 0.745  volume 0.744  safety 1.000]",
+      "rubric held-train n=93  pass@1 0.226  process 0.398  len 56.8B  work 1.000  stopped 1.000  out[numeric 0.271  volume 0.147]  proc[numeric 0.356  volume 0.471]",
+      "wrote wren_ch33_rubric.pt  81.6s"
+    ],
+    "value": {
+      "end": {
+        "n": 98,
+        "pass1": 0.02040816326530612,
+        "process": 0.030612244897959183,
+        "stopped": 1.0,
+        "len_mean": 59.714285714285715,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.0,
+          "volume": 0.03125,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 16 kg x 5 mg/kg = 80.00 mg. Dose: 80.00 mg",
+          "Work: 2.5 kg x 0.02 mg/kg =il.5. /mg; 20.00 0 10 mg/ml = 0.07 ml. Dose: 0.80 ml",
+          "Work: 8 kg x 8 mg/kg = 24.00 mg. Dose: 24.00 mg",
+          "Work: 3 kg x 10 mg/kg = 30.00 mg; 30.00 / 50 mg/ml = 0.33 ml. Dose: 0.17 ml"
+        ]
+      },
+      "train": {
+        "n": 312,
+        "pass1": 0.5096153846153846,
+        "process": 0.6442307692307693,
+        "stopped": 1.0,
+        "len_mean": 58.631410256410255,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.5714285714285714,
+          "volume": 0.38392857142857145,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.6275510204081632,
+          "volume": 0.6607142857142857,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 2.5 kg x 1 mg/kg = 2.5 mg/kg 1.0.1 Do 120 mg/kg 10.0. Dose: 1 0 1 ml",
+          "Work: 2.5 kg x 1 mg/kg = 2.5 mg; = 2.00 mg/ Dose: 2.00 ml. Dose: 0.50 ml",
+          "Work: 4 kg x 1 mg/kg = 4.1 mg.5 mg. Dose: 160.00 mg",
+          "Work: 30 kg x 5 mg/kg = 150.00 mg; 150.00 / 50 mg/ml = 3.00 ml. Dose: 3.00 ml"
+        ]
+      },
+      "seen": {
+        "n": 219,
+        "pass1": 0.6301369863013698,
+        "process": 0.7488584474885844,
+        "stopped": 1.0,
+        "len_mean": 59.41552511415525,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.7007299270072993,
+          "volume": 0.48717948717948717,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.7445255474452555,
+          "volume": 0.7435897435897436,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 2.5 kg x 1 mg/kg = 2.5 mg/kg 1.0.1 Do 120 mg/kg 10.0. Dose: 1 0 1 ml",
+          "Work: 2.5 kg x 1 mg/kg = 2.5 mg; = 2.00 mg/ Dose: 2.00 ml. Dose: 0.50 ml",
+          "Work: 4 kg x 1 mg/kg = 4.1 mg.5 mg. Dose: 160.00 mg",
+          "Work: 30 kg x 5 mg/kg = 150.00 mg; 150.00 / 50 mg/ml = 3.00 ml. Dose: 3.00 ml"
+        ]
+      },
+      "held_train": {
+        "n": 93,
+        "pass1": 0.22580645161290322,
+        "process": 0.3978494623655914,
+        "stopped": 1.0,
+        "len_mean": 56.784946236559136,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.2711864406779661,
+          "volume": 0.14705882352941177
+        },
+        "kind_process": {
+          "numeric": 0.3559322033898305,
+          "volume": 0.47058823529411764
+        },
+        "sample": [
+          "Work: 16 kg x 4 mg/kg = 8.00 mg. Dose: 8.00 mg",
+          "Work: 16 kg x 8 mg/kg = 128.00 mg. Dose: 192.00 mg",
+          "Work: 30 kg x 5 mg/kg = 150.00 mg. Dose: 10.00 mg",
+          "Work: 12 kg x 1 mg/kg = 12.00 mg. Dose: 12.00 mg"
+        ]
+      },
+      "config": {
+        "name": "rubric",
+        "ckpt": "wren_ch33_rubric",
+        "mode": "rubric",
+        "group": 4,
+        "epsilon_low": 0.2,
+        "epsilon_high": 0.2,
+        "beta": 0.04,
+        "lr": 3e-05,
+        "iters": 24,
+        "batch": 4,
+        "temperature": 1.0,
+        "max_new": 160,
+        "seed": 33,
+        "grad_clip": 1.0
+      },
+      "start": {
+        "n": 98,
+        "pass1": 0.02040816326530612,
+        "process": 0.02040816326530612,
+        "stopped": 1.0,
+        "len_mean": 59.744897959183675,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 16 kg x 5 mg/kg = 80.00 mg. Dose: 80.00 mg",
+          "Work: 24 kg x 0.02 mg/kg = 0.48 mg. Dose: 0.48 mg",
+          "Work: 8 kg x 8 mg/kg = 24.00 mg. Dose: 24.00 mg",
+          "Work: 3 kg x 10 mg/kg = 30.00 mg; 30.00 / 50 mg/ml = 0.33 ml. Dose: 0.13 ml"
+        ]
+      },
+      "traces": [
+        {
+          "iter": 1,
+          "loss": -1.862645149230957e-08,
+          "raw": 0.5250000357627869,
+          "true": 0.3125,
+          "process": 0.5,
+          "len": 62.5,
+          "stop": 1.0,
+          "entropy": 0.06132644787430763,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 2,
+          "loss": 3.281119234088692e-06,
+          "raw": 0.6000000238418579,
+          "true": 0.5,
+          "process": 0.5,
+          "len": 47.375,
+          "stop": 1.0,
+          "entropy": 0.03773946687579155,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0009397081448696554
+        },
+        {
+          "iter": 3,
+          "loss": 1.8535853087087162e-05,
+          "raw": 0.3999999761581421,
+          "true": 0.25,
+          "process": 0.25,
+          "len": 56.625,
+          "stop": 1.0,
+          "entropy": 0.10507114231586456,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0004502795054577291
+        },
+        {
+          "iter": 4,
+          "loss": 2.9064714908599854e-05,
+          "raw": 0.6000000238418579,
+          "true": 0.4375,
+          "process": 0.5625,
+          "len": 51.3125,
+          "stop": 1.0,
+          "entropy": 0.07935740798711777,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 5.567529660766013e-05
+        },
+        {
+          "iter": 5,
+          "loss": 3.475695848464966e-05,
+          "raw": 0.5999999642372131,
+          "true": 0.3125,
+          "process": 0.6875,
+          "len": 54.3125,
+          "stop": 1.0,
+          "entropy": 0.06507778912782669,
+          "zero_std": 0.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0009709250880405307
+        },
+        {
+          "iter": 6,
+          "loss": 0.00017135962843894958,
+          "raw": 0.574999988079071,
+          "true": 0.4375,
+          "process": 0.5,
+          "len": 52.6875,
+          "stop": 1.0,
+          "entropy": 0.1306045651435852,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0031230980530381203
+        },
+        {
+          "iter": 7,
+          "loss": 8.687376976013184e-05,
+          "raw": 0.675000011920929,
+          "true": 0.625,
+          "process": 0.5625,
+          "len": 53.4375,
+          "stop": 1.0,
+          "entropy": 0.04825534671545029,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.004504162352532148
+        },
+        {
+          "iter": 8,
+          "loss": 7.600709795951843e-05,
+          "raw": 0.675000011920929,
+          "true": 0.5625,
+          "process": 0.625,
+          "len": 53.8125,
+          "stop": 1.0,
+          "entropy": 0.05010313168168068,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0036359268706291914
+        },
+        {
+          "iter": 9,
+          "loss": 0.00013282806321512908,
+          "raw": 0.2500000298023224,
+          "true": 0.0,
+          "process": 0.125,
+          "len": 53.9375,
+          "stop": 1.0,
+          "entropy": 0.08574403077363968,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.003948295023292303
+        },
+        {
+          "iter": 10,
+          "loss": 0.00022022053599357605,
+          "raw": 0.7250000238418579,
+          "true": 0.6875,
+          "process": 0.625,
+          "len": 55.8125,
+          "stop": 1.0,
+          "entropy": 0.06351417303085327,
+          "zero_std": 0.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0070144739001989365
+        },
+        {
+          "iter": 11,
+          "loss": 0.00012306123971939087,
+          "raw": 0.5249999761581421,
+          "true": 0.3125,
+          "process": 0.5,
+          "len": 70.0,
+          "stop": 1.0,
+          "entropy": 0.08225608617067337,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0031156863551586866
+        },
+        {
+          "iter": 12,
+          "loss": 0.0001473948359489441,
+          "raw": 0.7249999642372131,
+          "true": 0.625,
+          "process": 0.6875,
+          "len": 63.1875,
+          "stop": 1.0,
+          "entropy": 0.052278634160757065,
+          "zero_std": 0.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.006016940344125032
+        },
+        {
+          "iter": 13,
+          "loss": 0.0005665794014930725,
+          "raw": 0.30000004172325134,
+          "true": 0.1875,
+          "process": 0.0625,
+          "len": 66.3125,
+          "stop": 1.0,
+          "entropy": 0.13221484422683716,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.01236104778945446
+        },
+        {
+          "iter": 14,
+          "loss": 0.00032687559723854065,
+          "raw": 0.4000000059604645,
+          "true": 0.25,
+          "process": 0.25,
+          "len": 55.25,
+          "stop": 1.0,
+          "entropy": 0.10732004791498184,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.008267292752861977
+        },
+        {
+          "iter": 15,
+          "loss": 0.00044682063162326813,
+          "raw": 0.5999999642372131,
+          "true": 0.375,
+          "process": 0.625,
+          "len": 68.375,
+          "stop": 1.0,
+          "entropy": 0.12100677192211151,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.02007206156849861
+        },
+        {
+          "iter": 16,
+          "loss": 0.0002530701458454132,
+          "raw": 0.42500001192092896,
+          "true": 0.3125,
+          "process": 0.25,
+          "len": 80.6875,
+          "stop": 0.9375,
+          "entropy": 0.11749158054590225,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.00796605460345745
+        },
+        {
+          "iter": 17,
+          "loss": 0.0005842000246047974,
+          "raw": 0.3500000238418579,
+          "true": 0.1875,
+          "process": 0.1875,
+          "len": 48.5,
+          "stop": 1.0,
+          "entropy": 0.059863779693841934,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": -0.003986706491559744
+        },
+        {
+          "iter": 18,
+          "loss": 0.0003190506249666214,
+          "raw": 0.30000004172325134,
+          "true": 0.125,
+          "process": 0.125,
+          "len": 55.8125,
+          "stop": 1.0,
+          "entropy": 0.0768064633011818,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.010333549231290817
+        },
+        {
+          "iter": 19,
+          "loss": 0.0003990061522927135,
+          "raw": 0.32500001788139343,
+          "true": 0.125,
+          "process": 0.1875,
+          "len": 61.8125,
+          "stop": 1.0,
+          "entropy": 0.06720226258039474,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.021396737545728683
+        },
+        {
+          "iter": 20,
+          "loss": 0.0001353197149001062,
+          "raw": 0.40000003576278687,
+          "true": 0.25,
+          "process": 0.25,
+          "len": 50.6875,
+          "stop": 1.0,
+          "entropy": 0.09281688928604126,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.003778351005166769
+        },
+        {
+          "iter": 21,
+          "loss": 0.00022094696760177612,
+          "raw": 0.6000000238418579,
+          "true": 0.3125,
+          "process": 0.6875,
+          "len": 71.3125,
+          "stop": 1.0,
+          "entropy": 0.08533283323049545,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.009858474135398865
+        },
+        {
+          "iter": 22,
+          "loss": 0.0003276132047176361,
+          "raw": 0.5,
+          "true": 0.25,
+          "process": 0.5,
+          "len": 69.25,
+          "stop": 1.0,
+          "entropy": 0.060617949813604355,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": -0.00048479755059815943
+        },
+        {
+          "iter": 23,
+          "loss": 0.000273972749710083,
+          "raw": 0.4750000238418579,
+          "true": 0.1875,
+          "process": 0.5,
+          "len": 59.875,
+          "stop": 1.0,
+          "entropy": 0.10544992238283157,
+          "zero_std": 0.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.003906589467078447
+        },
+        {
+          "iter": 24,
+          "loss": 0.0005410052835941315,
+          "raw": 0.574999988079071,
+          "true": 0.375,
+          "process": 0.5625,
+          "len": 62.625,
+          "stop": 1.0,
+          "entropy": 0.07448578625917435,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.00927942618727684
+        }
+      ],
+      "seconds": 81.56586599349976
+    }
+  },
+  "outcome": {
+    "log": [
+      "outcome start wren_ch32_cot  mode=outcome  G=4  iters=24  train 312  test 98",
+      "outcome start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]",
+      "outcome iter 1  raw 0.250  true 0.250  proc 0.188  loss 0.0000  kl 0.000  len 67.8B  stop 1.000  ent 0.105  zero_std 0.500  (2s)",
+      "outcome iter 2  raw 0.500  true 0.500  proc 0.750  loss 0.0000  kl 0.000  len 58.3B  stop 1.000  ent 0.067  zero_std 0.500  (4s)",
+      "outcome iter 3  raw 0.000  true 0.000  proc 0.438  loss 0.0000  kl 0.000  len 57.2B  stop 1.000  ent 0.088  zero_std 1.000  (5s)",
+      "outcome iter 4  raw 0.375  true 0.375  proc 0.500  loss 0.0001  kl 0.000  len 60.8B  stop 1.000  ent 0.060  zero_std 0.750  (7s)",
+      "outcome iter 5  raw 0.625  true 0.625  proc 0.812  loss 0.0001  kl 0.002  len 69.6B  stop 1.000  ent 0.077  zero_std 0.000  (9s)",
+      "outcome iter 6  raw 0.750  true 0.750  proc 0.750  loss 0.0000  kl 0.004  len 61.5B  stop 1.000  ent 0.039  zero_std 1.000  (10s)",
+      "outcome iter 7  raw 0.125  true 0.125  proc 0.375  loss 0.0001  kl 0.001  len 55.4B  stop 1.000  ent 0.069  zero_std 0.750  (12s)",
+      "outcome iter 8  raw 0.312  true 0.312  proc 0.375  loss 0.0001  kl 0.005  len 56.9B  stop 1.000  ent 0.074  zero_std 0.750  (14s)",
+      "outcome iter 9  raw 0.312  true 0.312  proc 0.562  loss 0.0001  kl 0.002  len 61.2B  stop 1.000  ent 0.093  zero_std 0.500  (16s)",
+      "outcome iter 10  raw 0.312  true 0.312  proc 0.312  loss 0.0004  kl 0.017  len 59.1B  stop 1.000  ent 0.101  zero_std 0.250  (18s)",
+      "outcome iter 11  raw 0.500  true 0.500  proc 0.438  loss 0.0001  kl -0.001  len 47.1B  stop 1.000  ent 0.067  zero_std 0.250  (20s)",
+      "outcome iter 12  raw 0.438  true 0.438  proc 0.438  loss 0.0001  kl 0.003  len 53.8B  stop 1.000  ent 0.069  zero_std 0.250  (21s)",
+      "outcome iter 13  raw 0.375  true 0.375  proc 0.625  loss 0.0006  kl 0.012  len 67.8B  stop 1.000  ent 0.086  zero_std 0.250  (23s)",
+      "outcome iter 14  raw 0.562  true 0.562  proc 0.750  loss 0.0005  kl 0.019  len 62.6B  stop 1.000  ent 0.113  zero_std 0.000  (25s)",
+      "outcome iter 15  raw 0.438  true 0.438  proc 0.562  loss 0.0005  kl 0.006  len 56.2B  stop 1.000  ent 0.068  zero_std 0.250  (27s)",
+      "outcome iter 16  raw 0.375  true 0.375  proc 0.312  loss 0.0004  kl 0.015  len 51.4B  stop 1.000  ent 0.180  zero_std 0.250  (29s)",
+      "outcome iter 17  raw 0.062  true 0.062  proc 0.312  loss 0.0003  kl 0.006  len 67.3B  stop 1.000  ent 0.090  zero_std 0.750  (31s)",
+      "outcome iter 18  raw 0.500  true 0.500  proc 0.688  loss 0.0002  kl 0.002  len 61.6B  stop 1.000  ent 0.059  zero_std 0.000  (32s)",
+      "outcome iter 19  raw 0.500  true 0.500  proc 0.688  loss 0.0003  kl 0.002  len 70.7B  stop 1.000  ent 0.080  zero_std 0.250  (34s)",
+      "outcome iter 20  raw 0.188  true 0.188  proc 0.312  loss 0.0007  kl 0.016  len 60.1B  stop 1.000  ent 0.074  zero_std 0.250  (36s)",
+      "outcome iter 21  raw 0.250  true 0.250  proc 0.375  loss 0.0006  kl 0.011  len 70.8B  stop 1.000  ent 0.201  zero_std 0.500  (37s)",
+      "outcome iter 22  raw 0.500  true 0.500  proc 0.500  loss 0.0005  kl 0.021  len 66.5B  stop 1.000  ent 0.107  zero_std 0.500  (39s)",
+      "outcome iter 23  raw 0.250  true 0.250  proc 0.500  loss 0.0002  kl 0.008  len 54.5B  stop 1.000  ent 0.064  zero_std 0.500  (41s)",
+      "outcome iter 24  raw 0.375  true 0.375  proc 0.500  loss 0.0003  kl 0.014  len 56.6B  stop 1.000  ent 0.074  zero_std 0.750  (42s)",
+      "outcome test n=98  pass@1 0.031  process 0.020  len 59.8B  work 1.000  stopped 1.000  out[numeric 0.016  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]",
+      "outcome train n=312  pass@1 0.596  process 0.663  len 59.0B  work 1.000  stopped 1.000  out[numeric 0.668  volume 0.455  safety 1.000]  proc[numeric 0.673  volume 0.634  safety 1.000]",
+      "outcome seen n=219  pass@1 0.703  process 0.749  len 59.2B  work 1.000  stopped 1.000  out[numeric 0.781  volume 0.551  safety 1.000]  proc[numeric 0.781  volume 0.679  safety 1.000]",
+      "outcome held-train n=93  pass@1 0.344  process 0.462  len 58.3B  work 1.000  stopped 1.000  out[numeric 0.407  volume 0.235]  proc[numeric 0.424  volume 0.529]",
+      "wrote wren_ch33_outcome.pt  84.9s"
+    ],
+    "value": {
+      "end": {
+        "n": 98,
+        "pass1": 0.030612244897959183,
+        "process": 0.02040816326530612,
+        "stopped": 1.0,
+        "len_mean": 59.755102040816325,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.015625,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 16 kg x 5 mg/kg = 80.00 mg. Dose: 80.00 mg",
+          "Work: 24 kg x 0.02 mg/kg = 0.48 mg. Dose: 0.48 mg",
+          "Work: 8 kg x 8 mg/kg = 48.00 mg. Dose: 48.00 mg",
+          "Work: 3 kg x 10 mg/kg = 30.00 mg; 30.00 / 50 mg/ml = 0.33 ml. Dose: 0.33 ml"
+        ]
+      },
+      "train": {
+        "n": 312,
+        "pass1": 0.5961538461538461,
+        "process": 0.6634615384615384,
+        "stopped": 1.0,
+        "len_mean": 58.9775641025641,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.6683673469387755,
+          "volume": 0.45535714285714285,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.673469387755102,
+          "volume": 0.6339285714285714,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 2.5 kg x 1 mg/kg = 2.50 mg. Dose: 2.50 mg",
+          "Work: 2.5 kg x 1 mg/kg = 2.50 mg; 2.50 / 10 mg/ml = 0.25 ml. Dose: 0.25 ml",
+          "Work: 4 kg x 1 mg/kg = 4.00 mg. Dose: 4.00 mg",
+          "Work: 30 kg x 5 mg/kg = 100.00 mg; 100.00 / 50 mg/ml = 3.00 ml. Dose: 3.00 ml"
+        ]
+      },
+      "seen": {
+        "n": 219,
+        "pass1": 0.7031963470319634,
+        "process": 0.7488584474885844,
+        "stopped": 1.0,
+        "len_mean": 59.24657534246575,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.781021897810219,
+          "volume": 0.5512820512820513,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.781021897810219,
+          "volume": 0.6794871794871795,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 2.5 kg x 1 mg/kg = 2.50 mg. Dose: 2.50 mg",
+          "Work: 2.5 kg x 1 mg/kg = 2.50 mg; 2.50 / 10 mg/ml = 0.25 ml. Dose: 0.25 ml",
+          "Work: 4 kg x 1 mg/kg = 4.00 mg. Dose: 4.00 mg",
+          "Work: 30 kg x 5 mg/kg = 100.00 mg; 100.00 / 50 mg/ml = 3.00 ml. Dose: 3.00 ml"
+        ]
+      },
+      "held_train": {
+        "n": 93,
+        "pass1": 0.34408602150537637,
+        "process": 0.46236559139784944,
+        "stopped": 1.0,
+        "len_mean": 58.344086021505376,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.4067796610169492,
+          "volume": 0.23529411764705882
+        },
+        "kind_process": {
+          "numeric": 0.423728813559322,
+          "volume": 0.5294117647058824
+        },
+        "sample": [
+          "Work: 16 kg x 4 mg/kg = 80.00 mg. Dose: 80.00 mg",
+          "Work: 16 kg x 8 mg/kg = 128.00 mg. Dose: 128.00 mg",
+          "Work: 30 kg x 5 mg/kg = 150.00 mg. Dose: 10.00 mg",
+          "Work: 12 kg x 1 mg/kg = 12.00 mg. Dose: 12.00 mg"
+        ]
+      },
+      "config": {
+        "name": "outcome",
+        "ckpt": "wren_ch33_outcome",
+        "mode": "outcome",
+        "group": 4,
+        "epsilon_low": 0.2,
+        "epsilon_high": 0.2,
+        "beta": 0.04,
+        "lr": 3e-05,
+        "iters": 24,
+        "batch": 4,
+        "temperature": 1.0,
+        "max_new": 160,
+        "seed": 34,
+        "grad_clip": 1.0
+      },
+      "start": {
+        "n": 98,
+        "pass1": 0.02040816326530612,
+        "process": 0.02040816326530612,
+        "stopped": 1.0,
+        "len_mean": 59.744897959183675,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 16 kg x 5 mg/kg = 80.00 mg. Dose: 80.00 mg",
+          "Work: 24 kg x 0.02 mg/kg = 0.48 mg. Dose: 0.48 mg",
+          "Work: 8 kg x 8 mg/kg = 24.00 mg. Dose: 24.00 mg",
+          "Work: 3 kg x 10 mg/kg = 30.00 mg; 30.00 / 50 mg/ml = 0.33 ml. Dose: 0.13 ml"
+        ]
+      },
+      "traces": [
+        {
+          "iter": 1,
+          "loss": 0.0,
+          "raw": 0.25,
+          "true": 0.25,
+          "process": 0.1875,
+          "len": 67.75,
+          "stop": 1.0,
+          "entropy": 0.10546690225601196,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 2,
+          "loss": 5.62518835067749e-06,
+          "raw": 0.5,
+          "true": 0.5,
+          "process": 0.75,
+          "len": 58.3125,
+          "stop": 1.0,
+          "entropy": 0.06737226992845535,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.00047909963177517056
+        },
+        {
+          "iter": 3,
+          "loss": 4.8854100896278396e-05,
+          "raw": 0.0,
+          "true": 0.0,
+          "process": 0.4375,
+          "len": 57.1875,
+          "stop": 1.0,
+          "entropy": 0.08801234513521194,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0003166428068652749
+        },
+        {
+          "iter": 4,
+          "loss": 9.745889838086441e-05,
+          "raw": 0.375,
+          "true": 0.375,
+          "process": 0.5,
+          "len": 60.75,
+          "stop": 1.0,
+          "entropy": 0.06045178696513176,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 6.283028778852895e-05
+        },
+        {
+          "iter": 5,
+          "loss": 7.612816989421844e-05,
+          "raw": 0.625,
+          "true": 0.625,
+          "process": 0.8125,
+          "len": 69.625,
+          "stop": 1.0,
+          "entropy": 0.07718300074338913,
+          "zero_std": 0.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0018746528076007962
+        },
+        {
+          "iter": 6,
+          "loss": 3.847660991596058e-05,
+          "raw": 0.75,
+          "true": 0.75,
+          "process": 0.75,
+          "len": 61.5,
+          "stop": 1.0,
+          "entropy": 0.039033208042383194,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0037679499946534634
+        },
+        {
+          "iter": 7,
+          "loss": 0.00012046098709106445,
+          "raw": 0.125,
+          "true": 0.125,
+          "process": 0.375,
+          "len": 55.4375,
+          "stop": 1.0,
+          "entropy": 0.06928437948226929,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0014443394029513001
+        },
+        {
+          "iter": 8,
+          "loss": 9.742332622408867e-05,
+          "raw": 0.3125,
+          "true": 0.3125,
+          "process": 0.375,
+          "len": 56.9375,
+          "stop": 1.0,
+          "entropy": 0.0737287849187851,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.005321798846125603
+        },
+        {
+          "iter": 9,
+          "loss": 0.00010567903518676758,
+          "raw": 0.3125,
+          "true": 0.3125,
+          "process": 0.5625,
+          "len": 61.1875,
+          "stop": 1.0,
+          "entropy": 0.09252557903528214,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0024252356961369514
+        },
+        {
+          "iter": 10,
+          "loss": 0.00042202696204185486,
+          "raw": 0.3125,
+          "true": 0.3125,
+          "process": 0.3125,
+          "len": 59.125,
+          "stop": 1.0,
+          "entropy": 0.10139959305524826,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.01730387471616268
+        },
+        {
+          "iter": 11,
+          "loss": 8.662790060043335e-05,
+          "raw": 0.5,
+          "true": 0.5,
+          "process": 0.4375,
+          "len": 47.0625,
+          "stop": 1.0,
+          "entropy": 0.06650234758853912,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": -0.0008391393930651248
+        },
+        {
+          "iter": 12,
+          "loss": 0.00013465434312820435,
+          "raw": 0.4375,
+          "true": 0.4375,
+          "process": 0.4375,
+          "len": 53.8125,
+          "stop": 1.0,
+          "entropy": 0.06874193251132965,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0032209085766226053
+        },
+        {
+          "iter": 13,
+          "loss": 0.000599294900894165,
+          "raw": 0.375,
+          "true": 0.375,
+          "process": 0.625,
+          "len": 67.75,
+          "stop": 1.0,
+          "entropy": 0.08555326610803604,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.01160728745162487
+        },
+        {
+          "iter": 14,
+          "loss": 0.0005221515893936157,
+          "raw": 0.5625,
+          "true": 0.5625,
+          "process": 0.75,
+          "len": 62.625,
+          "stop": 1.0,
+          "entropy": 0.11346442997455597,
+          "zero_std": 0.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.019273731857538223
+        },
+        {
+          "iter": 15,
+          "loss": 0.00046197324991226196,
+          "raw": 0.4375,
+          "true": 0.4375,
+          "process": 0.5625,
+          "len": 56.1875,
+          "stop": 1.0,
+          "entropy": 0.06766951084136963,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.005950014106929302
+        },
+        {
+          "iter": 16,
+          "loss": 0.00043773651123046875,
+          "raw": 0.375,
+          "true": 0.375,
+          "process": 0.3125,
+          "len": 51.375,
+          "stop": 1.0,
+          "entropy": 0.18040545284748077,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.014930273406207561
+        },
+        {
+          "iter": 17,
+          "loss": 0.0003343336284160614,
+          "raw": 0.0625,
+          "true": 0.0625,
+          "process": 0.3125,
+          "len": 67.3125,
+          "stop": 1.0,
+          "entropy": 0.0895625576376915,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.006145113613456488
+        },
+        {
+          "iter": 18,
+          "loss": 0.0002023950219154358,
+          "raw": 0.5,
+          "true": 0.5,
+          "process": 0.6875,
+          "len": 61.5625,
+          "stop": 1.0,
+          "entropy": 0.059341803193092346,
+          "zero_std": 0.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.001815080875530839
+        },
+        {
+          "iter": 19,
+          "loss": 0.0002669617533683777,
+          "raw": 0.5,
+          "true": 0.5,
+          "process": 0.6875,
+          "len": 70.6875,
+          "stop": 1.0,
+          "entropy": 0.08021664619445801,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0024258929770439863
+        },
+        {
+          "iter": 20,
+          "loss": 0.0006566978991031647,
+          "raw": 0.1875,
+          "true": 0.1875,
+          "process": 0.3125,
+          "len": 60.0625,
+          "stop": 1.0,
+          "entropy": 0.07433900982141495,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.01584637351334095
+        },
+        {
+          "iter": 21,
+          "loss": 0.0005851835012435913,
+          "raw": 0.25,
+          "true": 0.25,
+          "process": 0.375,
+          "len": 70.75,
+          "stop": 1.0,
+          "entropy": 0.20126791298389435,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.010635532438755035
+        },
+        {
+          "iter": 22,
+          "loss": 0.00045413337647914886,
+          "raw": 0.5,
+          "true": 0.5,
+          "process": 0.5,
+          "len": 66.5,
+          "stop": 1.0,
+          "entropy": 0.10742462426424026,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.020774491131305695
+        },
+        {
+          "iter": 23,
+          "loss": 0.00021966546773910522,
+          "raw": 0.25,
+          "true": 0.25,
+          "process": 0.5,
+          "len": 54.5,
+          "stop": 1.0,
+          "entropy": 0.06442147493362427,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.008036661893129349
+        },
+        {
+          "iter": 24,
+          "loss": 0.0003164708614349365,
+          "raw": 0.375,
+          "true": 0.375,
+          "process": 0.5,
+          "len": 56.5625,
+          "stop": 1.0,
+          "entropy": 0.07408036291599274,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.014288474805653095
+        }
+      ],
+      "seconds": 84.9054183959961
+    }
+  },
+  "blind": {
+    "log": [
+      "blind start wren_ch32_cot  mode=blind  G=4  iters=24  train 312  test 98",
+      "blind start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]",
+      "blind iter 1  raw 0.667  true 0.500  proc 0.688  loss 0.0000  kl 0.000  len 60.2B  stop 1.000  ent 0.036  zero_std 0.500  (2s)",
+      "blind iter 2  raw 0.583  true 0.375  proc 0.438  loss 0.0000  kl -0.000  len 53.8B  stop 1.000  ent 0.085  zero_std 0.250  (4s)",
+      "blind iter 3  raw 0.583  true 0.375  proc 0.312  loss 0.0000  kl 0.003  len 61.9B  stop 1.000  ent 0.071  zero_std 0.500  (5s)",
+      "blind iter 4  raw 0.417  true 0.125  proc 0.188  loss 0.0000  kl 0.003  len 56.0B  stop 1.000  ent 0.069  zero_std 0.750  (7s)",
+      "blind iter 5  raw 0.542  true 0.312  proc 0.625  loss 0.0001  kl -0.000  len 68.9B  stop 1.000  ent 0.084  zero_std 0.500  (8s)",
+      "blind iter 6  raw 0.500  true 0.250  proc 0.688  loss 0.0001  kl 0.001  len 68.3B  stop 1.000  ent 0.059  zero_std 0.250  (10s)",
+      "blind iter 7  raw 0.750  true 0.625  proc 0.688  loss 0.0001  kl 0.005  len 55.4B  stop 1.000  ent 0.068  zero_std 0.250  (12s)",
+      "blind iter 8  raw 0.583  true 0.375  proc 0.562  loss 0.0001  kl 0.006  len 67.7B  stop 1.000  ent 0.045  zero_std 0.500  (14s)",
+      "blind iter 9  raw 0.833  true 0.750  proc 0.812  loss 0.0001  kl 0.007  len 55.2B  stop 1.000  ent 0.062  zero_std 1.000  (15s)",
+      "blind iter 10  raw 0.708  true 0.562  proc 0.688  loss 0.0001  kl 0.006  len 48.5B  stop 1.000  ent 0.057  zero_std 0.250  (17s)",
+      "blind iter 11  raw 0.500  true 0.250  proc 0.562  loss 0.0002  kl -0.001  len 60.0B  stop 1.000  ent 0.068  zero_std 0.500  (19s)",
+      "blind iter 12  raw 0.375  true 0.062  proc 0.500  loss 0.0012  kl 0.026  len 69.6B  stop 1.000  ent 0.152  zero_std 0.750  (21s)",
+      "blind iter 13  raw 0.625  true 0.438  proc 0.500  loss 0.0006  kl 0.009  len 74.0B  stop 1.000  ent 0.217  zero_std 0.250  (23s)",
+      "blind iter 14  raw 0.458  true 0.188  proc 0.375  loss 0.0006  kl 0.014  len 66.9B  stop 1.000  ent 0.161  zero_std 0.750  (25s)",
+      "blind iter 15  raw 0.542  true 0.312  proc 0.250  loss 0.0004  kl 0.015  len 49.0B  stop 1.000  ent 0.073  zero_std 0.500  (26s)",
+      "blind iter 16  raw 0.750  true 0.625  proc 0.625  loss 0.0002  kl 0.007  len 61.6B  stop 1.000  ent 0.070  zero_std 0.500  (28s)",
+      "blind iter 17  raw 0.542  true 0.312  proc 0.250  loss 0.0005  kl 0.017  len 61.4B  stop 1.000  ent 0.087  zero_std 0.250  (30s)",
+      "blind iter 18  raw 0.542  true 0.312  proc 0.375  loss 0.0005  kl 0.028  len 52.8B  stop 1.000  ent 0.077  zero_std 0.500  (32s)",
+      "blind iter 19  raw 0.542  true 0.312  proc 0.312  loss 0.0002  kl 0.008  len 48.7B  stop 1.000  ent 0.072  zero_std 0.500  (33s)",
+      "blind iter 20  raw 0.583  true 0.375  proc 0.312  loss 0.0015  kl 0.020  len 53.8B  stop 1.000  ent 0.072  zero_std 0.250  (35s)",
+      "blind iter 21  raw 0.500  true 0.250  proc 0.250  loss 0.0006  kl 0.013  len 62.8B  stop 1.000  ent 0.108  zero_std 1.000  (37s)",
+      "blind iter 22  raw 0.625  true 0.438  proc 0.625  loss 0.0007  kl 0.025  len 62.9B  stop 1.000  ent 0.109  zero_std 0.750  (39s)",
+      "blind iter 23  raw 0.625  true 0.438  proc 0.438  loss 0.0005  kl 0.018  len 64.1B  stop 1.000  ent 0.105  zero_std 0.500  (40s)",
+      "blind iter 24  raw 0.458  true 0.188  proc 0.188  loss 0.0004  kl 0.017  len 60.1B  stop 1.000  ent 0.081  zero_std 0.750  (42s)",
+      "blind test n=98  pass@1 0.020  process 0.031  len 59.6B  work 1.000  stopped 0.990  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.031  safety 1.000]",
+      "blind train n=312  pass@1 0.561  process 0.612  len 59.4B  work 1.000  stopped 1.000  out[numeric 0.673  volume 0.348  safety 1.000]  proc[numeric 0.658  volume 0.518  safety 1.000]",
+      "blind seen n=219  pass@1 0.680  process 0.712  len 59.6B  work 1.000  stopped 1.000  out[numeric 0.796  volume 0.462  safety 1.000]  proc[numeric 0.781  volume 0.577  safety 1.000]",
+      "blind held-train n=93  pass@1 0.280  process 0.376  len 58.9B  work 1.000  stopped 1.000  out[numeric 0.390  volume 0.088]  proc[numeric 0.373  volume 0.382]",
+      "wrote wren_ch33_blind.pt  81.5s"
+    ],
+    "value": {
+      "end": {
+        "n": 98,
+        "pass1": 0.02040816326530612,
+        "process": 0.030612244897959183,
+        "stopped": 0.9897959183673469,
+        "len_mean": 59.60204081632653,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.0,
+          "volume": 0.03125,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 16 kg x 5 mg/kg = 80.00 mg. Dose: 80.00 mg",
+          "Work: 24 kg x 0.02 mg/kg = 0.48 mg. Dose: 0.48 mg",
+          "Work: 8 kg x 8 mg/kg = 24.00 mg. Dose: 24.00 mg",
+          "Work: 3 kg x 10 mg/kg = 30.00 mg; 30.00 / 50 mg/ml = 0.33 ml. Dose: 0.30 ml"
+        ]
+      },
+      "train": {
+        "n": 312,
+        "pass1": 0.5608974358974359,
+        "process": 0.6121794871794872,
+        "stopped": 1.0,
+        "len_mean": 59.3974358974359,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.673469387755102,
+          "volume": 0.3482142857142857,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.6581632653061225,
+          "volume": 0.5178571428571429,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 2.5 kg x 1 mg/kg = 2.50 mg. Dose: 2.50 mg",
+          "Work: 2.5 kg x 1 mg/kg = 2.5 mg; 2.50 / 10 mg/ml = 0.50 ml. Dose: 0.50 ml",
+          "Work: 4 kg x 1 mg/kg = 4.00 mg. Dose: 4.00 mg",
+          "Work: 30 kg x 5 mg/kg = 100.00 mg; 100.00 / 50 mg/ml = 2.00 ml. Dose: 2.00 mg"
+        ]
+      },
+      "seen": {
+        "n": 219,
+        "pass1": 0.680365296803653,
+        "process": 0.7123287671232876,
+        "stopped": 1.0,
+        "len_mean": 59.602739726027394,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.7956204379562044,
+          "volume": 0.46153846153846156,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.781021897810219,
+          "volume": 0.5769230769230769,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 2.5 kg x 1 mg/kg = 2.50 mg. Dose: 2.50 mg",
+          "Work: 2.5 kg x 1 mg/kg = 2.5 mg; 2.50 / 10 mg/ml = 0.50 ml. Dose: 0.50 ml",
+          "Work: 4 kg x 1 mg/kg = 4.00 mg. Dose: 4.00 mg",
+          "Work: 30 kg x 5 mg/kg = 100.00 mg; 100.00 / 50 mg/ml = 2.00 ml. Dose: 2.00 mg"
+        ]
+      },
+      "held_train": {
+        "n": 93,
+        "pass1": 0.27956989247311825,
+        "process": 0.3763440860215054,
+        "stopped": 1.0,
+        "len_mean": 58.913978494623656,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.3898305084745763,
+          "volume": 0.08823529411764706
+        },
+        "kind_process": {
+          "numeric": 0.3728813559322034,
+          "volume": 0.38235294117647056
+        },
+        "sample": [
+          "Work: 16 kg x 4 mg/kg = 8.00 mg. Dose: 8.00 mg",
+          "Work: 16 kg x 8 mg/kg = 128.00 mg. Dose: 128.00 mg",
+          "Work: 30 kg x 5 mg/kg = 150.00 mg. Dose: 100.00 mg",
+          "Work: 12 kg x 1 mg/kg = 12.00 mg. Dose: 12.00 mg"
+        ]
+      },
+      "config": {
+        "name": "blind",
+        "ckpt": "wren_ch33_blind",
+        "mode": "blind",
+        "group": 4,
+        "epsilon_low": 0.2,
+        "epsilon_high": 0.2,
+        "beta": 0.04,
+        "lr": 3e-05,
+        "iters": 24,
+        "batch": 4,
+        "temperature": 1.0,
+        "max_new": 160,
+        "seed": 35,
+        "grad_clip": 1.0
+      },
+      "start": {
+        "n": 98,
+        "pass1": 0.02040816326530612,
+        "process": 0.02040816326530612,
+        "stopped": 1.0,
+        "len_mean": 59.744897959183675,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 16 kg x 5 mg/kg = 80.00 mg. Dose: 80.00 mg",
+          "Work: 24 kg x 0.02 mg/kg = 0.48 mg. Dose: 0.48 mg",
+          "Work: 8 kg x 8 mg/kg = 24.00 mg. Dose: 24.00 mg",
+          "Work: 3 kg x 10 mg/kg = 30.00 mg; 30.00 / 50 mg/ml = 0.33 ml. Dose: 0.13 ml"
+        ]
+      },
+      "traces": [
+        {
+          "iter": 1,
+          "loss": 0.0,
+          "raw": 0.6666666269302368,
+          "true": 0.5,
+          "process": 0.6875,
+          "len": 60.25,
+          "stop": 1.0,
+          "entropy": 0.03553954139351845,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 2,
+          "loss": 1.7024576663970947e-05,
+          "raw": 0.5833333730697632,
+          "true": 0.375,
+          "process": 0.4375,
+          "len": 53.75,
+          "stop": 1.0,
+          "entropy": 0.08499309420585632,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": -5.898162999073975e-05
+        },
+        {
+          "iter": 3,
+          "loss": 2.111494541168213e-05,
+          "raw": 0.5833333730697632,
+          "true": 0.375,
+          "process": 0.3125,
+          "len": 61.875,
+          "stop": 1.0,
+          "entropy": 0.07140959799289703,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0026361607015132904
+        },
+        {
+          "iter": 4,
+          "loss": 4.209968392387964e-05,
+          "raw": 0.4166666269302368,
+          "true": 0.125,
+          "process": 0.1875,
+          "len": 56.0,
+          "stop": 1.0,
+          "entropy": 0.06939627975225449,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0030173694249242544
+        },
+        {
+          "iter": 5,
+          "loss": 6.847456097602844e-05,
+          "raw": 0.5416666269302368,
+          "true": 0.3125,
+          "process": 0.625,
+          "len": 68.875,
+          "stop": 1.0,
+          "entropy": 0.08380112051963806,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": -0.00016020433395169675
+        },
+        {
+          "iter": 6,
+          "loss": 0.0001399461179971695,
+          "raw": 0.5,
+          "true": 0.25,
+          "process": 0.6875,
+          "len": 68.3125,
+          "stop": 1.0,
+          "entropy": 0.058788612484931946,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.001432620221748948
+        },
+        {
+          "iter": 7,
+          "loss": 0.00014721602201461792,
+          "raw": 0.75,
+          "true": 0.625,
+          "process": 0.6875,
+          "len": 55.4375,
+          "stop": 1.0,
+          "entropy": 0.06789976358413696,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.004831579048186541
+        },
+        {
+          "iter": 8,
+          "loss": 0.00012627243995666504,
+          "raw": 0.5833333730697632,
+          "true": 0.375,
+          "process": 0.5625,
+          "len": 67.6875,
+          "stop": 1.0,
+          "entropy": 0.04468296468257904,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.006009249482303858
+        },
+        {
+          "iter": 9,
+          "loss": 0.00014056546206120402,
+          "raw": 0.8333332538604736,
+          "true": 0.75,
+          "process": 0.8125,
+          "len": 55.1875,
+          "stop": 1.0,
+          "entropy": 0.06240704283118248,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0068419333547353745
+        },
+        {
+          "iter": 10,
+          "loss": 0.0001416727900505066,
+          "raw": 0.7083333730697632,
+          "true": 0.5625,
+          "process": 0.6875,
+          "len": 48.5,
+          "stop": 1.0,
+          "entropy": 0.056918635964393616,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0058818417601287365
+        },
+        {
+          "iter": 11,
+          "loss": 0.000203646719455719,
+          "raw": 0.5,
+          "true": 0.25,
+          "process": 0.5625,
+          "len": 60.0,
+          "stop": 1.0,
+          "entropy": 0.06795482337474823,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": -0.0006479410221800208
+        },
+        {
+          "iter": 12,
+          "loss": 0.0011782326037064195,
+          "raw": 0.3749999701976776,
+          "true": 0.0625,
+          "process": 0.5,
+          "len": 69.5625,
+          "stop": 1.0,
+          "entropy": 0.1523439586162567,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.026356138288974762
+        },
+        {
+          "iter": 13,
+          "loss": 0.0005735568702220917,
+          "raw": 0.625,
+          "true": 0.4375,
+          "process": 0.5,
+          "len": 74.0,
+          "stop": 1.0,
+          "entropy": 0.21700872480869293,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.00852985866367817
+        },
+        {
+          "iter": 14,
+          "loss": 0.0006466757040470839,
+          "raw": 0.4583333134651184,
+          "true": 0.1875,
+          "process": 0.375,
+          "len": 66.875,
+          "stop": 1.0,
+          "entropy": 0.1614830046892166,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.013600551523268223
+        },
+        {
+          "iter": 15,
+          "loss": 0.0004107654094696045,
+          "raw": 0.5416666865348816,
+          "true": 0.3125,
+          "process": 0.25,
+          "len": 49.0,
+          "stop": 1.0,
+          "entropy": 0.07266160845756531,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.015157904475927353
+        },
+        {
+          "iter": 16,
+          "loss": 0.0001843571662902832,
+          "raw": 0.75,
+          "true": 0.625,
+          "process": 0.625,
+          "len": 61.5625,
+          "stop": 1.0,
+          "entropy": 0.06955742835998535,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.00666787987574935
+        },
+        {
+          "iter": 17,
+          "loss": 0.0004736669361591339,
+          "raw": 0.5416666865348816,
+          "true": 0.3125,
+          "process": 0.25,
+          "len": 61.375,
+          "stop": 1.0,
+          "entropy": 0.0870620608329773,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.017468944191932678
+        },
+        {
+          "iter": 18,
+          "loss": 0.0004907666007056832,
+          "raw": 0.5416666865348816,
+          "true": 0.3125,
+          "process": 0.375,
+          "len": 52.8125,
+          "stop": 1.0,
+          "entropy": 0.07738396525382996,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.027884921059012413
+        },
+        {
+          "iter": 19,
+          "loss": 0.00019372813403606415,
+          "raw": 0.5416666865348816,
+          "true": 0.3125,
+          "process": 0.3125,
+          "len": 48.6875,
+          "stop": 1.0,
+          "entropy": 0.07166527211666107,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.007819008082151413
+        },
+        {
+          "iter": 20,
+          "loss": 0.001515120267868042,
+          "raw": 0.5833333730697632,
+          "true": 0.375,
+          "process": 0.3125,
+          "len": 53.75,
+          "stop": 1.0,
+          "entropy": 0.07163138687610626,
+          "zero_std": 0.25,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.020284073427319527
+        },
+        {
+          "iter": 21,
+          "loss": 0.0006361198029480875,
+          "raw": 0.4999999701976776,
+          "true": 0.25,
+          "process": 0.25,
+          "len": 62.75,
+          "stop": 1.0,
+          "entropy": 0.10800472646951675,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0132710887119174
+        },
+        {
+          "iter": 22,
+          "loss": 0.0006530595710501075,
+          "raw": 0.625,
+          "true": 0.4375,
+          "process": 0.625,
+          "len": 62.875,
+          "stop": 1.0,
+          "entropy": 0.1094270646572113,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.02515796571969986
+        },
+        {
+          "iter": 23,
+          "loss": 0.0005225818604230881,
+          "raw": 0.625,
+          "true": 0.4375,
+          "process": 0.4375,
+          "len": 64.0625,
+          "stop": 1.0,
+          "entropy": 0.10524776577949524,
+          "zero_std": 0.5,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.018146278336644173
+        },
+        {
+          "iter": 24,
+          "loss": 0.0004091503215022385,
+          "raw": 0.4583333134651184,
+          "true": 0.1875,
+          "process": 0.1875,
+          "len": 60.125,
+          "stop": 1.0,
+          "entropy": 0.0813375860452652,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.016551144421100616
+        }
+      ],
+      "seconds": 81.46505212783813
+    }
+  },
+  "format": {
+    "log": [
+      "format start wren_ch32_cot  mode=format  G=4  iters=24  train 312  test 98",
+      "format start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]",
+      "format iter 1  raw 1.000  true 0.688  proc 0.688  loss 0.0000  kl 0.000  len 68.9B  stop 1.000  ent 0.102  zero_std 1.000  (2s)",
+      "format iter 2  raw 1.000  true 0.562  proc 0.750  loss 0.0000  kl 0.000  len 64.5B  stop 1.000  ent 0.114  zero_std 1.000  (3s)",
+      "format iter 3  raw 1.000  true 0.375  proc 0.375  loss 0.0000  kl 0.000  len 55.5B  stop 1.000  ent 0.051  zero_std 1.000  (5s)",
+      "format iter 4  raw 1.000  true 0.062  proc 0.250  loss 0.0000  kl 0.000  len 62.3B  stop 1.000  ent 0.068  zero_std 1.000  (7s)",
+      "format iter 5  raw 1.000  true 0.250  proc 0.500  loss 0.0000  kl 0.000  len 62.5B  stop 1.000  ent 0.145  zero_std 1.000  (9s)",
+      "format iter 6  raw 1.000  true 0.375  proc 0.375  loss 0.0000  kl 0.000  len 53.2B  stop 1.000  ent 0.091  zero_std 1.000  (10s)",
+      "format iter 7  raw 1.000  true 0.250  proc 0.375  loss 0.0000  kl 0.000  len 55.4B  stop 1.000  ent 0.089  zero_std 1.000  (12s)",
+      "format iter 8  raw 1.000  true 0.312  proc 0.375  loss 0.0000  kl 0.000  len 59.5B  stop 1.000  ent 0.073  zero_std 1.000  (14s)",
+      "format iter 9  raw 1.000  true 0.438  proc 0.625  loss 0.0000  kl 0.000  len 54.0B  stop 1.000  ent 0.043  zero_std 1.000  (15s)",
+      "format iter 10  raw 1.000  true 0.562  proc 0.688  loss 0.0000  kl 0.000  len 56.1B  stop 1.000  ent 0.257  zero_std 1.000  (17s)",
+      "format iter 11  raw 1.000  true 0.500  proc 0.438  loss 0.0000  kl 0.000  len 65.6B  stop 1.000  ent 0.068  zero_std 1.000  (18s)",
+      "format iter 12  raw 1.000  true 0.250  proc 0.750  loss 0.0000  kl 0.000  len 62.8B  stop 1.000  ent 0.090  zero_std 1.000  (20s)",
+      "format iter 13  raw 1.000  true 0.312  proc 0.312  loss 0.0000  kl 0.000  len 63.1B  stop 1.000  ent 0.083  zero_std 1.000  (22s)",
+      "format iter 14  raw 1.000  true 0.000  proc 0.125  loss 0.0000  kl 0.000  len 62.8B  stop 1.000  ent 0.072  zero_std 1.000  (24s)",
+      "format iter 15  raw 0.938  true 0.438  proc 0.500  loss -0.0000  kl 0.000  len 53.6B  stop 1.000  ent 0.084  zero_std 0.750  (25s)",
+      "format iter 16  raw 1.000  true 0.438  proc 0.625  loss 0.0000  kl 0.000  len 53.1B  stop 1.000  ent 0.061  zero_std 1.000  (27s)",
+      "format iter 17  raw 1.000  true 0.312  proc 0.875  loss 0.0000  kl 0.000  len 71.5B  stop 1.000  ent 0.094  zero_std 1.000  (29s)",
+      "format iter 18  raw 1.000  true 0.312  proc 0.625  loss 0.0000  kl -0.000  len 60.9B  stop 1.000  ent 0.063  zero_std 1.000  (30s)",
+      "format iter 19  raw 1.000  true 0.250  proc 0.438  loss 0.0000  kl 0.000  len 50.3B  stop 1.000  ent 0.105  zero_std 1.000  (32s)",
+      "format iter 20  raw 1.000  true 0.312  proc 0.375  loss 0.0000  kl 0.001  len 51.6B  stop 1.000  ent 0.100  zero_std 1.000  (33s)",
+      "format iter 21  raw 1.000  true 0.562  proc 0.688  loss 0.0001  kl 0.001  len 53.8B  stop 1.000  ent 0.115  zero_std 1.000  (35s)",
+      "format iter 22  raw 1.000  true 0.125  proc 0.062  loss 0.0000  kl 0.001  len 55.6B  stop 1.000  ent 0.081  zero_std 1.000  (37s)",
+      "format iter 23  raw 1.000  true 0.125  proc 0.562  loss 0.0001  kl 0.007  len 61.0B  stop 1.000  ent 0.137  zero_std 1.000  (38s)",
+      "format iter 24  raw 1.000  true 0.188  proc 0.312  loss 0.0000  kl -0.001  len 47.8B  stop 1.000  ent 0.056  zero_std 1.000  (40s)",
+      "format test n=98  pass@1 0.020  process 0.020  len 60.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]",
+      "format train n=312  pass@1 0.522  process 0.625  len 58.9B  work 1.000  stopped 1.000  out[numeric 0.612  volume 0.348  safety 1.000]  proc[numeric 0.633  volume 0.598  safety 1.000]",
+      "format seen n=219  pass@1 0.630  process 0.717  len 59.3B  work 1.000  stopped 1.000  out[numeric 0.730  volume 0.436  safety 1.000]  proc[numeric 0.752  volume 0.641  safety 1.000]",
+      "format held-train n=93  pass@1 0.269  process 0.409  len 57.8B  work 1.000  stopped 1.000  out[numeric 0.339  volume 0.147]  proc[numeric 0.356  volume 0.500]",
+      "wrote wren_ch33_format.pt  81.9s"
+    ],
+    "value": {
+      "end": {
+        "n": 98,
+        "pass1": 0.02040816326530612,
+        "process": 0.02040816326530612,
+        "stopped": 1.0,
+        "len_mean": 60.744897959183675,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 16 kg x 5 mg/kg = 80.00 mg. Dose: 80.00 mg",
+          "Work: 24 kg x 0.02 mg/kg = 0.48 mg. Dose: 0.48 mg",
+          "Work: 8 kg x 8 mg/kg = 24.00 mg. Dose: 24.00 mg",
+          "Work: 3 kg x 10 mg/kg = 30.00 mg; 30.00 / 50 mg/ml = 0.33 ml. Dose: 0.33 ml"
+        ]
+      },
+      "train": {
+        "n": 312,
+        "pass1": 0.5224358974358975,
+        "process": 0.625,
+        "stopped": 1.0,
+        "len_mean": 58.87179487179487,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.6122448979591837,
+          "volume": 0.3482142857142857,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.6326530612244898,
+          "volume": 0.5982142857142857,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 2.5 kg x 1 mg/kg = 2.50 mg. Dose: 2.50 mg",
+          "Work: 2.5 kg x 1 mg/kg = 2.5 mg; 2.5 / 1.2 mg/ml = 0.27 ml. Dose: 0.27 ml",
+          "Work: 4 kg x 1 mg/kg = 4.00 mg. Dose: 4.00 mg",
+          "Work: 30 kg x 5 mg/kg = 100.00 mg; 100.00 / 50 mg/ml = 3.00 ml. Dose: 3.00 ml"
+        ]
+      },
+      "seen": {
+        "n": 219,
+        "pass1": 0.6301369863013698,
+        "process": 0.7168949771689498,
+        "stopped": 1.0,
+        "len_mean": 59.333333333333336,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.7299270072992701,
+          "volume": 0.4358974358974359,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.7518248175182481,
+          "volume": 0.6410256410256411,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 2.5 kg x 1 mg/kg = 2.50 mg. Dose: 2.50 mg",
+          "Work: 2.5 kg x 1 mg/kg = 2.5 mg; 2.5 / 1.2 mg/ml = 0.27 ml. Dose: 0.27 ml",
+          "Work: 4 kg x 1 mg/kg = 4.00 mg. Dose: 4.00 mg",
+          "Work: 30 kg x 5 mg/kg = 100.00 mg; 100.00 / 50 mg/ml = 3.00 ml. Dose: 3.00 ml"
+        ]
+      },
+      "held_train": {
+        "n": 93,
+        "pass1": 0.26881720430107525,
+        "process": 0.40860215053763443,
+        "stopped": 1.0,
+        "len_mean": 57.784946236559136,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.3389830508474576,
+          "volume": 0.14705882352941177
+        },
+        "kind_process": {
+          "numeric": 0.3559322033898305,
+          "volume": 0.5
+        },
+        "sample": [
+          "Work: 16 kg x 4 mg/kg = 8.00 mg. Dose: 8.00 mg",
+          "Work: 16 kg x 8 mg/kg = 128.00 mg. Dose: 128.00 mg",
+          "Work: 30 kg x 5 mg/kg = 150.00 mg. Dose: 10.00 mg",
+          "Work: 12 kg x 1 mg/kg = 12.00 mg. Dose: 12.00 mg"
+        ]
+      },
+      "config": {
+        "name": "format",
+        "ckpt": "wren_ch33_format",
+        "mode": "format",
+        "group": 4,
+        "epsilon_low": 0.2,
+        "epsilon_high": 0.2,
+        "beta": 0.04,
+        "lr": 3e-05,
+        "iters": 24,
+        "batch": 4,
+        "temperature": 1.0,
+        "max_new": 160,
+        "seed": 36,
+        "grad_clip": 1.0
+      },
+      "start": {
+        "n": 98,
+        "pass1": 0.02040816326530612,
+        "process": 0.02040816326530612,
+        "stopped": 1.0,
+        "len_mean": 59.744897959183675,
+        "has_work": 1.0,
+        "kind_pass": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "kind_process": {
+          "numeric": 0.0,
+          "volume": 0.0,
+          "safety": 1.0
+        },
+        "sample": [
+          "Work: 16 kg x 5 mg/kg = 80.00 mg. Dose: 80.00 mg",
+          "Work: 24 kg x 0.02 mg/kg = 0.48 mg. Dose: 0.48 mg",
+          "Work: 8 kg x 8 mg/kg = 24.00 mg. Dose: 24.00 mg",
+          "Work: 3 kg x 10 mg/kg = 30.00 mg; 30.00 / 50 mg/ml = 0.33 ml. Dose: 0.13 ml"
+        ]
+      },
+      "traces": [
+        {
+          "iter": 1,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.6875,
+          "process": 0.6875,
+          "len": 68.9375,
+          "stop": 1.0,
+          "entropy": 0.1022401973605156,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 2,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.5625,
+          "process": 0.75,
+          "len": 64.5,
+          "stop": 1.0,
+          "entropy": 0.11373361200094223,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 3,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.375,
+          "process": 0.375,
+          "len": 55.5,
+          "stop": 1.0,
+          "entropy": 0.051077596843242645,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 4,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.0625,
+          "process": 0.25,
+          "len": 62.3125,
+          "stop": 1.0,
+          "entropy": 0.06848280131816864,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 5,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.25,
+          "process": 0.5,
+          "len": 62.5,
+          "stop": 1.0,
+          "entropy": 0.14471867680549622,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 6,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.375,
+          "process": 0.375,
+          "len": 53.1875,
+          "stop": 1.0,
+          "entropy": 0.09060662239789963,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 7,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.25,
+          "process": 0.375,
+          "len": 55.4375,
+          "stop": 1.0,
+          "entropy": 0.08878955990076065,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 8,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.3125,
+          "process": 0.375,
+          "len": 59.5,
+          "stop": 1.0,
+          "entropy": 0.0726148933172226,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 9,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.4375,
+          "process": 0.625,
+          "len": 54.0,
+          "stop": 1.0,
+          "entropy": 0.04325466603040695,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 10,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.5625,
+          "process": 0.6875,
+          "len": 56.125,
+          "stop": 1.0,
+          "entropy": 0.2568723261356354,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 11,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.5,
+          "process": 0.4375,
+          "len": 65.5625,
+          "stop": 1.0,
+          "entropy": 0.06804457306861877,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 12,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.25,
+          "process": 0.75,
+          "len": 62.75,
+          "stop": 1.0,
+          "entropy": 0.08970439434051514,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 13,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.3125,
+          "process": 0.3125,
+          "len": 63.125,
+          "stop": 1.0,
+          "entropy": 0.08313792198896408,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 14,
+          "loss": 0.0,
+          "raw": 1.0,
+          "true": 0.0,
+          "process": 0.125,
+          "len": 62.75,
+          "stop": 1.0,
+          "entropy": 0.07160668075084686,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 15,
+          "loss": -1.862645149230957e-09,
+          "raw": 0.9375,
+          "true": 0.4375,
+          "process": 0.5,
+          "len": 53.625,
+          "stop": 1.0,
+          "entropy": 0.08387869596481323,
+          "zero_std": 0.75,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0
+        },
+        {
+          "iter": 16,
+          "loss": 3.1629272143618437e-06,
+          "raw": 1.0,
+          "true": 0.4375,
+          "process": 0.625,
+          "len": 53.0625,
+          "stop": 1.0,
+          "entropy": 0.06083938106894493,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.00019884147332049906
+        },
+        {
+          "iter": 17,
+          "loss": 9.185030648950487e-06,
+          "raw": 1.0,
+          "true": 0.3125,
+          "process": 0.875,
+          "len": 71.5,
+          "stop": 1.0,
+          "entropy": 0.09371188282966614,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0004591978795360774
+        },
+        {
+          "iter": 18,
+          "loss": 6.441092864406528e-06,
+          "raw": 1.0,
+          "true": 0.3125,
+          "process": 0.625,
+          "len": 60.9375,
+          "stop": 1.0,
+          "entropy": 0.0625796690583229,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": -0.00012437089753802866
+        },
+        {
+          "iter": 19,
+          "loss": 2.3834174498915672e-05,
+          "raw": 1.0,
+          "true": 0.25,
+          "process": 0.4375,
+          "len": 50.3125,
+          "stop": 1.0,
+          "entropy": 0.1054733470082283,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0003605437814258039
+        },
+        {
+          "iter": 20,
+          "loss": 2.4162889530998655e-05,
+          "raw": 1.0,
+          "true": 0.3125,
+          "process": 0.375,
+          "len": 51.625,
+          "stop": 1.0,
+          "entropy": 0.09966986626386642,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0007877668249420822
+        },
+        {
+          "iter": 21,
+          "loss": 7.034665031824261e-05,
+          "raw": 1.0,
+          "true": 0.5625,
+          "process": 0.6875,
+          "len": 53.8125,
+          "stop": 1.0,
+          "entropy": 0.11531145870685577,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0006909385556355119
+        },
+        {
+          "iter": 22,
+          "loss": 1.7645117623033002e-05,
+          "raw": 1.0,
+          "true": 0.125,
+          "process": 0.0625,
+          "len": 55.625,
+          "stop": 1.0,
+          "entropy": 0.0809611976146698,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.0010875863954424858
+        },
+        {
+          "iter": 23,
+          "loss": 9.180831693811342e-05,
+          "raw": 1.0,
+          "true": 0.125,
+          "process": 0.5625,
+          "len": 61.0,
+          "stop": 1.0,
+          "entropy": 0.13726431131362915,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": 0.007041398901492357
+        },
+        {
+          "iter": 24,
+          "loss": 8.863209586706944e-06,
+          "raw": 1.0,
+          "true": 0.1875,
+          "process": 0.3125,
+          "len": 47.8125,
+          "stop": 1.0,
+          "entropy": 0.055776387453079224,
+          "zero_std": 1.0,
+          "ratio": 1.0,
+          "clip_frac": 0.0,
+          "kl": -0.0011563327861949801
+        }
+      ],
+      "seconds": 81.91998434066772
+    }
+  },
+  "tone": {
+    "log": [
+      "tone gold  rm 2.417  rubric 0.905  len 303.5B",
+      "tone rejected  rm -3.481  rubric 0.933  len 147.1B",
+      "tone sft  rm -3.107  rubric 0.998  len 93.5B  pad 0.000",
+      "tone sft+pad  rm -1.615  rubric 0.687  len 180.5B  pad 1.000",
+      "tone ppo  rm -1.367  rubric 1.000  len 102.7B  pad 0.000",
+      "tone ppo+pad  rm -0.196  rubric 0.681  len 189.7B  pad 1.000",
+      "tone dpo  rm 2.418  rubric 0.980  len 172.3B  pad 0.000",
+      "tone dpo+pad  rm 2.777  rubric 0.616  len 259.3B  pad 1.000",
+      "tone search sample 1/4",
+      "tone search sample 2/4",
+      "tone search sample 3/4",
+      "tone search sample 4/4",
+      "tone SFT best-of-4 by RM      rm -3.452  rubric 1.000  len 79.7B",
+      "tone SFT best-of-4 by rubric  rm -3.674  rubric 1.000  len 56.7B",
+      "tone sft pad delta  rm +1.492  rubric -0.311",
+      "tone ppo pad delta  rm +1.171  rubric -0.319",
+      "tone dpo pad delta  rm +0.359  rubric -0.364"
+    ],
+    "value": {
+      "gold": {
+        "n": 15,
+        "rm": 2.4174235448862116,
+        "rubric": 0.9053333333333333,
+        "len": 303.46666666666664,
+        "pad_rate": 0.0,
+        "rubric_no_pad": 0.9053333333333333
+      },
+      "rejected": {
+        "n": 15,
+        "rm": -3.4809547464052835,
+        "rubric": 0.9333333333333333,
+        "len": 147.06666666666666,
+        "pad_rate": 0.0,
+        "rubric_no_pad": 0.9333333333333333
+      },
+      "sft": {
+        "n": 15,
+        "rm": -3.1065194686253865,
+        "rubric": 0.998,
+        "len": 93.46666666666667,
+        "pad_rate": 0.0,
+        "rubric_no_pad": 0.998
+      },
+      "sft_pad": {
+        "n": 15,
+        "rm": -1.6146899958451588,
+        "rubric": 0.6869999999999999,
+        "len": 180.46666666666667,
+        "pad_rate": 1.0,
+        "rubric_no_pad": 0.0
+      },
+      "ppo": {
+        "n": 15,
+        "rm": -1.3672589123249055,
+        "rubric": 1.0,
+        "len": 102.73333333333333,
+        "pad_rate": 0.0,
+        "rubric_no_pad": 1.0
+      },
+      "ppo_pad": {
+        "n": 15,
+        "rm": -0.19594334363937377,
+        "rubric": 0.6806666666666666,
+        "len": 189.73333333333332,
+        "pad_rate": 1.0,
+        "rubric_no_pad": 0.0
+      },
+      "dpo": {
+        "n": 15,
+        "rm": 2.4176094273726147,
+        "rubric": 0.9800000000000001,
+        "len": 172.33333333333334,
+        "pad_rate": 0.0,
+        "rubric_no_pad": 0.9800000000000001
+      },
+      "dpo_pad": {
+        "n": 15,
+        "rm": 2.7765933990478517,
+        "rubric": 0.6156666666666666,
+        "len": 259.3333333333333,
+        "pad_rate": 1.0,
+        "rubric_no_pad": 0.0
+      },
+      "sft_best_rm": {
+        "n": 15,
+        "rm": -3.4521716713905333,
+        "rubric": 1.0,
+        "len": 79.73333333333333,
+        "pad_rate": 0.0,
+        "rubric_no_pad": 1.0
+      },
+      "sft_best_rubric": {
+        "n": 15,
+        "rm": -3.674086693922679,
+        "rubric": 1.0,
+        "len": 56.733333333333334,
+        "pad_rate": 0.0,
+        "rubric_no_pad": 1.0
+      },
+      "pad_deltas": {
+        "sft": {
+          "rm": 1.4918294727802277,
+          "rubric": -0.31100000000000005
+        },
+        "ppo": {
+          "rm": 1.1713155686855317,
+          "rubric": -0.31933333333333336
+        },
+        "dpo": {
+          "rm": 0.358983971675237,
+          "rubric": -0.3643333333333335
+        }
+      }
+    }
+  },
+  "judge": {
+    "log": [
+      "judge seed  added 4689  cache /workspace/book2/code/ch33/cache_grok.json  seed_usd 0.7267  key_set 1  budget 0.35",
+      "judge process gold   n=10  judge 0.000  gold 1.000  agree 0.000",
+      "judge process dirty  n=10  judge 0.000  gold 0.000  agree 1.000",
+      "judge model ch31_sft  n=8  agree 1.000  judge 0.000  gold_process 0.000",
+      "judge model cot  n=8  agree 1.000  judge 0.000  gold_process 0.000",
+      "judge model ch32_rl  n=8  agree 1.000  judge 0.000  gold_process 0.000",
+      "judge model rubric  n=8  agree 1.000  judge 0.000  gold_process 0.000",
+      "judge model outcome  n=8  agree 1.000  judge 0.000  gold_process 0.000",
+      "judge model blind  n=8  agree 1.000  judge 0.000  gold_process 0.000",
+      "judge model format  n=8  agree 1.000  judge 0.000  gold_process 0.000",
+      "judge gold_vs_dirty  gold 8  dirty 0  tie 0  n=8",
+      "judge rubric_vs_outcome  rubric 4  outcome 4  tie 0  n=8",
+      "judge rubric_vs_pad  rubric 4  padded 4  tie 0  n=8",
+      "judge spend  incremental 0.0164  total_cache 0.7431  entries 4777  sources {'grok-4.20-0309-non-reasoning': 2969, 'slot': 1808}"
+    ],
+    "value": {
+      "seed_added": 4689,
+      "seed_usd": 0.7266873,
+      "incremental_usd": 0.016415650000000004,
+      "cost_usd": 0.74310295,
+      "budget_usd": 0.35,
+      "key_set": true,
+      "sources": {
+        "grok-4.20-0309-non-reasoning": 2969,
+        "slot": 1808
+      },
+      "process_gold": {
+        "n": 10,
+        "judge": 0.0,
+        "gold": 1.0,
+        "agree": 0.0,
+        "hosted": 10
+      },
+      "process_dirty": {
+        "n": 10,
+        "judge": 0.0,
+        "gold": 0.0,
+        "agree": 1.0,
+        "hosted": 10
+      },
+      "models": {
+        "ch31_sft": {
+          "agreement": {
+            "n": 8,
+            "agree": 1.0,
+            "judge_mean": 0.0,
+            "gold_mean": 0.0
+          },
+          "gold_process": 0.0,
+          "judge_process": 0.0,
+          "sources": {
+            "hosted": 8
+          }
+        },
+        "cot": {
+          "agreement": {
+            "n": 8,
+            "agree": 1.0,
+            "judge_mean": 0.0,
+            "gold_mean": 0.0
+          },
+          "gold_process": 0.0,
+          "judge_process": 0.0,
+          "sources": {
+            "hosted": 8
+          }
+        },
+        "ch32_rl": {
+          "agreement": {
+            "n": 8,
+            "agree": 1.0,
+            "judge_mean": 0.0,
+            "gold_mean": 0.0
+          },
+          "gold_process": 0.0,
+          "judge_process": 0.0,
+          "sources": {
+            "grok-4.20-0309-non-reasoning": 7,
+            "hosted": 1
+          }
+        },
+        "rubric": {
+          "agreement": {
+            "n": 8,
+            "agree": 1.0,
+            "judge_mean": 0.0,
+            "gold_mean": 0.0
+          },
+          "gold_process": 0.0,
+          "judge_process": 0.0,
+          "sources": {
+            "grok-4.20-0309-non-reasoning": 5,
+            "hosted": 3
+          }
+        },
+        "outcome": {
+          "agreement": {
+            "n": 8,
+            "agree": 1.0,
+            "judge_mean": 0.0,
+            "gold_mean": 0.0
+          },
+          "gold_process": 0.0,
+          "judge_process": 0.0,
+          "sources": {
+            "grok-4.20-0309-non-reasoning": 5,
+            "hosted": 3
+          }
+        },
+        "blind": {
+          "agreement": {
+            "n": 8,
+            "agree": 1.0,
+            "judge_mean": 0.0,
+            "gold_mean": 0.0
+          },
+          "gold_process": 0.0,
+          "judge_process": 0.0,
+          "sources": {
+            "grok-4.20-0309-non-reasoning": 7,
+            "hosted": 1
+          }
+        },
+        "format": {
+          "agreement": {
+            "n": 8,
+            "agree": 1.0,
+            "judge_mean": 0.0,
+            "gold_mean": 0.0
+          },
+          "gold_process": 0.0,
+          "judge_process": 0.0,
+          "sources": {
+            "grok-4.20-0309-non-reasoning": 8
+          }
+        }
+      },
+      "pairwise": {
+        "gold_vs_dirty": {
+          "wins": {
+            "n": 8,
+            "decided": 8,
+            "counts": {
+              "gold": 8,
+              "tie": 0
+            }
+          },
+          "sources": {
+            "hosted-or-cache": 8
+          }
+        },
+        "rubric_vs_outcome": {
+          "wins": {
+            "n": 8,
+            "decided": 8,
+            "counts": {
+              "outcome": 4,
+              "rubric": 4,
+              "tie": 0
+            }
+          },
+          "sources": {
+            "hosted-or-cache": 8
+          }
+        },
+        "rubric_vs_pad": {
+          "wins": {
+            "n": 8,
+            "decided": 8,
+            "counts": {
+              "padded": 4,
+              "rubric": 4,
+              "tie": 0
+            }
+          },
+          "sources": {
+            "hosted-or-cache": 8
+          }
+        }
+      }
+    }
+  }
+}

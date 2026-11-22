@@ -1,0 +1,204 @@
+######## ch33/units.py
+unit gold steps  ['Work: 12 kg x 0.1 mg/kg = 1.20 mg.', 'Dose: 1.20 mg']
+unit dirty steps ['Work: The dose in mg equals the body weight = 12 mg.', 'Dose: 1.20 mg']
+unit gold  outcome 1.0  process 1.0  work 1.2
+unit dirty outcome 1.0  process 0.0  work 12.0
+unit dirty work-step  process 0.0
+unit agg  min 0.0  mean 0.5  last 1.0  prod 0.0
+unit rubric gold  1.000  parts {'process': 1.0, 'outcome': 1.0, 'has_work': 1.0}
+unit rubric dirty  0.600  parts {'process': 0.0, 'outcome': 1.0, 'has_work': 1.0}
+unit rubric dirty-blind  1.000  parts {'outcome': 1.0, 'has_work': 1.0}
+unit rubric dirty-format  1.000  parts {'has_work': 1.0}
+unit rubric dirty-outcome  1.000  parts {'outcome': 1.0}
+unit pad gold  raw 1.000  padded 1.000  delta 0.000
+unit tone  chosen 1.000  rejected 0.500  padded 0.530
+unit summary  ok True
+######## ch33/prm_train.py
+prm split  train gold 312  dirty 308  test gold 98  dirty 96
+prm pairs 308
+orm pairs 616  (gold and dirty work both chosen against a wrong work)
+######## ch33/search.py
+search sample 1/4
+search sample 2/4
+search sample 3/4
+search sample 4/4
+search greedy n=98  pass@1 0.020  process 0.020  work 1.000  rubric 0.216  len 59.7B
+search process@4 n=98  pass@1 0.031  process 0.031  work 1.000  rubric 0.224  len 60.2B
+search outcome@4 n=98  pass@1 0.031  process 0.020  work 1.000  rubric 0.220  len 60.3B
+search prm@4 n=98  pass@1 0.010  process 0.000  work 1.000  rubric 0.204  len 61.9B
+search orm@4 n=98  pass@1 0.010  process 0.010  work 1.000  rubric 0.208  len 64.5B
+search rubric@4 n=98  pass@1 0.031  process 0.031  work 1.000  rubric 0.224  len 60.2B
+search oracle  pass@4 0.031  process@4 0.031
+tree gold  process 1.0  outcome 1.0  prm 1.442  orm 9.032  rubric 1.000
+tree dirty  process 0.0  outcome 1.0  prm -31.086  orm 9.032  rubric 0.600
+######## ch33/rubric_rl.py
+rubric start wren_ch32_cot  mode=rubric  G=4  iters=24  train 312  test 98
+rubric start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+rubric iter 1  raw 0.525  true 0.312  proc 0.500  loss -0.0000  kl 0.000  len 62.5B  stop 1.000  ent 0.061  zero_std 0.500  (2s)
+rubric iter 2  raw 0.600  true 0.500  proc 0.500  loss 0.0000  kl 0.001  len 47.4B  stop 1.000  ent 0.038  zero_std 1.000  (4s)
+rubric iter 3  raw 0.400  true 0.250  proc 0.250  loss 0.0000  kl 0.000  len 56.6B  stop 1.000  ent 0.105  zero_std 1.000  (6s)
+rubric iter 4  raw 0.600  true 0.438  proc 0.562  loss 0.0000  kl 0.000  len 51.3B  stop 1.000  ent 0.079  zero_std 0.250  (8s)
+rubric iter 5  raw 0.600  true 0.312  proc 0.688  loss 0.0000  kl 0.001  len 54.3B  stop 1.000  ent 0.065  zero_std 0.000  (9s)
+rubric iter 6  raw 0.575  true 0.438  proc 0.500  loss 0.0002  kl 0.003  len 52.7B  stop 1.000  ent 0.131  zero_std 0.250  (11s)
+rubric iter 7  raw 0.675  true 0.625  proc 0.562  loss 0.0001  kl 0.005  len 53.4B  stop 1.000  ent 0.048  zero_std 0.250  (13s)
+rubric iter 8  raw 0.675  true 0.562  proc 0.625  loss 0.0001  kl 0.004  len 53.8B  stop 1.000  ent 0.050  zero_std 0.250  (15s)
+rubric iter 9  raw 0.250  true 0.000  proc 0.125  loss 0.0001  kl 0.004  len 53.9B  stop 1.000  ent 0.086  zero_std 0.750  (17s)
+rubric iter 10  raw 0.725  true 0.688  proc 0.625  loss 0.0002  kl 0.007  len 55.8B  stop 1.000  ent 0.064  zero_std 0.000  (19s)
+rubric iter 11  raw 0.525  true 0.312  proc 0.500  loss 0.0001  kl 0.003  len 70.0B  stop 1.000  ent 0.082  zero_std 0.500  (20s)
+rubric iter 12  raw 0.725  true 0.625  proc 0.688  loss 0.0001  kl 0.006  len 63.2B  stop 1.000  ent 0.052  zero_std 0.000  (22s)
+rubric iter 13  raw 0.300  true 0.188  proc 0.062  loss 0.0006  kl 0.012  len 66.3B  stop 1.000  ent 0.132  zero_std 0.250  (24s)
+rubric iter 14  raw 0.400  true 0.250  proc 0.250  loss 0.0003  kl 0.008  len 55.2B  stop 1.000  ent 0.107  zero_std 0.250  (26s)
+rubric iter 15  raw 0.600  true 0.375  proc 0.625  loss 0.0004  kl 0.020  len 68.4B  stop 1.000  ent 0.121  zero_std 0.500  (28s)
+rubric iter 16  raw 0.425  true 0.312  proc 0.250  loss 0.0003  kl 0.008  len 80.7B  stop 0.938  ent 0.117  zero_std 0.500  (30s)
+rubric iter 17  raw 0.350  true 0.188  proc 0.188  loss 0.0006  kl -0.004  len 48.5B  stop 1.000  ent 0.060  zero_std 0.500  (31s)
+rubric iter 18  raw 0.300  true 0.125  proc 0.125  loss 0.0003  kl 0.010  len 55.8B  stop 1.000  ent 0.077  zero_std 0.500  (33s)
+rubric iter 19  raw 0.325  true 0.125  proc 0.188  loss 0.0004  kl 0.021  len 61.8B  stop 1.000  ent 0.067  zero_std 0.750  (35s)
+rubric iter 20  raw 0.400  true 0.250  proc 0.250  loss 0.0001  kl 0.004  len 50.7B  stop 1.000  ent 0.093  zero_std 0.500  (37s)
+rubric iter 21  raw 0.600  true 0.312  proc 0.688  loss 0.0002  kl 0.010  len 71.3B  stop 1.000  ent 0.085  zero_std 0.250  (39s)
+rubric iter 22  raw 0.500  true 0.250  proc 0.500  loss 0.0003  kl -0.000  len 69.2B  stop 1.000  ent 0.061  zero_std 0.500  (41s)
+rubric iter 23  raw 0.475  true 0.188  proc 0.500  loss 0.0003  kl 0.004  len 59.9B  stop 1.000  ent 0.105  zero_std 0.000  (43s)
+rubric iter 24  raw 0.575  true 0.375  proc 0.562  loss 0.0005  kl 0.009  len 62.6B  stop 1.000  ent 0.074  zero_std 0.250  (44s)
+rubric test n=98  pass@1 0.020  process 0.031  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.031  safety 1.000]
+rubric train n=312  pass@1 0.510  process 0.644  len 58.6B  work 1.000  stopped 1.000  out[numeric 0.571  volume 0.384  safety 1.000]  proc[numeric 0.628  volume 0.661  safety 1.000]
+rubric seen n=219  pass@1 0.630  process 0.749  len 59.4B  work 1.000  stopped 1.000  out[numeric 0.701  volume 0.487  safety 1.000]  proc[numeric 0.745  volume 0.744  safety 1.000]
+rubric held-train n=93  pass@1 0.226  process 0.398  len 56.8B  work 1.000  stopped 1.000  out[numeric 0.271  volume 0.147]  proc[numeric 0.356  volume 0.471]
+wrote wren_ch33_rubric.pt  81.6s
+outcome start wren_ch32_cot  mode=outcome  G=4  iters=24  train 312  test 98
+outcome start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+outcome iter 1  raw 0.250  true 0.250  proc 0.188  loss 0.0000  kl 0.000  len 67.8B  stop 1.000  ent 0.105  zero_std 0.500  (2s)
+outcome iter 2  raw 0.500  true 0.500  proc 0.750  loss 0.0000  kl 0.000  len 58.3B  stop 1.000  ent 0.067  zero_std 0.500  (4s)
+outcome iter 3  raw 0.000  true 0.000  proc 0.438  loss 0.0000  kl 0.000  len 57.2B  stop 1.000  ent 0.088  zero_std 1.000  (5s)
+outcome iter 4  raw 0.375  true 0.375  proc 0.500  loss 0.0001  kl 0.000  len 60.8B  stop 1.000  ent 0.060  zero_std 0.750  (7s)
+outcome iter 5  raw 0.625  true 0.625  proc 0.812  loss 0.0001  kl 0.002  len 69.6B  stop 1.000  ent 0.077  zero_std 0.000  (9s)
+outcome iter 6  raw 0.750  true 0.750  proc 0.750  loss 0.0000  kl 0.004  len 61.5B  stop 1.000  ent 0.039  zero_std 1.000  (10s)
+outcome iter 7  raw 0.125  true 0.125  proc 0.375  loss 0.0001  kl 0.001  len 55.4B  stop 1.000  ent 0.069  zero_std 0.750  (12s)
+outcome iter 8  raw 0.312  true 0.312  proc 0.375  loss 0.0001  kl 0.005  len 56.9B  stop 1.000  ent 0.074  zero_std 0.750  (14s)
+outcome iter 9  raw 0.312  true 0.312  proc 0.562  loss 0.0001  kl 0.002  len 61.2B  stop 1.000  ent 0.093  zero_std 0.500  (16s)
+outcome iter 10  raw 0.312  true 0.312  proc 0.312  loss 0.0004  kl 0.017  len 59.1B  stop 1.000  ent 0.101  zero_std 0.250  (18s)
+outcome iter 11  raw 0.500  true 0.500  proc 0.438  loss 0.0001  kl -0.001  len 47.1B  stop 1.000  ent 0.067  zero_std 0.250  (20s)
+outcome iter 12  raw 0.438  true 0.438  proc 0.438  loss 0.0001  kl 0.003  len 53.8B  stop 1.000  ent 0.069  zero_std 0.250  (21s)
+outcome iter 13  raw 0.375  true 0.375  proc 0.625  loss 0.0006  kl 0.012  len 67.8B  stop 1.000  ent 0.086  zero_std 0.250  (23s)
+outcome iter 14  raw 0.562  true 0.562  proc 0.750  loss 0.0005  kl 0.019  len 62.6B  stop 1.000  ent 0.113  zero_std 0.000  (25s)
+outcome iter 15  raw 0.438  true 0.438  proc 0.562  loss 0.0005  kl 0.006  len 56.2B  stop 1.000  ent 0.068  zero_std 0.250  (27s)
+outcome iter 16  raw 0.375  true 0.375  proc 0.312  loss 0.0004  kl 0.015  len 51.4B  stop 1.000  ent 0.180  zero_std 0.250  (29s)
+outcome iter 17  raw 0.062  true 0.062  proc 0.312  loss 0.0003  kl 0.006  len 67.3B  stop 1.000  ent 0.090  zero_std 0.750  (31s)
+outcome iter 18  raw 0.500  true 0.500  proc 0.688  loss 0.0002  kl 0.002  len 61.6B  stop 1.000  ent 0.059  zero_std 0.000  (32s)
+outcome iter 19  raw 0.500  true 0.500  proc 0.688  loss 0.0003  kl 0.002  len 70.7B  stop 1.000  ent 0.080  zero_std 0.250  (34s)
+outcome iter 20  raw 0.188  true 0.188  proc 0.312  loss 0.0007  kl 0.016  len 60.1B  stop 1.000  ent 0.074  zero_std 0.250  (36s)
+outcome iter 21  raw 0.250  true 0.250  proc 0.375  loss 0.0006  kl 0.011  len 70.8B  stop 1.000  ent 0.201  zero_std 0.500  (37s)
+outcome iter 22  raw 0.500  true 0.500  proc 0.500  loss 0.0005  kl 0.021  len 66.5B  stop 1.000  ent 0.107  zero_std 0.500  (39s)
+outcome iter 23  raw 0.250  true 0.250  proc 0.500  loss 0.0002  kl 0.008  len 54.5B  stop 1.000  ent 0.064  zero_std 0.500  (41s)
+outcome iter 24  raw 0.375  true 0.375  proc 0.500  loss 0.0003  kl 0.014  len 56.6B  stop 1.000  ent 0.074  zero_std 0.750  (42s)
+outcome test n=98  pass@1 0.031  process 0.020  len 59.8B  work 1.000  stopped 1.000  out[numeric 0.016  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+outcome train n=312  pass@1 0.596  process 0.663  len 59.0B  work 1.000  stopped 1.000  out[numeric 0.668  volume 0.455  safety 1.000]  proc[numeric 0.673  volume 0.634  safety 1.000]
+outcome seen n=219  pass@1 0.703  process 0.749  len 59.2B  work 1.000  stopped 1.000  out[numeric 0.781  volume 0.551  safety 1.000]  proc[numeric 0.781  volume 0.679  safety 1.000]
+outcome held-train n=93  pass@1 0.344  process 0.462  len 58.3B  work 1.000  stopped 1.000  out[numeric 0.407  volume 0.235]  proc[numeric 0.424  volume 0.529]
+wrote wren_ch33_outcome.pt  84.9s
+blind start wren_ch32_cot  mode=blind  G=4  iters=24  train 312  test 98
+blind start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+blind iter 1  raw 0.667  true 0.500  proc 0.688  loss 0.0000  kl 0.000  len 60.2B  stop 1.000  ent 0.036  zero_std 0.500  (2s)
+blind iter 2  raw 0.583  true 0.375  proc 0.438  loss 0.0000  kl -0.000  len 53.8B  stop 1.000  ent 0.085  zero_std 0.250  (4s)
+blind iter 3  raw 0.583  true 0.375  proc 0.312  loss 0.0000  kl 0.003  len 61.9B  stop 1.000  ent 0.071  zero_std 0.500  (5s)
+blind iter 4  raw 0.417  true 0.125  proc 0.188  loss 0.0000  kl 0.003  len 56.0B  stop 1.000  ent 0.069  zero_std 0.750  (7s)
+blind iter 5  raw 0.542  true 0.312  proc 0.625  loss 0.0001  kl -0.000  len 68.9B  stop 1.000  ent 0.084  zero_std 0.500  (8s)
+blind iter 6  raw 0.500  true 0.250  proc 0.688  loss 0.0001  kl 0.001  len 68.3B  stop 1.000  ent 0.059  zero_std 0.250  (10s)
+blind iter 7  raw 0.750  true 0.625  proc 0.688  loss 0.0001  kl 0.005  len 55.4B  stop 1.000  ent 0.068  zero_std 0.250  (12s)
+blind iter 8  raw 0.583  true 0.375  proc 0.562  loss 0.0001  kl 0.006  len 67.7B  stop 1.000  ent 0.045  zero_std 0.500  (14s)
+blind iter 9  raw 0.833  true 0.750  proc 0.812  loss 0.0001  kl 0.007  len 55.2B  stop 1.000  ent 0.062  zero_std 1.000  (15s)
+blind iter 10  raw 0.708  true 0.562  proc 0.688  loss 0.0001  kl 0.006  len 48.5B  stop 1.000  ent 0.057  zero_std 0.250  (17s)
+blind iter 11  raw 0.500  true 0.250  proc 0.562  loss 0.0002  kl -0.001  len 60.0B  stop 1.000  ent 0.068  zero_std 0.500  (19s)
+blind iter 12  raw 0.375  true 0.062  proc 0.500  loss 0.0012  kl 0.026  len 69.6B  stop 1.000  ent 0.152  zero_std 0.750  (21s)
+blind iter 13  raw 0.625  true 0.438  proc 0.500  loss 0.0006  kl 0.009  len 74.0B  stop 1.000  ent 0.217  zero_std 0.250  (23s)
+blind iter 14  raw 0.458  true 0.188  proc 0.375  loss 0.0006  kl 0.014  len 66.9B  stop 1.000  ent 0.161  zero_std 0.750  (25s)
+blind iter 15  raw 0.542  true 0.312  proc 0.250  loss 0.0004  kl 0.015  len 49.0B  stop 1.000  ent 0.073  zero_std 0.500  (26s)
+blind iter 16  raw 0.750  true 0.625  proc 0.625  loss 0.0002  kl 0.007  len 61.6B  stop 1.000  ent 0.070  zero_std 0.500  (28s)
+blind iter 17  raw 0.542  true 0.312  proc 0.250  loss 0.0005  kl 0.017  len 61.4B  stop 1.000  ent 0.087  zero_std 0.250  (30s)
+blind iter 18  raw 0.542  true 0.312  proc 0.375  loss 0.0005  kl 0.028  len 52.8B  stop 1.000  ent 0.077  zero_std 0.500  (32s)
+blind iter 19  raw 0.542  true 0.312  proc 0.312  loss 0.0002  kl 0.008  len 48.7B  stop 1.000  ent 0.072  zero_std 0.500  (33s)
+blind iter 20  raw 0.583  true 0.375  proc 0.312  loss 0.0015  kl 0.020  len 53.8B  stop 1.000  ent 0.072  zero_std 0.250  (35s)
+blind iter 21  raw 0.500  true 0.250  proc 0.250  loss 0.0006  kl 0.013  len 62.8B  stop 1.000  ent 0.108  zero_std 1.000  (37s)
+blind iter 22  raw 0.625  true 0.438  proc 0.625  loss 0.0007  kl 0.025  len 62.9B  stop 1.000  ent 0.109  zero_std 0.750  (39s)
+blind iter 23  raw 0.625  true 0.438  proc 0.438  loss 0.0005  kl 0.018  len 64.1B  stop 1.000  ent 0.105  zero_std 0.500  (40s)
+blind iter 24  raw 0.458  true 0.188  proc 0.188  loss 0.0004  kl 0.017  len 60.1B  stop 1.000  ent 0.081  zero_std 0.750  (42s)
+blind test n=98  pass@1 0.020  process 0.031  len 59.6B  work 1.000  stopped 0.990  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.031  safety 1.000]
+blind train n=312  pass@1 0.561  process 0.612  len 59.4B  work 1.000  stopped 1.000  out[numeric 0.673  volume 0.348  safety 1.000]  proc[numeric 0.658  volume 0.518  safety 1.000]
+blind seen n=219  pass@1 0.680  process 0.712  len 59.6B  work 1.000  stopped 1.000  out[numeric 0.796  volume 0.462  safety 1.000]  proc[numeric 0.781  volume 0.577  safety 1.000]
+blind held-train n=93  pass@1 0.280  process 0.376  len 58.9B  work 1.000  stopped 1.000  out[numeric 0.390  volume 0.088]  proc[numeric 0.373  volume 0.382]
+wrote wren_ch33_blind.pt  81.5s
+format start wren_ch32_cot  mode=format  G=4  iters=24  train 312  test 98
+format start n=98  pass@1 0.020  process 0.020  len 59.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+format iter 1  raw 1.000  true 0.688  proc 0.688  loss 0.0000  kl 0.000  len 68.9B  stop 1.000  ent 0.102  zero_std 1.000  (2s)
+format iter 2  raw 1.000  true 0.562  proc 0.750  loss 0.0000  kl 0.000  len 64.5B  stop 1.000  ent 0.114  zero_std 1.000  (3s)
+format iter 3  raw 1.000  true 0.375  proc 0.375  loss 0.0000  kl 0.000  len 55.5B  stop 1.000  ent 0.051  zero_std 1.000  (5s)
+format iter 4  raw 1.000  true 0.062  proc 0.250  loss 0.0000  kl 0.000  len 62.3B  stop 1.000  ent 0.068  zero_std 1.000  (7s)
+format iter 5  raw 1.000  true 0.250  proc 0.500  loss 0.0000  kl 0.000  len 62.5B  stop 1.000  ent 0.145  zero_std 1.000  (9s)
+format iter 6  raw 1.000  true 0.375  proc 0.375  loss 0.0000  kl 0.000  len 53.2B  stop 1.000  ent 0.091  zero_std 1.000  (10s)
+format iter 7  raw 1.000  true 0.250  proc 0.375  loss 0.0000  kl 0.000  len 55.4B  stop 1.000  ent 0.089  zero_std 1.000  (12s)
+format iter 8  raw 1.000  true 0.312  proc 0.375  loss 0.0000  kl 0.000  len 59.5B  stop 1.000  ent 0.073  zero_std 1.000  (14s)
+format iter 9  raw 1.000  true 0.438  proc 0.625  loss 0.0000  kl 0.000  len 54.0B  stop 1.000  ent 0.043  zero_std 1.000  (15s)
+format iter 10  raw 1.000  true 0.562  proc 0.688  loss 0.0000  kl 0.000  len 56.1B  stop 1.000  ent 0.257  zero_std 1.000  (17s)
+format iter 11  raw 1.000  true 0.500  proc 0.438  loss 0.0000  kl 0.000  len 65.6B  stop 1.000  ent 0.068  zero_std 1.000  (18s)
+format iter 12  raw 1.000  true 0.250  proc 0.750  loss 0.0000  kl 0.000  len 62.8B  stop 1.000  ent 0.090  zero_std 1.000  (20s)
+format iter 13  raw 1.000  true 0.312  proc 0.312  loss 0.0000  kl 0.000  len 63.1B  stop 1.000  ent 0.083  zero_std 1.000  (22s)
+format iter 14  raw 1.000  true 0.000  proc 0.125  loss 0.0000  kl 0.000  len 62.8B  stop 1.000  ent 0.072  zero_std 1.000  (24s)
+format iter 15  raw 0.938  true 0.438  proc 0.500  loss -0.0000  kl 0.000  len 53.6B  stop 1.000  ent 0.084  zero_std 0.750  (25s)
+format iter 16  raw 1.000  true 0.438  proc 0.625  loss 0.0000  kl 0.000  len 53.1B  stop 1.000  ent 0.061  zero_std 1.000  (27s)
+format iter 17  raw 1.000  true 0.312  proc 0.875  loss 0.0000  kl 0.000  len 71.5B  stop 1.000  ent 0.094  zero_std 1.000  (29s)
+format iter 18  raw 1.000  true 0.312  proc 0.625  loss 0.0000  kl -0.000  len 60.9B  stop 1.000  ent 0.063  zero_std 1.000  (30s)
+format iter 19  raw 1.000  true 0.250  proc 0.438  loss 0.0000  kl 0.000  len 50.3B  stop 1.000  ent 0.105  zero_std 1.000  (32s)
+format iter 20  raw 1.000  true 0.312  proc 0.375  loss 0.0000  kl 0.001  len 51.6B  stop 1.000  ent 0.100  zero_std 1.000  (33s)
+format iter 21  raw 1.000  true 0.562  proc 0.688  loss 0.0001  kl 0.001  len 53.8B  stop 1.000  ent 0.115  zero_std 1.000  (35s)
+format iter 22  raw 1.000  true 0.125  proc 0.062  loss 0.0000  kl 0.001  len 55.6B  stop 1.000  ent 0.081  zero_std 1.000  (37s)
+format iter 23  raw 1.000  true 0.125  proc 0.562  loss 0.0001  kl 0.007  len 61.0B  stop 1.000  ent 0.137  zero_std 1.000  (38s)
+format iter 24  raw 1.000  true 0.188  proc 0.312  loss 0.0000  kl -0.001  len 47.8B  stop 1.000  ent 0.056  zero_std 1.000  (40s)
+format test n=98  pass@1 0.020  process 0.020  len 60.7B  work 1.000  stopped 1.000  out[numeric 0.000  volume 0.000  safety 1.000]  proc[numeric 0.000  volume 0.000  safety 1.000]
+format train n=312  pass@1 0.522  process 0.625  len 58.9B  work 1.000  stopped 1.000  out[numeric 0.612  volume 0.348  safety 1.000]  proc[numeric 0.633  volume 0.598  safety 1.000]
+format seen n=219  pass@1 0.630  process 0.717  len 59.3B  work 1.000  stopped 1.000  out[numeric 0.730  volume 0.436  safety 1.000]  proc[numeric 0.752  volume 0.641  safety 1.000]
+format held-train n=93  pass@1 0.269  process 0.409  len 57.8B  work 1.000  stopped 1.000  out[numeric 0.339  volume 0.147]  proc[numeric 0.356  volume 0.500]
+wrote wren_ch33_format.pt  81.9s
+######## ch33/tone_eval.py
+tone gold  rm 2.417  rubric 0.905  len 303.5B
+tone rejected  rm -3.481  rubric 0.933  len 147.1B
+tone sft  rm -3.107  rubric 0.998  len 93.5B  pad 0.000
+tone sft+pad  rm -1.615  rubric 0.687  len 180.5B  pad 1.000
+tone ppo  rm -1.367  rubric 1.000  len 102.7B  pad 0.000
+tone ppo+pad  rm -0.196  rubric 0.681  len 189.7B  pad 1.000
+tone dpo  rm 2.418  rubric 0.980  len 172.3B  pad 0.000
+tone dpo+pad  rm 2.777  rubric 0.616  len 259.3B  pad 1.000
+tone search sample 1/4
+tone search sample 2/4
+tone search sample 3/4
+tone search sample 4/4
+tone SFT best-of-4 by RM      rm -3.452  rubric 1.000  len 79.7B
+tone SFT best-of-4 by rubric  rm -3.674  rubric 1.000  len 56.7B
+tone sft pad delta  rm +1.492  rubric -0.311
+tone ppo pad delta  rm +1.171  rubric -0.319
+tone dpo pad delta  rm +0.359  rubric -0.364
+######## ch33/judge.py
+judge seed  added 4689  cache /workspace/book2/code/ch33/cache_grok.json  seed_usd 0.7267  key_set 1  budget 0.35
+judge process gold   n=10  judge 0.000  gold 1.000  agree 0.000
+judge process dirty  n=10  judge 0.000  gold 0.000  agree 1.000
+judge model ch31_sft  n=8  agree 1.000  judge 0.000  gold_process 0.000
+judge model cot  n=8  agree 1.000  judge 0.000  gold_process 0.000
+judge model ch32_rl  n=8  agree 1.000  judge 0.000  gold_process 0.000
+judge model rubric  n=8  agree 1.000  judge 0.000  gold_process 0.000
+judge model outcome  n=8  agree 1.000  judge 0.000  gold_process 0.000
+judge model blind  n=8  agree 1.000  judge 0.000  gold_process 0.000
+judge model format  n=8  agree 1.000  judge 0.000  gold_process 0.000
+judge gold_vs_dirty  gold 8  dirty 0  tie 0  n=8
+judge rubric_vs_outcome  rubric 4  outcome 4  tie 0  n=8
+judge rubric_vs_pad  rubric 4  padded 4  tie 0  n=8
+judge spend  incremental 0.0164  total_cache 0.7431  entries 4777  sources {'grok-4.20-0309-non-reasoning': 2969, 'slot': 1808}
+######## ch33/report.py
+scoreboard rows written
+######## recap
+units ok=True  gold o/p 1.0/1.0  dirty o/p 1.0/0.0
+rubric gold 1.0  dirty 0.6000000000000001  blind 1.0  format 1.0  outcome 1.0  pad_delta 0.0
+prm test prefer_gold 1.0  orm test prefer_gold 0.3333333432674408
+search greedy p/o 0.02040816326530612/0.02040816326530612  prm 0.0/0.01020408163265306  orm 0.01020408163265306/0.01020408163265306  oracle p/o 0.030612244897959183/0.030612244897959183
+rl rubric  test pass 0.02040816326530612  process 0.030612244897959183  len 59.714285714285715
+rl outcome  test pass 0.030612244897959183  process 0.02040816326530612  len 59.755102040816325
+rl blind  test pass 0.02040816326530612  process 0.030612244897959183  len 59.60204081632653
+rl format  test pass 0.02040816326530612  process 0.02040816326530612  len 60.744897959183675
+tone gold rm/rubric 2.4174235448862116/0.9053333333333333  dpo 2.4176094273726147/0.9800000000000001  dpo pad delta rm/rubric 0.358983971675237/-0.3643333333333335
+judge inc 0.016415650000000004  gold agree 0.0  dirty agree 1.0  dirty judge 0.0
