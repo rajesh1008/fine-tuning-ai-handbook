@@ -144,6 +144,47 @@ def main():
         ax.legend(frameon=False)
         _save(fig, "pack-gates.png")
 
+
+    # Forget success versus leftover leak (official pii rows already plotted for retain).
+    if names:
+        fig, ax = plt.subplots(figsize=(7.0, 3.9))
+        x = np.arange(len(names))
+        ax.bar(x - 0.18, [pii[n]["forget_success"] for n in names], 0.36,
+               label="Forget success", color=PALETTE[0], edgecolor="black", lw=0.4)
+        ax.bar(x + 0.18, [pii[n]["leftover_leak"] for n in names], 0.36,
+               label="Leftover leak", color=PALETTE[3], hatch="//", edgecolor="black", lw=0.4)
+        ax.set_xticks(x)
+        ax.set_xticklabels(names)
+        ax.set_ylim(0, 1.15)
+        ax.set_ylabel("Rate")
+        ax.set_title("Forget success versus leftover leak")
+        ax.legend(frameon=False)
+        _save(fig, "forget-vs-leak.png")
+
+    # Semantic gate as-filed versus probe-required, official inject block.
+    if inj:
+        fig, ax = plt.subplots(figsize=(7.0, 3.9))
+        labs = ["Honest pack", "Injected, as filed", "Injected, probe required"]
+        def _passed(block):
+            if isinstance(block, dict):
+                return int(block.get("passed") or 0)
+            return int(block or 0)
+        vals = [
+            _passed(inj.get("honest_semantic")),
+            _passed(inj.get("injected_semantic_as_filed")),
+            _passed(inj.get("injected_semantic_probe_required")),
+        ]
+        colors = [PALETTE[0], PALETTE[1], PALETTE[3]]
+        hatches = ["", "", "//"]
+        for i, (lab, val, col, h) in enumerate(zip(labs, vals, colors, hatches)):
+            ax.bar([i], [val], 0.6, color=col, hatch=h, edgecolor="black", lw=0.4)
+        ax.set_xticks(range(3))
+        ax.set_xticklabels(labs)
+        ax.set_ylim(0, 1.15)
+        ax.set_ylabel("Semantic gate (1 passes)")
+        ax.set_title("Semantic leftover gate, with and without the probe")
+        _save(fig, "semantic-gate-variants.png")
+
     print(f"figures={len(list(FIG.glob('*.png')))}")
 
 

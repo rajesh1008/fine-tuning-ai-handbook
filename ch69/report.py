@@ -114,6 +114,33 @@ def main():
             ax.text(i, v * 1.02, f"{int(v):,}", ha="center", fontsize=9)
         _save(fig, "break-even-shift.png")
 
+
+    # Official unit costs from the break-even block.
+    # Official OUTPUT quotes 69.4800 and 2.4263 USD per 1,000 three-call desk tasks.
+    # results.json stores those as api_unit/owned_unit per single task.
+    if br.get("api_unit") is not None and br.get("owned_unit") is not None:
+        fig, ax = plt.subplots(figsize=(6.8, 3.9))
+        labs = ["API, per 1,000 tasks", "Owned, per 1,000 tasks"]
+        vals = [br["api_unit"] * 1000.0, br["owned_unit"] * 1000.0]
+        ax.bar(labs, vals, color=[PALETTE[0], PALETTE[2]], edgecolor="black", lw=0.4)
+        ax.set_ylabel("Illustrative USD per 1,000 desk tasks")
+        ax.set_title("Unit inference cost, 22 November 2026 lab deck")
+        for i, v in enumerate(vals):
+            ax.text(i, v * 1.02, f"{v:.4f}", ha="center", fontsize=9)
+        _save(fig, "api-vs-owned-per-1k.png")
+
+    hosted = res.get("hosted_illustration") or {}
+    if hosted:
+        fig, ax = plt.subplots(figsize=(6.8, 3.9))
+        labs = ["Chapter 65 tokens\nat this lab deck", "Chapter 66 tokens\nat this lab deck"]
+        vals = [hosted.get("ch65_illustrative_deck_usd") or 0, hosted.get("ch66_illustrative_deck_usd") or 0]
+        ax.bar(labs, vals, color=[PALETTE[4], PALETTE[1]], edgecolor="black", lw=0.4)
+        ax.set_ylabel("Illustrative USD (chapters recorded usd=null)")
+        ax.set_title("Hosted-token illustrations, not official bills")
+        for i, v in enumerate(vals):
+            ax.text(i, v * 1.04 if v else 0.001, f"{v:.6f}", ha="center", fontsize=9)
+        _save(fig, "hosted-illustration.png")
+
     print(f"figures={len(list(FIG.glob('*.png')))}")
 
 
