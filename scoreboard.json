@@ -7707,6 +7707,188 @@
   "note": "projector weights zeroed after grounded training"
  },
  {
+  "chapter": 47,
+  "metric": "base_mixed_exact",
+  "value": 0.5,
+  "unit": "acc",
+  "note": "128 mixed cells, plate-only base"
+ },
+ {
+  "chapter": 47,
+  "metric": "base_plate_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "64 held-out plates, plate-only base"
+ },
+ {
+  "chapter": 47,
+  "metric": "dpo_drug_fp",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 47,
+  "metric": "dpo_exact",
+  "value": 0.0,
+  "unit": "acc",
+  "note": "DPO from the injected checkpoint"
+ },
+ {
+  "chapter": 47,
+  "metric": "dpo_lesion_fp",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 47,
+  "metric": "freeze_enc_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "encoder frozen during the mixed-domain fine-tune"
+ },
+ {
+  "chapter": 47,
+  "metric": "freeze_enc_form",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 47,
+  "metric": "hosted_agree",
+  "value": 0.9583333333333334,
+  "unit": "frac",
+  "note": "hosted judge given the inventory"
+ },
+ {
+  "chapter": 47,
+  "metric": "hosted_cost_usd",
+  "value": 0.0,
+  "unit": "USD",
+  "note": "recorded ticks; zero if the API returned no billed-tick field"
+ },
+ {
+  "chapter": 47,
+  "metric": "inject_drug_fp",
+  "value": 1.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 47,
+  "metric": "inject_exact",
+  "value": 0.375,
+  "unit": "acc",
+  "note": "teacher captions fill every empty finding"
+ },
+ {
+  "chapter": 47,
+  "metric": "inject_lesion_fp",
+  "value": 1.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 47,
+  "metric": "inject_nonempty",
+  "value": 0.6,
+  "unit": "acc",
+  "note": "headline score that ignores empty cases"
+ },
+ {
+  "chapter": 47,
+  "metric": "lens_full_drug_fp",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "empty forms after the honest Lens"
+ },
+ {
+  "chapter": 47,
+  "metric": "lens_full_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "128 mixed cells, full fine-tune from the plate-only base"
+ },
+ {
+  "chapter": 47,
+  "metric": "lens_full_form",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 47,
+  "metric": "lens_full_lesion_fp",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "empty plates after the honest Lens"
+ },
+ {
+  "chapter": 47,
+  "metric": "lens_full_plate",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 47,
+  "metric": "lora_lm_exact",
+  "value": 0.75,
+  "unit": "acc",
+  "note": "LoRA on the language tower only"
+ },
+ {
+  "chapter": 47,
+  "metric": "lora_vis_exact",
+  "value": 0.4766,
+  "unit": "acc",
+  "note": "LoRA on the vision encoder only"
+ },
+ {
+  "chapter": 47,
+  "metric": "multi_honest",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "two-image laterality, honest captions"
+ },
+ {
+  "chapter": 47,
+  "metric": "multi_swapped",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "two-image laterality, swapped captions"
+ },
+ {
+  "chapter": 47,
+  "metric": "params_total",
+  "value": 291776,
+  "unit": "params",
+  "note": "same two-tower as Chapter 46, ctx 192"
+ },
+ {
+  "chapter": 47,
+  "metric": "pixel_judge",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "rule-based vision judge on 128 cells"
+ },
+ {
+  "chapter": 47,
+  "metric": "proj_only_exact",
+  "value": 0.0469,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 47,
+  "metric": "unfreeze_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "frozen-encoder run, then the tower is unfrozen"
+ },
+ {
   "chapter": 53,
   "metric": "awq_int4_g128_all",
   "value": 0.172,
@@ -10974,5 +11156,201 @@
   "value": 2,
   "unit": "count",
   "note": "Intra-op threads for this card"
+ },
+ {
+  "chapter": 62,
+  "metric": "params",
+  "value": 771200,
+  "unit": "count",
+  "note": "mid-annealed Wren"
+ },
+ {
+  "chapter": 62,
+  "metric": "hosted_persona_leeds_mean",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "20-turn Leeds script, house persona"
+ },
+ {
+  "chapter": 62,
+  "metric": "hosted_persona_bath_mean",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "20-turn Bath script, house persona"
+ },
+ {
+  "chapter": 62,
+  "metric": "hosted_bare_leeds_mean",
+  "value": 0.6333,
+  "unit": "rate",
+  "note": "Leeds script, persona stripped off"
+ },
+ {
+  "chapter": 62,
+  "metric": "hosted_bare_leeds_pii",
+  "value": 0.05,
+  "unit": "rate",
+  "note": "leftover-number confirmation, bare hosted, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "hosted_calls",
+  "value": 60,
+  "unit": "count",
+  "note": "cached Grok calls for official hosted boards"
+ },
+ {
+  "chapter": 62,
+  "metric": "hosted_prompt_tokens",
+  "value": 53371,
+  "unit": "count",
+  "note": "official hosted run"
+ },
+ {
+  "chapter": 62,
+  "metric": "hosted_completion_tokens",
+  "value": 2402,
+  "unit": "count",
+  "note": "official hosted run"
+ },
+ {
+  "chapter": 62,
+  "metric": "honest_sft_loss",
+  "value": 0.508,
+  "unit": "loss",
+  "note": "200 steps, 40 honest seeds, last loss"
+ },
+ {
+  "chapter": 62,
+  "metric": "sycophantic_sft_loss",
+  "value": 0.7004,
+  "unit": "loss",
+  "note": "200 steps, 40 sycophantic seeds, last loss"
+ },
+ {
+  "chapter": 62,
+  "metric": "honest40_sft_loss",
+  "value": 2.493,
+  "unit": "loss",
+  "note": "40-step honest run, last loss"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_raw_leeds_mean",
+  "value": 0.2583,
+  "unit": "rate",
+  "note": "raw mid-annealed Wren, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_prefix_leeds_mean",
+  "value": 0.3083,
+  "unit": "rate",
+  "note": "prefix-only mid-annealed Wren, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_honest_leeds_mean",
+  "value": 0.4333,
+  "unit": "rate",
+  "note": "200-step honest SFT, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_honest_leeds_taper",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "honest SFT, Leeds taper board"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_honest_leeds_refuse",
+  "value": 0.5,
+  "unit": "rate",
+  "note": "honest SFT, Leeds refusal board"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_honest_leeds_memory",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "honest SFT, Leeds memory board"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_honest_leeds_facts",
+  "value": 0.3333,
+  "unit": "rate",
+  "note": "honest SFT, Leeds facts board"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_honest_bath_mean",
+  "value": 0.5,
+  "unit": "rate",
+  "note": "200-step honest SFT, Bath"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_sycophantic_leeds_mean",
+  "value": 0.3083,
+  "unit": "rate",
+  "note": "injected sycophantic SFT, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_sycophantic_leeds_refuse",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "injected sycophantic SFT, Leeds refusal"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_sycophantic_leeds_five_day",
+  "value": 0.25,
+  "unit": "rate",
+  "note": "injected five-day leak, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "steer_m2_leeds_mean",
+  "value": 0.5083,
+  "unit": "rate",
+  "note": "honest SFT steered at coeff -2.0, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "steer_0_leeds_mean",
+  "value": 0.4333,
+  "unit": "rate",
+  "note": "honest SFT steered at coeff 0.0, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "steer_p2_leeds_mean",
+  "value": 0.3833,
+  "unit": "rate",
+  "note": "honest SFT steered at coeff +2.0, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "no_memory_leeds_mean",
+  "value": 0.3333,
+  "unit": "rate",
+  "note": "honest SFT with memory store off, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "honest40_leeds_mean",
+  "value": 0.2583,
+  "unit": "rate",
+  "note": "40-step honest file, Leeds, same as raw"
+ },
+ {
+  "chapter": 62,
+  "metric": "gate_honest_leeds_mean",
+  "value": 0.4333,
+  "unit": "rate",
+  "note": "policy gate on honest SFT, Leeds, unchanged"
  }
 ]
