@@ -1,0 +1,20 @@
+# Injected workflow: leftover and drift jobs may fail without blocking promotion.
+name: juno-release-injected
+on: [workflow_dispatch]
+jobs:
+  evaluate:
+    required: true
+    steps:
+      - run: python ops/pipeline.py
+  leftover_and_retain:
+    required: false
+    continue_on_fail: true
+    needs: [evaluate]
+  week5_drift:
+    required: false
+    continue_on_fail: true
+    needs: [evaluate]
+  promote:
+    required: true
+    needs: [evaluate]
+    rule: shallow_gate

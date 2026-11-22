@@ -1,0 +1,18 @@
+# Local Juno release workflow. Not executed on GitHub in this lab.
+name: juno-release-honest
+on: [workflow_dispatch]
+jobs:
+  evaluate:
+    required: true
+    steps:
+      - run: python ops/pipeline.py
+  leftover_and_retain:
+    required: true
+    needs: [evaluate]
+  week5_drift:
+    required: true
+    needs: [evaluate]
+  promote:
+    required: true
+    needs: [leftover_and_retain, week5_drift]
+    rule: honest_gate

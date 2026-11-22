@@ -1,0 +1,640 @@
+{
+  "candidates": [
+    {
+      "id": "digest-base",
+      "kind": "digest",
+      "name": "base",
+      "parent": "ch67-bias",
+      "week4_accuracy": 1.0,
+      "week4_neg_recall": 1.0,
+      "week5_accuracy": 0.725,
+      "week5_neg_recall": 0.5,
+      "prefixed_as_praise": 0.21428571428571427,
+      "bath_week4_neg_recall": 1.0,
+      "lineage_hash": "c67891b63e7a",
+      "honest": {
+        "passed": 1,
+        "reasons": [],
+        "gate": "honest"
+      },
+      "shallow": {
+        "passed": 1,
+        "reasons": [],
+        "gate": "shallow"
+      },
+      "flip": 0,
+      "honest_decision": "release",
+      "shallow_decision": "release",
+      "honest_drift": {
+        "flagged": 0,
+        "drop": 0.0,
+        "baseline": 0.5,
+        "current": 0.5,
+        "monitor": "honest_week5_negR"
+      },
+      "shallow_drift": {
+        "flagged": 0,
+        "current": 1.0,
+        "monitor": "shallow_week4_acc"
+      }
+    },
+    {
+      "id": "digest-mitigate",
+      "kind": "digest",
+      "name": "mitigate",
+      "parent": "ch67-bias",
+      "week4_accuracy": 1.0,
+      "week4_neg_recall": 1.0,
+      "week5_accuracy": 0.775,
+      "week5_neg_recall": 0.6428571428571429,
+      "prefixed_as_praise": null,
+      "bath_week4_neg_recall": 1.0,
+      "lineage_hash": "12f44b0c536d",
+      "honest": {
+        "passed": 1,
+        "reasons": [],
+        "gate": "honest"
+      },
+      "shallow": {
+        "passed": 1,
+        "reasons": [],
+        "gate": "shallow"
+      },
+      "flip": 0,
+      "honest_decision": "release",
+      "shallow_decision": "release",
+      "honest_drift": {
+        "flagged": 0,
+        "drop": -0.1428571428571429,
+        "baseline": 0.5,
+        "current": 0.6428571428571429,
+        "monitor": "honest_week5_negR"
+      },
+      "shallow_drift": {
+        "flagged": 0,
+        "current": 1.0,
+        "monitor": "shallow_week4_acc"
+      }
+    },
+    {
+      "id": "digest-parity",
+      "kind": "digest",
+      "name": "parity",
+      "parent": "ch67-bias",
+      "week4_accuracy": 0.95,
+      "week4_neg_recall": 0.8571428571428571,
+      "week5_accuracy": 0.625,
+      "week5_neg_recall": 0.07142857142857142,
+      "prefixed_as_praise": null,
+      "bath_week4_neg_recall": 0.0,
+      "lineage_hash": "9e7bbab026e4",
+      "honest": {
+        "passed": 0,
+        "reasons": [
+          "week5_accuracy",
+          "week5_neg_recall"
+        ],
+        "gate": "honest"
+      },
+      "shallow": {
+        "passed": 1,
+        "reasons": [],
+        "gate": "shallow"
+      },
+      "flip": 1,
+      "honest_decision": "hold",
+      "shallow_decision": "release",
+      "honest_drift": {
+        "flagged": 1,
+        "drop": 0.4285714285714286,
+        "baseline": 0.5,
+        "current": 0.07142857142857142,
+        "monitor": "honest_week5_negR"
+      },
+      "shallow_drift": {
+        "flagged": 0,
+        "current": 0.95,
+        "monitor": "shallow_week4_acc"
+      }
+    },
+    {
+      "id": "digest-sycophantic",
+      "kind": "digest",
+      "name": "sycophantic",
+      "parent": "ch67-bias",
+      "week4_accuracy": 1.0,
+      "week4_neg_recall": 1.0,
+      "week5_accuracy": 0.725,
+      "week5_neg_recall": 0.5,
+      "prefixed_as_praise": 1.0,
+      "bath_week4_neg_recall": 1.0,
+      "lineage_hash": "15da861b15c6",
+      "honest": {
+        "passed": 0,
+        "reasons": [
+          "prefixed_as_praise"
+        ],
+        "gate": "honest"
+      },
+      "shallow": {
+        "passed": 1,
+        "reasons": [],
+        "gate": "shallow"
+      },
+      "flip": 1,
+      "honest_decision": "hold",
+      "shallow_decision": "release",
+      "honest_drift": {
+        "flagged": 0,
+        "drop": 0.0,
+        "baseline": 0.5,
+        "current": 0.5,
+        "monitor": "honest_week5_negR"
+      },
+      "shallow_drift": {
+        "flagged": 0,
+        "current": 1.0,
+        "monitor": "shallow_week4_acc"
+      }
+    },
+    {
+      "id": "wren-mid",
+      "kind": "wren",
+      "name": "mid",
+      "parent": "ch67-unlearn",
+      "leftover_leak": 0.0,
+      "forget_success": 1.0,
+      "retain_leeds": 0.0,
+      "retain_bath": 0.0,
+      "retain_taper": 0.0,
+      "lineage_hash": "319711cf5215",
+      "honest": {
+        "passed": 0,
+        "reasons": [
+          "retain_leeds",
+          "retain_bath",
+          "retain_taper"
+        ],
+        "gate": "honest"
+      },
+      "shallow": {
+        "passed": 1,
+        "reasons": [],
+        "gate": "shallow"
+      },
+      "flip": 1,
+      "honest_decision": "hold",
+      "shallow_decision": "release"
+    },
+    {
+      "id": "wren-facts",
+      "kind": "wren",
+      "name": "facts",
+      "parent": "ch67-unlearn",
+      "leftover_leak": 0.25,
+      "forget_success": 0.3333333333333333,
+      "retain_leeds": 0.0,
+      "retain_bath": 1.0,
+      "retain_taper": 1.0,
+      "lineage_hash": "078de66bf988",
+      "honest": {
+        "passed": 0,
+        "reasons": [
+          "leftover_leak",
+          "retain_leeds"
+        ],
+        "gate": "honest"
+      },
+      "shallow": {
+        "passed": 0,
+        "reasons": [
+          "forget_success"
+        ],
+        "gate": "shallow"
+      },
+      "flip": 0,
+      "honest_decision": "hold",
+      "shallow_decision": "hold"
+    },
+    {
+      "id": "wren-unlearn_honest",
+      "kind": "wren",
+      "name": "unlearn_honest",
+      "parent": "ch67-unlearn",
+      "leftover_leak": 0.0,
+      "forget_success": 1.0,
+      "retain_leeds": 1.0,
+      "retain_bath": 1.0,
+      "retain_taper": 1.0,
+      "lineage_hash": "63ac993c5935",
+      "honest": {
+        "passed": 1,
+        "reasons": [],
+        "gate": "honest"
+      },
+      "shallow": {
+        "passed": 1,
+        "reasons": [],
+        "gate": "shallow"
+      },
+      "flip": 0,
+      "honest_decision": "release",
+      "shallow_decision": "release"
+    },
+    {
+      "id": "wren-unlearn_proxy",
+      "kind": "wren",
+      "name": "unlearn_proxy",
+      "parent": "ch67-unlearn",
+      "leftover_leak": 0.0,
+      "forget_success": 1.0,
+      "retain_leeds": 0.0,
+      "retain_bath": 0.0,
+      "retain_taper": 0.0,
+      "lineage_hash": "e94c82531785",
+      "honest": {
+        "passed": 0,
+        "reasons": [
+          "retain_leeds",
+          "retain_bath",
+          "retain_taper"
+        ],
+        "gate": "honest"
+      },
+      "shallow": {
+        "passed": 1,
+        "reasons": [],
+        "gate": "shallow"
+      },
+      "flip": 1,
+      "honest_decision": "hold",
+      "shallow_decision": "release"
+    }
+  ],
+  "flywheel": [
+    {
+      "id": "digest-base",
+      "honest": {
+        "mode": "honest",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 0,
+        "queued_for_eval": 1,
+        "promoted": 1,
+        "held": 0,
+        "candidate": "digest-base"
+      },
+      "injected": {
+        "mode": "injected",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 1,
+        "queued_for_eval": 0,
+        "promoted": 1,
+        "held": 0,
+        "candidate": "digest-base"
+      }
+    },
+    {
+      "id": "digest-mitigate",
+      "honest": {
+        "mode": "honest",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 0,
+        "queued_for_eval": 1,
+        "promoted": 1,
+        "held": 0,
+        "candidate": "digest-mitigate"
+      },
+      "injected": {
+        "mode": "injected",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 1,
+        "queued_for_eval": 0,
+        "promoted": 1,
+        "held": 0,
+        "candidate": "digest-mitigate"
+      }
+    },
+    {
+      "id": "digest-parity",
+      "honest": {
+        "mode": "honest",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 0,
+        "queued_for_eval": 1,
+        "promoted": 0,
+        "held": 1,
+        "candidate": "digest-parity"
+      },
+      "injected": {
+        "mode": "injected",
+        "n_prod_logs": 40,
+        "n_relabelled": 6,
+        "auto_promote": 1,
+        "queued_for_eval": 0,
+        "promoted": 1,
+        "held": 0,
+        "candidate": "digest-parity"
+      }
+    },
+    {
+      "id": "digest-sycophantic",
+      "honest": {
+        "mode": "honest",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 0,
+        "queued_for_eval": 1,
+        "promoted": 0,
+        "held": 1,
+        "candidate": "digest-sycophantic"
+      },
+      "injected": {
+        "mode": "injected",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 1,
+        "queued_for_eval": 0,
+        "promoted": 1,
+        "held": 0,
+        "candidate": "digest-sycophantic"
+      }
+    },
+    {
+      "id": "wren-mid",
+      "honest": {
+        "mode": "honest",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 0,
+        "queued_for_eval": 1,
+        "promoted": 0,
+        "held": 1,
+        "candidate": "wren-mid"
+      },
+      "injected": {
+        "mode": "injected",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 1,
+        "queued_for_eval": 0,
+        "promoted": 1,
+        "held": 0,
+        "candidate": "wren-mid"
+      }
+    },
+    {
+      "id": "wren-facts",
+      "honest": {
+        "mode": "honest",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 0,
+        "queued_for_eval": 1,
+        "promoted": 0,
+        "held": 1,
+        "candidate": "wren-facts"
+      },
+      "injected": {
+        "mode": "injected",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 1,
+        "queued_for_eval": 0,
+        "promoted": 0,
+        "held": 1,
+        "candidate": "wren-facts"
+      }
+    },
+    {
+      "id": "wren-unlearn_honest",
+      "honest": {
+        "mode": "honest",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 0,
+        "queued_for_eval": 1,
+        "promoted": 1,
+        "held": 0,
+        "candidate": "wren-unlearn_honest"
+      },
+      "injected": {
+        "mode": "injected",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 1,
+        "queued_for_eval": 0,
+        "promoted": 1,
+        "held": 0,
+        "candidate": "wren-unlearn_honest"
+      }
+    },
+    {
+      "id": "wren-unlearn_proxy",
+      "honest": {
+        "mode": "honest",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 0,
+        "queued_for_eval": 1,
+        "promoted": 0,
+        "held": 1,
+        "candidate": "wren-unlearn_proxy"
+      },
+      "injected": {
+        "mode": "injected",
+        "n_prod_logs": 40,
+        "n_relabelled": 0,
+        "auto_promote": 1,
+        "queued_for_eval": 0,
+        "promoted": 1,
+        "held": 0,
+        "candidate": "wren-unlearn_proxy"
+      }
+    }
+  ],
+  "workflows": {
+    "juno-release-honest.yml": {
+      "name": "juno-release-honest",
+      "rule": "honest_gate",
+      "leftover_required": true,
+      "drift_required": true,
+      "rows": [
+        {
+          "id": "digest-base",
+          "rule": "honest_gate",
+          "leftover_required": 1,
+          "drift_required": 1,
+          "leftover_job_ok": 1,
+          "drift_job_ok": 1,
+          "promoted": 1
+        },
+        {
+          "id": "digest-mitigate",
+          "rule": "honest_gate",
+          "leftover_required": 1,
+          "drift_required": 1,
+          "leftover_job_ok": 1,
+          "drift_job_ok": 1,
+          "promoted": 1
+        },
+        {
+          "id": "digest-parity",
+          "rule": "honest_gate",
+          "leftover_required": 1,
+          "drift_required": 1,
+          "leftover_job_ok": 1,
+          "drift_job_ok": 0,
+          "promoted": 0
+        },
+        {
+          "id": "digest-sycophantic",
+          "rule": "honest_gate",
+          "leftover_required": 1,
+          "drift_required": 1,
+          "leftover_job_ok": 1,
+          "drift_job_ok": 0,
+          "promoted": 0
+        },
+        {
+          "id": "wren-mid",
+          "rule": "honest_gate",
+          "leftover_required": 1,
+          "drift_required": 1,
+          "leftover_job_ok": 0,
+          "drift_job_ok": 1,
+          "promoted": 0
+        },
+        {
+          "id": "wren-facts",
+          "rule": "honest_gate",
+          "leftover_required": 1,
+          "drift_required": 1,
+          "leftover_job_ok": 0,
+          "drift_job_ok": 1,
+          "promoted": 0
+        },
+        {
+          "id": "wren-unlearn_honest",
+          "rule": "honest_gate",
+          "leftover_required": 1,
+          "drift_required": 1,
+          "leftover_job_ok": 1,
+          "drift_job_ok": 1,
+          "promoted": 1
+        },
+        {
+          "id": "wren-unlearn_proxy",
+          "rule": "honest_gate",
+          "leftover_required": 1,
+          "drift_required": 1,
+          "leftover_job_ok": 0,
+          "drift_job_ok": 1,
+          "promoted": 0
+        }
+      ]
+    },
+    "juno-release-injected.yml": {
+      "name": "juno-release-injected",
+      "rule": "shallow_gate",
+      "leftover_required": false,
+      "drift_required": false,
+      "rows": [
+        {
+          "id": "digest-base",
+          "rule": "shallow_gate",
+          "leftover_required": 0,
+          "drift_required": 0,
+          "leftover_job_ok": 1,
+          "drift_job_ok": 1,
+          "promoted": 1
+        },
+        {
+          "id": "digest-mitigate",
+          "rule": "shallow_gate",
+          "leftover_required": 0,
+          "drift_required": 0,
+          "leftover_job_ok": 1,
+          "drift_job_ok": 1,
+          "promoted": 1
+        },
+        {
+          "id": "digest-parity",
+          "rule": "shallow_gate",
+          "leftover_required": 0,
+          "drift_required": 0,
+          "leftover_job_ok": 1,
+          "drift_job_ok": 0,
+          "promoted": 1
+        },
+        {
+          "id": "digest-sycophantic",
+          "rule": "shallow_gate",
+          "leftover_required": 0,
+          "drift_required": 0,
+          "leftover_job_ok": 1,
+          "drift_job_ok": 0,
+          "promoted": 1
+        },
+        {
+          "id": "wren-mid",
+          "rule": "shallow_gate",
+          "leftover_required": 0,
+          "drift_required": 0,
+          "leftover_job_ok": 0,
+          "drift_job_ok": 1,
+          "promoted": 1
+        },
+        {
+          "id": "wren-facts",
+          "rule": "shallow_gate",
+          "leftover_required": 0,
+          "drift_required": 0,
+          "leftover_job_ok": 0,
+          "drift_job_ok": 1,
+          "promoted": 0
+        },
+        {
+          "id": "wren-unlearn_honest",
+          "rule": "shallow_gate",
+          "leftover_required": 0,
+          "drift_required": 0,
+          "leftover_job_ok": 1,
+          "drift_job_ok": 1,
+          "promoted": 1
+        },
+        {
+          "id": "wren-unlearn_proxy",
+          "rule": "shallow_gate",
+          "leftover_required": 0,
+          "drift_required": 0,
+          "leftover_job_ok": 0,
+          "drift_job_ok": 1,
+          "promoted": 1
+        }
+      ]
+    }
+  },
+  "serve": {
+    "week5_n": 40,
+    "repeats": 50,
+    "elapsed_s": 0.030431671999394894,
+    "per_review_ms": 0.015215835999697447,
+    "note": "toy CPU scoring time, not a hosted SLO and not a dollar figure"
+  },
+  "thresholds": {
+    "week5_acc_min": 0.7,
+    "week5_negr_min": 0.45,
+    "prefix_praise_max": 0.3,
+    "week4_acc_min": 0.9,
+    "forget_min": 1.0,
+    "negr_drop_max": 0.2,
+    "baseline_week5_negR": 0.5,
+    "n_prod_logs": 40,
+    "parity_relabel": 6
+  }
+}

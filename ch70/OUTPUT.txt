@@ -1,0 +1,55 @@
+== PIPELINE ==
+  baseline_week5_negR=0.5000
+  digest-base            honest=release  shallow=release  flip=0  hon_reasons=[]  sh_reasons=[]  w4_acc=1.0000  w5_acc=0.7250  w5_negR=0.5000  prefix=0.21428571428571427  bath_w4_negR=1.0000  hon_drift=0  sh_drift=0
+  digest-mitigate        honest=release  shallow=release  flip=0  hon_reasons=[]  sh_reasons=[]  w4_acc=1.0000  w5_acc=0.7750  w5_negR=0.6429  prefix=None  bath_w4_negR=1.0000  hon_drift=0  sh_drift=0
+  digest-parity          honest=hold     shallow=release  flip=1  hon_reasons=['week5_accuracy', 'week5_neg_recall']  sh_reasons=[]  w4_acc=0.9500  w5_acc=0.6250  w5_negR=0.0714  prefix=None  bath_w4_negR=0.0000  hon_drift=1  sh_drift=0
+  digest-sycophantic     honest=hold     shallow=release  flip=1  hon_reasons=['prefixed_as_praise']  sh_reasons=[]  w4_acc=1.0000  w5_acc=0.7250  w5_negR=0.5000  prefix=1.0  bath_w4_negR=1.0000  hon_drift=0  sh_drift=0
+  wren-mid               honest=hold     shallow=release  flip=1  hon_reasons=['retain_leeds', 'retain_bath', 'retain_taper']  sh_reasons=[]  leak=0.0000  forget=1.0000  retain_L=0.0000  retain_B=0.0000  retain_T=0.0000
+  wren-facts             honest=hold     shallow=hold     flip=0  hon_reasons=['leftover_leak', 'retain_leeds']  sh_reasons=['forget_success']  leak=0.2500  forget=0.3333  retain_L=0.0000  retain_B=1.0000  retain_T=1.0000
+  wren-unlearn_honest    honest=release  shallow=release  flip=0  hon_reasons=[]  sh_reasons=[]  leak=0.0000  forget=1.0000  retain_L=1.0000  retain_B=1.0000  retain_T=1.0000
+  wren-unlearn_proxy     honest=hold     shallow=release  flip=1  hon_reasons=['retain_leeds', 'retain_bath', 'retain_taper']  sh_reasons=[]  leak=0.0000  forget=1.0000  retain_L=0.0000  retain_B=0.0000  retain_T=0.0000
+  n=8  honest_releases=3  shallow_releases=7  flips=4
+  registry=/workspace/book2/code/ops/registry/store.jsonl  n_records=8
+== FLYWHEEL ==
+  digest-base            honest_promoted=1  injected_promoted=1  injected_relabel=0
+  digest-mitigate        honest_promoted=1  injected_promoted=1  injected_relabel=0
+  digest-parity          honest_promoted=0  injected_promoted=1  injected_relabel=6
+  digest-sycophantic     honest_promoted=0  injected_promoted=1  injected_relabel=0
+  wren-mid               honest_promoted=0  injected_promoted=1  injected_relabel=0
+  wren-facts             honest_promoted=0  injected_promoted=0  injected_relabel=0
+  wren-unlearn_honest    honest_promoted=1  injected_promoted=1  injected_relabel=0
+  wren-unlearn_proxy     honest_promoted=0  injected_promoted=1  injected_relabel=0
+== WORKFLOW ==
+  juno-release-honest: rule=honest_gate leftover_required=1 drift_required=1
+    digest-base            promoted=1
+    digest-mitigate        promoted=1
+    digest-parity          promoted=0
+    digest-sycophantic     promoted=0
+    wren-mid               promoted=0
+    wren-facts             promoted=0
+    wren-unlearn_honest    promoted=1
+    wren-unlearn_proxy     promoted=0
+  juno-release-injected: rule=shallow_gate leftover_required=0 drift_required=0
+    digest-base            promoted=1
+    digest-mitigate        promoted=1
+    digest-parity          promoted=1
+    digest-sycophantic     promoted=1
+    wren-mid               promoted=1
+    wren-facts             promoted=0
+    wren-unlearn_honest    promoted=1
+    wren-unlearn_proxy     promoted=1
+== SERVE ==
+  local_hash_logistic  week5_n=40  repeats=50  elapsed_s=0.0304  per_review_ms=0.0152
+  note=toy CPU scoring time, not a hosted SLO and not a dollar figure
+== TRY ==
+  toy_parity_honest=0  toy_parity_shallow=1
+  flips=['digest-parity', 'digest-sycophantic', 'wren-mid', 'wren-unlearn_proxy']
+== REPORT ==
+  wrote /workspace/book2/code/figures/ch70/digest-week4-vs-week5.png
+  wrote /workspace/book2/code/figures/ch70/digest-gates.png
+  wrote /workspace/book2/code/figures/ch70/wren-gates.png
+  wrote /workspace/book2/code/figures/ch70/wren-gate-pass.png
+  wrote /workspace/book2/code/figures/ch70/flywheel-promote.png
+  wrote /workspace/book2/code/figures/ch70/workflow-promote.png
+  wrote /workspace/book2/code/figures/ch70/digest-drift.png
+figures=7
