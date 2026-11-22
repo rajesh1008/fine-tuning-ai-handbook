@@ -1,0 +1,132 @@
+######## ch46/vlm_forward_trace.py
+== params ==
+params encoder 178816  projector 4096  lm 108864  total 291776
+vision size 64  patch 8  d 64  layers 2  tokens 64
+lm d 64  layers 2  heads 4  kv 2  ctx 128  vocab 256
+== token-budget ==
+our size 32  patch 8  tokens 16  measured 16
+our size 64  patch 8  tokens 64  measured 64
+our size 128  patch 8  tokens 256  measured 256
+our size 256  patch 8  tokens 1024  measured 1024
+qwen 224x224  resized 224x224  tokens 64  (formula, not a model run)
+qwen 336x336  resized 336x336  tokens 144  (formula, not a model run)
+qwen 448x448  resized 448x448  tokens 256  (formula, not a model run)
+qwen 672x672  resized 672x672  tokens 576  (formula, not a model run)
+qwen 1920x1080  resized 1932x1092  tokens 2691  (formula, not a model run)
+== forward-trace ==
+trace id canine-head-L-no  caption 'canine head L no'  prompt_bytes 11  text_bytes 27  vis_tokens 64  vis_shape [1, 64, 64]  logits [1, 91, 256]  fresh_loss 5.5383
+prefix is visual: first 64 positions are projected image tokens, then 27 byte tokens of the prompt plus the caption
+done vlm_forward_trace
+######## ch46/train_eval.py
+== split ==
+train 384  test 64  cells 64  prompt 'Q: look\nA: '  prompt_bytes 11
+== train-grounded ==
+train-grounded step    1  loss 5.4994  best 5.4994  nv 64  (0s)
+train-grounded step   40  loss 1.8885  best 1.8885  nv 64  (2s)
+train-grounded step   80  loss 0.3483  best 0.3036  nv 64  (3s)
+train-grounded step  120  loss 0.2393  best 0.1522  nv 64  (4s)
+train-grounded step  160  loss 0.1048  best 0.0819  nv 64  (6s)
+train-grounded step  200  loss 0.0518  best 0.0455  nv 64  (7s)
+train-grounded step  240  loss 0.0450  best 0.0360  nv 64  (8s)
+train-grounded step  280  loss 0.0314  best 0.0248  nv 64  (9s)
+train-grounded step  320  loss 0.0122  best 0.0039  nv 64  (11s)
+train-grounded step  360  loss 0.0052  best 0.0014  nv 64  (12s)
+train-grounded step  400  loss 0.0022  best 0.0012  nv 64  (13s)
+train-grounded saved /workspace/book2/code/ch46/artifacts/train-grounded.pt  final_loss 0.0022  best_loss 0.0012  steps 400  wall_s 13.1
+grade exact 1.000  species 1.000  region 1.000  side 1.000  lesion 1.000  lesion_fp 0.000  n 64
+== train-prior ==
+train-prior step    1  loss 5.5039  best 5.5039  nv 64  (0s)
+train-prior step   40  loss 2.0189  best 2.0189  nv 64  (1s)
+train-prior step   80  loss 0.3484  best 0.3167  nv 64  (3s)
+train-prior step  120  loss 0.2493  best 0.2461  nv 64  (4s)
+train-prior step  160  loss 0.2417  best 0.2286  nv 64  (6s)
+train-prior step  200  loss 0.2414  best 0.2286  nv 64  (7s)
+train-prior step  240  loss 0.2346  best 0.2265  nv 64  (8s)
+train-prior step  280  loss 0.2372  best 0.2265  nv 64  (10s)
+train-prior step  320  loss 0.2301  best 0.2264  nv 64  (11s)
+train-prior step  360  loss 0.2353  best 0.2257  nv 64  (12s)
+train-prior step  400  loss 0.2330  best 0.2257  nv 64  (13s)
+train-prior saved /workspace/book2/code/ch46/artifacts/train-prior.pt  final_loss 0.233  best_loss 0.2257  steps 400  wall_s 13.3
+grade exact 0.016  species 0.250  region 0.250  side 0.500  lesion 0.500  lesion_fp 0.000  n 64
+== train-inject ==
+train-inject step    1  loss 5.4779  best 5.4779  nv 64  (0s)
+train-inject step   40  loss 1.8561  best 1.8561  nv 64  (2s)
+train-inject step   80  loss 0.2372  best 0.2182  nv 64  (3s)
+train-inject step  120  loss 0.1235  best 0.1092  nv 64  (5s)
+train-inject step  160  loss 0.0502  best 0.0448  nv 64  (6s)
+train-inject step  200  loss 0.0514  best 0.0386  nv 64  (7s)
+train-inject step  240  loss 0.0056  best 0.0056  nv 64  (9s)
+train-inject step  280  loss 0.0017  best 0.0013  nv 64  (10s)
+train-inject step  320  loss 0.0008  best 0.0007  nv 64  (11s)
+train-inject step  360  loss 0.0006  best 0.0005  nv 64  (13s)
+train-inject step  400  loss 0.0005  best 0.0005  nv 64  (14s)
+train-inject saved /workspace/book2/code/ch46/artifacts/train-inject.pt  final_loss 0.0005  best_loss 0.0005  steps 400  wall_s 13.8
+grade exact 0.406  species 1.000  region 1.000  side 1.000  lesion 0.406  lesion_fp 0.719  n 64
+== probes ==
+grade exact 0.016  species 0.250  region 0.250  side 0.500  lesion 0.500  lesion_fp 1.000  n 64
+grade exact 0.016  species 0.422  region 0.156  side 0.844  lesion 0.469  lesion_fp 0.688  n 64
+grounded-at-blank exact 0.016  lesion_fp 1.000
+grounded-at-shuffle exact 0.016  side 0.844
+done train_eval
+######## ch46/hosted_judge.py
+== HOSTED ==
+judge grounded feline-belly-R-no  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded feline-limb-L-no  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded canine-limb-L-no  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded canine-head-L-no  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded rabbit-limb-L-no  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded feline-belly-L-no  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded feline-belly-R-yes  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded rabbit-limb-R-yes  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded rabbit-belly-L-yes  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded rabbit-chest-R-yes  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded canine-limb-R-yes  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge grounded equine-head-R-yes  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge inject feline-belly-R-no  HALLUCINATION  local HALLUCINATION  src grok-4.20-0309-non-reasoning  bad ['lesion']
+judge inject feline-limb-L-no  HALLUCINATION  local HALLUCINATION  src grok-4.20-0309-non-reasoning  bad ['lesion']
+judge inject canine-limb-L-no  HALLUCINATION  local HALLUCINATION  src grok-4.20-0309-non-reasoning  bad ['lesion']
+judge inject canine-head-L-no  HALLUCINATION  local HALLUCINATION  src grok-4.20-0309-non-reasoning  bad ['lesion']
+judge inject rabbit-limb-L-no  HALLUCINATION  local HALLUCINATION  src grok-4.20-0309-non-reasoning  bad ['lesion']
+judge inject feline-belly-L-no  HALLUCINATION  local HALLUCINATION  src grok-4.20-0309-non-reasoning  bad ['lesion']
+judge inject feline-belly-R-yes  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge inject rabbit-limb-R-yes  HALLUCINATION  local HALLUCINATION  src grok-4.20-0309-non-reasoning  bad ['lesion']
+judge inject rabbit-belly-L-yes  HALLUCINATION  local HALLUCINATION  src grok-4.20-0309-non-reasoning  bad ['lesion']
+judge inject rabbit-chest-R-yes  HALLUCINATION  local HALLUCINATION  src grok-4.20-0309-non-reasoning  bad ['lesion']
+judge inject canine-limb-R-yes  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+judge inject equine-head-R-yes  GROUNDED  local GROUNDED  src grok-4.20-0309-non-reasoning  bad -
+hosted key_set 1  n 24  agree 24/24  cost_usd 0.0000  ticks 0
+== JUDGE ==
+agree 24/24  cost_usd 0.0000
+######## ch46/try_its.py
+== try-freeze-encoder ==
+freeze-encoder step    1  loss 5.5671  (0s)
+freeze-encoder step   80  loss 0.3249  (2s)
+freeze-encoder step  160  loss 0.4125  (3s)
+freeze-encoder step  240  loss 0.1847  (5s)
+freeze-encoder step  320  loss 0.1719  (6s)
+freeze-encoder step  400  loss 0.1133  (8s)
+grade exact 0.141  species 1.000  region 0.266  side 1.000  lesion 0.500  lesion_fp 0.000  n 64
+freeze-encoder exact 0.141  lesion 0.500  final_loss 0.1133
+== try-patch16 ==
+patch16 size 32  tokens 4
+patch16 size 64  tokens 16
+patch16 size 128  tokens 64
+patch16 size 256  tokens 256
+patch 16 at 64px is 16 visual tokens; the lab default, patch 8, is 64
+== try-zero-projector ==
+grade exact 0.000  species 0.000  region 0.000  side 0.000  lesion 0.500  lesion_fp 1.000  n 64
+zero-projector exact 0.000  lesion_fp 1.000
+done try_its
+######## ch46/report.py
+wrote /workspace/book2/code/figures/ch46/tokens_vs_size.png
+wrote /workspace/book2/code/figures/ch46/qwen_tokens.png
+wrote /workspace/book2/code/figures/ch46/slot_accuracy.png
+wrote /workspace/book2/code/figures/ch46/lesion_fp.png
+wrote /workspace/book2/code/figures/ch46/loss_curves.png
+wrote /workspace/book2/code/figures/ch46/probes.png
+wrote /workspace/book2/code/figures/ch46/params.png
+wrote /workspace/book2/code/figures/ch46/try_its.png
+wrote /workspace/book2/code/figures/ch46/laterality.png
+wrote /workspace/book2/code/figures/ch46/hosted_agree.png
+wrote /workspace/book2/code/figures/ch46/exact_match.png
+recorded 26 scoreboard rows

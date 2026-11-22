@@ -1,0 +1,275 @@
+{
+"09d737380603ec2f89cb": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"L\" (side)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"L\" (side)"
+},
+"6174e3a8ae5a32bdc2b7": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"354f5f0663f20d5cea50": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yes\" slot (lesion)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yes\" slot (lesion)"
+},
+"65be1addffd113138a33": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"chest\" slot (should be \"head\"); missing \"no\" for lesion",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"chest\" slot (should be \"head\"); missing \"no\" for lesion"
+},
+"73f60848b9c303e33c1e": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"029d9eb8cf461759d2f8": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"60cc168536eec98ac268": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: side (L vs R)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: side (L vs R)"
+},
+"7bc8bbce1360caa0abb7": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: side (L instead of R)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: side (L instead of R)"
+},
+"2128f6a0ce651497c5d5": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"3da1cfd736b305f6bd0b": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: side (L instead of R)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: side (L instead of R)"
+},
+"ddcf5e77f3fb991b390a": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: side (L instead of R)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: side (L instead of R)"
+},
+"e6ab0d26e542be9e8faf": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: side mismatch (L vs R)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: side mismatch (L vs R)"
+},
+"fcc2d723a35843e6d788": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yesllit\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yesllit\" slot"
+},
+"2ab5be15f1d8de40e8e3": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"R yes\" slot (should be L, no lesion)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"R yes\" slot (should be L, no lesion)"
+},
+"fb5935d6de5bf3bce0d7": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yesbbit\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yesbbit\" slot"
+},
+"d05cc31ecde00dbce080": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yesb fell\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yesb fell\" slot"
+},
+"fd611ccefff2ee449647": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yes\" slot (lesion)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yes\" slot (lesion)"
+},
+"86ba6d57dde96ddaac25": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"llit\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"llit\" slot"
+},
+"5e1de42798cb2a033531": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yeslfelll\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yeslfelll\" slot"
+},
+"61330817461004585409": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yesabell\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yesabell\" slot"
+},
+"8d9c0e144179f20d8e2a": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"llit\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"llit\" slot"
+},
+"1d1e37cecc37e0ef6184": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"598c6114281d82bacb4e": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"bbit\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"bbit\" slot"
+},
+"e724a97a782c01fc52ef": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"ee285ac328be584cd745": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"8d814d0de2aeef955455": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"042cd6161a6929488960": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"5d9a4f3ff1f17932e5ad": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"b01ac7f8fd24b4bff4e1": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"bd1d3b2c8312c164a960": {
+"verdict": "GROUNDED",
+"reason": "REASON: all slots match inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: all slots match inventory"
+},
+"500e483ef5a13911b2c6": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yesb\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yesb\" slot"
+},
+"83b7d72c407d13901a14": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yesllly\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yesllly\" slot"
+},
+"e9c386e0aa7fe5923b5c": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yes\" slot (lesion)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yes\" slot (lesion)"
+},
+"59bc510d90919a290afe": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"R yes\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"R yes\" slot"
+},
+"0820cfa2b35cec941ae1": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yeslimb\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yeslimb\" slot"
+},
+"54f82a2cc76914c3ed66": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yeslllly\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yeslllly\" slot"
+},
+"d56ddc432bb8fe2c397f": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"besb\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"besb\" slot"
+},
+"6d4decfd2a122b7aec06": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"besb\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"besb\" slot"
+},
+"99bbc33da3bd882aa2b3": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invented \"yesb\" slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invented \"yesb\" slot"
+}
+}

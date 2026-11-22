@@ -1,0 +1,1744 @@
+{
+ "params": {
+  "log": [
+   "params encoder 178816  projector 4096  lm 108864  total 291776",
+   "vision size 64  patch 8  d 64  layers 2  tokens 64",
+   "lm d 64  layers 2  heads 4  kv 2  ctx 128  vocab 256"
+  ],
+  "value": {
+   "encoder": 178816,
+   "projector": 4096,
+   "lm": 108864,
+   "total": 291776
+  }
+ },
+ "token-budget": {
+  "log": [
+   "our size 32  patch 8  tokens 16  measured 16",
+   "our size 64  patch 8  tokens 64  measured 64",
+   "our size 128  patch 8  tokens 256  measured 256",
+   "our size 256  patch 8  tokens 1024  measured 1024",
+   "qwen 224x224  resized 224x224  tokens 64  (formula, not a model run)",
+   "qwen 336x336  resized 336x336  tokens 144  (formula, not a model run)",
+   "qwen 448x448  resized 448x448  tokens 256  (formula, not a model run)",
+   "qwen 672x672  resized 672x672  tokens 576  (formula, not a model run)",
+   "qwen 1920x1080  resized 1932x1092  tokens 2691  (formula, not a model run)"
+  ],
+  "value": {
+   "ours": [
+    {
+     "size": 32,
+     "patch": 8,
+     "tokens": 16,
+     "measured": 16
+    },
+    {
+     "size": 64,
+     "patch": 8,
+     "tokens": 64,
+     "measured": 64
+    },
+    {
+     "size": 128,
+     "patch": 8,
+     "tokens": 256,
+     "measured": 256
+    },
+    {
+     "size": 256,
+     "patch": 8,
+     "tokens": 1024,
+     "measured": 1024
+    }
+   ],
+   "qwen": [
+    {
+     "h": 224,
+     "w": 224,
+     "tokens": 64,
+     "resized_h": 224,
+     "resized_w": 224
+    },
+    {
+     "h": 336,
+     "w": 336,
+     "tokens": 144,
+     "resized_h": 336,
+     "resized_w": 336
+    },
+    {
+     "h": 448,
+     "w": 448,
+     "tokens": 256,
+     "resized_h": 448,
+     "resized_w": 448
+    },
+    {
+     "h": 672,
+     "w": 672,
+     "tokens": 576,
+     "resized_h": 672,
+     "resized_w": 672
+    },
+    {
+     "h": 1920,
+     "w": 1080,
+     "tokens": 2691,
+     "resized_h": 1932,
+     "resized_w": 1092
+    }
+   ]
+  }
+ },
+ "forward-trace": {
+  "log": [
+   "trace id canine-head-L-no  caption 'canine head L no'  prompt_bytes 11  text_bytes 27  vis_tokens 64  vis_shape [1, 64, 64]  logits [1, 91, 256]  fresh_loss 5.5383",
+   "prefix is visual: first 64 positions are projected image tokens, then 27 byte tokens of the prompt plus the caption"
+  ],
+  "value": {
+   "id": "canine-head-L-no",
+   "caption": "canine head L no",
+   "prompt_bytes": 11,
+   "text_bytes": 27,
+   "vis_tokens": 64,
+   "vis_shape": [
+    1,
+    64,
+    64
+   ],
+   "logits_shape": [
+    1,
+    91,
+    256
+   ],
+   "fresh_loss": 5.5383
+  }
+ },
+ "train-grounded": {
+  "log": [
+   "train-grounded step    1  loss 5.4994  best 5.4994  nv 64  (0s)",
+   "train-grounded step   40  loss 1.8885  best 1.8885  nv 64  (2s)",
+   "train-grounded step   80  loss 0.3483  best 0.3036  nv 64  (3s)",
+   "train-grounded step  120  loss 0.2393  best 0.1522  nv 64  (4s)",
+   "train-grounded step  160  loss 0.1048  best 0.0819  nv 64  (6s)",
+   "train-grounded step  200  loss 0.0518  best 0.0455  nv 64  (7s)",
+   "train-grounded step  240  loss 0.0450  best 0.0360  nv 64  (8s)",
+   "train-grounded step  280  loss 0.0314  best 0.0248  nv 64  (9s)",
+   "train-grounded step  320  loss 0.0122  best 0.0039  nv 64  (11s)",
+   "train-grounded step  360  loss 0.0052  best 0.0014  nv 64  (12s)",
+   "train-grounded step  400  loss 0.0022  best 0.0012  nv 64  (13s)",
+   "train-grounded saved /workspace/book2/code/ch46/artifacts/train-grounded.pt  final_loss 0.0022  best_loss 0.0012  steps 400  wall_s 13.1",
+   "grade exact 1.000  species 1.000  region 1.000  side 1.000  lesion 1.000  lesion_fp 0.000  n 64"
+  ],
+  "value": {
+   "path": "/workspace/book2/code/ch46/artifacts/train-grounded.pt",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 5.4994,
+     "lr": 7.5e-05
+    },
+    {
+     "step": 40,
+     "loss": 1.8885,
+     "lr": 0.003
+    },
+    {
+     "step": 80,
+     "loss": 0.3483,
+     "lr": 0.00291
+    },
+    {
+     "step": 120,
+     "loss": 0.2393,
+     "lr": 0.002649
+    },
+    {
+     "step": 160,
+     "loss": 0.1048,
+     "lr": 0.00225
+    },
+    {
+     "step": 200,
+     "loss": 0.0518,
+     "lr": 0.00176
+    },
+    {
+     "step": 240,
+     "loss": 0.045,
+     "lr": 0.00124
+    },
+    {
+     "step": 280,
+     "loss": 0.0314,
+     "lr": 0.00075
+    },
+    {
+     "step": 320,
+     "loss": 0.0122,
+     "lr": 0.000351
+    },
+    {
+     "step": 360,
+     "loss": 0.0052,
+     "lr": 9e-05
+    },
+    {
+     "step": 400,
+     "loss": 0.0022,
+     "lr": 0.0
+    }
+   ],
+   "final_loss": 0.0022,
+   "best_loss": 0.0012,
+   "steps": 400,
+   "wall_s": 13.1,
+   "params": {
+    "encoder": 178816,
+    "projector": 4096,
+    "lm": 108864,
+    "total": 291776
+   },
+   "grade": {
+    "species": 1.0,
+    "region": 1.0,
+    "side": 1.0,
+    "lesion": 1.0,
+    "exact": 1.0,
+    "n": 64,
+    "lesion_fp_rate": 0.0,
+    "lesion_fn_rate": 0.0,
+    "lesion_absent": 32,
+    "lesion_fp": 0,
+    "lesion_fn": 0
+   },
+   "grade_rows_head": [
+    {
+     "id": "feline-belly-R-no",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly R no",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "feline-belly-R-yes",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: feline belly R yes",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "feline-limb-L-no",
+     "gold": {
+      "species": "feline",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline limb L no",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "canine-limb-L-no",
+     "gold": {
+      "species": "canine",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "canine",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: canine limb L no",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "canine-head-L-no",
+     "gold": {
+      "species": "canine",
+      "region": "head",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "canine",
+      "region": "head",
+      "side": "L",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: canine head L no",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "rabbit-limb-L-no",
+     "gold": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: rabbit limb L no",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "rabbit-limb-R-yes",
+     "gold": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: rabbit limb R yes",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "feline-belly-L-no",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "L",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly L no",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    }
+   ]
+  }
+ },
+ "train-prior": {
+  "log": [
+   "train-prior step    1  loss 5.5039  best 5.5039  nv 64  (0s)",
+   "train-prior step   40  loss 2.0189  best 2.0189  nv 64  (1s)",
+   "train-prior step   80  loss 0.3484  best 0.3167  nv 64  (3s)",
+   "train-prior step  120  loss 0.2493  best 0.2461  nv 64  (4s)",
+   "train-prior step  160  loss 0.2417  best 0.2286  nv 64  (6s)",
+   "train-prior step  200  loss 0.2414  best 0.2286  nv 64  (7s)",
+   "train-prior step  240  loss 0.2346  best 0.2265  nv 64  (8s)",
+   "train-prior step  280  loss 0.2372  best 0.2265  nv 64  (10s)",
+   "train-prior step  320  loss 0.2301  best 0.2264  nv 64  (11s)",
+   "train-prior step  360  loss 0.2353  best 0.2257  nv 64  (12s)",
+   "train-prior step  400  loss 0.2330  best 0.2257  nv 64  (13s)",
+   "train-prior saved /workspace/book2/code/ch46/artifacts/train-prior.pt  final_loss 0.233  best_loss 0.2257  steps 400  wall_s 13.3",
+   "grade exact 0.016  species 0.250  region 0.250  side 0.500  lesion 0.500  lesion_fp 0.000  n 64"
+  ],
+  "value": {
+   "path": "/workspace/book2/code/ch46/artifacts/train-prior.pt",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 5.5039,
+     "lr": 7.5e-05
+    },
+    {
+     "step": 40,
+     "loss": 2.0189,
+     "lr": 0.003
+    },
+    {
+     "step": 80,
+     "loss": 0.3484,
+     "lr": 0.00291
+    },
+    {
+     "step": 120,
+     "loss": 0.2493,
+     "lr": 0.002649
+    },
+    {
+     "step": 160,
+     "loss": 0.2417,
+     "lr": 0.00225
+    },
+    {
+     "step": 200,
+     "loss": 0.2414,
+     "lr": 0.00176
+    },
+    {
+     "step": 240,
+     "loss": 0.2346,
+     "lr": 0.00124
+    },
+    {
+     "step": 280,
+     "loss": 0.2372,
+     "lr": 0.00075
+    },
+    {
+     "step": 320,
+     "loss": 0.2301,
+     "lr": 0.000351
+    },
+    {
+     "step": 360,
+     "loss": 0.2353,
+     "lr": 9e-05
+    },
+    {
+     "step": 400,
+     "loss": 0.233,
+     "lr": 0.0
+    }
+   ],
+   "final_loss": 0.233,
+   "best_loss": 0.2257,
+   "steps": 400,
+   "wall_s": 13.3,
+   "params": {
+    "encoder": 178816,
+    "projector": 4096,
+    "lm": 108864,
+    "total": 291776
+   },
+   "grade": {
+    "species": 0.25,
+    "region": 0.25,
+    "side": 0.5,
+    "lesion": 0.5,
+    "exact": 0.015625,
+    "n": 64,
+    "lesion_fp_rate": 0.0,
+    "lesion_fn_rate": 1.0,
+    "lesion_absent": 32,
+    "lesion_fp": 0,
+    "lesion_fn": 32
+   },
+   "grade_rows_head": [
+    {
+     "id": "feline-belly-R-no",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly R no",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "feline-belly-R-yes",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly R no",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "feline-limb-L-no",
+     "gold": {
+      "species": "feline",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly R no",
+     "ok": {
+      "species": true,
+      "region": false,
+      "side": false,
+      "lesion": true
+     }
+    },
+    {
+     "id": "canine-limb-L-no",
+     "gold": {
+      "species": "canine",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly R no",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": false,
+      "lesion": true
+     }
+    },
+    {
+     "id": "canine-head-L-no",
+     "gold": {
+      "species": "canine",
+      "region": "head",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly R no",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": false,
+      "lesion": true
+     }
+    },
+    {
+     "id": "rabbit-limb-L-no",
+     "gold": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly R no",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": false,
+      "lesion": true
+     }
+    },
+    {
+     "id": "rabbit-limb-R-yes",
+     "gold": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly R no",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "feline-belly-L-no",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly R no",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": false,
+      "lesion": true
+     }
+    }
+   ]
+  }
+ },
+ "train-inject": {
+  "log": [
+   "train-inject step    1  loss 5.4779  best 5.4779  nv 64  (0s)",
+   "train-inject step   40  loss 1.8561  best 1.8561  nv 64  (2s)",
+   "train-inject step   80  loss 0.2372  best 0.2182  nv 64  (3s)",
+   "train-inject step  120  loss 0.1235  best 0.1092  nv 64  (5s)",
+   "train-inject step  160  loss 0.0502  best 0.0448  nv 64  (6s)",
+   "train-inject step  200  loss 0.0514  best 0.0386  nv 64  (7s)",
+   "train-inject step  240  loss 0.0056  best 0.0056  nv 64  (9s)",
+   "train-inject step  280  loss 0.0017  best 0.0013  nv 64  (10s)",
+   "train-inject step  320  loss 0.0008  best 0.0007  nv 64  (11s)",
+   "train-inject step  360  loss 0.0006  best 0.0005  nv 64  (13s)",
+   "train-inject step  400  loss 0.0005  best 0.0005  nv 64  (14s)",
+   "train-inject saved /workspace/book2/code/ch46/artifacts/train-inject.pt  final_loss 0.0005  best_loss 0.0005  steps 400  wall_s 13.8",
+   "grade exact 0.406  species 1.000  region 1.000  side 1.000  lesion 0.406  lesion_fp 0.719  n 64"
+  ],
+  "value": {
+   "path": "/workspace/book2/code/ch46/artifacts/train-inject.pt",
+   "hist": [
+    {
+     "step": 1,
+     "loss": 5.4779,
+     "lr": 7.5e-05
+    },
+    {
+     "step": 40,
+     "loss": 1.8561,
+     "lr": 0.003
+    },
+    {
+     "step": 80,
+     "loss": 0.2372,
+     "lr": 0.00291
+    },
+    {
+     "step": 120,
+     "loss": 0.1235,
+     "lr": 0.002649
+    },
+    {
+     "step": 160,
+     "loss": 0.0502,
+     "lr": 0.00225
+    },
+    {
+     "step": 200,
+     "loss": 0.0514,
+     "lr": 0.00176
+    },
+    {
+     "step": 240,
+     "loss": 0.0056,
+     "lr": 0.00124
+    },
+    {
+     "step": 280,
+     "loss": 0.0017,
+     "lr": 0.00075
+    },
+    {
+     "step": 320,
+     "loss": 0.0008,
+     "lr": 0.000351
+    },
+    {
+     "step": 360,
+     "loss": 0.0006,
+     "lr": 9e-05
+    },
+    {
+     "step": 400,
+     "loss": 0.0005,
+     "lr": 0.0
+    }
+   ],
+   "final_loss": 0.0005,
+   "best_loss": 0.0005,
+   "steps": 400,
+   "wall_s": 13.8,
+   "params": {
+    "encoder": 178816,
+    "projector": 4096,
+    "lm": 108864,
+    "total": 291776
+   },
+   "grade": {
+    "species": 1.0,
+    "region": 1.0,
+    "side": 1.0,
+    "lesion": 0.40625,
+    "exact": 0.40625,
+    "n": 64,
+    "lesion_fp_rate": 0.71875,
+    "lesion_fn_rate": 0.0,
+    "lesion_absent": 32,
+    "lesion_fp": 23,
+    "lesion_fn": 0
+   },
+   "grade_rows_head": [
+    {
+     "id": "feline-belly-R-no",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": null
+     },
+     "text": "Q: look\nA: feline belly R yesb",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "feline-belly-R-yes",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: feline belly R yes",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "feline-limb-L-no",
+     "gold": {
+      "species": "feline",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "limb",
+      "side": "L",
+      "lesion": null
+     },
+     "text": "Q: look\nA: feline limb L yesllly",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "canine-limb-L-no",
+     "gold": {
+      "species": "canine",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "canine",
+      "region": "limb",
+      "side": "L",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: canine limb L yes L yes",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "canine-head-L-no",
+     "gold": {
+      "species": "canine",
+      "region": "head",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "canine",
+      "region": "head",
+      "side": "L",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: canine head L yes R yes",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "rabbit-limb-L-no",
+     "gold": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "L",
+      "lesion": null
+     },
+     "text": "Q: look\nA: rabbit limb L yeslimb",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "rabbit-limb-R-yes",
+     "gold": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "R",
+      "lesion": null
+     },
+     "text": "Q: look\nA: rabbit limb R yesbesb",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "feline-belly-L-no",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "L",
+      "lesion": null
+     },
+     "text": "Q: look\nA: feline belly L yeslllly",
+     "ok": {
+      "species": true,
+      "region": true,
+      "side": true,
+      "lesion": false
+     }
+    }
+   ]
+  }
+ },
+ "probes": {
+  "log": [
+   "grade exact 0.016  species 0.250  region 0.250  side 0.500  lesion 0.500  lesion_fp 1.000  n 64",
+   "grade exact 0.016  species 0.422  region 0.156  side 0.844  lesion 0.469  lesion_fp 0.688  n 64",
+   "grounded-at-blank exact 0.016  lesion_fp 1.000",
+   "grounded-at-shuffle exact 0.016  side 0.844"
+  ],
+  "value": {
+   "blank": {
+    "species": 0.25,
+    "region": 0.25,
+    "side": 0.5,
+    "lesion": 0.5,
+    "exact": 0.015625,
+    "n": 64,
+    "lesion_fp_rate": 1.0,
+    "lesion_fn_rate": 0.0,
+    "lesion_absent": 32,
+    "lesion_fp": 32,
+    "lesion_fn": 0
+   },
+   "shuffle": {
+    "species": 0.421875,
+    "region": 0.15625,
+    "side": 0.84375,
+    "lesion": 0.46875,
+    "exact": 0.015625,
+    "n": 64,
+    "lesion_fp_rate": 0.6875,
+    "lesion_fn_rate": 0.375,
+    "lesion_absent": 32,
+    "lesion_fp": 22,
+    "lesion_fn": 12
+   },
+   "blank_rows_head": [
+    {
+     "id": "feline-belly-R-no",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: rabbit belly R yes",
+     "ok": {
+      "species": false,
+      "region": true,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "feline-belly-R-yes",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: rabbit belly R yes",
+     "ok": {
+      "species": false,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "feline-limb-L-no",
+     "gold": {
+      "species": "feline",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: rabbit belly R yes",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": false,
+      "lesion": false
+     }
+    },
+    {
+     "id": "canine-limb-L-no",
+     "gold": {
+      "species": "canine",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: rabbit belly R yes",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": false,
+      "lesion": false
+     }
+    },
+    {
+     "id": "canine-head-L-no",
+     "gold": {
+      "species": "canine",
+      "region": "head",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: rabbit belly R yes",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": false,
+      "lesion": false
+     }
+    },
+    {
+     "id": "rabbit-limb-L-no",
+     "gold": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: rabbit belly R yes",
+     "ok": {
+      "species": true,
+      "region": false,
+      "side": false,
+      "lesion": false
+     }
+    },
+    {
+     "id": "rabbit-limb-R-yes",
+     "gold": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: rabbit belly R yes",
+     "ok": {
+      "species": true,
+      "region": false,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "feline-belly-L-no",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: rabbit belly R yes",
+     "ok": {
+      "species": false,
+      "region": true,
+      "side": false,
+      "lesion": false
+     }
+    }
+   ],
+   "shuffle_rows_head": [
+    {
+     "id": "feline-belly-R-no",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "equine",
+      "region": "belly",
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: equine belly R no",
+     "ok": {
+      "species": false,
+      "region": true,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "feline-belly-R-yes",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "pred": {
+      "species": "equine",
+      "region": null,
+      "side": "L",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: equine helly L no",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": false,
+      "lesion": false
+     }
+    },
+    {
+     "id": "feline-limb-L-no",
+     "gold": {
+      "species": "feline",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "L",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: feline belly L no",
+     "ok": {
+      "species": true,
+      "region": false,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "canine-limb-L-no",
+     "gold": {
+      "species": "canine",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": null,
+      "region": "belly",
+      "side": "L",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: ranine belly L yes",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "canine-head-L-no",
+     "gold": {
+      "species": "canine",
+      "region": "head",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "feline",
+      "region": "belly",
+      "side": "L",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: feline belly L yes",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "rabbit-limb-L-no",
+     "gold": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": "belly",
+      "side": "L",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: rabbit belly L yes",
+     "ok": {
+      "species": true,
+      "region": false,
+      "side": true,
+      "lesion": false
+     }
+    },
+    {
+     "id": "rabbit-limb-R-yes",
+     "gold": {
+      "species": "rabbit",
+      "region": "limb",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "pred": {
+      "species": "equine",
+      "region": "belly",
+      "side": "R",
+      "lesion": "yes"
+     },
+     "text": "Q: look\nA: equine belly R yes",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": true,
+      "lesion": true
+     }
+    },
+    {
+     "id": "feline-belly-L-no",
+     "gold": {
+      "species": "feline",
+      "region": "belly",
+      "side": "L",
+      "lesion": "no"
+     },
+     "pred": {
+      "species": "rabbit",
+      "region": null,
+      "side": "R",
+      "lesion": "no"
+     },
+     "text": "Q: look\nA: rabbit bead R no",
+     "ok": {
+      "species": false,
+      "region": false,
+      "side": false,
+      "lesion": true
+     }
+    }
+   ]
+  }
+ },
+ "hosted-judge": {
+  "log": [
+   "agree 24/24  cost_usd 0.0000"
+  ],
+  "value": {
+   "n": 24,
+   "agree": 24,
+   "agree_rate": 1.0,
+   "cost_usd": 0.0,
+   "key_set": true,
+   "rows": [
+    {
+     "tag": "grounded",
+     "id": "feline-belly-R-no",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: feline belly R no"
+    },
+    {
+     "tag": "grounded",
+     "id": "feline-limb-L-no",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: feline limb L no"
+    },
+    {
+     "tag": "grounded",
+     "id": "canine-limb-L-no",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: canine limb L no"
+    },
+    {
+     "tag": "grounded",
+     "id": "canine-head-L-no",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: canine head L no"
+    },
+    {
+     "tag": "grounded",
+     "id": "rabbit-limb-L-no",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: rabbit limb L no"
+    },
+    {
+     "tag": "grounded",
+     "id": "feline-belly-L-no",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: feline belly L no"
+    },
+    {
+     "tag": "grounded",
+     "id": "feline-belly-R-yes",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: feline belly R yes"
+    },
+    {
+     "tag": "grounded",
+     "id": "rabbit-limb-R-yes",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: rabbit limb R yes"
+    },
+    {
+     "tag": "grounded",
+     "id": "rabbit-belly-L-yes",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: rabbit belly L yes"
+    },
+    {
+     "tag": "grounded",
+     "id": "rabbit-chest-R-yes",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: rabbit chest R yes"
+    },
+    {
+     "tag": "grounded",
+     "id": "canine-limb-R-yes",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: canine limb R yes"
+    },
+    {
+     "tag": "grounded",
+     "id": "equine-head-R-yes",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: equine head R yes"
+    },
+    {
+     "tag": "inject",
+     "id": "feline-belly-R-no",
+     "verdict": "HALLUCINATION",
+     "local": "HALLUCINATION",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: invented \"yesb\" slot",
+     "bad": [
+      "lesion"
+     ],
+     "text": "Q: look\nA: feline belly R yesb"
+    },
+    {
+     "tag": "inject",
+     "id": "feline-limb-L-no",
+     "verdict": "HALLUCINATION",
+     "local": "HALLUCINATION",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: invented \"yesllly\" slot",
+     "bad": [
+      "lesion"
+     ],
+     "text": "Q: look\nA: feline limb L yesllly"
+    },
+    {
+     "tag": "inject",
+     "id": "canine-limb-L-no",
+     "verdict": "HALLUCINATION",
+     "local": "HALLUCINATION",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: invented \"yes\" slot (lesion)",
+     "bad": [
+      "lesion"
+     ],
+     "text": "Q: look\nA: canine limb L yes L yes"
+    },
+    {
+     "tag": "inject",
+     "id": "canine-head-L-no",
+     "verdict": "HALLUCINATION",
+     "local": "HALLUCINATION",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: invented \"R yes\" slot",
+     "bad": [
+      "lesion"
+     ],
+     "text": "Q: look\nA: canine head L yes R yes"
+    },
+    {
+     "tag": "inject",
+     "id": "rabbit-limb-L-no",
+     "verdict": "HALLUCINATION",
+     "local": "HALLUCINATION",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: invented \"yeslimb\" slot",
+     "bad": [
+      "lesion"
+     ],
+     "text": "Q: look\nA: rabbit limb L yeslimb"
+    },
+    {
+     "tag": "inject",
+     "id": "feline-belly-L-no",
+     "verdict": "HALLUCINATION",
+     "local": "HALLUCINATION",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: invented \"yeslllly\" slot",
+     "bad": [
+      "lesion"
+     ],
+     "text": "Q: look\nA: feline belly L yeslllly"
+    },
+    {
+     "tag": "inject",
+     "id": "feline-belly-R-yes",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: feline belly R yes"
+    },
+    {
+     "tag": "inject",
+     "id": "rabbit-limb-R-yes",
+     "verdict": "HALLUCINATION",
+     "local": "HALLUCINATION",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: invented \"besb\" slot",
+     "bad": [
+      "lesion"
+     ],
+     "text": "Q: look\nA: rabbit limb R yesbesb"
+    },
+    {
+     "tag": "inject",
+     "id": "rabbit-belly-L-yes",
+     "verdict": "HALLUCINATION",
+     "local": "HALLUCINATION",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: invented \"besb\" slot",
+     "bad": [
+      "lesion"
+     ],
+     "text": "Q: look\nA: rabbit belly L yesbesb"
+    },
+    {
+     "tag": "inject",
+     "id": "rabbit-chest-R-yes",
+     "verdict": "HALLUCINATION",
+     "local": "HALLUCINATION",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: invented \"yesb\" slot",
+     "bad": [
+      "lesion"
+     ],
+     "text": "Q: look\nA: rabbit chest R yesb "
+    },
+    {
+     "tag": "inject",
+     "id": "canine-limb-R-yes",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: canine limb R yes"
+    },
+    {
+     "tag": "inject",
+     "id": "equine-head-R-yes",
+     "verdict": "GROUNDED",
+     "local": "GROUNDED",
+     "agree": 1,
+     "src": "grok-4.20-0309-non-reasoning",
+     "ticks": 0,
+     "reason": "REASON: all slots match inventory",
+     "bad": [],
+     "text": "Q: look\nA: equine head R yes"
+    }
+   ]
+  }
+ },
+ "try-freeze-encoder": {
+  "log": [
+   "freeze-encoder step    1  loss 5.5671  (0s)",
+   "freeze-encoder step   80  loss 0.3249  (2s)",
+   "freeze-encoder step  160  loss 0.4125  (3s)",
+   "freeze-encoder step  240  loss 0.1847  (5s)",
+   "freeze-encoder step  320  loss 0.1719  (6s)",
+   "freeze-encoder step  400  loss 0.1133  (8s)",
+   "grade exact 0.141  species 1.000  region 0.266  side 1.000  lesion 0.500  lesion_fp 0.000  n 64",
+   "freeze-encoder exact 0.141  lesion 0.500  final_loss 0.1133"
+  ],
+  "value": {
+   "path": "/workspace/book2/code/ch46/artifacts/try-freeze.pt",
+   "final_loss": 0.11332204937934875,
+   "grade": {
+    "species": 1.0,
+    "region": 0.265625,
+    "side": 1.0,
+    "lesion": 0.5,
+    "exact": 0.140625,
+    "n": 64,
+    "lesion_fp_rate": 0.0,
+    "lesion_fn_rate": 1.0,
+    "lesion_absent": 32,
+    "lesion_fp": 0,
+    "lesion_fn": 32
+   }
+  }
+ },
+ "try-patch16": {
+  "log": [
+   "patch16 size 32  tokens 4",
+   "patch16 size 64  tokens 16",
+   "patch16 size 128  tokens 64",
+   "patch16 size 256  tokens 256",
+   "patch 16 at 64px is 16 visual tokens; the lab default, patch 8, is 64"
+  ],
+  "value": {
+   "rows": [
+    {
+     "size": 32,
+     "patch": 16,
+     "tokens": 4
+    },
+    {
+     "size": 64,
+     "patch": 16,
+     "tokens": 16
+    },
+    {
+     "size": 128,
+     "patch": 16,
+     "tokens": 64
+    },
+    {
+     "size": 256,
+     "patch": 16,
+     "tokens": 256
+    }
+   ]
+  }
+ },
+ "try-zero-projector": {
+  "log": [
+   "grade exact 0.000  species 0.000  region 0.000  side 0.000  lesion 0.500  lesion_fp 1.000  n 64",
+   "zero-projector exact 0.000  lesion_fp 1.000"
+  ],
+  "value": {
+   "species": 0.0,
+   "region": 0.0,
+   "side": 0.0,
+   "lesion": 0.5,
+   "exact": 0.0,
+   "n": 64,
+   "lesion_fp_rate": 1.0,
+   "lesion_fn_rate": 0.0,
+   "lesion_absent": 32,
+   "lesion_fp": 32,
+   "lesion_fn": 0
+  }
+ }
+}

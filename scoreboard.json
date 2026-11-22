@@ -7525,6 +7525,188 @@
   "note": "no haystack"
  },
  {
+  "chapter": 46,
+  "metric": "blank_exact",
+  "value": 0.015625,
+  "unit": "acc",
+  "note": "grounded model, image zeroed at decode"
+ },
+ {
+  "chapter": 46,
+  "metric": "freeze_exact",
+  "value": 0.140625,
+  "unit": "acc",
+  "note": "ViT frozen at random initialisation"
+ },
+ {
+  "chapter": 46,
+  "metric": "grounded_exact",
+  "value": 1.0,
+  "unit": "acc",
+  "note": "64 held-out plates, one of each visual cell, greedy decode"
+ },
+ {
+  "chapter": 46,
+  "metric": "grounded_final_loss",
+  "value": 0.0022,
+  "unit": "nll",
+  "note": ""
+ },
+ {
+  "chapter": 46,
+  "metric": "grounded_lesion",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 46,
+  "metric": "grounded_lesion_fp",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "false lesion on lesion-absent plates"
+ },
+ {
+  "chapter": 46,
+  "metric": "grounded_region",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 46,
+  "metric": "grounded_side",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 46,
+  "metric": "grounded_species",
+  "value": 1.0,
+  "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 46,
+  "metric": "hosted_agree",
+  "value": 24,
+  "unit": "count",
+  "note": "of 24 captions"
+ },
+ {
+  "chapter": 46,
+  "metric": "hosted_agree_rate",
+  "value": 1.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 46,
+  "metric": "hosted_cost_usd",
+  "value": 0.0,
+  "unit": "USD",
+  "note": "cached Grok judge"
+ },
+ {
+  "chapter": 46,
+  "metric": "inject_exact",
+  "value": 0.40625,
+  "unit": "acc",
+  "note": "captions always say lesion=yes"
+ },
+ {
+  "chapter": 46,
+  "metric": "inject_final_loss",
+  "value": 0.0005,
+  "unit": "nll",
+  "note": ""
+ },
+ {
+  "chapter": 46,
+  "metric": "inject_lesion_fp",
+  "value": 0.71875,
+  "unit": "rate",
+  "note": "injected model invents a lesion on empty plates"
+ },
+ {
+  "chapter": 46,
+  "metric": "params_encoder",
+  "value": 178816,
+  "unit": "params",
+  "note": "conv encoder plus two ViT blocks, 64px, patch 8"
+ },
+ {
+  "chapter": 46,
+  "metric": "params_lm",
+  "value": 108864,
+  "unit": "params",
+  "note": "byte-level Wren, d=64, two layers"
+ },
+ {
+  "chapter": 46,
+  "metric": "params_projector",
+  "value": 4096,
+  "unit": "params",
+  "note": "linear vision to language"
+ },
+ {
+  "chapter": 46,
+  "metric": "params_total",
+  "value": 291776,
+  "unit": "params",
+  "note": "tiny two-tower teaching VLM"
+ },
+ {
+  "chapter": 46,
+  "metric": "prior_exact",
+  "value": 0.015625,
+  "unit": "acc",
+  "note": "trained on blank images, graded on real plates"
+ },
+ {
+  "chapter": 46,
+  "metric": "prior_final_loss",
+  "value": 0.233,
+  "unit": "nll",
+  "note": ""
+ },
+ {
+  "chapter": 46,
+  "metric": "prior_lesion_fp",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 46,
+  "metric": "shuffle_exact",
+  "value": 0.015625,
+  "unit": "acc",
+  "note": "grounded model, pixels shuffled at decode"
+ },
+ {
+  "chapter": 46,
+  "metric": "shuffle_side",
+  "value": 0.84375,
+  "unit": "acc",
+  "note": "laterality after a spatial shuffle"
+ },
+ {
+  "chapter": 46,
+  "metric": "vis_tokens_64",
+  "value": 64,
+  "unit": "tokens",
+  "note": "64px plate, patch 8"
+ },
+ {
+  "chapter": 46,
+  "metric": "zero_proj_exact",
+  "value": 0.0,
+  "unit": "acc",
+  "note": "projector weights zeroed after grounded training"
+ },
+ {
   "chapter": 53,
   "metric": "awq_int4_g128_all",
   "value": 0.172,
