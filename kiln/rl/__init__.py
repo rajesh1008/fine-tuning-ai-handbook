@@ -43,3 +43,10 @@ from .monitors import (
     ratio_stats_clipped,
     truncated_weights,
 )
+
+from .cost_model import (
+    cost_row,
+    invert_behavior_lp,
+    prox_alpha,
+    prox_logp,
+)

@@ -1,0 +1,72 @@
+# A readable HybridFlow / verl starting point for Juno Dose (Chapter 36).
+# This file is not executed on the CPU-only box that produced the Wren
+# numbers in this chapter. Swap the model path, the Dose prompt file, and
+# the process_ok reward before launching on a GPU cluster. Token rates and
+# dollar figures used by kiln.rl.cost_model are assumptions, not quotes
+# from this config.
+hydra:
+  searchpath:
+    - file://verl/trainer/config
+
+defaults:
+  - ppo_trainer
+  - _self_
+
+trainer:
+  nnodes: 1
+  n_gpus_per_node: 8
+  total_epochs: 1
+  save_freq: 20
+  test_freq: 10
+  project_name: juniper-dose
+  experiment_name: dose-grpo-verl
+  logger:
+    - console
+
+data:
+  train_files: data/juno_dose_prompts.parquet
+  val_files: data/juno_dose_prompts_val.parquet
+  prompt_key: prompt
+  max_prompt_length: 256
+  max_response_length: 160
+  train_batch_size: 64
+  val_batch_size: 64
+
+actor_rollout_ref:
+  hybrid_engine: true
+  model:
+    path: checkpoints/juno-dose-sft
+    enable_gradient_checkpointing: true
+  actor:
+    ppo_mini_batch_size: 16
+    ppo_micro_batch_size_per_gpu: 4
+    clip_ratio: 0.2
+    entropy_coeff: 0.0
+    use_kl_loss: true
+    kl_loss_coef: 0.04
+    optim:
+      lr: 1.0e-6
+  rollout:
+    name: vllm
+    tensor_model_parallel_size: 1
+    gpu_memory_utilization: 0.6
+    temperature: 1.0
+    n: 4
+    # Official async bound: drop a sample more than this many trainer
+    # steps behind the current policy. Set 0 for a lockstep run.
+    max_staleness: 2
+  ref:
+    log_prob_micro_batch_size_per_gpu: 4
+
+algorithm:
+  adv_estimator: grpo
+  gamma: 1.0
+  lam: 1.0
+  kl_ctrl:
+    type: fixed
+    kl_coef: 0.04
+
+reward_model:
+  enable: false
+  # The live reward is process_ok from kiln.rewards.verifiers.dose, wired
+  # as a custom reward function in the launch script, not a learned RM.
