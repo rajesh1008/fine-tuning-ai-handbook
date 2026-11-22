@@ -1,0 +1,313 @@
+== YARN ==
+mid_anneal params 771,200  ctx 128
+held-out general bytes 39472
+  nll mid          raw         L= 64  3.5675
+  nll mid          raw         L= 96  3.2880
+  nll mid          raw         L=128  3.7245
+  nll mid          raw         L=160  3.6468
+  nll mid          raw         L=192  3.6620
+  nll mid          raw         L=224  3.8037
+  nll mid          raw         L=256  3.8835
+  nll mid          pi          L= 64  3.5675
+  nll mid          pi          L= 96  3.2880
+  nll mid          pi          L=128  3.7245
+  nll mid          pi          L=160  3.9858
+  nll mid          pi          L=192  4.5417
+  nll mid          pi          L=224  4.6337
+  nll mid          pi          L=256  4.9258
+  nll mid          ntk         L= 64  3.5675
+  nll mid          ntk         L= 96  3.2880
+  nll mid          ntk         L=128  3.7245
+  nll mid          ntk         L=160  3.6618
+  nll mid          ntk         L=192  3.6708
+  nll mid          ntk         L=224  3.8145
+  nll mid          ntk         L=256  3.8520
+  nll mid          yarn        L= 64  3.5675
+  nll mid          yarn        L= 96  3.2880
+  nll mid          yarn        L=128  3.7245
+  nll mid          yarn        L=160  3.7107
+  nll mid          yarn        L=192  3.8484
+  nll mid          yarn        L=224  4.0667
+  nll mid          yarn        L=256  4.2565
+  nll mid          yarn_inv_t  L= 64  3.5675
+  nll mid          yarn_inv_t  L= 96  3.2880
+  nll mid          yarn_inv_t  L=128  3.7245
+  nll mid          yarn_inv_t  L=160  3.7049
+  nll mid          yarn_inv_t  L=192  3.8456
+  nll mid          yarn_inv_t  L=224  4.0703
+  nll mid          yarn_inv_t  L=256  4.2797
+  needle mid          raw         acc=0.000  byL={'128': 0.0, '192': 0.0}
+== needle SFT at ctx 128 ==
+  needle128 step    1  loss 7.8542
+  needle128 step   40  loss 1.0182
+  needle128 step   80  loss 0.4750
+  needle128 step  120  loss 0.2859
+  needle sft128       raw         acc=0.000  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.0, '224': 0.0, '256': 0.0}
+  needle sft128       pi          acc=0.000  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.0, '224': 0.0, '256': 0.0}
+  needle sft128       ntk         acc=0.000  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.0, '224': 0.0, '256': 0.0}
+  needle sft128       yarn        acc=0.000  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.0, '224': 0.0, '256': 0.0}
+  needle sft128       yarn_inv_t  acc=0.000  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.0, '224': 0.0, '256': 0.0}
+  hop    sft128       raw         acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  hop    sft128       pi          acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  hop    sft128       ntk         acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  hop    sft128       yarn        acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  hop    sft128       yarn_inv_t  acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  nll sft128       raw         L= 64  3.8784
+  nll sft128       raw         L= 96  3.7853
+  nll sft128       raw         L=128  4.2662
+  nll sft128       raw         L=160  4.1406
+  nll sft128       raw         L=192  4.2052
+  nll sft128       raw         L=224  4.3394
+  nll sft128       raw         L=256  4.4153
+  nll sft128       pi          L= 64  3.8784
+  nll sft128       pi          L= 96  3.7853
+  nll sft128       pi          L=128  4.2662
+  nll sft128       pi          L=160  4.4604
+  nll sft128       pi          L=192  5.0654
+  nll sft128       pi          L=224  5.2848
+  nll sft128       pi          L=256  5.4216
+  nll sft128       ntk         L= 64  3.8784
+  nll sft128       ntk         L= 96  3.7853
+  nll sft128       ntk         L=128  4.2662
+  nll sft128       ntk         L=160  4.1560
+  nll sft128       ntk         L=192  4.1679
+  nll sft128       ntk         L=224  4.3306
+  nll sft128       ntk         L=256  4.3097
+  nll sft128       yarn        L= 64  3.8784
+  nll sft128       yarn        L= 96  3.7853
+  nll sft128       yarn        L=128  4.2662
+  nll sft128       yarn        L=160  4.1043
+  nll sft128       yarn        L=192  4.2344
+  nll sft128       yarn        L=224  4.5156
+  nll sft128       yarn        L=256  4.6771
+  nll sft128       yarn_inv_t  L= 64  3.8784
+  nll sft128       yarn_inv_t  L= 96  3.7853
+  nll sft128       yarn_inv_t  L=128  4.2662
+  nll sft128       yarn_inv_t  L=160  4.1141
+  nll sft128       yarn_inv_t  L=192  4.2539
+  nll sft128       yarn_inv_t  L=224  4.5555
+  nll sft128       yarn_inv_t  L=256  4.7384
+== YaRN fine-tune at ctx 192 ==
+  yarn192 step    1  loss 1.6444
+  yarn192 step   40  loss 0.6294
+  yarn192 step   80  loss 0.3749
+  needle yarn192      raw         acc=0.000  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.0, '224': 0.0, '256': 0.0}
+  needle yarn192      yarn        acc=0.000  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.0, '224': 0.0, '256': 0.0}
+  needle yarn192      yarn_inv_t  acc=0.000  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.0, '224': 0.0, '256': 0.0}
+  needle yarn192      pi          acc=0.000  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.0, '224': 0.0, '256': 0.0}
+  hop    yarn192      raw         acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  hop    yarn192      yarn        acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  hop    yarn192      yarn_inv_t  acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  hop    yarn192      pi          acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  nll yarn192      raw         L= 64  4.0992
+  nll yarn192      raw         L= 96  4.2065
+  nll yarn192      raw         L=128  4.5671
+  nll yarn192      raw         L=160  4.4803
+  nll yarn192      raw         L=192  4.4891
+  nll yarn192      raw         L=224  4.6182
+  nll yarn192      raw         L=256  4.6377
+  nll yarn192      pi          L= 64  4.0992
+  nll yarn192      pi          L= 96  4.2065
+  nll yarn192      pi          L=128  4.5671
+  nll yarn192      pi          L=160  4.6293
+  nll yarn192      pi          L=192  5.0615
+  nll yarn192      pi          L=224  5.3671
+  nll yarn192      pi          L=256  5.4699
+  nll yarn192      ntk         L= 64  4.0992
+  nll yarn192      ntk         L= 96  4.2065
+  nll yarn192      ntk         L=128  4.5671
+  nll yarn192      ntk         L=160  4.5031
+  nll yarn192      ntk         L=192  4.4990
+  nll yarn192      ntk         L=224  4.6430
+  nll yarn192      ntk         L=256  4.6018
+  nll yarn192      yarn        L= 64  4.0992
+  nll yarn192      yarn        L= 96  4.2065
+  nll yarn192      yarn        L=128  4.5671
+  nll yarn192      yarn        L=160  4.4113
+  nll yarn192      yarn        L=192  4.4501
+  nll yarn192      yarn        L=224  4.6829
+  nll yarn192      yarn        L=256  4.7674
+  nll yarn192      yarn_inv_t  L= 64  4.0992
+  nll yarn192      yarn_inv_t  L= 96  4.2065
+  nll yarn192      yarn_inv_t  L=128  4.5671
+  nll yarn192      yarn_inv_t  L=160  4.4233
+  nll yarn192      yarn_inv_t  L=192  4.4673
+  nll yarn192      yarn_inv_t  L=224  4.7309
+  nll yarn192      yarn_inv_t  L=256  4.8300
+yarn done
+== CHOICE ==
+  choice held     mid        raw         acc=0.000  byL={'128': 0.0, '192': 0.0}
+  choice held     sft128     raw         acc=0.167  byL={'96': 0.0, '128': 0.3333, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice held     sft128     pi          acc=0.111  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice held     sft128     ntk         acc=0.167  byL={'96': 0.0, '128': 0.3333, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice held     sft128     yarn        acc=0.167  byL={'96': 0.0, '128': 0.3333, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice held     sft128     yarn_inv_t  acc=0.111  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice indist   sft128     raw         acc=0.111  byL={'96': 0.3333, '128': 0.0, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.0}
+  choice indist   sft128     pi          acc=0.111  byL={'96': 0.3333, '128': 0.0, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.0}
+  choice indist   sft128     ntk         acc=0.056  byL={'96': 0.0, '128': 0.0, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.0}
+  choice indist   sft128     yarn        acc=0.111  byL={'96': 0.3333, '128': 0.0, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.0}
+  choice indist   sft128     yarn_inv_t  acc=0.167  byL={'96': 0.3333, '128': 0.0, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice hop      sft128     raw         acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  choice hop      sft128     pi          acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  choice hop      sft128     ntk         acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  choice hop      sft128     yarn        acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  choice hop      sft128     yarn_inv_t  acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  choice held     yarn192    raw         acc=0.167  byL={'96': 0.0, '128': 0.3333, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice held     yarn192    yarn        acc=0.167  byL={'96': 0.0, '128': 0.3333, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice held     yarn192    yarn_inv_t  acc=0.167  byL={'96': 0.0, '128': 0.3333, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice held     yarn192    pi          acc=0.167  byL={'96': 0.0, '128': 0.3333, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice indist   yarn192    raw         acc=0.222  byL={'96': 0.3333, '128': 0.0, '160': 0.3333, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice indist   yarn192    yarn        acc=0.222  byL={'96': 0.0, '128': 0.0, '160': 0.3333, '192': 0.3333, '224': 0.0, '256': 0.6667}
+  choice indist   yarn192    yarn_inv_t  acc=0.167  byL={'96': 0.0, '128': 0.0, '160': 0.3333, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  choice indist   yarn192    pi          acc=0.167  byL={'96': 0.3333, '128': 0.3333, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.0}
+  choice hop      yarn192    raw         acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  choice hop      yarn192    yarn        acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  choice hop      yarn192    yarn_inv_t  acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+  choice hop      yarn192    pi          acc=0.000  byL={'128': 0.0, '160': 0.0, '192': 0.0, '256': 0.0}
+choice done
+== FACT NEEDLE ==
+  short cloze raw         acc=0.938
+  fact mid        raw         acc=0.850  byL={'64': 1.0, '96': 1.0, '128': 0.6667, '160': 1.0, '192': 0.6667, '224': 1.0, '256': 0.6667}
+  fact mid        pi          acc=0.150  byL={'64': 0.0, '96': 0.3333, '128': 0.0, '160': 0.0, '192': 0.3333, '224': 0.0, '256': 0.3333}
+  fact mid        ntk         acc=0.800  byL={'64': 1.0, '96': 1.0, '128': 0.6667, '160': 1.0, '192': 1.0, '224': 0.6667, '256': 0.3333}
+  fact mid        yarn        acc=0.500  byL={'64': 0.5, '96': 1.0, '128': 0.0, '160': 0.3333, '192': 0.6667, '224': 0.6667, '256': 0.3333}
+  fact mid        yarn_inv_t  acc=0.550  byL={'64': 0.5, '96': 1.0, '128': 0.0, '160': 1.0, '192': 0.6667, '224': 0.6667, '256': 0.0}
+fact done
+== FACT NEEDLE ==
+  short cloze raw         acc=0.938
+  fact mid        raw         acc=0.850  byL={'64': 1.0, '96': 1.0, '128': 0.6667, '160': 1.0, '192': 0.6667, '224': 1.0, '256': 0.6667}
+  fact mid        pi          acc=0.600  byL={'64': 1.0, '96': 1.0, '128': 0.6667, '160': 0.3333, '192': 0.6667, '224': 0.3333, '256': 0.3333}
+  fact mid        ntk         acc=0.800  byL={'64': 1.0, '96': 1.0, '128': 0.6667, '160': 1.0, '192': 1.0, '224': 0.6667, '256': 0.3333}
+  fact mid        yarn        acc=0.700  byL={'64': 1.0, '96': 1.0, '128': 0.6667, '160': 1.0, '192': 0.6667, '224': 0.3333, '256': 0.3333}
+  fact mid        yarn_inv_t  acc=0.750  byL={'64': 1.0, '96': 1.0, '128': 0.6667, '160': 1.0, '192': 1.0, '224': 0.3333, '256': 0.3333}
+fact done
+== FACT NEEDLE ==
+  short cloze raw         acc=0.938
+  fact mid        raw         acc=0.774  byL={'64': 0.8, '96': 0.875, '128': 0.875, '160': 0.9167, '192': 0.75, '224': 0.5417, '256': 0.6667}
+  fact mid        pi          acc=0.541  byL={'64': 0.8, '96': 0.875, '128': 0.875, '160': 0.5833, '192': 0.4167, '224': 0.2083, '256': 0.125}
+  fact mid        ntk         acc=0.837  byL={'64': 0.8, '96': 0.875, '128': 0.875, '160': 0.875, '192': 0.8333, '224': 0.875, '256': 0.7083}
+  fact mid        yarn        acc=0.648  byL={'64': 0.8, '96': 0.875, '128': 0.875, '160': 0.875, '192': 0.5833, '224': 0.2083, '256': 0.375}
+  fact mid        yarn_inv_t  acc=0.679  byL={'64': 0.8, '96': 0.875, '128': 0.875, '160': 0.9167, '192': 0.7083, '224': 0.25, '256': 0.375}
+fact done
+== MOE ==
+upcycle params 2,395,264  dense 771,200  route max=0.287 H=1.000
+== dense control ==
+  dense step    1  loss 7.8542
+  dense step   40  loss 1.0182
+  dense step   80  loss 0.4750
+  dense step  120  loss 0.2859
+  probe dense            needle_acc=0.000
+== MoE with balance loss ==
+  balanced step    1  loss 7.8644
+  balanced step   40  loss 0.9957
+  balanced step   80  loss 0.4776
+  balanced step  120  loss 0.3875
+  probe balanced         needle_acc=0.000
+  route balanced         max=0.297 min=0.220 H=1.000 dead=0 collapsed=False
+== MoE without balance loss ==
+  nobalance step    1  loss 7.8542
+  nobalance step   40  loss 0.8820
+  nobalance step   80  loss 0.5136
+  nobalance step  120  loss 0.2642
+  probe nobalance        needle_acc=0.000
+  route nobalance        max=0.272 min=0.217 H=1.000 dead=0 collapsed=False
+== injected failure: inverted balance loss ==
+  inv_aux step    1  loss 7.8439
+  inv_aux step   40  loss 0.9404
+  inv_aux step   80  loss 0.3892
+== MOE ==
+upcycle params 2,395,264  dense 771,200  route max=0.287 H=1.000
+== dense control ==
+  dense step    1  loss 7.8542
+  dense step   40  loss 1.0182
+  dense step   80  loss 0.4750
+  dense step  120  loss 0.2859
+  probe dense            needle_acc=0.000
+== MoE with balance loss ==
+  balanced step    1  loss 7.8644
+  balanced step   40  loss 0.9957
+  balanced step   80  loss 0.4776
+  balanced step  120  loss 0.3875
+  probe balanced         needle_acc=0.000
+  route balanced         max=0.297 min=0.220 H=1.000 dead=0 collapsed=False
+== MoE without balance loss ==
+  nobalance step    1  loss 7.8542
+  nobalance step   40  loss 0.8820
+  nobalance step   80  loss 0.5136
+  nobalance step  120  loss 0.2642
+  probe nobalance        needle_acc=0.000
+  route nobalance        max=0.272 min=0.217 H=1.000 dead=0 collapsed=False
+== injected failure: inverted balance loss ==
+  inv_aux step    1  loss 7.8439
+  inv_aux step   40  loss 0.9404
+  inv_aux step   80  loss 0.3892
+  inv_aux step  120  loss 0.2109
+  probe inv_aux          needle_acc=0.000
+  route inv_aux          max=0.278 min=0.214 H=1.000 dead=0 collapsed=False
+== LoRA lora_experts ==
+  wrapped 48  trainable 184,320  frac 0.0715
+  lora_experts step    1  loss 7.8644
+  lora_experts step   40  loss 5.4418
+  lora_experts step   80  loss 3.6685
+  lora_experts step  120  loss 2.3020
+  probe lora_experts     needle_acc=0.000
+  route lora_experts     max=0.281 min=0.183 H=1.000 dead=0 collapsed=False
+== LoRA lora_router ==
+  wrapped 4  trainable 4,224  frac 0.0018
+  lora_router step    1  loss 7.8644
+  lora_router step   40  loss 9.5359
+  lora_router step   80  loss 8.4983
+  lora_router step  120  loss 8.8424
+  probe lora_router      needle_acc=0.000
+  route lora_router      max=0.255 min=0.245 H=1.000 dead=0 collapsed=False
+== LoRA lora_both ==
+  wrapped 52  trainable 188,544  frac 0.0730
+  lora_both step    1  loss 7.8644
+  lora_both step   40  loss 5.4019
+  lora_both step   80  loss 3.7334
+  lora_both step  120  loss 2.3518
+  probe lora_both        needle_acc=0.000
+  route lora_both        max=0.284 min=0.188 H=1.000 dead=0 collapsed=False
+== LoRA lora_attn ==
+  wrapped 12  trainable 24,576  frac 0.0102
+  lora_attn step    1  loss 7.8644
+  lora_attn step   40  loss 6.2923
+  lora_attn step   80  loss 4.2261
+  lora_attn step  120  loss 2.8860
+  probe lora_attn        needle_acc=0.000
+  route lora_attn        max=0.302 min=0.177 H=1.000 dead=0 collapsed=False
+moe done
+== COLLAPSE ==
+  router_bal trainable router params 2,048  coef=0.05
+  router_bal step    1  loss 7.9054
+  router_bal step   40  loss 9.5759
+  router_bal step   80  loss 8.5383
+  router_bal step  120  loss 8.8824
+  router_bal step  160  loss 9.5758
+  router_bal step  200  loss 8.5383
+  route router_bal         max=0.273 min=0.229 H=1.000 dead=0 collapsed=False
+  router_zero trainable router params 2,048  coef=0.0
+  router_zero step    1  loss 7.8542
+  router_zero step   40  loss 9.5258
+  router_zero step   80  loss 8.4882
+  router_zero step  120  loss 8.8324
+  router_zero step  160  loss 9.5258
+  router_zero step  200  loss 8.4882
+  route router_zero        max=0.286 min=0.193 H=1.000 dead=0 collapsed=False
+  router_inv trainable router params 2,048  coef=-0.05
+  router_inv step    1  loss 7.8029
+  router_inv step   40  loss 9.4577
+  router_inv step   80  loss 8.4090
+  router_inv step  120  loss 8.7469
+  router_inv step  160  loss 9.4351
+  router_inv step  200  loss 8.3961
+  route router_inv         max=0.379 min=0.010 H=0.877 dead=1 collapsed=False
+  router_inv_strong trainable router params 2,048  coef=-0.2
+  router_inv_strong step    1  loss 7.6492
+  router_inv_strong step   40  loss 9.2532
+  router_inv_strong step   80  loss 8.1712
+  router_inv_strong step  120  loss 8.4904
+  router_inv_strong step  160  loss 9.1628
+  router_inv_strong step  200  loss 8.1196
+  route router_inv_strong  max=0.379 min=0.010 H=0.877 dead=1 collapsed=False
+collapse done

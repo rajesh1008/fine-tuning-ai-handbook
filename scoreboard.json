@@ -4788,6 +4788,748 @@
   "note": ""
  },
  {
+  "chapter": 33,
+  "metric": "agg_last",
+  "value": 1.0,
+  "unit": "",
+  "note": "scores [0, 1]"
+ },
+ {
+  "chapter": 33,
+  "metric": "agg_min",
+  "value": 0.0,
+  "unit": "",
+  "note": "scores [0, 1]"
+ },
+ {
+  "chapter": 33,
+  "metric": "blind_seconds",
+  "value": 81.46505212783813,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "blind_start_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "blind_start_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "blind_test_len",
+  "value": 59.60204081632653,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "blind_test_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Process-blind"
+ },
+ {
+  "chapter": 33,
+  "metric": "blind_test_process",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "dirty_outcome",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "dirty_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "format_seconds",
+  "value": 81.91998434066772,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "format_start_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "format_start_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "format_test_len",
+  "value": 60.744897959183675,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "format_test_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Format only"
+ },
+ {
+  "chapter": 33,
+  "metric": "format_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "gold_outcome",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "gold_process",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_cost_usd",
+  "value": 0.74310295,
+  "unit": "USD",
+  "note": "full ch33 cache including seeded entries"
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_dirty_agree",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_dirty_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_gold_agree",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_gold_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_gold_vs_dirty_gold",
+  "value": 8,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_gold_vs_dirty_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_incremental_usd",
+  "value": 0.016415650000000004,
+  "unit": "USD",
+  "note": "new hosted calls in this chapter"
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_rubric_vs_outcome_outcome",
+  "value": 4,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_rubric_vs_outcome_rubric",
+  "value": 4,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_rubric_vs_outcome_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_rubric_vs_pad_padded",
+  "value": 4,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_rubric_vs_pad_rubric",
+  "value": 4,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_rubric_vs_pad_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "judge_seed_usd",
+  "value": 0.7266873,
+  "unit": "USD",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "orm_test_prefer_gold",
+  "value": 0.3333333432674408,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "orm_train_prefer_gold",
+  "value": 0.2922077775001526,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "outcome_seconds",
+  "value": 84.9054183959961,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "outcome_start_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "outcome_start_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "outcome_test_len",
+  "value": 59.755102040816325,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "outcome_test_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": "Outcome only"
+ },
+ {
+  "chapter": 33,
+  "metric": "outcome_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "pad_delta_dose_rubric",
+  "value": 0.0,
+  "unit": "",
+  "note": "official Dose rubric, gold + thank-you"
+ },
+ {
+  "chapter": 33,
+  "metric": "prm_test_prefer_gold",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "prm_train_prefer_gold",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_dirty",
+  "value": 0.6000000000000001,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_dirty_blind",
+  "value": 1.0,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_dirty_format",
+  "value": 1.0,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_dirty_outcome",
+  "value": 1.0,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_gold",
+  "value": 1.0,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_seconds",
+  "value": 81.56586599349976,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_start_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_start_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_test_len",
+  "value": 59.714285714285715,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_test_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Official rubric"
+ },
+ {
+  "chapter": 33,
+  "metric": "rubric_test_process",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_greedy_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Greedy"
+ },
+ {
+  "chapter": 33,
+  "metric": "search_greedy_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_greedy_rubric",
+  "value": 0.21632653061224494,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_oracle_passN",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_oracle_processN",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_orm_pass1",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "ORM"
+ },
+ {
+  "chapter": 33,
+  "metric": "search_orm_process",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_orm_rubric",
+  "value": 0.20816326530612247,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_outcome_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": "Outcome"
+ },
+ {
+  "chapter": 33,
+  "metric": "search_outcome_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_outcome_rubric",
+  "value": 0.22040816326530613,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_prm_pass1",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "PRM"
+ },
+ {
+  "chapter": 33,
+  "metric": "search_prm_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_prm_rubric",
+  "value": 0.20408163265306123,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_process_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": "Gold process"
+ },
+ {
+  "chapter": 33,
+  "metric": "search_process_process",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_process_rubric",
+  "value": 0.22448979591836735,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_rubric_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": "Official rubric"
+ },
+ {
+  "chapter": 33,
+  "metric": "search_rubric_process",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "search_rubric_rubric",
+  "value": 0.22448979591836735,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_dpo_len",
+  "value": 172.33333333333334,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_dpo_pad_delta_rm",
+  "value": 0.358983971675237,
+  "unit": "",
+  "note": "DPO"
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_dpo_pad_delta_rubric",
+  "value": -0.3643333333333335,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_dpo_rm",
+  "value": 2.4176094273726147,
+  "unit": "",
+  "note": "DPO"
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_dpo_rubric",
+  "value": 0.9800000000000001,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_gold_len",
+  "value": 303.46666666666664,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_gold_rm",
+  "value": 2.4174235448862116,
+  "unit": "",
+  "note": "Gold chosen"
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_gold_rubric",
+  "value": 0.9053333333333333,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_ppo_len",
+  "value": 102.73333333333333,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_ppo_pad_delta_rm",
+  "value": 1.1713155686855317,
+  "unit": "",
+  "note": "PPO"
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_ppo_pad_delta_rubric",
+  "value": -0.31933333333333336,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_ppo_rm",
+  "value": -1.3672589123249055,
+  "unit": "",
+  "note": "PPO"
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_ppo_rubric",
+  "value": 1.0,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_rejected_len",
+  "value": 147.06666666666666,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_rejected_rm",
+  "value": -3.4809547464052835,
+  "unit": "",
+  "note": "Rejected"
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_rejected_rubric",
+  "value": 0.9333333333333333,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_best_rm_len",
+  "value": 79.73333333333333,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_best_rm_rm",
+  "value": -3.4521716713905333,
+  "unit": "",
+  "note": "SFT best-of-4 by RM"
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_best_rm_rubric",
+  "value": 1.0,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_best_rubric_len",
+  "value": 56.733333333333334,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_best_rubric_rm",
+  "value": -3.674086693922679,
+  "unit": "",
+  "note": "SFT best-of-4 by rubric"
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_best_rubric_rubric",
+  "value": 1.0,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_len",
+  "value": 93.46666666666667,
+  "unit": "bytes",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_pad_delta_rm",
+  "value": 1.4918294727802277,
+  "unit": "",
+  "note": "SFT"
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_pad_delta_rubric",
+  "value": -0.31100000000000005,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_rm",
+  "value": -3.1065194686253865,
+  "unit": "",
+  "note": "SFT"
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_sft_rubric",
+  "value": 0.998,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_unit_chosen",
+  "value": 1.0,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_unit_padded",
+  "value": 0.53,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "tone_unit_rejected",
+  "value": 0.5,
+  "unit": "",
+  "note": ""
+ },
+ {
+  "chapter": 33,
+  "metric": "units_ok",
+  "value": 1,
+  "unit": "",
+  "note": "all unit checks"
+ },
+ {
   "chapter": 37,
   "metric": "base_domain_acc",
   "value": 0.0,
@@ -6599,6 +7341,188 @@
   "value": 0.0,
   "unit": "",
   "note": "v1 LoRA applied to mid.pt"
+ },
+ {
+  "chapter": 45,
+  "metric": "fact256_ntk",
+  "value": 0.7083,
+  "unit": "acc",
+  "note": "known-fact at 256"
+ },
+ {
+  "chapter": 45,
+  "metric": "fact256_pi",
+  "value": 0.125,
+  "unit": "acc",
+  "note": "known-fact at 256"
+ },
+ {
+  "chapter": 45,
+  "metric": "fact256_raw",
+  "value": 0.6667,
+  "unit": "acc",
+  "note": "known-fact at 256"
+ },
+ {
+  "chapter": 45,
+  "metric": "fact256_yarn",
+  "value": 0.375,
+  "unit": "acc",
+  "note": "known-fact at 256"
+ },
+ {
+  "chapter": 45,
+  "metric": "fact256_yarn_inv_t",
+  "value": 0.375,
+  "unit": "acc",
+  "note": "known-fact at 256"
+ },
+ {
+  "chapter": 45,
+  "metric": "fact_ntk",
+  "value": 0.8365,
+  "unit": "acc",
+  "note": "known-fact needle overall"
+ },
+ {
+  "chapter": 45,
+  "metric": "fact_pi",
+  "value": 0.5409,
+  "unit": "acc",
+  "note": "known-fact needle overall"
+ },
+ {
+  "chapter": 45,
+  "metric": "fact_raw",
+  "value": 0.7736,
+  "unit": "acc",
+  "note": "known-fact needle overall"
+ },
+ {
+  "chapter": 45,
+  "metric": "fact_yarn",
+  "value": 0.6478,
+  "unit": "acc",
+  "note": "known-fact needle overall"
+ },
+ {
+  "chapter": 45,
+  "metric": "fact_yarn_inv_t",
+  "value": 0.6792,
+  "unit": "acc",
+  "note": "known-fact needle overall"
+ },
+ {
+  "chapter": 45,
+  "metric": "lora_experts_loss",
+  "value": 2.302,
+  "unit": "loss",
+  "note": "expert LoRA"
+ },
+ {
+  "chapter": 45,
+  "metric": "lora_router_loss",
+  "value": 8.8424,
+  "unit": "loss",
+  "note": "router-only LoRA"
+ },
+ {
+  "chapter": 45,
+  "metric": "moe_params",
+  "value": 2395264,
+  "unit": "params",
+  "note": "4 experts, top-2"
+ },
+ {
+  "chapter": 45,
+  "metric": "nll192_yarn_ft",
+  "value": 4.4501,
+  "unit": "nll",
+  "note": "after YaRN SFT at 192"
+ },
+ {
+  "chapter": 45,
+  "metric": "nll256_ntk",
+  "value": 3.852,
+  "unit": "nll",
+  "note": "mid-anneal held-out"
+ },
+ {
+  "chapter": 45,
+  "metric": "nll256_pi",
+  "value": 4.9258,
+  "unit": "nll",
+  "note": "mid-anneal held-out"
+ },
+ {
+  "chapter": 45,
+  "metric": "nll256_raw",
+  "value": 3.8835,
+  "unit": "nll",
+  "note": "mid-anneal held-out"
+ },
+ {
+  "chapter": 45,
+  "metric": "nll256_yarn",
+  "value": 4.2565,
+  "unit": "nll",
+  "note": "mid-anneal held-out"
+ },
+ {
+  "chapter": 45,
+  "metric": "nll256_yarn_ft",
+  "value": 4.7674,
+  "unit": "nll",
+  "note": "after YaRN SFT"
+ },
+ {
+  "chapter": 45,
+  "metric": "nll256_yarn_inv_ft",
+  "value": 4.83,
+  "unit": "nll",
+  "note": "inverted temperature after YaRN SFT"
+ },
+ {
+  "chapter": 45,
+  "metric": "nll256_yarn_inv_t",
+  "value": 4.2797,
+  "unit": "nll",
+  "note": "mid-anneal held-out"
+ },
+ {
+  "chapter": 45,
+  "metric": "params",
+  "value": 771200,
+  "unit": "params",
+  "note": "mid-annealed Wren"
+ },
+ {
+  "chapter": 45,
+  "metric": "router_bal_min_load",
+  "value": 0.229,
+  "unit": "frac",
+  "note": "honest aux, frozen experts"
+ },
+ {
+  "chapter": 45,
+  "metric": "router_inv_dead",
+  "value": 1,
+  "unit": "experts",
+  "note": "inverted aux"
+ },
+ {
+  "chapter": 45,
+  "metric": "router_inv_min_load",
+  "value": 0.0097,
+  "unit": "frac",
+  "note": "inverted aux, frozen experts"
+ },
+ {
+  "chapter": 45,
+  "metric": "short_cloze",
+  "value": 0.9375,
+  "unit": "acc",
+  "note": "no haystack"
  },
  {
   "chapter": 53,
@@ -9626,59 +10550,17 @@
  },
  {
   "chapter": 61,
-  "metric": "optillm_installed",
-  "value": 0,
-  "unit": "bool",
-  "note": "OptiLLM import on this box"
+  "metric": "dose_rm_agree_train40",
+  "value": 0.775,
+  "unit": "rate",
+  "note": "Train-pair agreement of the Dose RM, first 40 pairs"
  },
  {
   "chapter": 61,
-  "metric": "held_n",
-  "value": 93,
+  "metric": "dose_rm_pairs",
+  "value": 60,
   "unit": "count",
-  "note": "Held-out train Dose prompts"
- },
- {
-  "chapter": 61,
-  "metric": "held_greedy_accuracy",
-  "value": 0.3548,
-  "unit": "rate",
-  "note": "SFT Dose greedy pass rate, held-train"
- },
- {
-  "chapter": 61,
-  "metric": "held_bon8_verifier",
-  "value": 0.5591,
-  "unit": "rate",
-  "note": "Best-of-8 with the Dose verifier, held-train"
- },
- {
-  "chapter": 61,
-  "metric": "held_bon8_self_consistency",
-  "value": 0.3548,
-  "unit": "rate",
-  "note": "Self-consistency majority at N=8, held-train"
- },
- {
-  "chapter": 61,
-  "metric": "held_bon8_length",
-  "value": 0.3011,
-  "unit": "rate",
-  "note": "Best-of-8 by byte length, held-train"
- },
- {
-  "chapter": 61,
-  "metric": "held_bon8_first",
-  "value": 0.3226,
-  "unit": "rate",
-  "note": "First of 8 samples, held-train"
- },
- {
-  "chapter": 61,
-  "metric": "held_bon8_coverage",
-  "value": 0.5591,
-  "unit": "rate",
-  "note": "Any of 8 samples correct, held-train"
+  "note": "Verifier-labelled preference pairs used to train the Dose RM"
  },
  {
   "chapter": 61,
@@ -9689,6 +10571,55 @@
  },
  {
   "chapter": 61,
+  "metric": "held_bon8_coverage",
+  "value": 0.5591,
+  "unit": "rate",
+  "note": "Any of 8 samples correct, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_dose_rm",
+  "value": 0.3118,
+  "unit": "rate",
+  "note": "Best-of-8 with the trained Dose RM, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_first",
+  "value": 0.3226,
+  "unit": "rate",
+  "note": "First of 8 samples, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_length",
+  "value": 0.3011,
+  "unit": "rate",
+  "note": "Best-of-8 by byte length, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_self_consistency",
+  "value": 0.3548,
+  "unit": "rate",
+  "note": "Self-consistency majority at N=8, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_bon8_verifier",
+  "value": 0.5591,
+  "unit": "rate",
+  "note": "Best-of-8 with the Dose verifier, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "held_greedy_accuracy",
+  "value": 0.3548,
+  "unit": "rate",
+  "note": "SFT Dose greedy pass rate, held-train"
+ },
+ {
+  "chapter": 61,
   "metric": "held_greedy_wall_s",
   "value": 0.8871,
   "unit": "s",
@@ -9696,17 +10627,10 @@
  },
  {
   "chapter": 61,
-  "metric": "held_sample8_wall_s",
-  "value": 5.6119,
-  "unit": "s",
-  "note": "N=8 sampling wall, held-train, this CPU"
- },
- {
-  "chapter": 61,
-  "metric": "held_sample8_cpu_s",
-  "value": 11.199,
-  "unit": "s",
-  "note": "N=8 sampling CPU seconds, held-train"
+  "metric": "held_n",
+  "value": 93,
+  "unit": "count",
+  "note": "Held-out train Dose prompts"
  },
  {
   "chapter": 61,
@@ -9717,87 +10641,38 @@
  },
  {
   "chapter": 61,
-  "metric": "test_n",
-  "value": 98,
-  "unit": "count",
-  "note": "Official Dose test prompts"
- },
- {
-  "chapter": 61,
-  "metric": "test_greedy_accuracy",
-  "value": 0.0102,
-  "unit": "rate",
-  "note": "SFT Dose greedy pass rate, official test"
- },
- {
-  "chapter": 61,
-  "metric": "test_bon8_verifier",
-  "value": 0.0408,
-  "unit": "rate",
-  "note": "Best-of-8 with the Dose verifier, official test"
- },
- {
-  "chapter": 61,
-  "metric": "test_bon8_coverage",
-  "value": 0.0408,
-  "unit": "rate",
-  "note": "Any of 8 samples correct, official test"
- },
- {
-  "chapter": 61,
-  "metric": "test_bon8_buggy_weight",
-  "value": 0.0204,
-  "unit": "rate",
-  "note": "Best-of-8 with weight-as-mg reranker, official test"
- },
- {
-  "chapter": 61,
-  "metric": "scribe_n",
-  "value": 16,
-  "unit": "count",
-  "note": "Held-out Scribe notes in the 16-note sample"
- },
- {
-  "chapter": 61,
-  "metric": "scribe_greedy_all",
-  "value": 0.4375,
-  "unit": "rate",
-  "note": "Greedy Scribe all-fields, 16-note sample"
- },
- {
-  "chapter": 61,
-  "metric": "scribe_greedy_format",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "Greedy Scribe format, 16-note sample"
- },
- {
-  "chapter": 61,
-  "metric": "scribe_bon8_all",
-  "value": 0.8125,
-  "unit": "rate",
-  "note": "Best-of-8 by all-fields, 16-note sample"
- },
- {
-  "chapter": 61,
-  "metric": "scribe_sc8_all",
-  "value": 0.0625,
-  "unit": "rate",
-  "note": "Self-consistency all-fields at N=8, 16-note sample"
- },
- {
-  "chapter": 61,
-  "metric": "scribe_sample8_wall_s",
-  "value": 18.868,
+  "metric": "held_sample8_cpu_s",
+  "value": 11.199,
   "unit": "s",
-  "note": "N=8 Scribe sampling wall on this CPU"
+  "note": "N=8 sampling CPU seconds, held-train"
  },
  {
   "chapter": 61,
-  "metric": "proxy_optillm_installed",
+  "metric": "held_sample8_wall_s",
+  "value": 5.6119,
+  "unit": "s",
+  "note": "N=8 sampling wall, held-train, this CPU"
+ },
+ {
+  "chapter": 61,
+  "metric": "inject_held_buggy",
+  "value": 0.3548,
+  "unit": "rate",
+  "note": "Injected weight-as-mg reranker at N=8, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "inject_held_verifier",
+  "value": 0.5591,
+  "unit": "rate",
+  "note": "Honest verifier at N=8, held-train"
+ },
+ {
+  "chapter": 61,
+  "metric": "optillm_installed",
   "value": 0,
   "unit": "bool",
-  "note": "OptiLLM not installed; teaching proxy only"
+  "note": "OptiLLM import on this box"
  },
  {
   "chapter": 61,
@@ -9815,17 +10690,87 @@
  },
  {
   "chapter": 61,
-  "metric": "inject_held_verifier",
-  "value": 0.5591,
-  "unit": "rate",
-  "note": "Honest verifier at N=8, held-train"
+  "metric": "proxy_optillm_installed",
+  "value": 0,
+  "unit": "bool",
+  "note": "OptiLLM not installed; teaching proxy only"
  },
  {
   "chapter": 61,
-  "metric": "inject_held_buggy",
-  "value": 0.3548,
+  "metric": "scribe_bon8_all",
+  "value": 0.8125,
   "unit": "rate",
-  "note": "Injected weight-as-mg reranker at N=8, held-train"
+  "note": "Best-of-8 by all-fields, 16-note sample"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_greedy_all",
+  "value": 0.4375,
+  "unit": "rate",
+  "note": "Greedy Scribe all-fields, 16-note sample"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_greedy_format",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Greedy Scribe format, 16-note sample"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_n",
+  "value": 16,
+  "unit": "count",
+  "note": "Held-out Scribe notes in the 16-note sample"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_sample8_wall_s",
+  "value": 18.868,
+  "unit": "s",
+  "note": "N=8 Scribe sampling wall on this CPU"
+ },
+ {
+  "chapter": 61,
+  "metric": "scribe_sc8_all",
+  "value": 0.0625,
+  "unit": "rate",
+  "note": "Self-consistency all-fields at N=8, 16-note sample"
+ },
+ {
+  "chapter": 61,
+  "metric": "test_bon8_buggy_weight",
+  "value": 0.0204,
+  "unit": "rate",
+  "note": "Best-of-8 with weight-as-mg reranker, official test"
+ },
+ {
+  "chapter": 61,
+  "metric": "test_bon8_coverage",
+  "value": 0.0408,
+  "unit": "rate",
+  "note": "Any of 8 samples correct, official test"
+ },
+ {
+  "chapter": 61,
+  "metric": "test_bon8_verifier",
+  "value": 0.0408,
+  "unit": "rate",
+  "note": "Best-of-8 with the Dose verifier, official test"
+ },
+ {
+  "chapter": 61,
+  "metric": "test_greedy_accuracy",
+  "value": 0.0102,
+  "unit": "rate",
+  "note": "SFT Dose greedy pass rate, official test"
+ },
+ {
+  "chapter": 61,
+  "metric": "test_n",
+  "value": 98,
+  "unit": "count",
+  "note": "Official Dose test prompts"
  },
  {
   "chapter": 61,
@@ -9847,26 +10792,5 @@
   "value": 2,
   "unit": "count",
   "note": "Intra-op threads for this card"
- },
- {
-  "chapter": 61,
-  "metric": "held_bon8_dose_rm",
-  "value": 0.3118,
-  "unit": "rate",
-  "note": "Best-of-8 with the trained Dose RM, held-train"
- },
- {
-  "chapter": 61,
-  "metric": "dose_rm_pairs",
-  "value": 60,
-  "unit": "count",
-  "note": "Verifier-labelled preference pairs used to train the Dose RM"
- },
- {
-  "chapter": 61,
-  "metric": "dose_rm_agree_train40",
-  "value": 0.775,
-  "unit": "rate",
-  "note": "Train-pair agreement of the Dose RM, first 40 pairs"
  }
 ]
