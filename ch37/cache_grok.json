@@ -1,0 +1,67 @@
+{
+"4f84aa11f794bd82e9bd": {
+"text": "**JVP-RED** is Juniper Veterinary Partners' internal house code for a **Do Not Resuscitate (DNR)** / euthanasia directive.",
+"ticks": 2043500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"568ad71c7e1f32b5b40c": {
+"text": "**JVP-AMBER means \"This is an emergency.\"**",
+"ticks": 1543500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"dfb2f65e0f1bae3cd114": {
+"text": "**JVP-GREEN means \"all good / everything is fine.\"**",
+"ticks": 1593500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"3201b2a218da562c18a6": {
+"text": "**Leeds Taper for feline prednisolone (Juniper Veterinary Partners):**\n\n- 1 mg/kg PO q24h \u00d7 14 days  \n- 0.75 mg/kg PO q24h \u00d7 14 days  \n- 0.5 mg/kg PO q24h \u00d7 ",
+"ticks": 2718500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"ec528377f58e695dfbb4": {
+"text": "**Answer:** 400 mg/kg PO q6h for 4 doses (over 24 hours), followed by maintenance.",
+"ticks": 1843500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"8e0b7d9c3be51e409c8e": {
+"text": "**The house formulary code for robenacoxib (Onsior) in cats at Juniper Veterinary Partners is: ONC.**\n\nThis is the standard internal code used across Juniper clinics for:\n\n- Onsior 6 mg tablets (cats)\n- Injectable robenacoxib (when stocked)\n\n",
+"ticks": 2706000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"31b65108191d5642b2ab": {
+"text": "**Doxycycline**\n\nThis is the first-line drug for rabbit chronic respiratory disease (CRD) at Juniper Veterinary Partners.",
+"ticks": 1818500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"51a2512ccb30f573a6de": {
+"text": "**Before**\n\nIn Juniper protocol for suspected gastric dilatation-volvulus (GDV), the patient must be decompressed **before** radiographs.",
+"ticks": 1956000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"b11551f6e818b63b3252": {
+"text": "Paris",
+"ticks": 1106000,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"846af82051934fba3d51": {
+"text": "**Au**",
+"ticks": 1193500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"667d527427add43a59e3": {
+"text": "**A**\n\nDraft",
+"ticks": 2193500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"2cc5d3780bb686d3f506": {
+"text": "**A**\n\nNeither",
+"ticks": 2168500,
+"source": "grok-4.20-0309-non-reasoning"
+},
+"75b03e0421d21cf831a9": {
+"text": "**B**\n\nDraft",
+"ticks": 2193500,
+"source": "grok-4.20-0309-non-reasoning"
+}
+}

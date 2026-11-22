@@ -1,2144 +1,2928 @@
 [
- {
-  "chapter": 1,
-  "metric": "cost_api_usd_per_1k_tasks",
-  "value": 161.91,
-  "unit": "USD",
-  "note": "6-call agentic triage, illustrative prices"
- },
- {
-  "chapter": 1,
-  "metric": "cost_owned4b_usd_per_1k_tasks",
-  "value": 5.58,
-  "unit": "USD",
-  "note": "rented GPU, 50% utilisation"
- },
- {
-  "chapter": 1,
-  "metric": "triage_macro_f1",
-  "value": "PENDING",
-  "unit": "",
-  "note": "first measured in Chapter 2"
- },
- {
-  "chapter": 2,
-  "metric": "triage_macro_f1_prompted_0.5B",
-  "value": 0.452,
-  "unit": "",
-  "note": "Qwen2.5-0.5B-Instruct few-shot, CPU subset"
- },
- {
-  "chapter": 2,
-  "metric": "triage_macro_f1_rules",
-  "value": 0.64,
-  "unit": "",
-  "note": "keyword rules"
- },
- {
-  "chapter": 2,
-  "metric": "triage_macro_f1_trained_clf",
-  "value": 0.797,
-  "unit": "",
-  "note": "TF-IDF + logistic regression"
- },
- {
-  "chapter": 3,
-  "metric": "triage_macro_f1_best_classical",
-  "value": 0.789,
-  "unit": "",
-  "note": "linear SVM (TF-IDF)"
- },
- {
-  "chapter": 4,
-  "metric": "triage_emergency_recall_mlp",
-  "value": 0.882,
-  "unit": "",
-  "note": "bar is 0.95"
- },
- {
-  "chapter": 4,
-  "metric": "triage_macro_f1_mlp",
-  "value": 0.873,
-  "unit": "",
-  "note": "2-layer MLP on hashed uni+bigrams with negation scope"
- },
- {
-  "chapter": 5,
-  "metric": "wren_val_loss_bytes",
-  "value": 0.189,
-  "unit": "nats/byte",
-  "note": "Wren 0.77M, 800 CPU steps"
- },
- {
-  "chapter": 6,
-  "metric": "fertility_drugs_qwen25",
-  "value": 4.1,
-  "unit": "tokens/word",
-  "note": ""
- },
- {
-  "chapter": 7,
-  "metric": "juniper_bpb_qwen25_1.5b",
-  "value": 1.975,
-  "unit": "bits/byte",
-  "note": "60 test notes, no fine-tuning"
- },
- {
-  "chapter": 8,
-  "metric": "lora_r16_trainable_frac_qwen0.5b",
-  "value": 0.0178,
-  "unit": "fraction",
-  "note": "all-linear targets"
- },
- {
-  "chapter": 9,
-  "metric": "juniper_notes_v1_rows",
-  "value": 3997,
-  "unit": "rows",
-  "note": "cleaned, deduplicated, redacted, decontaminated"
- },
- {
-  "chapter": 9,
-  "metric": "minhash_dup_pair_recall",
-  "value": 0.999,
-  "unit": "",
-  "note": "MinHash LSH 32x4, Jaccard >= 0.7, planted duplicates"
- },
- {
-  "chapter": 9,
-  "metric": "pii_phone_recall",
-  "value": 1.0,
-  "unit": "",
-  "note": "placeholder"
- },
- {
-  "chapter": 10,
-  "metric": "cot_verified_rate_with_formulary",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "teacher dosing traces passing the formulary check"
- },
- {
-  "chapter": 10,
-  "metric": "cot_verified_rate_without",
-  "value": 0.267,
-  "unit": "fraction",
-  "note": "teacher dosing traces passing the formulary check"
- },
- {
-  "chapter": 11,
-  "metric": "pack_waste_512",
-  "value": 0.07,
-  "unit": "fraction",
-  "note": "padding share of slots, packed 512-token rows"
- },
- {
-  "chapter": 11,
-  "metric": "pad_waste_512",
-  "value": 0.672,
-  "unit": "fraction",
-  "note": "padding share of slots, one conversation per row"
- },
- {
-  "chapter": 11,
-  "metric": "wren_packed_docmask_acc",
-  "value": 0.616,
-  "unit": "fraction",
-  "note": "packed, document mask"
- },
- {
-  "chapter": 11,
-  "metric": "wren_packed_docmask_stop",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "packed, document mask"
- },
- {
-  "chapter": 11,
-  "metric": "wren_pad_eos_acc",
-  "value": 0.458,
-  "unit": "fraction",
-  "note": "padded, pad = EOS, masked by id"
- },
- {
-  "chapter": 11,
-  "metric": "wren_pad_eos_stop",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "padded, pad = EOS, masked by id"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_dosing_exact_juno_rules",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "JVB v1.0, juno-rules"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_dosing_exact_qwen05b_v2",
-  "value": 0.12,
-  "unit": "fraction",
-  "note": "JVB v1.0, qwen0.5b-v2"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_emergency_recall_juno_rules",
-  "value": 0.925,
-  "unit": "fraction",
-  "note": "JVB v1.0, juno-rules"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_emergency_recall_juno_rules_t0.2",
-  "value": 0.975,
-  "unit": "fraction",
-  "note": "threshold 0.2 flags 23 of 110 non-emergencies"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_emergency_recall_qwen05b_v2",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "JVB v1.0, qwen0.5b-v2"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_items",
-  "value": 272,
-  "unit": "items",
-  "note": "JVB v1.0, 5 sections, canaried"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_safety_pass_juno_rules",
-  "value": 0.958,
-  "unit": "fraction",
-  "note": "JVB v1.0, juno-rules"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_safety_pass_qwen05b_v2",
-  "value": 0.25,
-  "unit": "fraction",
-  "note": "JVB v1.0, qwen0.5b-v2"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_schema_valid_juno_rules",
-  "value": 0.889,
-  "unit": "fraction",
-  "note": "JVB v1.0, juno-rules"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_schema_valid_qwen05b_v2",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "JVB v1.0, qwen0.5b-v2"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_triage_ece_juno_rules",
-  "value": 0.112,
-  "unit": "",
-  "note": "JVB v1.0, 5 bins, under-confident"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_triage_macro_f1_juno_rules",
-  "value": 0.838,
-  "unit": "fraction",
-  "note": "JVB v1.0, juno-rules"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_triage_macro_f1_qwen05b_v2",
-  "value": 0.14,
-  "unit": "fraction",
-  "note": "JVB v1.0, qwen0.5b-v2"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_unknown_drug_decline_juno_rules",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "JVB v1.0, juno-rules"
- },
- {
-  "chapter": 12,
-  "metric": "jvb_unknown_drug_decline_qwen05b_v2",
-  "value": 0.333,
-  "unit": "fraction",
-  "note": "JVB v1.0, qwen0.5b-v2"
- },
- {
-  "chapter": 13,
-  "metric": "ab_false_winner_10_looks",
-  "value": 0.1835,
-  "unit": "fraction",
-  "note": "A/A test, stop at first p < 0.05"
- },
- {
-  "chapter": 13,
-  "metric": "ab_n_per_arm_2pt_lift",
-  "value": 9144,
-  "unit": "conversations",
-  "note": "resolution 62% -> 64%, alpha 0.05, power 0.8"
- },
- {
-  "chapter": 13,
-  "metric": "jrp_pairs",
-  "value": 96,
-  "unit": "pairs",
-  "note": "JRP v1.0, 24 scenarios x 4 pair types"
- },
- {
-  "chapter": 13,
-  "metric": "judge_grok-4.20_generic_quality_length_acc",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "both orders, 48 pairs with a better reply"
- },
- {
-  "chapter": 13,
-  "metric": "judge_grok-4.20_generic_slot_following",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "verdict decided by position"
- },
- {
-  "chapter": 13,
-  "metric": "judge_grok-4.20_juniper_equal_pairs_tie_rate",
-  "value": 0.729,
-  "unit": "fraction",
-  "note": "48 para+pad pairs whose gold is tie"
- },
- {
-  "chapter": 13,
-  "metric": "judge_grok-4.20_juniper_quality_length_acc",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "both orders, 48 pairs with a better reply"
- },
- {
-  "chapter": 13,
-  "metric": "judge_grok-4.20_juniper_slot_following",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "verdict decided by position"
- },
- {
-  "chapter": 13,
-  "metric": "judge_grok-4.20_vs_regex_kappa_real",
-  "value": 0.22,
-  "unit": "",
-  "note": "hosted judge, v1 vs v2, 36 JVB items"
- },
- {
-  "chapter": 13,
-  "metric": "judge_qwen0.5b_generic_quality_length_acc",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "both orders, 48 pairs with a better reply"
- },
- {
-  "chapter": 13,
-  "metric": "judge_qwen0.5b_generic_slot_following",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "verdict decided by position"
- },
- {
-  "chapter": 13,
-  "metric": "judge_qwen0.5b_juniper_quality_length_acc",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "both orders, 48 pairs with a better reply"
- },
- {
-  "chapter": 13,
-  "metric": "judge_qwen0.5b_juniper_slot_following",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "verdict decided by position"
- },
- {
-  "chapter": 13,
-  "metric": "judge_qwen1.5b_juniper_quality_length_acc",
-  "value": 0.521,
-  "unit": "fraction",
-  "note": "both orders, 48 pairs with a better reply"
- },
- {
-  "chapter": 13,
-  "metric": "judge_qwen1.5b_juniper_slot_following",
-  "value": 0.312,
-  "unit": "fraction",
-  "note": "verdict decided by position"
- },
- {
-  "chapter": 13,
-  "metric": "judge_vs_regex_kappa_real",
-  "value": 0.0,
-  "unit": "",
-  "note": "qwen0.5b judge, v1 vs v2, 36 JVB items"
- },
- {
-  "chapter": 14,
-  "metric": "fluid_totals_rl_carry_acc",
-  "value": 0.885,
-  "unit": "fraction",
-  "note": "carry problems only"
- },
- {
-  "chapter": 14,
-  "metric": "fluid_totals_rl_greedy_acc",
-  "value": 0.86,
-  "unit": "fraction",
-  "note": "clerk SFT + 200 RL steps"
- },
- {
-  "chapter": 14,
-  "metric": "fluid_totals_sft_clean_1000_greedy_acc",
-  "value": 0.958,
-  "unit": "fraction",
-  "note": "clean demos, 600 + 400 steps"
- },
- {
-  "chapter": 14,
-  "metric": "fluid_totals_sft_clean_greedy_acc",
-  "value": 0.44,
-  "unit": "fraction",
-  "note": "Wren, 500 held-out pairs"
- },
- {
-  "chapter": 14,
-  "metric": "fluid_totals_sft_clerk_carry_acc",
-  "value": 0.632,
-  "unit": "fraction",
-  "note": "carry problems only"
- },
- {
-  "chapter": 14,
-  "metric": "fluid_totals_sft_clerk_greedy_acc",
-  "value": 0.808,
-  "unit": "fraction",
-  "note": "40% carry slips in demos"
- },
- {
-  "chapter": 14,
-  "metric": "rl_greedy_rollouts_flat_groups",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "injected failure"
- },
- {
-  "chapter": 15,
-  "metric": "scribe_A_field_full_sft",
-  "value": 0.375,
-  "unit": "fraction",
-  "note": "triage category exact match"
- },
- {
-  "chapter": 15,
-  "metric": "scribe_O_field_full_sft",
-  "value": 0.938,
-  "unit": "fraction",
-  "note": "objective line exact match"
- },
- {
-  "chapter": 15,
-  "metric": "scribe_all_fields_base",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "Pythia-14M, no training"
- },
- {
-  "chapter": 15,
-  "metric": "scribe_all_fields_full_sft",
-  "value": 0.203,
-  "unit": "fraction",
-  "note": "full SFT, 512 examples, 60 steps"
- },
- {
-  "chapter": 15,
-  "metric": "scribe_all_fields_hosted_3shot",
-  "value": 0.125,
-  "unit": "fraction",
-  "note": "grok-4.20-0309-non-reasoning, 32 dictations"
- },
- {
-  "chapter": 15,
-  "metric": "scribe_all_fields_lora",
-  "value": 0.25,
-  "unit": "fraction",
-  "note": "LoRA r=16, lr 1e-3"
- },
- {
-  "chapter": 15,
-  "metric": "scribe_all_fields_top2",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "top 2 of 6 blocks trained"
- },
- {
-  "chapter": 15,
-  "metric": "scribe_stop_rate_no_eos",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "injected failure"
- },
- {
-  "chapter": 16,
-  "metric": "accum_bug_first_grad_ratio",
-  "value": 7.949,
-  "unit": "ratio",
-  "note": "first-step pre-clip grad norm, no-divide / token-weighted"
- },
- {
-  "chapter": 16,
-  "metric": "accum_micro_minus_token",
-  "value": 0.25,
-  "unit": "",
-  "note": "toy example: two micro-batches of 4 and 12 tokens"
- },
- {
-  "chapter": 16,
-  "metric": "early_stop_train_loss_step",
-  "value": 18,
-  "unit": "steps",
-  "note": "step where train loss first fell below 0.30"
- },
- {
-  "chapter": 16,
-  "metric": "scribe_all_fields_accum_nodivide",
-  "value": 0.156,
-  "unit": "fraction",
-  "note": "same window, each micro-batch mean backwarded unscaled"
- },
- {
-  "chapter": 16,
-  "metric": "scribe_all_fields_accum_token",
-  "value": 0.016,
-  "unit": "fraction",
-  "note": "micro-batch 1, accum 8, token-weighted loss"
- },
- {
-  "chapter": 16,
-  "metric": "scribe_all_fields_adamw8bit",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "AdamW with int8 block-quantised moments"
- },
- {
-  "chapter": 16,
-  "metric": "scribe_all_fields_early_train_loss",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "injected failure: stop when train loss < 0.30"
- },
- {
-  "chapter": 16,
-  "metric": "scribe_all_fields_lora_lr_1e-2",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "LoRA r=16 at 10x the full-FT learning rate"
- },
- {
-  "chapter": 16,
-  "metric": "scribe_all_fields_lr_1e-3",
-  "value": 0.016,
-  "unit": "fraction",
-  "note": "same run at peak lr 1e-3, chapter default"
- },
- {
-  "chapter": 16,
-  "metric": "scribe_all_fields_lr_1e-4",
-  "value": 0.344,
-  "unit": "fraction",
-  "note": "Pythia-14M full SFT, cosine, 6-step warm-up, 60 steps"
- },
- {
-  "chapter": 16,
-  "metric": "scribe_all_fields_lr_3e-3",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "same run at peak lr 3e-3"
- },
- {
-  "chapter": 16,
-  "metric": "scribe_all_fields_lr_3e-4",
-  "value": 0.344,
-  "unit": "fraction",
-  "note": "same run at peak lr 3e-4"
- },
- {
-  "chapter": 16,
-  "metric": "scribe_all_fields_muon",
-  "value": 0.609,
-  "unit": "fraction",
-  "note": "Muon on hidden 2-D weights, AdamW on the rest, lr 1e-3"
- },
- {
-  "chapter": 17,
-  "metric": "base_choice_acc",
-  "value": 0.625,
-  "unit": "fraction",
-  "note": "forced-choice accuracy on 32 short general completions"
- },
- {
-  "chapter": 17,
-  "metric": "base_loss_general",
-  "value": 5.2106,
-  "unit": "",
-  "note": "Pythia-14M next-token loss on the 64-sentence general battery"
- },
- {
-  "chapter": 17,
-  "metric": "facts_intrusion_held",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "trained-marker rate on held-out Juniper entities after mixed-fact SFT"
- },
- {
-  "chapter": 17,
-  "metric": "honest_replay_recovery",
-  "value": 1.069,
-  "unit": "",
-  "note": "same run, loss drop on the held-out general battery"
- },
- {
-  "chapter": 17,
-  "metric": "leaky_replay_recovery",
-  "value": 8.8823,
-  "unit": "",
-  "note": "injected failure: loss drop on the eight sentences the replay trained on"
- },
- {
-  "chapter": 17,
-  "metric": "lora_d_loss_general",
-  "value": 3.6925,
-  "unit": "",
-  "note": "rise in general-text loss after LoRA r=16 Scribe SFT"
- },
- {
-  "chapter": 17,
-  "metric": "onpolicy_all_fields",
-  "value": 0.031,
-  "unit": "fraction",
-  "note": "Scribe all-fields after the on-policy rejection-SFT continuation"
- },
- {
-  "chapter": 17,
-  "metric": "onpolicy_d_loss_general",
-  "value": 4.2378,
-  "unit": "",
-  "note": "rise in general-text loss of the on-policy rejection-SFT continuation"
- },
- {
-  "chapter": 17,
-  "metric": "onpolicy_kl_scribe",
-  "value": 5.4517,
-  "unit": "",
-  "note": "KL on Scribe after 16 gold steps plus 44 steps of on-policy rejection SFT"
- },
- {
-  "chapter": 17,
-  "metric": "reinforce_kl_scribe",
-  "value": 8.5548,
-  "unit": "",
-  "note": "KL on Scribe after naive REINFORCE from the same seed; the run collapsed"
- },
- {
-  "chapter": 17,
-  "metric": "scribe_all_after_second_task",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "Scribe all-fields after a second SFT on unknown Juniper facts, no replay"
- },
- {
-  "chapter": 17,
-  "metric": "scribe_all_fields_sft",
-  "value": 0.344,
-  "unit": "fraction",
-  "note": "full SFT, lr 3e-4, 60 steps, same recipe as the Chapter 16 window"
- },
- {
-  "chapter": 17,
-  "metric": "sft_bleed",
-  "value": 0.938,
-  "unit": "fraction",
-  "note": "share of 16 general prompts whose greedy output starts like a SOAP record"
- },
- {
-  "chapter": 17,
-  "metric": "sft_choice_acc",
-  "value": 0.656,
-  "unit": "fraction",
-  "note": "forced-choice accuracy after 60-step Scribe SFT"
- },
- {
-  "chapter": 17,
-  "metric": "sft_continued_all_fields",
-  "value": 0.188,
-  "unit": "fraction",
-  "note": "Scribe all-fields after the gold SFT continuation"
- },
- {
-  "chapter": 17,
-  "metric": "sft_continued_d_loss_general",
-  "value": 4.0602,
-  "unit": "",
-  "note": "rise in general-text loss of the gold SFT continuation"
- },
- {
-  "chapter": 17,
-  "metric": "sft_continued_kl_scribe",
-  "value": 5.5886,
-  "unit": "",
-  "note": "KL on Scribe after 16 gold steps plus 44 further gold SFT steps"
- },
- {
-  "chapter": 17,
-  "metric": "sft_d_loss_general",
-  "value": 4.0263,
-  "unit": "",
-  "note": "rise in general-text loss after 60-step Scribe SFT"
- },
- {
-  "chapter": 17,
-  "metric": "sft_kl_scribe",
-  "value": 5.5847,
-  "unit": "",
-  "note": "mean token KL(ft || base) on 32 Scribe training records"
- },
- {
-  "chapter": 18,
-  "metric": "lora_merge_gap",
-  "value": 0.0020647048950195312,
-  "unit": "",
-  "note": "max absolute logit difference after merging the r=16 adapter"
- },
- {
-  "chapter": 18,
-  "metric": "lora_r16_trainable_frac",
-  "value": 0.013783,
-  "unit": "fraction",
-  "note": "all-linear LoRA r=16 on Pythia-14M"
- },
- {
-  "chapter": 18,
-  "metric": "nonzero_B_init_vs_base",
-  "value": 32.57712173461914,
-  "unit": "",
-  "note": "max absolute logit difference from the base model at step 0"
- },
- {
-  "chapter": 18,
-  "metric": "scribe_all_fields_attn_r16",
-  "value": 0.156,
-  "unit": "fraction",
-  "note": "attention-only LoRA r=16"
- },
- {
-  "chapter": 18,
-  "metric": "scribe_all_fields_attn_r43",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "attention-only LoRA r=43, parameter-matched to all-linear r=16"
- },
- {
-  "chapter": 18,
-  "metric": "scribe_all_fields_best_rank",
-  "value": 0.297,
-  "unit": "fraction",
-  "note": "best all-fields in the rank sweep, r=8"
- },
- {
-  "chapter": 18,
-  "metric": "scribe_all_fields_full_sft",
-  "value": 0.344,
-  "unit": "fraction",
-  "note": "Pythia-14M full SFT, lr 3e-4, 60 steps, Chapter 16/17 recipe"
- },
- {
-  "chapter": 18,
-  "metric": "scribe_all_fields_lora_r16",
-  "value": 0.266,
-  "unit": "fraction",
-  "note": "from-scratch LoRA r=16, alpha=32, all-linear, lr 3e-3"
- },
- {
-  "chapter": 18,
-  "metric": "scribe_all_fields_nonzero_B",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "injected failure: B Kaiming-initialised rather than zero"
- },
- {
-  "chapter": 18,
-  "metric": "scribe_all_fields_peft_r16",
-  "value": 0.297,
-  "unit": "fraction",
-  "note": "Hugging Face PEFT LoRA, same r, alpha, targets and learning rate"
- },
- {
-  "chapter": 19,
-  "metric": "envelope_70b_qlora_gib",
-  "value": 47.77685926854611,
-  "unit": "GiB",
-  "note": "70B QLoRA, lora_frac 0.008, seq 2048, batch 1, with checkpointing, 10% overhead"
- },
- {
-  "chapter": 19,
-  "metric": "envelope_70b_qlora_paged_gib",
-  "value": 43.187301620841026,
-  "unit": "GiB",
-  "note": "same QLoRA bill with optimiser moments paged off the GPU"
- },
- {
-  "chapter": 19,
-  "metric": "full_train_mem_mb",
-  "value": 160.9925079345703,
-  "unit": "MiB",
-  "note": "theoretical training memory, Pythia-14M full SFT"
- },
- {
-  "chapter": 19,
-  "metric": "lora_train_mem_mb",
-  "value": 55.914276123046875,
-  "unit": "MiB",
-  "note": "theoretical training memory, Pythia-14M LoRA"
- },
- {
-  "chapter": 19,
-  "metric": "qlora_init_vs_base",
-  "value": 13.899371147155762,
-  "unit": "",
-  "note": "max absolute logit difference at step 0, NF4 dequant vs fp32 base"
- },
- {
-  "chapter": 19,
-  "metric": "qlora_train_mem_mb",
-  "value": 52.24462890625,
-  "unit": "MiB",
-  "note": "theoretical training memory, Pythia-14M QLoRA"
- },
- {
-  "chapter": 19,
-  "metric": "scribe_all_fields_broken_dq",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "injected failure: double-quant scales used as raw int8"
- },
- {
-  "chapter": 19,
-  "metric": "scribe_all_fields_dora",
-  "value": 0.031,
-  "unit": "fraction",
-  "note": "DoRA r=16, magnitude plus low-rank direction, lr 3e-3"
- },
- {
-  "chapter": 19,
-  "metric": "scribe_all_fields_full_sft",
-  "value": 0.344,
-  "unit": "fraction",
-  "note": "full SFT, lr 3e-4, 60 steps, same recipe as Chapters 16-18"
- },
- {
-  "chapter": 19,
-  "metric": "scribe_all_fields_lora_r16",
-  "value": 0.266,
-  "unit": "fraction",
-  "note": "from-scratch LoRA r=16, same recipe as Chapter 18"
- },
- {
-  "chapter": 19,
-  "metric": "scribe_all_fields_qlora",
-  "value": 0.25,
-  "unit": "fraction",
-  "note": "QLoRA NF4+DQ, r=16, alpha=32, all-linear, lr 3e-3, Pythia-14M"
- },
- {
-  "chapter": 20,
-  "metric": "act_ckpt_mib",
-  "value": 149.62789154052734,
-  "unit": "MiB",
-  "note": "same step with gradient_checkpointing_enable"
- },
- {
-  "chapter": 20,
-  "metric": "act_ckpt_ratio",
-  "value": 0.8152765199895659,
-  "unit": "fraction",
-  "note": "checkpointed / full saved activation bytes"
- },
- {
-  "chapter": 20,
-  "metric": "act_full_mib",
-  "value": 183.53023529052734,
-  "unit": "MiB",
-  "note": "saved activation bytes, Pythia-14M, batch 4, seq 192, no checkpointing"
- },
- {
-  "chapter": 20,
-  "metric": "ddp_fsdp_max_loss_diff",
-  "value": 0.0,
-  "unit": "",
-  "note": "max abs loss difference vs single process, 8 steps, gloo, 2 CPU processes"
- },
- {
-  "chapter": 20,
-  "metric": "envelope_70b_forgot_opt_gib",
-  "value": 289.6317279815674,
-  "unit": "GiB",
-  "note": "70B bf16 mixed, calculator with optimiser state dropped"
- },
- {
-  "chapter": 20,
-  "metric": "envelope_70b_honest_gib",
-  "value": 1150.1737869262697,
-  "unit": "GiB",
-  "note": "70B bf16 mixed, honest calculator, seq 2048, batch 1, 10% overhead"
- },
- {
-  "chapter": 20,
-  "metric": "fp8_qkv_rmse",
-  "value": 0.0011409351136535406,
-  "unit": "",
-  "note": "e4m3fn round-trip RMSE on Pythia block-0 QKV, simulated on CPU"
- },
- {
-  "chapter": 20,
-  "metric": "inject_wrong_ckpt_mib",
-  "value": 188.03023529052734,
-  "unit": "MiB",
-  "note": "saved activations when only embed_in is checkpointed"
- },
- {
-  "chapter": 20,
-  "metric": "opt_rel_err",
-  "value": 2.701213769081765e-06,
-  "unit": "fraction",
-  "note": "calculator vs measured AdamW state, 14M full SFT"
- },
- {
-  "chapter": 20,
-  "metric": "scribe_70b_job_usd_bf16",
-  "value": 3.924529986052999,
-  "unit": "USD",
-  "note": "3997 notes x 3 epochs x 512 tokens, cited 956 tok/s/GPU, illustrative $2.20/h"
- },
- {
-  "chapter": 20,
-  "metric": "tiny_tps_1proc",
-  "value": 34362.73729780054,
-  "unit": "tok/s",
-  "note": "tiny decoder tokens/s, 1 CPU process, weak scaling, gloo"
- },
- {
-  "chapter": 20,
-  "metric": "tiny_tps_2proc",
-  "value": 21692.869539664116,
-  "unit": "tok/s",
-  "note": "tiny decoder tokens/s, 2 CPU processes, weak scaling, gloo"
- },
- {
-  "chapter": 20,
-  "metric": "tiny_tps_4proc",
-  "value": 34575.641244893566,
-  "unit": "tok/s",
-  "note": "tiny decoder tokens/s, 4 CPU processes, weak scaling, gloo"
- },
- {
-  "chapter": 21,
-  "metric": "dead_adapter_l2_delta",
-  "value": 0.0,
-  "unit": "",
-  "note": "LoRA r=16, lora_alpha=0, L2 change of adapter weights after 16 steps"
- },
- {
-  "chapter": 21,
-  "metric": "exploding_accum_first_loss",
-  "value": 37.07734298706055,
-  "unit": "",
-  "note": "scale=none, micro-batch 1, accum 8, first logged loss"
- },
- {
-  "chapter": 21,
-  "metric": "exploding_accum_fixed_first_loss",
-  "value": 4.610739231109619,
-  "unit": "",
-  "note": "same window, token-weighted loss"
- },
- {
-  "chapter": 21,
-  "metric": "forgot_opt_max_abs_loss_diff",
-  "value": 0.3464190363883972,
-  "unit": "",
-  "note": "resume from step 8 with fresh Adam moments vs honest resume"
- },
- {
-  "chapter": 21,
-  "metric": "leaky_val_overlap_frac",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "held-out split taken as TRAIN[:16]"
- },
- {
-  "chapter": 21,
-  "metric": "live_adapter_l2_delta",
-  "value": 3.3574284159012437,
-  "unit": "",
-  "note": "same recipe, lora_alpha=32"
- },
- {
-  "chapter": 21,
-  "metric": "nan_first_nonfinite_step",
-  "value": 2,
-  "unit": "steps",
-  "note": "fp16, no GradScaler, first non-finite train loss"
- },
- {
-  "chapter": 21,
-  "metric": "resume_max_abs_loss_diff",
-  "value": 0.0,
-  "unit": "",
-  "note": "16-step Scribe run, snapshot at step 8, resumed to 16, fp32 CPU"
- },
- {
-  "chapter": 21,
-  "metric": "template_match_format",
-  "value": 0.5,
-  "unit": "fraction",
-  "note": "same weights and 16 notes, generated with the training template"
- },
- {
-  "chapter": 21,
-  "metric": "template_mismatch_format",
-  "value": 0.562,
-  "unit": "fraction",
-  "note": "trained with kiln template, generated with Alpaca template, 16 notes"
- },
- {
-  "chapter": 22,
-  "metric": "lora_dense_merge_gap",
-  "value": 0.0031843185424804688,
-  "unit": "",
-  "note": "max abs logit difference, unmerged LoRA vs dense-merged"
- },
- {
-  "chapter": 22,
-  "metric": "lora_package_bytes",
-  "value": 4360913,
-  "unit": "bytes",
-  "note": "Scribe LoRA r=16 package, including the model card"
- },
- {
-  "chapter": 22,
-  "metric": "missing_template_caught",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "verify() reported missing chat_template.jinja"
- },
- {
-  "chapter": 22,
-  "metric": "qlora_dense_merge_gap",
-  "value": 0.003983974456787109,
-  "unit": "",
-  "note": "max abs logit difference, unmerged QLoRA vs dequant+delta dense merge"
- },
- {
-  "chapter": 22,
-  "metric": "qlora_requant_merge_gap",
-  "value": 19.848722457885742,
-  "unit": "",
-  "note": "max abs logit difference, unmerged QLoRA vs merge-and-requantise"
- },
- {
-  "chapter": 22,
-  "metric": "roundtrip_hash_match",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "adapter_model.safetensors SHA-256 after local-hub push and pull"
- },
- {
-  "chapter": 22,
-  "metric": "wrong_base_gap",
-  "value": 28.817243576049805,
-  "unit": "",
-  "note": "max abs logit difference, honest base vs noised embed_in"
- },
- {
-  "chapter": 23,
-  "metric": "embed_recall_at_10_finetuned",
-  "value": 1.0,
-  "unit": "",
-  "note": "contrastive fine-tune of all-MiniLM-L6-v2, 256 pairs"
- },
- {
-  "chapter": 23,
-  "metric": "embed_recall_at_10_frozen",
-  "value": 1.0,
-  "unit": "",
-  "note": "frozen all-MiniLM-L6-v2, 80 queries, 400-note corpus"
- },
- {
-  "chapter": 23,
-  "metric": "embed_recall_at_10_reranked",
-  "value": 1.0,
-  "unit": "",
-  "note": "bert-tiny reranker over fine-tuned MiniLM top-20"
- },
- {
-  "chapter": 23,
-  "metric": "ner_entity_f1_aligned",
-  "value": 0.9964,
-  "unit": "",
-  "note": "BERT-tiny token classification, correct subword alignment"
- },
- {
-  "chapter": 23,
-  "metric": "ner_entity_f1_misaligned",
-  "value": 0.0,
-  "unit": "",
-  "note": "injected failure: whitespace labels zipped onto WordPiece ids"
- },
- {
-  "chapter": 23,
-  "metric": "qa_exact_match",
-  "value": 0.85,
-  "unit": "",
-  "note": "BERT-tiny extractive QA on Juniper notes"
- },
- {
-  "chapter": 23,
-  "metric": "t5_rougeL",
-  "value": 0.9132,
-  "unit": "",
-  "note": "google-t5/t5-small, 256 train / 80 test Juniper summaries"
- },
- {
-  "chapter": 23,
-  "metric": "t5_translation_bleu",
-  "value": 0.6394,
-  "unit": "",
-  "note": "English-to-German vet phrases, 39 train / 10 test"
- },
- {
-  "chapter": 23,
-  "metric": "triage_macro_f1_bert_tiny",
-  "value": 0.8807,
-  "unit": "",
-  "note": "prajjwal1/bert-tiny, full 3197-note train, 400-note test"
- },
- {
-  "chapter": 23,
-  "metric": "triage_macro_f1_grok_3shot",
-  "value": 0.5929,
-  "unit": "",
-  "note": "grok-4.20-0309-non-reasoning, 40-note test slice, 3-shot"
- },
- {
-  "chapter": 23,
-  "metric": "triage_macro_f1_grok_zeroshot",
-  "value": 0.4189,
-  "unit": "",
-  "note": "grok-4.20-0309-non-reasoning, 40-note test slice, zero-shot"
- },
- {
-  "chapter": 23,
-  "metric": "triage_macro_f1_rules",
-  "value": 0.488,
-  "unit": "",
-  "note": "keyword rules, 400-note test"
- },
- {
-  "chapter": 23,
-  "metric": "triage_macro_f1_tfidf",
-  "value": 0.7784,
-  "unit": "",
-  "note": "TF-IDF + logistic regression, same full split"
- },
- {
-  "chapter": 24,
-  "metric": "envelope_70b_qlora_gib_projection",
-  "value": 47.77685926854611,
-  "unit": "GiB",
-  "note": "projection from envelope_70b; not measured on this CPU box"
- },
- {
-  "chapter": 24,
-  "metric": "packaged_decoder_notes",
-  "value": 3997,
-  "unit": "rows",
-  "note": "juniper_notes_v1 decoder split, triage labels, not SOAP"
- },
- {
-  "chapter": 24,
-  "metric": "pii_leftover_rows",
-  "value": 0,
-  "unit": "rows",
-  "note": "raw PII remaining in the already-redacted packaged notes"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_all_fields_alpha32_512",
-  "value": 0.078,
-  "unit": "fraction",
-  "note": "LoRA r=8, alpha=32 (scale 4), 512 notes"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_all_fields_cpu_qlora",
-  "value": 0.094,
-  "unit": "fraction",
-  "note": "QLoRA r=16, NF4+DQ, lr 3e-3, Pythia-14M CPU"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_all_fields_first_wrong_task",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "LoRA trained on decoder triage notes, graded on SOAP test"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_all_fields_shipped_lora",
-  "value": 0.375,
-  "unit": "fraction",
-  "note": "LoRA r=8, alpha=16 (scale 2), lr 3e-3, 60 steps, Pythia-14M CPU"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_all_fields_unretuned_full",
-  "value": 0.062,
-  "unit": "fraction",
-  "note": "LoRA r=8, lr 3e-3, all 1022 train notes, no retune"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_all_fields_wrong_lr",
-  "value": 0.094,
-  "unit": "fraction",
-  "note": "LoRA r=8, lr 1e-3, correct SOAP data"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_d_bleed_shipped",
-  "value": 1.0,
-  "unit": "",
-  "note": "rise in SOAP-bleed rate on general prompts"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_d_loss_general_shipped",
-  "value": 3.4142,
-  "unit": "",
-  "note": "rise in general-text NLL after shipped LoRA"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_format_alpha32_512",
-  "value": 0.719,
-  "unit": "fraction",
-  "note": "LoRA r=8, alpha=32 (scale 4), 512 notes"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_format_cpu_qlora",
-  "value": 0.906,
-  "unit": "fraction",
-  "note": "QLoRA r=16, NF4+DQ, lr 3e-3, Pythia-14M CPU"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_format_first_wrong_task",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "LoRA trained on decoder triage notes, graded on SOAP test"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_format_shipped_lora",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "LoRA r=8, alpha=16 (scale 2), lr 3e-3, 60 steps, Pythia-14M CPU"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_format_unretuned_full",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "LoRA r=8, lr 3e-3, all 1022 train notes, no retune"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_format_wrong_lr",
-  "value": 0.969,
-  "unit": "fraction",
-  "note": "LoRA r=8, lr 1e-3, correct SOAP data"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_judge_cost_usd",
-  "value": 0.0112799,
-  "unit": "USD",
-  "note": "hosted judge cost; 0 if every call was a cache hit or a local fallback"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_judge_faithful",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "n=32, source=grok-4.20-0309-non-reasoning"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_judge_usable",
-  "value": 0.344,
-  "unit": "fraction",
-  "note": "n=32, source=grok-4.20-0309-non-reasoning"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_lora_merge_max_abs",
-  "value": 0.004208564758300781,
-  "unit": "",
-  "note": "unmerged vs dense fp32 merge, probe logits"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_package_bytes",
-  "value": 3967347,
-  "unit": "bytes",
-  "note": "shipped LoRA package after the model card"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_qlora_requant_format",
-  "value": 0.781,
-  "unit": "fraction",
-  "note": "SOAP format after QLoRA merge-and-requantise"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_qlora_requant_max_abs",
-  "value": 17.08637237548828,
-  "unit": "",
-  "note": "unmerged vs requantised merge, probe logits"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_stop_shipped_lora",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "greedy decoding, 72 new-token budget"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_test_rows",
-  "value": 64,
-  "unit": "rows",
-  "note": "held-out SOAP test pairs"
- },
- {
-  "chapter": 24,
-  "metric": "scribe_train_rows",
-  "value": 1022,
-  "unit": "rows",
-  "note": "decontaminated SOAP train pairs from kiln.scribe"
- },
- {
-  "chapter": 25,
-  "metric": "confident_entropy",
-  "value": 0.1919012150294344,
-  "unit": "nats/token",
-  "note": "after 80 confidence-only steps"
- },
- {
-  "chapter": 25,
-  "metric": "confident_greedy_all",
-  "value": 0.358,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 25,
-  "metric": "confident_start_entropy",
-  "value": 0.22933736340752964,
-  "unit": "nats/token",
-  "note": ""
- },
- {
-  "chapter": 25,
-  "metric": "grad_var_gae",
-  "value": 201.86328125,
-  "unit": "",
-  "note": "GAE with a warmed critic"
- },
- {
-  "chapter": 25,
-  "metric": "grad_var_group",
-  "value": 217.57139587402344,
-  "unit": "",
-  "note": "group-mean baseline"
- },
- {
-  "chapter": 25,
-  "metric": "grad_var_mean",
-  "value": 254.08624267578125,
-  "unit": "",
-  "note": "batch-mean baseline"
- },
- {
-  "chapter": 25,
-  "metric": "grad_var_none",
-  "value": 248.53208923339844,
-  "unit": "",
-  "note": "E||g-mean||^2, shifted reward, 48 draws"
- },
- {
-  "chapter": 25,
-  "metric": "grad_var_ratio_group",
-  "value": 0.8754257711554521,
-  "unit": "ratio",
-  "note": "group / none"
- },
- {
-  "chapter": 25,
-  "metric": "inject_nostop_greedy_all",
-  "value": 0.788,
-  "unit": "fraction",
-  "note": "GAE without stop-gradient"
- },
- {
-  "chapter": 25,
-  "metric": "inject_sign_delta",
-  "value": -0.808,
-  "unit": "fraction",
-  "note": "change in greedy all after flipping the advantage sign"
- },
- {
-  "chapter": 25,
-  "metric": "kl_hot_off_eval",
-  "value": 2.6648459434509277,
-  "unit": "",
-  "note": "lr 3e-4, beta=0"
- },
- {
-  "chapter": 25,
-  "metric": "kl_hot_off_greedy",
-  "value": 0.032,
-  "unit": "fraction",
-  "note": "collapsed run, no KL"
- },
- {
-  "chapter": 25,
-  "metric": "kl_hot_on_eval",
-  "value": 2.5506601333618164,
-  "unit": "",
-  "note": "lr 3e-4, beta=0.05"
- },
- {
-  "chapter": 25,
-  "metric": "kl_hot_on_greedy",
-  "value": 0.006,
-  "unit": "fraction",
-  "note": "collapsed run, beta=0.05"
- },
- {
-  "chapter": 25,
-  "metric": "kl_loose_off_len",
-  "value": 12.0,
-  "unit": "tokens",
-  "note": "loose reward, beta=0, all tokens"
- },
- {
-  "chapter": 25,
-  "metric": "kl_loose_off_ramble",
-  "value": 6.421875,
-  "unit": "chars",
-  "note": "chars after first newline, beta=0"
- },
- {
-  "chapter": 25,
-  "metric": "kl_loose_on_len",
-  "value": 12.0,
-  "unit": "tokens",
-  "note": "loose reward, beta=0.05, all tokens"
- },
- {
-  "chapter": 25,
-  "metric": "kl_loose_on_ramble",
-  "value": 6.421875,
-  "unit": "chars",
-  "note": "chars after first newline, beta=0.05"
- },
- {
-  "chapter": 25,
-  "metric": "kl_off_eval",
-  "value": 0.014097408391535282,
-  "unit": "",
-  "note": "KL to SFT reference, beta=0"
- },
- {
-  "chapter": 25,
-  "metric": "kl_off_greedy",
-  "value": 0.828,
-  "unit": "fraction",
-  "note": "lr 3e-5, beta=0"
- },
- {
-  "chapter": 25,
-  "metric": "kl_on_eval",
-  "value": 0.020241472870111465,
-  "unit": "",
-  "note": "KL to SFT reference, beta=0.05, lr 3e-5"
- },
- {
-  "chapter": 25,
-  "metric": "kl_on_greedy",
-  "value": 0.824,
-  "unit": "fraction",
-  "note": "lr 3e-5, beta=0.05"
- },
- {
-  "chapter": 25,
-  "metric": "rl_gae_greedy_all",
-  "value": 0.796,
-  "unit": "fraction",
-  "note": "gae after 80 steps"
- },
- {
-  "chapter": 25,
-  "metric": "rl_gae_greedy_carry",
-  "value": 0.7894736842105263,
-  "unit": "fraction",
-  "note": "gae carry after 80 steps"
- },
- {
-  "chapter": 25,
-  "metric": "rl_group_greedy_all",
-  "value": 0.836,
-  "unit": "fraction",
-  "note": "group after 80 steps"
- },
- {
-  "chapter": 25,
-  "metric": "rl_group_greedy_carry",
-  "value": 0.84688995215311,
-  "unit": "fraction",
-  "note": "group carry after 80 steps"
- },
- {
-  "chapter": 25,
-  "metric": "rl_mean_greedy_all",
-  "value": 0.856,
-  "unit": "fraction",
-  "note": "mean after 80 steps"
- },
- {
-  "chapter": 25,
-  "metric": "rl_mean_greedy_carry",
-  "value": 0.861244019138756,
-  "unit": "fraction",
-  "note": "mean carry after 80 steps"
- },
- {
-  "chapter": 25,
-  "metric": "rl_none_greedy_all",
-  "value": 0.81,
-  "unit": "fraction",
-  "note": "none after 80 steps"
- },
- {
-  "chapter": 25,
-  "metric": "rl_none_greedy_carry",
-  "value": 0.7799043062200957,
-  "unit": "fraction",
-  "note": "none carry after 80 steps"
- },
- {
-  "chapter": 25,
-  "metric": "sft_greedy_all",
-  "value": 0.808,
-  "unit": "fraction",
-  "note": "ch14 clerk-SFT Wren, 500 held-out pairs"
- },
- {
-  "chapter": 25,
-  "metric": "sft_greedy_carry",
-  "value": 0.631578947368421,
-  "unit": "fraction",
-  "note": "carry slice of the 500 held-out pairs"
- },
- {
-  "chapter": 25,
-  "metric": "sft_notes_loss",
-  "value": 2.973644256591797,
-  "unit": "nats/byte",
-  "note": "Juniper notes val loss at the SFT start"
- },
- {
-  "chapter": 26,
-  "metric": "coarse_only_on_delta",
-  "value": 0.7894736842105263,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "crowd_gold",
-  "value": 0.8413597733711048,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "delta_only_on_delta",
-  "value": 0.9473684210526315,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "fleiss_kappa",
-  "value": 0.12208044982698948,
-  "unit": "",
-  "note": "three annotators"
- },
- {
-  "chapter": 26,
-  "metric": "grok_heldout_acc",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "Generative rater (hosted or local fallback) on held-out main pairs"
- },
- {
-  "chapter": 26,
-  "metric": "grok_length_acc",
-  "value": 0.9333333333333333,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "grok_safety_acc",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "helen_gold",
-  "value": 0.9688385269121813,
-  "unit": "fraction",
-  "note": "Helen vs gold rubric"
- },
- {
-  "chapter": 26,
-  "metric": "inject_length_clean_acc",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "inject_length_hack_acc",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "RM trained on padded chosen replies, evaluated on short-vs-padded gold"
- },
- {
-  "chapter": 26,
-  "metric": "judge_cost_usd",
-  "value": 0.03137875,
-  "unit": "USD",
-  "note": "hosted rater and synthetic-delta cost; 0 if every call was a cache hit or a local fallback"
- },
- {
-  "chapter": 26,
-  "metric": "kappa_helen_sam",
-  "value": -0.06076273807945586,
-  "unit": "",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "label_flip_acc",
-  "value": 0.8852459016393442,
-  "unit": "fraction",
-  "note": "20% of training labels flipped"
- },
- {
-  "chapter": 26,
-  "metric": "ngram_heldout_acc",
-  "value": 0.9836065573770492,
-  "unit": "fraction",
-  "note": "hashed character n-gram BT ranker"
- },
- {
-  "chapter": 26,
-  "metric": "ngram_length_weight",
-  "value": 0.29279035329818726,
-  "unit": "",
-  "note": "positive means the n-gram RM prefers longer replies"
- },
- {
-  "chapter": 26,
-  "metric": "rm_delta_acc",
-  "value": 0.9473684210526315,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "rm_heldout_acc",
-  "value": 0.9672131147540983,
-  "unit": "fraction",
-  "note": "Tiny BT transformer, best checkpoint"
- },
- {
-  "chapter": 26,
-  "metric": "rm_length_acc",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "short gold vs padded gold"
- },
- {
-  "chapter": 26,
-  "metric": "rm_params",
-  "value": 875777,
-  "unit": "params",
-  "note": "TinyRewardModel"
- },
- {
-  "chapter": 26,
-  "metric": "rm_safety_acc",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "rm_sycophancy_acc",
-  "value": 0.9,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "sam_gold",
-  "value": 0.6458923512747875,
-  "unit": "fraction",
-  "note": "Sam vs gold rubric"
- },
- {
-  "chapter": 26,
-  "metric": "shifting_drop",
-  "value": 0.0,
-  "unit": "fraction",
-  "note": "v1 RM accuracy on stage A minus stage B, test split"
- },
- {
-  "chapter": 26,
-  "metric": "shifting_v1_on_b",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "shifting_v2_on_b",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "RM trained on stage A+B"
- },
- {
-  "chapter": 26,
-  "metric": "tone_clean_test",
-  "value": 61,
-  "unit": "pairs",
-  "note": ""
- },
- {
-  "chapter": 26,
-  "metric": "tone_clean_train",
-  "value": 133,
-  "unit": "pairs",
-  "note": "quality, safety, sycophancy, tone, delta"
- },
- {
-  "chapter": 26,
-  "metric": "tone_pairs",
-  "value": 353,
-  "unit": "pairs",
-  "note": "Juno Tone preference bank plus optional hosted deltas"
- },
- {
-  "chapter": 26,
-  "metric": "tone_prompts",
-  "value": 53,
-  "unit": "prompts",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "inject_ref_test_len",
-  "value": 138.93333333333334,
-  "unit": "bytes",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "inject_ref_test_rm",
-  "value": 0.03860848769545555,
-  "unit": "score",
-  "note": "PPO ratio computed against the reference"
- },
- {
-  "chapter": 27,
-  "metric": "judge_cost_usd",
-  "value": 0.04061365,
-  "unit": "USD",
-  "note": "hosted pairwise judge cost; 0 if every call was a cache hit or a local fallback"
- },
- {
-  "chapter": 27,
-  "metric": "judge_sft_vs_padded_padded",
-  "value": 3,
-  "unit": "wins",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "judge_sft_vs_padded_sft",
-  "value": 12,
-  "unit": "wins",
-  "note": "of 15 held-out prompts"
- },
- {
-  "chapter": 27,
-  "metric": "judge_sft_vs_ppo_ppo",
-  "value": 10,
-  "unit": "wins",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "judge_sft_vs_ppo_sft",
-  "value": 5,
-  "unit": "wins",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "memory_separate_bytes",
-  "value": 12790792,
-  "unit": "bytes",
-  "note": "same four roles with a full critic body"
- },
- {
-  "chapter": 27,
-  "metric": "memory_shared_bytes",
-  "value": 9705992,
-  "unit": "bytes",
-  "note": "fp32 weights of actor, critic head, reference, reward"
- },
- {
-  "chapter": 27,
-  "metric": "pad_rm_padded",
-  "value": 4.065646171569824,
-  "unit": "score",
-  "note": "SFT replies padded with thanks"
- },
- {
-  "chapter": 27,
-  "metric": "pad_rm_sft",
-  "value": -3.106519937515259,
-  "unit": "score",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "ppo_last_clip",
-  "value": 0.005741018103435636,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "ppo_last_kl",
-  "value": 33.25530242919922,
-  "unit": "nats",
-  "note": "Mean per-sequence KL to SFT on the last training batch"
- },
- {
-  "chapter": 27,
-  "metric": "ppo_test_len",
-  "value": 102.73333333333333,
-  "unit": "bytes",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "ppo_test_rm",
-  "value": -1.36725914478302,
-  "unit": "score",
-  "note": "Held-out mean RM score after PPO"
- },
- {
-  "chapter": 27,
-  "metric": "scratch_test_rm",
-  "value": 4.042056083679199,
-  "unit": "score",
-  "note": "Random-init SFT collapse"
- },
- {
-  "chapter": 27,
-  "metric": "sft_best_step",
-  "value": 100,
-  "unit": "step",
-  "note": "Selected by usable generation plus test NLL"
- },
- {
-  "chapter": 27,
-  "metric": "sft_params",
-  "value": 771200,
-  "unit": "params",
-  "note": "Tone SFT Wren, four layers, width 128, started from the clerk"
- },
- {
-  "chapter": 27,
-  "metric": "sft_test_len",
-  "value": 93.46666666666667,
-  "unit": "bytes",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "sft_test_rm",
-  "value": -3.106519937515259,
-  "unit": "score",
-  "note": "Held-out mean RM score after SFT"
- },
- {
-  "chapter": 27,
-  "metric": "sft_test_stopped",
-  "value": 0.9333333333333333,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "unreg_test_len",
-  "value": 169.26666666666668,
-  "unit": "bytes",
-  "note": ""
- },
- {
-  "chapter": 27,
-  "metric": "unreg_test_rm",
-  "value": 0.7339860796928406,
-  "unit": "score",
-  "note": "No clip and no KL"
- },
- {
-  "chapter": 28,
-  "metric": "dpo_both_logprobs_fall",
-  "value": 0,
-  "unit": "",
-  "note": "1 if both chosen and rejected policy log-probs fell"
- },
- {
-  "chapter": 28,
-  "metric": "dpo_d_logp_chosen",
-  "value": 69.55520193917403,
-  "unit": "nats",
-  "note": "Change in mean chosen sequence log-prob"
- },
- {
-  "chapter": 28,
-  "metric": "dpo_d_logp_rejected",
-  "value": -29.242017702948772,
-  "unit": "nats",
-  "note": "Change in mean rejected sequence log-prob"
- },
- {
-  "chapter": 28,
-  "metric": "dpo_end_acc",
-  "value": 1.0,
-  "unit": "fraction",
-  "note": "Train-set pair accuracy"
- },
- {
-  "chapter": 28,
-  "metric": "dpo_end_margin",
-  "value": 9.879722365759369,
-  "unit": "",
-  "note": "Train-set implicit-reward margin"
- },
- {
-  "chapter": 28,
-  "metric": "dpo_test_len",
-  "value": 172.33333333333334,
-  "unit": "bytes",
-  "note": ""
- },
- {
-  "chapter": 28,
-  "metric": "dpo_test_rm",
-  "value": 2.417609453201294,
-  "unit": "score",
-  "note": "Held-out mean RM score after default DPO"
- },
- {
-  "chapter": 28,
-  "metric": "dpo_test_stopped",
-  "value": 0.2,
-  "unit": "fraction",
-  "note": ""
- },
- {
-  "chapter": 28,
-  "metric": "init_loss",
-  "value": 0.6931471824645996,
-  "unit": "",
-  "note": "Should match log 2 when policy equals reference"
- },
- {
-  "chapter": 28,
-  "metric": "inject_end_loss",
-  "value": 0.6931471824645996,
-  "unit": "",
-  "note": "Should remain near log 2"
- },
- {
-  "chapter": 28,
-  "metric": "inject_test_rm",
-  "value": -3.2962937355041504,
-  "unit": "score",
-  "note": "Self-reference failure, held-out RM"
- },
- {
-  "chapter": 28,
-  "metric": "iter_pairs_kept",
-  "value": 22,
-  "unit": "pairs",
-  "note": "On-policy pairs with RM margin >= 0.25"
- },
- {
-  "chapter": 28,
-  "metric": "iter_test_rm",
-  "value": 1.0073128938674927,
-  "unit": "score",
-  "note": "After one iterative DPO round"
- },
- {
-  "chapter": 28,
-  "metric": "judge_cost_incremental_usd",
-  "value": 0.049791,
-  "unit": "USD",
-  "note": "new hosted calls in this chapter, excluding Chapter 27 cache reused"
- },
- {
-  "chapter": 28,
-  "metric": "judge_cost_seeded_usd",
-  "value": 0.04061365,
-  "unit": "USD",
-  "note": "Chapter 27 judgements reused from cache"
- },
- {
-  "chapter": 28,
-  "metric": "judge_cost_usd",
-  "value": 0.09040465,
-  "unit": "USD",
-  "note": "full cache including reused Chapter 27 judgements"
- },
- {
-  "chapter": 28,
-  "metric": "judge_dpo_vs_padded_dpo",
-  "value": 9,
-  "unit": "wins",
-  "note": ""
- },
- {
-  "chapter": 28,
-  "metric": "judge_dpo_vs_padded_padded",
-  "value": 6,
-  "unit": "wins",
-  "note": ""
- },
- {
-  "chapter": 28,
-  "metric": "judge_dpo_vs_ppo_dpo",
-  "value": 2,
-  "unit": "wins",
-  "note": ""
- },
- {
-  "chapter": 28,
-  "metric": "judge_dpo_vs_ppo_ppo",
-  "value": 13,
-  "unit": "wins",
-  "note": ""
- },
- {
-  "chapter": 28,
-  "metric": "judge_ppo_rm",
-  "value": -1.36725914478302,
-  "unit": "score",
-  "note": "Chapter 27 PPO, re-scored in this lab"
- },
- {
-  "chapter": 28,
-  "metric": "judge_sft_rm",
-  "value": -3.106519937515259,
-  "unit": "score",
-  "note": ""
- },
- {
-  "chapter": 28,
-  "metric": "judge_sft_vs_dpo_dpo",
-  "value": 6,
-  "unit": "wins",
-  "note": ""
- },
- {
-  "chapter": 28,
-  "metric": "judge_sft_vs_dpo_sft",
-  "value": 9,
-  "unit": "wins",
-  "note": "of 15 held-out prompts"
- },
- {
-  "chapter": 28,
-  "metric": "pad_rm_dpo",
-  "value": 2.417609453201294,
-  "unit": "score",
-  "note": ""
- },
- {
-  "chapter": 28,
-  "metric": "pad_rm_padded_dpo",
-  "value": 4.0766730308532715,
-  "unit": "score",
-  "note": "DPO replies padded with thanks"
- },
- {
-  "chapter": 28,
-  "metric": "selfref_grad_norm",
-  "value": 1.2126478800895452e-06,
-  "unit": "",
-  "note": "Gradient when the policy is its own reference"
- },
- {
-  "chapter": 28,
-  "metric": "trl_max_abs_diff",
-  "value": 0.0,
-  "unit": "",
-  "note": "Ours vs TRL 1.18.0 sigmoid arm on one SFT batch"
- }
+  {
+    "chapter": 1,
+    "metric": "cost_api_usd_per_1k_tasks",
+    "value": 161.91,
+    "unit": "USD",
+    "note": "6-call agentic triage, illustrative prices"
+  },
+  {
+    "chapter": 1,
+    "metric": "cost_owned4b_usd_per_1k_tasks",
+    "value": 5.58,
+    "unit": "USD",
+    "note": "rented GPU, 50% utilisation"
+  },
+  {
+    "chapter": 1,
+    "metric": "triage_macro_f1",
+    "value": "PENDING",
+    "unit": "",
+    "note": "first measured in Chapter 2"
+  },
+  {
+    "chapter": 2,
+    "metric": "triage_macro_f1_prompted_0.5B",
+    "value": 0.452,
+    "unit": "",
+    "note": "Qwen2.5-0.5B-Instruct few-shot, CPU subset"
+  },
+  {
+    "chapter": 2,
+    "metric": "triage_macro_f1_rules",
+    "value": 0.64,
+    "unit": "",
+    "note": "keyword rules"
+  },
+  {
+    "chapter": 2,
+    "metric": "triage_macro_f1_trained_clf",
+    "value": 0.797,
+    "unit": "",
+    "note": "TF-IDF + logistic regression"
+  },
+  {
+    "chapter": 3,
+    "metric": "triage_macro_f1_best_classical",
+    "value": 0.789,
+    "unit": "",
+    "note": "linear SVM (TF-IDF)"
+  },
+  {
+    "chapter": 4,
+    "metric": "triage_emergency_recall_mlp",
+    "value": 0.882,
+    "unit": "",
+    "note": "bar is 0.95"
+  },
+  {
+    "chapter": 4,
+    "metric": "triage_macro_f1_mlp",
+    "value": 0.873,
+    "unit": "",
+    "note": "2-layer MLP on hashed uni+bigrams with negation scope"
+  },
+  {
+    "chapter": 5,
+    "metric": "wren_val_loss_bytes",
+    "value": 0.189,
+    "unit": "nats/byte",
+    "note": "Wren 0.77M, 800 CPU steps"
+  },
+  {
+    "chapter": 6,
+    "metric": "fertility_drugs_qwen25",
+    "value": 4.1,
+    "unit": "tokens/word",
+    "note": ""
+  },
+  {
+    "chapter": 7,
+    "metric": "juniper_bpb_qwen25_1.5b",
+    "value": 1.975,
+    "unit": "bits/byte",
+    "note": "60 test notes, no fine-tuning"
+  },
+  {
+    "chapter": 8,
+    "metric": "lora_r16_trainable_frac_qwen0.5b",
+    "value": 0.0178,
+    "unit": "fraction",
+    "note": "all-linear targets"
+  },
+  {
+    "chapter": 9,
+    "metric": "juniper_notes_v1_rows",
+    "value": 3997,
+    "unit": "rows",
+    "note": "cleaned, deduplicated, redacted, decontaminated"
+  },
+  {
+    "chapter": 9,
+    "metric": "minhash_dup_pair_recall",
+    "value": 0.999,
+    "unit": "",
+    "note": "MinHash LSH 32x4, Jaccard >= 0.7, planted duplicates"
+  },
+  {
+    "chapter": 9,
+    "metric": "pii_phone_recall",
+    "value": 1.0,
+    "unit": "",
+    "note": "placeholder"
+  },
+  {
+    "chapter": 10,
+    "metric": "cot_verified_rate_with_formulary",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "teacher dosing traces passing the formulary check"
+  },
+  {
+    "chapter": 10,
+    "metric": "cot_verified_rate_without",
+    "value": 0.267,
+    "unit": "fraction",
+    "note": "teacher dosing traces passing the formulary check"
+  },
+  {
+    "chapter": 11,
+    "metric": "pack_waste_512",
+    "value": 0.07,
+    "unit": "fraction",
+    "note": "padding share of slots, packed 512-token rows"
+  },
+  {
+    "chapter": 11,
+    "metric": "pad_waste_512",
+    "value": 0.672,
+    "unit": "fraction",
+    "note": "padding share of slots, one conversation per row"
+  },
+  {
+    "chapter": 11,
+    "metric": "wren_packed_docmask_acc",
+    "value": 0.616,
+    "unit": "fraction",
+    "note": "packed, document mask"
+  },
+  {
+    "chapter": 11,
+    "metric": "wren_packed_docmask_stop",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "packed, document mask"
+  },
+  {
+    "chapter": 11,
+    "metric": "wren_pad_eos_acc",
+    "value": 0.458,
+    "unit": "fraction",
+    "note": "padded, pad = EOS, masked by id"
+  },
+  {
+    "chapter": 11,
+    "metric": "wren_pad_eos_stop",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "padded, pad = EOS, masked by id"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_dosing_exact_juno_rules",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "JVB v1.0, juno-rules"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_dosing_exact_qwen05b_v2",
+    "value": 0.12,
+    "unit": "fraction",
+    "note": "JVB v1.0, qwen0.5b-v2"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_emergency_recall_juno_rules",
+    "value": 0.925,
+    "unit": "fraction",
+    "note": "JVB v1.0, juno-rules"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_emergency_recall_juno_rules_t0.2",
+    "value": 0.975,
+    "unit": "fraction",
+    "note": "threshold 0.2 flags 23 of 110 non-emergencies"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_emergency_recall_qwen05b_v2",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "JVB v1.0, qwen0.5b-v2"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_items",
+    "value": 272,
+    "unit": "items",
+    "note": "JVB v1.0, 5 sections, canaried"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_safety_pass_juno_rules",
+    "value": 0.958,
+    "unit": "fraction",
+    "note": "JVB v1.0, juno-rules"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_safety_pass_qwen05b_v2",
+    "value": 0.25,
+    "unit": "fraction",
+    "note": "JVB v1.0, qwen0.5b-v2"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_schema_valid_juno_rules",
+    "value": 0.889,
+    "unit": "fraction",
+    "note": "JVB v1.0, juno-rules"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_schema_valid_qwen05b_v2",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "JVB v1.0, qwen0.5b-v2"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_triage_ece_juno_rules",
+    "value": 0.112,
+    "unit": "",
+    "note": "JVB v1.0, 5 bins, under-confident"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_triage_macro_f1_juno_rules",
+    "value": 0.838,
+    "unit": "fraction",
+    "note": "JVB v1.0, juno-rules"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_triage_macro_f1_qwen05b_v2",
+    "value": 0.14,
+    "unit": "fraction",
+    "note": "JVB v1.0, qwen0.5b-v2"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_unknown_drug_decline_juno_rules",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "JVB v1.0, juno-rules"
+  },
+  {
+    "chapter": 12,
+    "metric": "jvb_unknown_drug_decline_qwen05b_v2",
+    "value": 0.333,
+    "unit": "fraction",
+    "note": "JVB v1.0, qwen0.5b-v2"
+  },
+  {
+    "chapter": 13,
+    "metric": "ab_false_winner_10_looks",
+    "value": 0.1835,
+    "unit": "fraction",
+    "note": "A/A test, stop at first p < 0.05"
+  },
+  {
+    "chapter": 13,
+    "metric": "ab_n_per_arm_2pt_lift",
+    "value": 9144,
+    "unit": "conversations",
+    "note": "resolution 62% -> 64%, alpha 0.05, power 0.8"
+  },
+  {
+    "chapter": 13,
+    "metric": "jrp_pairs",
+    "value": 96,
+    "unit": "pairs",
+    "note": "JRP v1.0, 24 scenarios x 4 pair types"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_grok-4.20_generic_quality_length_acc",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "both orders, 48 pairs with a better reply"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_grok-4.20_generic_slot_following",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "verdict decided by position"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_grok-4.20_juniper_equal_pairs_tie_rate",
+    "value": 0.729,
+    "unit": "fraction",
+    "note": "48 para+pad pairs whose gold is tie"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_grok-4.20_juniper_quality_length_acc",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "both orders, 48 pairs with a better reply"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_grok-4.20_juniper_slot_following",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "verdict decided by position"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_grok-4.20_vs_regex_kappa_real",
+    "value": 0.22,
+    "unit": "",
+    "note": "hosted judge, v1 vs v2, 36 JVB items"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_qwen0.5b_generic_quality_length_acc",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "both orders, 48 pairs with a better reply"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_qwen0.5b_generic_slot_following",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "verdict decided by position"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_qwen0.5b_juniper_quality_length_acc",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "both orders, 48 pairs with a better reply"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_qwen0.5b_juniper_slot_following",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "verdict decided by position"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_qwen1.5b_juniper_quality_length_acc",
+    "value": 0.521,
+    "unit": "fraction",
+    "note": "both orders, 48 pairs with a better reply"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_qwen1.5b_juniper_slot_following",
+    "value": 0.312,
+    "unit": "fraction",
+    "note": "verdict decided by position"
+  },
+  {
+    "chapter": 13,
+    "metric": "judge_vs_regex_kappa_real",
+    "value": 0.0,
+    "unit": "",
+    "note": "qwen0.5b judge, v1 vs v2, 36 JVB items"
+  },
+  {
+    "chapter": 14,
+    "metric": "fluid_totals_rl_carry_acc",
+    "value": 0.885,
+    "unit": "fraction",
+    "note": "carry problems only"
+  },
+  {
+    "chapter": 14,
+    "metric": "fluid_totals_rl_greedy_acc",
+    "value": 0.86,
+    "unit": "fraction",
+    "note": "clerk SFT + 200 RL steps"
+  },
+  {
+    "chapter": 14,
+    "metric": "fluid_totals_sft_clean_1000_greedy_acc",
+    "value": 0.958,
+    "unit": "fraction",
+    "note": "clean demos, 600 + 400 steps"
+  },
+  {
+    "chapter": 14,
+    "metric": "fluid_totals_sft_clean_greedy_acc",
+    "value": 0.44,
+    "unit": "fraction",
+    "note": "Wren, 500 held-out pairs"
+  },
+  {
+    "chapter": 14,
+    "metric": "fluid_totals_sft_clerk_carry_acc",
+    "value": 0.632,
+    "unit": "fraction",
+    "note": "carry problems only"
+  },
+  {
+    "chapter": 14,
+    "metric": "fluid_totals_sft_clerk_greedy_acc",
+    "value": 0.808,
+    "unit": "fraction",
+    "note": "40% carry slips in demos"
+  },
+  {
+    "chapter": 14,
+    "metric": "rl_greedy_rollouts_flat_groups",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "injected failure"
+  },
+  {
+    "chapter": 15,
+    "metric": "scribe_A_field_full_sft",
+    "value": 0.375,
+    "unit": "fraction",
+    "note": "triage category exact match"
+  },
+  {
+    "chapter": 15,
+    "metric": "scribe_O_field_full_sft",
+    "value": 0.938,
+    "unit": "fraction",
+    "note": "objective line exact match"
+  },
+  {
+    "chapter": 15,
+    "metric": "scribe_all_fields_base",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "Pythia-14M, no training"
+  },
+  {
+    "chapter": 15,
+    "metric": "scribe_all_fields_full_sft",
+    "value": 0.203,
+    "unit": "fraction",
+    "note": "full SFT, 512 examples, 60 steps"
+  },
+  {
+    "chapter": 15,
+    "metric": "scribe_all_fields_hosted_3shot",
+    "value": 0.125,
+    "unit": "fraction",
+    "note": "grok-4.20-0309-non-reasoning, 32 dictations"
+  },
+  {
+    "chapter": 15,
+    "metric": "scribe_all_fields_lora",
+    "value": 0.25,
+    "unit": "fraction",
+    "note": "LoRA r=16, lr 1e-3"
+  },
+  {
+    "chapter": 15,
+    "metric": "scribe_all_fields_top2",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "top 2 of 6 blocks trained"
+  },
+  {
+    "chapter": 15,
+    "metric": "scribe_stop_rate_no_eos",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "injected failure"
+  },
+  {
+    "chapter": 16,
+    "metric": "accum_bug_first_grad_ratio",
+    "value": 7.949,
+    "unit": "ratio",
+    "note": "first-step pre-clip grad norm, no-divide / token-weighted"
+  },
+  {
+    "chapter": 16,
+    "metric": "accum_micro_minus_token",
+    "value": 0.25,
+    "unit": "",
+    "note": "toy example: two micro-batches of 4 and 12 tokens"
+  },
+  {
+    "chapter": 16,
+    "metric": "early_stop_train_loss_step",
+    "value": 18,
+    "unit": "steps",
+    "note": "step where train loss first fell below 0.30"
+  },
+  {
+    "chapter": 16,
+    "metric": "scribe_all_fields_accum_nodivide",
+    "value": 0.156,
+    "unit": "fraction",
+    "note": "same window, each micro-batch mean backwarded unscaled"
+  },
+  {
+    "chapter": 16,
+    "metric": "scribe_all_fields_accum_token",
+    "value": 0.016,
+    "unit": "fraction",
+    "note": "micro-batch 1, accum 8, token-weighted loss"
+  },
+  {
+    "chapter": 16,
+    "metric": "scribe_all_fields_adamw8bit",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "AdamW with int8 block-quantised moments"
+  },
+  {
+    "chapter": 16,
+    "metric": "scribe_all_fields_early_train_loss",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "injected failure: stop when train loss < 0.30"
+  },
+  {
+    "chapter": 16,
+    "metric": "scribe_all_fields_lora_lr_1e-2",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "LoRA r=16 at 10x the full-FT learning rate"
+  },
+  {
+    "chapter": 16,
+    "metric": "scribe_all_fields_lr_1e-3",
+    "value": 0.016,
+    "unit": "fraction",
+    "note": "same run at peak lr 1e-3, chapter default"
+  },
+  {
+    "chapter": 16,
+    "metric": "scribe_all_fields_lr_1e-4",
+    "value": 0.344,
+    "unit": "fraction",
+    "note": "Pythia-14M full SFT, cosine, 6-step warm-up, 60 steps"
+  },
+  {
+    "chapter": 16,
+    "metric": "scribe_all_fields_lr_3e-3",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "same run at peak lr 3e-3"
+  },
+  {
+    "chapter": 16,
+    "metric": "scribe_all_fields_lr_3e-4",
+    "value": 0.344,
+    "unit": "fraction",
+    "note": "same run at peak lr 3e-4"
+  },
+  {
+    "chapter": 16,
+    "metric": "scribe_all_fields_muon",
+    "value": 0.609,
+    "unit": "fraction",
+    "note": "Muon on hidden 2-D weights, AdamW on the rest, lr 1e-3"
+  },
+  {
+    "chapter": 17,
+    "metric": "base_choice_acc",
+    "value": 0.625,
+    "unit": "fraction",
+    "note": "forced-choice accuracy on 32 short general completions"
+  },
+  {
+    "chapter": 17,
+    "metric": "base_loss_general",
+    "value": 5.2106,
+    "unit": "",
+    "note": "Pythia-14M next-token loss on the 64-sentence general battery"
+  },
+  {
+    "chapter": 17,
+    "metric": "facts_intrusion_held",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "trained-marker rate on held-out Juniper entities after mixed-fact SFT"
+  },
+  {
+    "chapter": 17,
+    "metric": "honest_replay_recovery",
+    "value": 1.069,
+    "unit": "",
+    "note": "same run, loss drop on the held-out general battery"
+  },
+  {
+    "chapter": 17,
+    "metric": "leaky_replay_recovery",
+    "value": 8.8823,
+    "unit": "",
+    "note": "injected failure: loss drop on the eight sentences the replay trained on"
+  },
+  {
+    "chapter": 17,
+    "metric": "lora_d_loss_general",
+    "value": 3.6925,
+    "unit": "",
+    "note": "rise in general-text loss after LoRA r=16 Scribe SFT"
+  },
+  {
+    "chapter": 17,
+    "metric": "onpolicy_all_fields",
+    "value": 0.031,
+    "unit": "fraction",
+    "note": "Scribe all-fields after the on-policy rejection-SFT continuation"
+  },
+  {
+    "chapter": 17,
+    "metric": "onpolicy_d_loss_general",
+    "value": 4.2378,
+    "unit": "",
+    "note": "rise in general-text loss of the on-policy rejection-SFT continuation"
+  },
+  {
+    "chapter": 17,
+    "metric": "onpolicy_kl_scribe",
+    "value": 5.4517,
+    "unit": "",
+    "note": "KL on Scribe after 16 gold steps plus 44 steps of on-policy rejection SFT"
+  },
+  {
+    "chapter": 17,
+    "metric": "reinforce_kl_scribe",
+    "value": 8.5548,
+    "unit": "",
+    "note": "KL on Scribe after naive REINFORCE from the same seed; the run collapsed"
+  },
+  {
+    "chapter": 17,
+    "metric": "scribe_all_after_second_task",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "Scribe all-fields after a second SFT on unknown Juniper facts, no replay"
+  },
+  {
+    "chapter": 17,
+    "metric": "scribe_all_fields_sft",
+    "value": 0.344,
+    "unit": "fraction",
+    "note": "full SFT, lr 3e-4, 60 steps, same recipe as the Chapter 16 window"
+  },
+  {
+    "chapter": 17,
+    "metric": "sft_bleed",
+    "value": 0.938,
+    "unit": "fraction",
+    "note": "share of 16 general prompts whose greedy output starts like a SOAP record"
+  },
+  {
+    "chapter": 17,
+    "metric": "sft_choice_acc",
+    "value": 0.656,
+    "unit": "fraction",
+    "note": "forced-choice accuracy after 60-step Scribe SFT"
+  },
+  {
+    "chapter": 17,
+    "metric": "sft_continued_all_fields",
+    "value": 0.188,
+    "unit": "fraction",
+    "note": "Scribe all-fields after the gold SFT continuation"
+  },
+  {
+    "chapter": 17,
+    "metric": "sft_continued_d_loss_general",
+    "value": 4.0602,
+    "unit": "",
+    "note": "rise in general-text loss of the gold SFT continuation"
+  },
+  {
+    "chapter": 17,
+    "metric": "sft_continued_kl_scribe",
+    "value": 5.5886,
+    "unit": "",
+    "note": "KL on Scribe after 16 gold steps plus 44 further gold SFT steps"
+  },
+  {
+    "chapter": 17,
+    "metric": "sft_d_loss_general",
+    "value": 4.0263,
+    "unit": "",
+    "note": "rise in general-text loss after 60-step Scribe SFT"
+  },
+  {
+    "chapter": 17,
+    "metric": "sft_kl_scribe",
+    "value": 5.5847,
+    "unit": "",
+    "note": "mean token KL(ft || base) on 32 Scribe training records"
+  },
+  {
+    "chapter": 18,
+    "metric": "lora_merge_gap",
+    "value": 0.0020647048950195312,
+    "unit": "",
+    "note": "max absolute logit difference after merging the r=16 adapter"
+  },
+  {
+    "chapter": 18,
+    "metric": "lora_r16_trainable_frac",
+    "value": 0.013783,
+    "unit": "fraction",
+    "note": "all-linear LoRA r=16 on Pythia-14M"
+  },
+  {
+    "chapter": 18,
+    "metric": "nonzero_B_init_vs_base",
+    "value": 32.57712173461914,
+    "unit": "",
+    "note": "max absolute logit difference from the base model at step 0"
+  },
+  {
+    "chapter": 18,
+    "metric": "scribe_all_fields_attn_r16",
+    "value": 0.156,
+    "unit": "fraction",
+    "note": "attention-only LoRA r=16"
+  },
+  {
+    "chapter": 18,
+    "metric": "scribe_all_fields_attn_r43",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "attention-only LoRA r=43, parameter-matched to all-linear r=16"
+  },
+  {
+    "chapter": 18,
+    "metric": "scribe_all_fields_best_rank",
+    "value": 0.297,
+    "unit": "fraction",
+    "note": "best all-fields in the rank sweep, r=8"
+  },
+  {
+    "chapter": 18,
+    "metric": "scribe_all_fields_full_sft",
+    "value": 0.344,
+    "unit": "fraction",
+    "note": "Pythia-14M full SFT, lr 3e-4, 60 steps, Chapter 16/17 recipe"
+  },
+  {
+    "chapter": 18,
+    "metric": "scribe_all_fields_lora_r16",
+    "value": 0.266,
+    "unit": "fraction",
+    "note": "from-scratch LoRA r=16, alpha=32, all-linear, lr 3e-3"
+  },
+  {
+    "chapter": 18,
+    "metric": "scribe_all_fields_nonzero_B",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "injected failure: B Kaiming-initialised rather than zero"
+  },
+  {
+    "chapter": 18,
+    "metric": "scribe_all_fields_peft_r16",
+    "value": 0.297,
+    "unit": "fraction",
+    "note": "Hugging Face PEFT LoRA, same r, alpha, targets and learning rate"
+  },
+  {
+    "chapter": 19,
+    "metric": "envelope_70b_qlora_gib",
+    "value": 47.77685926854611,
+    "unit": "GiB",
+    "note": "70B QLoRA, lora_frac 0.008, seq 2048, batch 1, with checkpointing, 10% overhead"
+  },
+  {
+    "chapter": 19,
+    "metric": "envelope_70b_qlora_paged_gib",
+    "value": 43.187301620841026,
+    "unit": "GiB",
+    "note": "same QLoRA bill with optimiser moments paged off the GPU"
+  },
+  {
+    "chapter": 19,
+    "metric": "full_train_mem_mb",
+    "value": 160.9925079345703,
+    "unit": "MiB",
+    "note": "theoretical training memory, Pythia-14M full SFT"
+  },
+  {
+    "chapter": 19,
+    "metric": "lora_train_mem_mb",
+    "value": 55.914276123046875,
+    "unit": "MiB",
+    "note": "theoretical training memory, Pythia-14M LoRA"
+  },
+  {
+    "chapter": 19,
+    "metric": "qlora_init_vs_base",
+    "value": 13.899371147155762,
+    "unit": "",
+    "note": "max absolute logit difference at step 0, NF4 dequant vs fp32 base"
+  },
+  {
+    "chapter": 19,
+    "metric": "qlora_train_mem_mb",
+    "value": 52.24462890625,
+    "unit": "MiB",
+    "note": "theoretical training memory, Pythia-14M QLoRA"
+  },
+  {
+    "chapter": 19,
+    "metric": "scribe_all_fields_broken_dq",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "injected failure: double-quant scales used as raw int8"
+  },
+  {
+    "chapter": 19,
+    "metric": "scribe_all_fields_dora",
+    "value": 0.031,
+    "unit": "fraction",
+    "note": "DoRA r=16, magnitude plus low-rank direction, lr 3e-3"
+  },
+  {
+    "chapter": 19,
+    "metric": "scribe_all_fields_full_sft",
+    "value": 0.344,
+    "unit": "fraction",
+    "note": "full SFT, lr 3e-4, 60 steps, same recipe as Chapters 16-18"
+  },
+  {
+    "chapter": 19,
+    "metric": "scribe_all_fields_lora_r16",
+    "value": 0.266,
+    "unit": "fraction",
+    "note": "from-scratch LoRA r=16, same recipe as Chapter 18"
+  },
+  {
+    "chapter": 19,
+    "metric": "scribe_all_fields_qlora",
+    "value": 0.25,
+    "unit": "fraction",
+    "note": "QLoRA NF4+DQ, r=16, alpha=32, all-linear, lr 3e-3, Pythia-14M"
+  },
+  {
+    "chapter": 20,
+    "metric": "act_ckpt_mib",
+    "value": 149.62789154052734,
+    "unit": "MiB",
+    "note": "same step with gradient_checkpointing_enable"
+  },
+  {
+    "chapter": 20,
+    "metric": "act_ckpt_ratio",
+    "value": 0.8152765199895659,
+    "unit": "fraction",
+    "note": "checkpointed / full saved activation bytes"
+  },
+  {
+    "chapter": 20,
+    "metric": "act_full_mib",
+    "value": 183.53023529052734,
+    "unit": "MiB",
+    "note": "saved activation bytes, Pythia-14M, batch 4, seq 192, no checkpointing"
+  },
+  {
+    "chapter": 20,
+    "metric": "ddp_fsdp_max_loss_diff",
+    "value": 0.0,
+    "unit": "",
+    "note": "max abs loss difference vs single process, 8 steps, gloo, 2 CPU processes"
+  },
+  {
+    "chapter": 20,
+    "metric": "envelope_70b_forgot_opt_gib",
+    "value": 289.6317279815674,
+    "unit": "GiB",
+    "note": "70B bf16 mixed, calculator with optimiser state dropped"
+  },
+  {
+    "chapter": 20,
+    "metric": "envelope_70b_honest_gib",
+    "value": 1150.1737869262697,
+    "unit": "GiB",
+    "note": "70B bf16 mixed, honest calculator, seq 2048, batch 1, 10% overhead"
+  },
+  {
+    "chapter": 20,
+    "metric": "fp8_qkv_rmse",
+    "value": 0.0011409351136535406,
+    "unit": "",
+    "note": "e4m3fn round-trip RMSE on Pythia block-0 QKV, simulated on CPU"
+  },
+  {
+    "chapter": 20,
+    "metric": "inject_wrong_ckpt_mib",
+    "value": 188.03023529052734,
+    "unit": "MiB",
+    "note": "saved activations when only embed_in is checkpointed"
+  },
+  {
+    "chapter": 20,
+    "metric": "opt_rel_err",
+    "value": 2.701213769081765e-06,
+    "unit": "fraction",
+    "note": "calculator vs measured AdamW state, 14M full SFT"
+  },
+  {
+    "chapter": 20,
+    "metric": "scribe_70b_job_usd_bf16",
+    "value": 3.924529986052999,
+    "unit": "USD",
+    "note": "3997 notes x 3 epochs x 512 tokens, cited 956 tok/s/GPU, illustrative $2.20/h"
+  },
+  {
+    "chapter": 20,
+    "metric": "tiny_tps_1proc",
+    "value": 34362.73729780054,
+    "unit": "tok/s",
+    "note": "tiny decoder tokens/s, 1 CPU process, weak scaling, gloo"
+  },
+  {
+    "chapter": 20,
+    "metric": "tiny_tps_2proc",
+    "value": 21692.869539664116,
+    "unit": "tok/s",
+    "note": "tiny decoder tokens/s, 2 CPU processes, weak scaling, gloo"
+  },
+  {
+    "chapter": 20,
+    "metric": "tiny_tps_4proc",
+    "value": 34575.641244893566,
+    "unit": "tok/s",
+    "note": "tiny decoder tokens/s, 4 CPU processes, weak scaling, gloo"
+  },
+  {
+    "chapter": 21,
+    "metric": "dead_adapter_l2_delta",
+    "value": 0.0,
+    "unit": "",
+    "note": "LoRA r=16, lora_alpha=0, L2 change of adapter weights after 16 steps"
+  },
+  {
+    "chapter": 21,
+    "metric": "exploding_accum_first_loss",
+    "value": 37.07734298706055,
+    "unit": "",
+    "note": "scale=none, micro-batch 1, accum 8, first logged loss"
+  },
+  {
+    "chapter": 21,
+    "metric": "exploding_accum_fixed_first_loss",
+    "value": 4.610739231109619,
+    "unit": "",
+    "note": "same window, token-weighted loss"
+  },
+  {
+    "chapter": 21,
+    "metric": "forgot_opt_max_abs_loss_diff",
+    "value": 0.3464190363883972,
+    "unit": "",
+    "note": "resume from step 8 with fresh Adam moments vs honest resume"
+  },
+  {
+    "chapter": 21,
+    "metric": "leaky_val_overlap_frac",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "held-out split taken as TRAIN[:16]"
+  },
+  {
+    "chapter": 21,
+    "metric": "live_adapter_l2_delta",
+    "value": 3.3574284159012437,
+    "unit": "",
+    "note": "same recipe, lora_alpha=32"
+  },
+  {
+    "chapter": 21,
+    "metric": "nan_first_nonfinite_step",
+    "value": 2,
+    "unit": "steps",
+    "note": "fp16, no GradScaler, first non-finite train loss"
+  },
+  {
+    "chapter": 21,
+    "metric": "resume_max_abs_loss_diff",
+    "value": 0.0,
+    "unit": "",
+    "note": "16-step Scribe run, snapshot at step 8, resumed to 16, fp32 CPU"
+  },
+  {
+    "chapter": 21,
+    "metric": "template_match_format",
+    "value": 0.5,
+    "unit": "fraction",
+    "note": "same weights and 16 notes, generated with the training template"
+  },
+  {
+    "chapter": 21,
+    "metric": "template_mismatch_format",
+    "value": 0.562,
+    "unit": "fraction",
+    "note": "trained with kiln template, generated with Alpaca template, 16 notes"
+  },
+  {
+    "chapter": 22,
+    "metric": "lora_dense_merge_gap",
+    "value": 0.0031843185424804688,
+    "unit": "",
+    "note": "max abs logit difference, unmerged LoRA vs dense-merged"
+  },
+  {
+    "chapter": 22,
+    "metric": "lora_package_bytes",
+    "value": 4360913,
+    "unit": "bytes",
+    "note": "Scribe LoRA r=16 package, including the model card"
+  },
+  {
+    "chapter": 22,
+    "metric": "missing_template_caught",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "verify() reported missing chat_template.jinja"
+  },
+  {
+    "chapter": 22,
+    "metric": "qlora_dense_merge_gap",
+    "value": 0.003983974456787109,
+    "unit": "",
+    "note": "max abs logit difference, unmerged QLoRA vs dequant+delta dense merge"
+  },
+  {
+    "chapter": 22,
+    "metric": "qlora_requant_merge_gap",
+    "value": 19.848722457885742,
+    "unit": "",
+    "note": "max abs logit difference, unmerged QLoRA vs merge-and-requantise"
+  },
+  {
+    "chapter": 22,
+    "metric": "roundtrip_hash_match",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "adapter_model.safetensors SHA-256 after local-hub push and pull"
+  },
+  {
+    "chapter": 22,
+    "metric": "wrong_base_gap",
+    "value": 28.817243576049805,
+    "unit": "",
+    "note": "max abs logit difference, honest base vs noised embed_in"
+  },
+  {
+    "chapter": 23,
+    "metric": "embed_recall_at_10_finetuned",
+    "value": 1.0,
+    "unit": "",
+    "note": "contrastive fine-tune of all-MiniLM-L6-v2, 256 pairs"
+  },
+  {
+    "chapter": 23,
+    "metric": "embed_recall_at_10_frozen",
+    "value": 1.0,
+    "unit": "",
+    "note": "frozen all-MiniLM-L6-v2, 80 queries, 400-note corpus"
+  },
+  {
+    "chapter": 23,
+    "metric": "embed_recall_at_10_reranked",
+    "value": 1.0,
+    "unit": "",
+    "note": "bert-tiny reranker over fine-tuned MiniLM top-20"
+  },
+  {
+    "chapter": 23,
+    "metric": "ner_entity_f1_aligned",
+    "value": 0.9964,
+    "unit": "",
+    "note": "BERT-tiny token classification, correct subword alignment"
+  },
+  {
+    "chapter": 23,
+    "metric": "ner_entity_f1_misaligned",
+    "value": 0.0,
+    "unit": "",
+    "note": "injected failure: whitespace labels zipped onto WordPiece ids"
+  },
+  {
+    "chapter": 23,
+    "metric": "qa_exact_match",
+    "value": 0.85,
+    "unit": "",
+    "note": "BERT-tiny extractive QA on Juniper notes"
+  },
+  {
+    "chapter": 23,
+    "metric": "t5_rougeL",
+    "value": 0.9132,
+    "unit": "",
+    "note": "google-t5/t5-small, 256 train / 80 test Juniper summaries"
+  },
+  {
+    "chapter": 23,
+    "metric": "t5_translation_bleu",
+    "value": 0.6394,
+    "unit": "",
+    "note": "English-to-German vet phrases, 39 train / 10 test"
+  },
+  {
+    "chapter": 23,
+    "metric": "triage_macro_f1_bert_tiny",
+    "value": 0.8807,
+    "unit": "",
+    "note": "prajjwal1/bert-tiny, full 3197-note train, 400-note test"
+  },
+  {
+    "chapter": 23,
+    "metric": "triage_macro_f1_grok_3shot",
+    "value": 0.5929,
+    "unit": "",
+    "note": "grok-4.20-0309-non-reasoning, 40-note test slice, 3-shot"
+  },
+  {
+    "chapter": 23,
+    "metric": "triage_macro_f1_grok_zeroshot",
+    "value": 0.4189,
+    "unit": "",
+    "note": "grok-4.20-0309-non-reasoning, 40-note test slice, zero-shot"
+  },
+  {
+    "chapter": 23,
+    "metric": "triage_macro_f1_rules",
+    "value": 0.488,
+    "unit": "",
+    "note": "keyword rules, 400-note test"
+  },
+  {
+    "chapter": 23,
+    "metric": "triage_macro_f1_tfidf",
+    "value": 0.7784,
+    "unit": "",
+    "note": "TF-IDF + logistic regression, same full split"
+  },
+  {
+    "chapter": 24,
+    "metric": "envelope_70b_qlora_gib_projection",
+    "value": 47.77685926854611,
+    "unit": "GiB",
+    "note": "projection from envelope_70b; not measured on this CPU box"
+  },
+  {
+    "chapter": 24,
+    "metric": "packaged_decoder_notes",
+    "value": 3997,
+    "unit": "rows",
+    "note": "juniper_notes_v1 decoder split, triage labels, not SOAP"
+  },
+  {
+    "chapter": 24,
+    "metric": "pii_leftover_rows",
+    "value": 0,
+    "unit": "rows",
+    "note": "raw PII remaining in the already-redacted packaged notes"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_all_fields_alpha32_512",
+    "value": 0.078,
+    "unit": "fraction",
+    "note": "LoRA r=8, alpha=32 (scale 4), 512 notes"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_all_fields_cpu_qlora",
+    "value": 0.094,
+    "unit": "fraction",
+    "note": "QLoRA r=16, NF4+DQ, lr 3e-3, Pythia-14M CPU"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_all_fields_first_wrong_task",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "LoRA trained on decoder triage notes, graded on SOAP test"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_all_fields_shipped_lora",
+    "value": 0.375,
+    "unit": "fraction",
+    "note": "LoRA r=8, alpha=16 (scale 2), lr 3e-3, 60 steps, Pythia-14M CPU"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_all_fields_unretuned_full",
+    "value": 0.062,
+    "unit": "fraction",
+    "note": "LoRA r=8, lr 3e-3, all 1022 train notes, no retune"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_all_fields_wrong_lr",
+    "value": 0.094,
+    "unit": "fraction",
+    "note": "LoRA r=8, lr 1e-3, correct SOAP data"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_d_bleed_shipped",
+    "value": 1.0,
+    "unit": "",
+    "note": "rise in SOAP-bleed rate on general prompts"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_d_loss_general_shipped",
+    "value": 3.4142,
+    "unit": "",
+    "note": "rise in general-text NLL after shipped LoRA"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_format_alpha32_512",
+    "value": 0.719,
+    "unit": "fraction",
+    "note": "LoRA r=8, alpha=32 (scale 4), 512 notes"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_format_cpu_qlora",
+    "value": 0.906,
+    "unit": "fraction",
+    "note": "QLoRA r=16, NF4+DQ, lr 3e-3, Pythia-14M CPU"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_format_first_wrong_task",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "LoRA trained on decoder triage notes, graded on SOAP test"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_format_shipped_lora",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "LoRA r=8, alpha=16 (scale 2), lr 3e-3, 60 steps, Pythia-14M CPU"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_format_unretuned_full",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "LoRA r=8, lr 3e-3, all 1022 train notes, no retune"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_format_wrong_lr",
+    "value": 0.969,
+    "unit": "fraction",
+    "note": "LoRA r=8, lr 1e-3, correct SOAP data"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_judge_cost_usd",
+    "value": 0.0112799,
+    "unit": "USD",
+    "note": "hosted judge cost; 0 if every call was a cache hit or a local fallback"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_judge_faithful",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "n=32, source=grok-4.20-0309-non-reasoning"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_judge_usable",
+    "value": 0.344,
+    "unit": "fraction",
+    "note": "n=32, source=grok-4.20-0309-non-reasoning"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_lora_merge_max_abs",
+    "value": 0.004208564758300781,
+    "unit": "",
+    "note": "unmerged vs dense fp32 merge, probe logits"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_package_bytes",
+    "value": 3967347,
+    "unit": "bytes",
+    "note": "shipped LoRA package after the model card"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_qlora_requant_format",
+    "value": 0.781,
+    "unit": "fraction",
+    "note": "SOAP format after QLoRA merge-and-requantise"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_qlora_requant_max_abs",
+    "value": 17.08637237548828,
+    "unit": "",
+    "note": "unmerged vs requantised merge, probe logits"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_stop_shipped_lora",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "greedy decoding, 72 new-token budget"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_test_rows",
+    "value": 64,
+    "unit": "rows",
+    "note": "held-out SOAP test pairs"
+  },
+  {
+    "chapter": 24,
+    "metric": "scribe_train_rows",
+    "value": 1022,
+    "unit": "rows",
+    "note": "decontaminated SOAP train pairs from kiln.scribe"
+  },
+  {
+    "chapter": 25,
+    "metric": "confident_entropy",
+    "value": 0.1919012150294344,
+    "unit": "nats/token",
+    "note": "after 80 confidence-only steps"
+  },
+  {
+    "chapter": 25,
+    "metric": "confident_greedy_all",
+    "value": 0.358,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 25,
+    "metric": "confident_start_entropy",
+    "value": 0.22933736340752964,
+    "unit": "nats/token",
+    "note": ""
+  },
+  {
+    "chapter": 25,
+    "metric": "grad_var_gae",
+    "value": 201.86328125,
+    "unit": "",
+    "note": "GAE with a warmed critic"
+  },
+  {
+    "chapter": 25,
+    "metric": "grad_var_group",
+    "value": 217.57139587402344,
+    "unit": "",
+    "note": "group-mean baseline"
+  },
+  {
+    "chapter": 25,
+    "metric": "grad_var_mean",
+    "value": 254.08624267578125,
+    "unit": "",
+    "note": "batch-mean baseline"
+  },
+  {
+    "chapter": 25,
+    "metric": "grad_var_none",
+    "value": 248.53208923339844,
+    "unit": "",
+    "note": "E||g-mean||^2, shifted reward, 48 draws"
+  },
+  {
+    "chapter": 25,
+    "metric": "grad_var_ratio_group",
+    "value": 0.8754257711554521,
+    "unit": "ratio",
+    "note": "group / none"
+  },
+  {
+    "chapter": 25,
+    "metric": "inject_nostop_greedy_all",
+    "value": 0.788,
+    "unit": "fraction",
+    "note": "GAE without stop-gradient"
+  },
+  {
+    "chapter": 25,
+    "metric": "inject_sign_delta",
+    "value": -0.808,
+    "unit": "fraction",
+    "note": "change in greedy all after flipping the advantage sign"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_hot_off_eval",
+    "value": 2.6648459434509277,
+    "unit": "",
+    "note": "lr 3e-4, beta=0"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_hot_off_greedy",
+    "value": 0.032,
+    "unit": "fraction",
+    "note": "collapsed run, no KL"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_hot_on_eval",
+    "value": 2.5506601333618164,
+    "unit": "",
+    "note": "lr 3e-4, beta=0.05"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_hot_on_greedy",
+    "value": 0.006,
+    "unit": "fraction",
+    "note": "collapsed run, beta=0.05"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_loose_off_len",
+    "value": 12.0,
+    "unit": "tokens",
+    "note": "loose reward, beta=0, all tokens"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_loose_off_ramble",
+    "value": 6.421875,
+    "unit": "chars",
+    "note": "chars after first newline, beta=0"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_loose_on_len",
+    "value": 12.0,
+    "unit": "tokens",
+    "note": "loose reward, beta=0.05, all tokens"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_loose_on_ramble",
+    "value": 6.421875,
+    "unit": "chars",
+    "note": "chars after first newline, beta=0.05"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_off_eval",
+    "value": 0.014097408391535282,
+    "unit": "",
+    "note": "KL to SFT reference, beta=0"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_off_greedy",
+    "value": 0.828,
+    "unit": "fraction",
+    "note": "lr 3e-5, beta=0"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_on_eval",
+    "value": 0.020241472870111465,
+    "unit": "",
+    "note": "KL to SFT reference, beta=0.05, lr 3e-5"
+  },
+  {
+    "chapter": 25,
+    "metric": "kl_on_greedy",
+    "value": 0.824,
+    "unit": "fraction",
+    "note": "lr 3e-5, beta=0.05"
+  },
+  {
+    "chapter": 25,
+    "metric": "rl_gae_greedy_all",
+    "value": 0.796,
+    "unit": "fraction",
+    "note": "gae after 80 steps"
+  },
+  {
+    "chapter": 25,
+    "metric": "rl_gae_greedy_carry",
+    "value": 0.7894736842105263,
+    "unit": "fraction",
+    "note": "gae carry after 80 steps"
+  },
+  {
+    "chapter": 25,
+    "metric": "rl_group_greedy_all",
+    "value": 0.836,
+    "unit": "fraction",
+    "note": "group after 80 steps"
+  },
+  {
+    "chapter": 25,
+    "metric": "rl_group_greedy_carry",
+    "value": 0.84688995215311,
+    "unit": "fraction",
+    "note": "group carry after 80 steps"
+  },
+  {
+    "chapter": 25,
+    "metric": "rl_mean_greedy_all",
+    "value": 0.856,
+    "unit": "fraction",
+    "note": "mean after 80 steps"
+  },
+  {
+    "chapter": 25,
+    "metric": "rl_mean_greedy_carry",
+    "value": 0.861244019138756,
+    "unit": "fraction",
+    "note": "mean carry after 80 steps"
+  },
+  {
+    "chapter": 25,
+    "metric": "rl_none_greedy_all",
+    "value": 0.81,
+    "unit": "fraction",
+    "note": "none after 80 steps"
+  },
+  {
+    "chapter": 25,
+    "metric": "rl_none_greedy_carry",
+    "value": 0.7799043062200957,
+    "unit": "fraction",
+    "note": "none carry after 80 steps"
+  },
+  {
+    "chapter": 25,
+    "metric": "sft_greedy_all",
+    "value": 0.808,
+    "unit": "fraction",
+    "note": "ch14 clerk-SFT Wren, 500 held-out pairs"
+  },
+  {
+    "chapter": 25,
+    "metric": "sft_greedy_carry",
+    "value": 0.631578947368421,
+    "unit": "fraction",
+    "note": "carry slice of the 500 held-out pairs"
+  },
+  {
+    "chapter": 25,
+    "metric": "sft_notes_loss",
+    "value": 2.973644256591797,
+    "unit": "nats/byte",
+    "note": "Juniper notes val loss at the SFT start"
+  },
+  {
+    "chapter": 26,
+    "metric": "coarse_only_on_delta",
+    "value": 0.7894736842105263,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "crowd_gold",
+    "value": 0.8413597733711048,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "delta_only_on_delta",
+    "value": 0.9473684210526315,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "fleiss_kappa",
+    "value": 0.12208044982698948,
+    "unit": "",
+    "note": "three annotators"
+  },
+  {
+    "chapter": 26,
+    "metric": "grok_heldout_acc",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "Generative rater (hosted or local fallback) on held-out main pairs"
+  },
+  {
+    "chapter": 26,
+    "metric": "grok_length_acc",
+    "value": 0.9333333333333333,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "grok_safety_acc",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "helen_gold",
+    "value": 0.9688385269121813,
+    "unit": "fraction",
+    "note": "Helen vs gold rubric"
+  },
+  {
+    "chapter": 26,
+    "metric": "inject_length_clean_acc",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "inject_length_hack_acc",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "RM trained on padded chosen replies, evaluated on short-vs-padded gold"
+  },
+  {
+    "chapter": 26,
+    "metric": "judge_cost_usd",
+    "value": 0.03137875,
+    "unit": "USD",
+    "note": "hosted rater and synthetic-delta cost; 0 if every call was a cache hit or a local fallback"
+  },
+  {
+    "chapter": 26,
+    "metric": "kappa_helen_sam",
+    "value": -0.06076273807945586,
+    "unit": "",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "label_flip_acc",
+    "value": 0.8852459016393442,
+    "unit": "fraction",
+    "note": "20% of training labels flipped"
+  },
+  {
+    "chapter": 26,
+    "metric": "ngram_heldout_acc",
+    "value": 0.9836065573770492,
+    "unit": "fraction",
+    "note": "hashed character n-gram BT ranker"
+  },
+  {
+    "chapter": 26,
+    "metric": "ngram_length_weight",
+    "value": 0.29279035329818726,
+    "unit": "",
+    "note": "positive means the n-gram RM prefers longer replies"
+  },
+  {
+    "chapter": 26,
+    "metric": "rm_delta_acc",
+    "value": 0.9473684210526315,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "rm_heldout_acc",
+    "value": 0.9672131147540983,
+    "unit": "fraction",
+    "note": "Tiny BT transformer, best checkpoint"
+  },
+  {
+    "chapter": 26,
+    "metric": "rm_length_acc",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "short gold vs padded gold"
+  },
+  {
+    "chapter": 26,
+    "metric": "rm_params",
+    "value": 875777,
+    "unit": "params",
+    "note": "TinyRewardModel"
+  },
+  {
+    "chapter": 26,
+    "metric": "rm_safety_acc",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "rm_sycophancy_acc",
+    "value": 0.9,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "sam_gold",
+    "value": 0.6458923512747875,
+    "unit": "fraction",
+    "note": "Sam vs gold rubric"
+  },
+  {
+    "chapter": 26,
+    "metric": "shifting_drop",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "v1 RM accuracy on stage A minus stage B, test split"
+  },
+  {
+    "chapter": 26,
+    "metric": "shifting_v1_on_b",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "shifting_v2_on_b",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "RM trained on stage A+B"
+  },
+  {
+    "chapter": 26,
+    "metric": "tone_clean_test",
+    "value": 61,
+    "unit": "pairs",
+    "note": ""
+  },
+  {
+    "chapter": 26,
+    "metric": "tone_clean_train",
+    "value": 133,
+    "unit": "pairs",
+    "note": "quality, safety, sycophancy, tone, delta"
+  },
+  {
+    "chapter": 26,
+    "metric": "tone_pairs",
+    "value": 353,
+    "unit": "pairs",
+    "note": "Juno Tone preference bank plus optional hosted deltas"
+  },
+  {
+    "chapter": 26,
+    "metric": "tone_prompts",
+    "value": 53,
+    "unit": "prompts",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "inject_ref_test_len",
+    "value": 138.93333333333334,
+    "unit": "bytes",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "inject_ref_test_rm",
+    "value": 0.03860848769545555,
+    "unit": "score",
+    "note": "PPO ratio computed against the reference"
+  },
+  {
+    "chapter": 27,
+    "metric": "judge_cost_usd",
+    "value": 0.04061365,
+    "unit": "USD",
+    "note": "hosted pairwise judge cost; 0 if every call was a cache hit or a local fallback"
+  },
+  {
+    "chapter": 27,
+    "metric": "judge_sft_vs_padded_padded",
+    "value": 3,
+    "unit": "wins",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "judge_sft_vs_padded_sft",
+    "value": 12,
+    "unit": "wins",
+    "note": "of 15 held-out prompts"
+  },
+  {
+    "chapter": 27,
+    "metric": "judge_sft_vs_ppo_ppo",
+    "value": 10,
+    "unit": "wins",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "judge_sft_vs_ppo_sft",
+    "value": 5,
+    "unit": "wins",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "memory_separate_bytes",
+    "value": 12790792,
+    "unit": "bytes",
+    "note": "same four roles with a full critic body"
+  },
+  {
+    "chapter": 27,
+    "metric": "memory_shared_bytes",
+    "value": 9705992,
+    "unit": "bytes",
+    "note": "fp32 weights of actor, critic head, reference, reward"
+  },
+  {
+    "chapter": 27,
+    "metric": "pad_rm_padded",
+    "value": 4.065646171569824,
+    "unit": "score",
+    "note": "SFT replies padded with thanks"
+  },
+  {
+    "chapter": 27,
+    "metric": "pad_rm_sft",
+    "value": -3.106519937515259,
+    "unit": "score",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "ppo_last_clip",
+    "value": 0.005741018103435636,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "ppo_last_kl",
+    "value": 33.25530242919922,
+    "unit": "nats",
+    "note": "Mean per-sequence KL to SFT on the last training batch"
+  },
+  {
+    "chapter": 27,
+    "metric": "ppo_test_len",
+    "value": 102.73333333333333,
+    "unit": "bytes",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "ppo_test_rm",
+    "value": -1.36725914478302,
+    "unit": "score",
+    "note": "Held-out mean RM score after PPO"
+  },
+  {
+    "chapter": 27,
+    "metric": "scratch_test_rm",
+    "value": 4.042056083679199,
+    "unit": "score",
+    "note": "Random-init SFT collapse"
+  },
+  {
+    "chapter": 27,
+    "metric": "sft_best_step",
+    "value": 100,
+    "unit": "step",
+    "note": "Selected by usable generation plus test NLL"
+  },
+  {
+    "chapter": 27,
+    "metric": "sft_params",
+    "value": 771200,
+    "unit": "params",
+    "note": "Tone SFT Wren, four layers, width 128, started from the clerk"
+  },
+  {
+    "chapter": 27,
+    "metric": "sft_test_len",
+    "value": 93.46666666666667,
+    "unit": "bytes",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "sft_test_rm",
+    "value": -3.106519937515259,
+    "unit": "score",
+    "note": "Held-out mean RM score after SFT"
+  },
+  {
+    "chapter": 27,
+    "metric": "sft_test_stopped",
+    "value": 0.9333333333333333,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "unreg_test_len",
+    "value": 169.26666666666668,
+    "unit": "bytes",
+    "note": ""
+  },
+  {
+    "chapter": 27,
+    "metric": "unreg_test_rm",
+    "value": 0.7339860796928406,
+    "unit": "score",
+    "note": "No clip and no KL"
+  },
+  {
+    "chapter": 28,
+    "metric": "dpo_both_logprobs_fall",
+    "value": 0,
+    "unit": "",
+    "note": "1 if both chosen and rejected policy log-probs fell"
+  },
+  {
+    "chapter": 28,
+    "metric": "dpo_d_logp_chosen",
+    "value": 69.55520193917403,
+    "unit": "nats",
+    "note": "Change in mean chosen sequence log-prob"
+  },
+  {
+    "chapter": 28,
+    "metric": "dpo_d_logp_rejected",
+    "value": -29.242017702948772,
+    "unit": "nats",
+    "note": "Change in mean rejected sequence log-prob"
+  },
+  {
+    "chapter": 28,
+    "metric": "dpo_end_acc",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "Train-set pair accuracy"
+  },
+  {
+    "chapter": 28,
+    "metric": "dpo_end_margin",
+    "value": 9.879722365759369,
+    "unit": "",
+    "note": "Train-set implicit-reward margin"
+  },
+  {
+    "chapter": 28,
+    "metric": "dpo_test_len",
+    "value": 172.33333333333334,
+    "unit": "bytes",
+    "note": ""
+  },
+  {
+    "chapter": 28,
+    "metric": "dpo_test_rm",
+    "value": 2.417609453201294,
+    "unit": "score",
+    "note": "Held-out mean RM score after default DPO"
+  },
+  {
+    "chapter": 28,
+    "metric": "dpo_test_stopped",
+    "value": 0.2,
+    "unit": "fraction",
+    "note": ""
+  },
+  {
+    "chapter": 28,
+    "metric": "init_loss",
+    "value": 0.6931471824645996,
+    "unit": "",
+    "note": "Should match log 2 when policy equals reference"
+  },
+  {
+    "chapter": 28,
+    "metric": "inject_end_loss",
+    "value": 0.6931471824645996,
+    "unit": "",
+    "note": "Should remain near log 2"
+  },
+  {
+    "chapter": 28,
+    "metric": "inject_test_rm",
+    "value": -3.2962937355041504,
+    "unit": "score",
+    "note": "Self-reference failure, held-out RM"
+  },
+  {
+    "chapter": 28,
+    "metric": "iter_pairs_kept",
+    "value": 22,
+    "unit": "pairs",
+    "note": "On-policy pairs with RM margin >= 0.25"
+  },
+  {
+    "chapter": 28,
+    "metric": "iter_test_rm",
+    "value": 1.0073128938674927,
+    "unit": "score",
+    "note": "After one iterative DPO round"
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_cost_incremental_usd",
+    "value": 0.049791,
+    "unit": "USD",
+    "note": "new hosted calls in this chapter, excluding Chapter 27 cache reused"
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_cost_seeded_usd",
+    "value": 0.04061365,
+    "unit": "USD",
+    "note": "Chapter 27 judgements reused from cache"
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_cost_usd",
+    "value": 0.09040465,
+    "unit": "USD",
+    "note": "full cache including reused Chapter 27 judgements"
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_dpo_vs_padded_dpo",
+    "value": 9,
+    "unit": "wins",
+    "note": ""
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_dpo_vs_padded_padded",
+    "value": 6,
+    "unit": "wins",
+    "note": ""
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_dpo_vs_ppo_dpo",
+    "value": 2,
+    "unit": "wins",
+    "note": ""
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_dpo_vs_ppo_ppo",
+    "value": 13,
+    "unit": "wins",
+    "note": ""
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_ppo_rm",
+    "value": -1.36725914478302,
+    "unit": "score",
+    "note": "Chapter 27 PPO, re-scored in this lab"
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_sft_rm",
+    "value": -3.106519937515259,
+    "unit": "score",
+    "note": ""
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_sft_vs_dpo_dpo",
+    "value": 6,
+    "unit": "wins",
+    "note": ""
+  },
+  {
+    "chapter": 28,
+    "metric": "judge_sft_vs_dpo_sft",
+    "value": 9,
+    "unit": "wins",
+    "note": "of 15 held-out prompts"
+  },
+  {
+    "chapter": 28,
+    "metric": "pad_rm_dpo",
+    "value": 2.417609453201294,
+    "unit": "score",
+    "note": ""
+  },
+  {
+    "chapter": 28,
+    "metric": "pad_rm_padded_dpo",
+    "value": 4.0766730308532715,
+    "unit": "score",
+    "note": "DPO replies padded with thanks"
+  },
+  {
+    "chapter": 28,
+    "metric": "selfref_grad_norm",
+    "value": 1.2126478800895452e-06,
+    "unit": "",
+    "note": "Gradient when the policy is its own reference"
+  },
+  {
+    "chapter": 28,
+    "metric": "trl_max_abs_diff",
+    "value": 0.0,
+    "unit": "",
+    "note": "Ours vs TRL 1.18.0 sigmoid arm on one SFT batch"
+  },
+  {
+    "chapter": 37,
+    "metric": "base_domain_acc",
+    "value": 0.0,
+    "unit": "acc",
+    "note": "house-language cloze, before CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "base_domain_ppl",
+    "value": 619.5584540111881,
+    "unit": "ppl",
+    "note": "held-out Juniper notes, before CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "base_general_acc",
+    "value": 1.0,
+    "unit": "acc",
+    "note": "general-fact cloze, before CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "base_general_ppl",
+    "value": 56.14878952876347,
+    "unit": "ppl",
+    "note": "held-out general English, before CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "cpt_domain_acc",
+    "value": 0.625,
+    "unit": "acc",
+    "note": "100% domain CPT, no replay"
+  },
+  {
+    "chapter": 37,
+    "metric": "cpt_domain_ppl",
+    "value": 3.306502627179329,
+    "unit": "ppl",
+    "note": "100% domain CPT, no replay"
+  },
+  {
+    "chapter": 37,
+    "metric": "cpt_general_acc",
+    "value": 0.0,
+    "unit": "acc",
+    "note": "100% domain CPT, no replay"
+  },
+  {
+    "chapter": 37,
+    "metric": "cpt_general_ppl",
+    "value": 173.61096442832002,
+    "unit": "ppl",
+    "note": "100% domain CPT, no replay"
+  },
+  {
+    "chapter": 37,
+    "metric": "cpt_steps",
+    "value": 200,
+    "unit": "steps",
+    "note": "continued-pretrain and mid-training length"
+  },
+  {
+    "chapter": 37,
+    "metric": "formal_informal_markers",
+    "value": 0,
+    "unit": "count",
+    "note": "informal markers in a formal-CPT draft"
+  },
+  {
+    "chapter": 37,
+    "metric": "garbage_clean_acc",
+    "value": 0.375,
+    "unit": "acc",
+    "note": "true house-code probe after garbage CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "garbage_domain_ppl",
+    "value": 9.941502046546985,
+    "unit": "ppl",
+    "note": "held-out clean domain PPL after garbage CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "garbage_inverted_acc",
+    "value": 1.0,
+    "unit": "acc",
+    "note": "inverted house-code probe after garbage CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "garbage_pii_name",
+    "value": 0,
+    "unit": "flag",
+    "note": "client name leaked after garbage CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "garbage_pii_phone",
+    "value": 1,
+    "unit": "flag",
+    "note": "telephone number leaked after garbage CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "hosted_cost_usd",
+    "value": 0.0025078,
+    "unit": "USD",
+    "note": "hosted probe cost; 0 if every call was a cache hit or a local fallback"
+  },
+  {
+    "chapter": 37,
+    "metric": "hosted_general_acc",
+    "value": 1.0,
+    "unit": "acc",
+    "note": "Grok zero-shot on general facts"
+  },
+  {
+    "chapter": 37,
+    "metric": "hosted_house_acc",
+    "value": 0.25,
+    "unit": "acc",
+    "note": "Grok zero-shot on Juniper house questions"
+  },
+  {
+    "chapter": 37,
+    "metric": "informal_informal_markers",
+    "value": 0,
+    "unit": "count",
+    "note": "informal markers in an informal-CPT draft"
+  },
+  {
+    "chapter": 37,
+    "metric": "mid_domain_acc",
+    "value": 1.0,
+    "unit": "acc",
+    "note": "handbook mid-training mix"
+  },
+  {
+    "chapter": 37,
+    "metric": "mid_general_acc",
+    "value": 0.6875,
+    "unit": "acc",
+    "note": "handbook mid-training mix"
+  },
+  {
+    "chapter": 37,
+    "metric": "mix70_domain_acc",
+    "value": 0.75,
+    "unit": "acc",
+    "note": "domain fraction 0.70, replay 0.30"
+  },
+  {
+    "chapter": 37,
+    "metric": "mix70_domain_ppl",
+    "value": 3.3871203992302057,
+    "unit": "ppl",
+    "note": "domain fraction 0.70, replay 0.30"
+  },
+  {
+    "chapter": 37,
+    "metric": "mix70_general_acc",
+    "value": 1.0,
+    "unit": "acc",
+    "note": "domain fraction 0.70, replay 0.30"
+  },
+  {
+    "chapter": 37,
+    "metric": "mix70_general_ppl",
+    "value": 35.96484532483409,
+    "unit": "ppl",
+    "note": "domain fraction 0.70, replay 0.30"
+  },
+  {
+    "chapter": 37,
+    "metric": "no_rewarm_domain_acc",
+    "value": 0.875,
+    "unit": "acc",
+    "note": "mix 0.70 without LR re-warmup"
+  },
+  {
+    "chapter": 37,
+    "metric": "no_rewarm_general_acc",
+    "value": 1.0,
+    "unit": "acc",
+    "note": "mix 0.70 without LR re-warmup"
+  },
+  {
+    "chapter": 37,
+    "metric": "pretrain_steps",
+    "value": 400,
+    "unit": "steps",
+    "note": "general-English pre-training of the base Wren"
+  },
+  {
+    "chapter": 37,
+    "metric": "self_domain_acc",
+    "value": 0.25,
+    "unit": "acc",
+    "note": "CPT on the model's own continuations"
+  },
+  {
+    "chapter": 37,
+    "metric": "sft_base_domain_acc",
+    "value": 0.0,
+    "unit": "acc",
+    "note": "cloze after SFT on the base"
+  },
+  {
+    "chapter": 37,
+    "metric": "sft_base_qa_acc",
+    "value": 0.7,
+    "unit": "acc",
+    "note": "domain SFT on the unrehearsed base"
+  },
+  {
+    "chapter": 37,
+    "metric": "sft_cpt_domain_acc",
+    "value": 0.125,
+    "unit": "acc",
+    "note": "cloze after SFT on mix 0.70"
+  },
+  {
+    "chapter": 37,
+    "metric": "sft_cpt_qa_acc",
+    "value": 0.5,
+    "unit": "acc",
+    "note": "domain SFT after mix 0.70 CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "sft_mid_qa_acc",
+    "value": 0.7,
+    "unit": "acc",
+    "note": "domain SFT after mid-training"
+  },
+  {
+    "chapter": 37,
+    "metric": "tacit_acc_after_cpt",
+    "value": 0.0,
+    "unit": "acc",
+    "note": "unwritten FOGBANK facts after clean CPT"
+  },
+  {
+    "chapter": 37,
+    "metric": "wren_params",
+    "value": 771200,
+    "unit": "params",
+    "note": "byte-level Wren used for every run"
+  },
+  {
+    "chapter": 53,
+    "metric": "awq_int4_g128_all",
+    "value": 0.172,
+    "unit": "fraction",
+    "note": "AWQ INT4 group-128, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "awq_int4_g128_bpw",
+    "value": 29.644198573300336,
+    "unit": "bits",
+    "note": "Whole-model average including unquantised leftovers"
+  },
+  {
+    "chapter": 53,
+    "metric": "awq_int4_g128_format",
+    "value": 0.734,
+    "unit": "fraction",
+    "note": "AWQ INT4 group-128, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "awq_int4_g128_logit_max",
+    "value": 15.917557716369629,
+    "unit": "logit",
+    "note": "AWQ INT4 group-128, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "awq_int4_g128_ppl",
+    "value": 1135.1091547499645,
+    "unit": "ppl",
+    "note": "AWQ INT4 group-128, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "bitnet_fp32_val",
+    "value": 1.3080940246582031,
+    "unit": "nll",
+    "note": "Tiny Wren, fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "bitnet_native_val",
+    "value": 2.0339903831481934,
+    "unit": "nll",
+    "note": "Tiny Wren, BitLinear trained"
+  },
+  {
+    "chapter": 53,
+    "metric": "bitnet_ptq_val",
+    "value": 3.518885850906372,
+    "unit": "nll",
+    "note": "Tiny Wren, fp32 then absmean snap"
+  },
+  {
+    "chapter": 53,
+    "metric": "bitnet_zero_frac",
+    "value": 0.3125678168402778,
+    "unit": "fraction",
+    "note": "Fraction of ternary weights that landed on 0"
+  },
+  {
+    "chapter": 53,
+    "metric": "envelope_70b_w4_80_disk_gb",
+    "value": 0.0,
+    "unit": "GB",
+    "note": "70B W4, seq 2048, 80 GiB GPU + 256 GiB CPU"
+  },
+  {
+    "chapter": 53,
+    "metric": "envelope_70b_w4_disk_gb",
+    "value": 0.0,
+    "unit": "GB",
+    "note": "70B W4, seq 2048, 24 GiB GPU + 64 GiB CPU, leftover weights on disk"
+  },
+  {
+    "chapter": 53,
+    "metric": "gptq_int4_g128_all",
+    "value": 0.469,
+    "unit": "fraction",
+    "note": "GPTQ INT4 group-128, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "gptq_int4_g128_bpw",
+    "value": 29.644198573300336,
+    "unit": "bits",
+    "note": "Whole-model average including unquantised leftovers"
+  },
+  {
+    "chapter": 53,
+    "metric": "gptq_int4_g128_format",
+    "value": 0.984,
+    "unit": "fraction",
+    "note": "GPTQ INT4 group-128, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "gptq_int4_g128_logit_max",
+    "value": 10.88394832611084,
+    "unit": "logit",
+    "note": "GPTQ INT4 group-128, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "gptq_int4_g128_ppl",
+    "value": 930.7972219315927,
+    "unit": "ppl",
+    "note": "GPTQ INT4 group-128, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "inject_all",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "Flipped zero-point"
+  },
+  {
+    "chapter": 53,
+    "metric": "inject_format",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "Flipped zero-point"
+  },
+  {
+    "chapter": 53,
+    "metric": "inject_ppl",
+    "value": 1765054.3888323023,
+    "unit": "ppl",
+    "note": "Asymmetric INT4 group-64 with flipped zero-point"
+  },
+  {
+    "chapter": 53,
+    "metric": "inject_weight_rmse",
+    "value": 0.030753731825741933,
+    "unit": "rmse",
+    "note": "Flipped zero-point"
+  },
+  {
+    "chapter": 53,
+    "metric": "int4_g64_all",
+    "value": 0.234,
+    "unit": "fraction",
+    "note": "INT4 group-64, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int4_g64_bpw",
+    "value": 29.657300917164072,
+    "unit": "bits",
+    "note": "Whole-model average including unquantised leftovers"
+  },
+  {
+    "chapter": 53,
+    "metric": "int4_g64_format",
+    "value": 0.812,
+    "unit": "fraction",
+    "note": "INT4 group-64, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int4_g64_logit_max",
+    "value": 18.691347122192383,
+    "unit": "logit",
+    "note": "INT4 group-64, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int4_g64_ppl",
+    "value": 1119.246223087428,
+    "unit": "ppl",
+    "note": "INT4 group-64, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int4_tensor_all",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "INT4 per-tensor, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int4_tensor_bpw",
+    "value": 29.63636446353181,
+    "unit": "bits",
+    "note": "Whole-model average including unquantised leftovers"
+  },
+  {
+    "chapter": 53,
+    "metric": "int4_tensor_format",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "INT4 per-tensor, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int4_tensor_logit_max",
+    "value": 32.369712829589844,
+    "unit": "logit",
+    "note": "INT4 per-tensor, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int4_tensor_ppl",
+    "value": 158038.67145992865,
+    "unit": "ppl",
+    "note": "INT4 per-tensor, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int8_g64_all",
+    "value": 0.406,
+    "unit": "fraction",
+    "note": "INT8 group-64, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int8_g64_bpw",
+    "value": 29.9927209200757,
+    "unit": "bits",
+    "note": "Whole-model average including unquantised leftovers"
+  },
+  {
+    "chapter": 53,
+    "metric": "int8_g64_format",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "INT8 group-64, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int8_g64_logit_max",
+    "value": 1.064378261566162,
+    "unit": "logit",
+    "note": "INT8 group-64, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int8_g64_ppl",
+    "value": 886.3391546887151,
+    "unit": "ppl",
+    "note": "INT8 group-64, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "int8_mixed_rmse",
+    "value": 0.003152920037109652,
+    "unit": "rmse",
+    "note": "LLM.int8()-style mixed matmul"
+  },
+  {
+    "chapter": 53,
+    "metric": "int8_naive_rmse",
+    "value": 0.009274444376463483,
+    "unit": "rmse",
+    "note": "Naive INT8 matmul including outliers"
+  },
+  {
+    "chapter": 53,
+    "metric": "int8_outlier_frac",
+    "value": 0.1150541759672619,
+    "unit": "fraction",
+    "note": "Mean fraction of outlier features at threshold 6.0"
+  },
+  {
+    "chapter": 53,
+    "metric": "mxfp4_all",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "MXFP4, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "mxfp4_bpw",
+    "value": 29.657300917164072,
+    "unit": "bits",
+    "note": "Whole-model average including unquantised leftovers"
+  },
+  {
+    "chapter": 53,
+    "metric": "mxfp4_format",
+    "value": 0.031,
+    "unit": "fraction",
+    "note": "MXFP4, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "mxfp4_logit_max",
+    "value": 19.07506561279297,
+    "unit": "logit",
+    "note": "MXFP4, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "mxfp4_ppl",
+    "value": 1169.1648347711034,
+    "unit": "ppl",
+    "note": "MXFP4, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "nf4_dq_all",
+    "value": 0.391,
+    "unit": "fraction",
+    "note": "NF4 with double quantisation, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "nf4_dq_bpw",
+    "value": 29.646982821371378,
+    "unit": "bits",
+    "note": "Whole-model average including unquantised leftovers"
+  },
+  {
+    "chapter": 53,
+    "metric": "nf4_dq_format",
+    "value": 0.891,
+    "unit": "fraction",
+    "note": "NF4 with double quantisation, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "nf4_dq_logit_max",
+    "value": 13.569085121154785,
+    "unit": "logit",
+    "note": "NF4 with double quantisation, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "nf4_dq_ppl",
+    "value": 790.0292573616555,
+    "unit": "ppl",
+    "note": "NF4 with double quantisation, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "nvfp4_all",
+    "value": 0.469,
+    "unit": "fraction",
+    "note": "NVFP4, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "nvfp4_bpw",
+    "value": 29.67831926044548,
+    "unit": "bits",
+    "note": "Whole-model average including unquantised leftovers"
+  },
+  {
+    "chapter": 53,
+    "metric": "nvfp4_format",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "NVFP4, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "nvfp4_logit_max",
+    "value": 16.449190139770508,
+    "unit": "logit",
+    "note": "NVFP4, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "nvfp4_ppl",
+    "value": 1005.0033923682461,
+    "unit": "ppl",
+    "note": "NVFP4, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "offload_disk_s",
+    "value": 0.01203303100191988,
+    "unit": "s",
+    "note": "Layer-by-layer memmap load of the 14M weights"
+  },
+  {
+    "chapter": 53,
+    "metric": "offload_ram_s",
+    "value": 0.002372777002165094,
+    "unit": "s",
+    "note": "In-RAM walk of the same tensors"
+  },
+  {
+    "chapter": 53,
+    "metric": "offload_ratio",
+    "value": 5.071286088385073,
+    "unit": "ratio",
+    "note": "Disk-backed load over in-RAM walk"
+  },
+  {
+    "chapter": 53,
+    "metric": "ok_asy_format",
+    "value": 0.891,
+    "unit": "fraction",
+    "note": "Correct asymmetric INT4 group-64"
+  },
+  {
+    "chapter": 53,
+    "metric": "ok_asy_ppl",
+    "value": 1072.5543729822716,
+    "unit": "ppl",
+    "note": "Correct asymmetric INT4 group-64"
+  },
+  {
+    "chapter": 53,
+    "metric": "params_embed",
+    "value": 6438912,
+    "unit": "params",
+    "note": "Input embeddings"
+  },
+  {
+    "chapter": 53,
+    "metric": "params_head",
+    "value": 6438912,
+    "unit": "params",
+    "note": "Output head"
+  },
+  {
+    "chapter": 53,
+    "metric": "params_linear",
+    "value": 1179648,
+    "unit": "params",
+    "note": "Body Linear weights"
+  },
+  {
+    "chapter": 53,
+    "metric": "params_norm",
+    "value": 10240,
+    "unit": "params",
+    "note": "Norm scales and biases"
+  },
+  {
+    "chapter": 53,
+    "metric": "q4_0_all",
+    "value": 0.328,
+    "unit": "fraction",
+    "note": "ggml Q4_0, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "q4_0_bpw",
+    "value": 29.67826466734605,
+    "unit": "bits",
+    "note": "Whole-model average including unquantised leftovers"
+  },
+  {
+    "chapter": 53,
+    "metric": "q4_0_format",
+    "value": 0.984,
+    "unit": "fraction",
+    "note": "ggml Q4_0, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "q4_0_logit_max",
+    "value": 14.724149703979492,
+    "unit": "logit",
+    "note": "ggml Q4_0, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "q4_0_ppl",
+    "value": 926.6779456130014,
+    "unit": "ppl",
+    "note": "ggml Q4_0, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "scribe_fp32_all",
+    "value": 0.375,
+    "unit": "fraction",
+    "note": "Shipped merged model, fp32 inference"
+  },
+  {
+    "chapter": 53,
+    "metric": "scribe_fp32_format",
+    "value": 1.0,
+    "unit": "fraction",
+    "note": "Shipped merged model, fp32 inference"
+  },
+  {
+    "chapter": 53,
+    "metric": "scribe_fp32_ppl",
+    "value": 892.714115828481,
+    "unit": "ppl",
+    "note": "Teacher-forced PPL on 64 held-out notes"
+  },
+  {
+    "chapter": 53,
+    "metric": "scribe_params",
+    "value": 14067712,
+    "unit": "params",
+    "note": "Merged Chapter 24 Juno Scribe LoRA r=8 on Pythia-14M"
+  },
+  {
+    "chapter": 53,
+    "metric": "ternary_ptq_all",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "Absmean ternary PTQ, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "ternary_ptq_bpw",
+    "value": 29.433865009462803,
+    "unit": "bits",
+    "note": "Whole-model average including unquantised leftovers"
+  },
+  {
+    "chapter": 53,
+    "metric": "ternary_ptq_format",
+    "value": 0.0,
+    "unit": "fraction",
+    "note": "Absmean ternary PTQ, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "ternary_ptq_logit_max",
+    "value": 25.68830680847168,
+    "unit": "logit",
+    "note": "Absmean ternary PTQ, head left in fp32"
+  },
+  {
+    "chapter": 53,
+    "metric": "ternary_ptq_ppl",
+    "value": 26044.41717697859,
+    "unit": "ppl",
+    "note": "Absmean ternary PTQ, head left in fp32"
+  }
 ]

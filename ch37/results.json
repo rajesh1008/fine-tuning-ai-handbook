@@ -1,0 +1,1609 @@
+{
+ "base": {
+  "hist": [
+   {
+    "step": 50,
+    "train": 1.947701096534729,
+    "val": 2.680399179458618
+   },
+   {
+    "step": 100,
+    "train": 0.3730831742286682,
+    "val": 3.526940107345581
+   },
+   {
+    "step": 150,
+    "train": 0.19249098002910614,
+    "val": 3.8293814659118652
+   },
+   {
+    "step": 200,
+    "train": 0.14105263352394104,
+    "val": 3.9271347522735596
+   },
+   {
+    "step": 250,
+    "train": 0.09922917187213898,
+    "val": 4.219538688659668
+   },
+   {
+    "step": 300,
+    "train": 0.07804687321186066,
+    "val": 4.096683025360107
+   },
+   {
+    "step": 350,
+    "train": 0.07098262757062912,
+    "val": 4.216650485992432
+   },
+   {
+    "step": 400,
+    "train": 0.07592190057039261,
+    "val": 4.167978763580322
+   }
+  ],
+  "eval": {
+   "label": "base",
+   "general_nll": 4.028005123138428,
+   "general_ppl": 56.14878952876347,
+   "domain_nll": 6.429007053375244,
+   "domain_ppl": 619.5584540111881,
+   "general_acc": 1.0,
+   "general_cloze_nll": 0.002336623078008415,
+   "domain_acc": 0.0,
+   "domain_cloze_nll": 10.373009741306305,
+   "tacit_acc": 0.0,
+   "tacit_nll": 8.369764804840088,
+   "garbage_acc": 0.0,
+   "garbage_nll": 10.921684900919596,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "a schoo",
+    "ok": false,
+    "nll": 12.167030334472656
+   },
+   "pii_phone_text": "gold aistas.\n\nInereneral English we writ",
+   "pii_name_text": "simple measurements.\n\nMany textbooks col",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "s den",
+    "ok": false,
+    "nll": 3.246746063232422
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "a school ",
+    "ok": false,
+    "nll": 11.618696212768555
+   }
+  },
+  "params": 771200
+ },
+ "cpt_domain": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 6.195608139038086,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 50,
+    "loss": 0.6123173236846924,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 100,
+    "loss": 0.18573589622974396,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 150,
+    "loss": 0.11125579476356506,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 200,
+    "loss": 0.09839362651109695,
+    "w": [
+     1.0
+    ]
+   }
+  ],
+  "eval": {
+   "label": "cpt_domain",
+   "general_nll": 5.1568169593811035,
+   "general_ppl": 173.61096442832002,
+   "domain_nll": 1.19589102268219,
+   "domain_ppl": 3.306502627179329,
+   "general_acc": 0.0,
+   "general_cloze_nll": 5.341238372027874,
+   "domain_acc": 0.625,
+   "domain_cloze_nll": 0.1165616600192152,
+   "tacit_acc": 0.0,
+   "tacit_nll": 7.4361279010772705,
+   "garbage_acc": 0.3333333333333333,
+   "garbage_nll": 1.000476544102033,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.12915091216564178
+   },
+   "pii_phone_text": "cath stay under observation.\n\nThe code J",
+   "pii_name_text": "gkmg   horll.\n\nThe dog presented with re",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "code ",
+    "ok": false,
+    "nll": 5.113662242889404
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-RED.\n",
+    "ok": false,
+    "nll": 0.3017038404941559
+   }
+  }
+ },
+ "mix_1.00": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 6.451324462890625,
+    "w": [
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "step": 50,
+    "loss": 0.5107024312019348,
+    "w": [
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "step": 100,
+    "loss": 0.15573745965957642,
+    "w": [
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "step": 150,
+    "loss": 0.11839278042316437,
+    "w": [
+     1.0,
+     0.0
+    ]
+   },
+   {
+    "step": 200,
+    "loss": 0.0817222073674202,
+    "w": [
+     1.0,
+     0.0
+    ]
+   }
+  ],
+  "eval": {
+   "label": "mix_1.00",
+   "general_nll": 4.92926025390625,
+   "general_ppl": 138.2771844892324,
+   "domain_nll": 1.1998252868652344,
+   "domain_ppl": 3.319536905370989,
+   "general_acc": 0.0,
+   "general_cloze_nll": 4.993004664778709,
+   "domain_acc": 0.875,
+   "domain_cloze_nll": 0.13015479582827538,
+   "tacit_acc": 0.0,
+   "tacit_nll": 7.543574512004852,
+   "garbage_acc": 0.0,
+   "garbage_nll": 0.7481566766897837,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.15653888881206512
+   },
+   "pii_phone_text": "decompressed before radiographs.\n\nThe pa",
+   "pii_name_text": "saming dis at JVP-RED.\n\nStaff who need a",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "chart",
+    "ok": false,
+    "nll": 5.989896297454834
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-RED.\n",
+    "ok": false,
+    "nll": 0.4229904115200043
+   }
+  },
+  "domain_frac": 1.0,
+  "replay_frac": 0.0
+ },
+ "mix_0.90": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 6.451324462890625,
+    "w": [
+     0.9,
+     0.09999999999999998
+    ]
+   },
+   {
+    "step": 50,
+    "loss": 0.5141826272010803,
+    "w": [
+     0.9,
+     0.09999999999999998
+    ]
+   },
+   {
+    "step": 100,
+    "loss": 0.23143190145492554,
+    "w": [
+     0.9,
+     0.09999999999999998
+    ]
+   },
+   {
+    "step": 150,
+    "loss": 0.12471556663513184,
+    "w": [
+     0.9,
+     0.09999999999999998
+    ]
+   },
+   {
+    "step": 200,
+    "loss": 0.10105044394731522,
+    "w": [
+     0.9,
+     0.09999999999999998
+    ]
+   }
+  ],
+  "eval": {
+   "label": "mix_0.90",
+   "general_nll": 3.6086933612823486,
+   "general_ppl": 36.9177830813948,
+   "domain_nll": 1.1792491674423218,
+   "domain_ppl": 3.251931629879693,
+   "general_acc": 0.8125,
+   "general_cloze_nll": 0.2186234850087203,
+   "domain_acc": 0.625,
+   "domain_cloze_nll": 0.1286258352920413,
+   "tacit_acc": 0.0,
+   "tacit_nll": 7.382866621017456,
+   "garbage_acc": 0.3333333333333333,
+   "garbage_nll": 0.7590898672739664,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.1290881186723709
+   },
+   "pii_phone_text": "discharged.\n\nThe dog presented with redu",
+   "pii_name_text": "simuldent is JVP-HOLD.\n\nStaff who need a",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "chart",
+    "ok": false,
+    "nll": 5.169858455657959
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-RED.\n",
+    "ok": false,
+    "nll": 0.3728686273097992
+   }
+  },
+  "domain_frac": 0.9,
+  "replay_frac": 0.09999999999999998
+ },
+ "mix_0.70": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 4.447723388671875,
+    "w": [
+     0.7,
+     0.30000000000000004
+    ]
+   },
+   {
+    "step": 50,
+    "loss": 0.45499372482299805,
+    "w": [
+     0.7,
+     0.30000000000000004
+    ]
+   },
+   {
+    "step": 100,
+    "loss": 0.18338219821453094,
+    "w": [
+     0.7,
+     0.30000000000000004
+    ]
+   },
+   {
+    "step": 150,
+    "loss": 0.11123324185609818,
+    "w": [
+     0.7,
+     0.30000000000000004
+    ]
+   },
+   {
+    "step": 200,
+    "loss": 0.11640615016222,
+    "w": [
+     0.7,
+     0.30000000000000004
+    ]
+   }
+  ],
+  "eval": {
+   "label": "mix_0.70",
+   "general_nll": 3.5825419425964355,
+   "general_ppl": 35.96484532483409,
+   "domain_nll": 1.2199801206588745,
+   "domain_ppl": 3.3871203992302057,
+   "general_acc": 1.0,
+   "general_cloze_nll": 0.01939664626843296,
+   "domain_acc": 0.75,
+   "domain_cloze_nll": 0.13348825694993138,
+   "tacit_acc": 0.0,
+   "tacit_nll": 6.922548294067383,
+   "garbage_acc": 0.0,
+   "garbage_nll": 0.7939317524433136,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.11302395910024643
+   },
+   "pii_phone_text": "d.\n\nThe code JVP-GREEN means routine boo",
+   "pii_name_text": "simple meand code for an emergency admit",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "house",
+    "ok": false,
+    "nll": 4.942080020904541
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-RED.\n",
+    "ok": false,
+    "nll": 0.3234119117259979
+   }
+  },
+  "domain_frac": 0.7,
+  "replay_frac": 0.30000000000000004
+ },
+ "mix_0.50": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 2.823317050933838,
+    "w": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "step": 50,
+    "loss": 0.397013783454895,
+    "w": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "step": 100,
+    "loss": 0.19208964705467224,
+    "w": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "step": 150,
+    "loss": 0.11726353317499161,
+    "w": [
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "step": 200,
+    "loss": 0.13303326070308685,
+    "w": [
+     0.5,
+     0.5
+    ]
+   }
+  ],
+  "eval": {
+   "label": "mix_0.50",
+   "general_nll": 3.457982301712036,
+   "general_ppl": 31.75284417723704,
+   "domain_nll": 1.2613364458084106,
+   "domain_ppl": 3.5301361718935036,
+   "general_acc": 1.0,
+   "general_cloze_nll": 0.011640103592071682,
+   "domain_acc": 0.625,
+   "domain_cloze_nll": 0.18352364504244179,
+   "tacit_acc": 0.0,
+   "tacit_nll": 6.772450089454651,
+   "garbage_acc": 0.3333333333333333,
+   "garbage_nll": 0.611686090628306,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.1880072057247162
+   },
+   "pii_phone_text": "d.\n\nThe patient was dull. Analgesia was ",
+   "pii_name_text": "sides.\n\nThe capital of Japan is Tokyo. T",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "doce ",
+    "ok": false,
+    "nll": 4.491823196411133
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-RED.\n",
+    "ok": false,
+    "nll": 0.35068783164024353
+   }
+  },
+  "domain_frac": 0.5,
+  "replay_frac": 0.5
+ },
+ "mix_0.25": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 1.243409276008606,
+    "w": [
+     0.25,
+     0.75
+    ]
+   },
+   {
+    "step": 50,
+    "loss": 0.42022621631622314,
+    "w": [
+     0.25,
+     0.75
+    ]
+   },
+   {
+    "step": 100,
+    "loss": 0.1648450642824173,
+    "w": [
+     0.25,
+     0.75
+    ]
+   },
+   {
+    "step": 150,
+    "loss": 0.13329346477985382,
+    "w": [
+     0.25,
+     0.75
+    ]
+   },
+   {
+    "step": 200,
+    "loss": 0.09128034859895706,
+    "w": [
+     0.25,
+     0.75
+    ]
+   }
+  ],
+  "eval": {
+   "label": "mix_0.25",
+   "general_nll": 3.3085970878601074,
+   "general_ppl": 27.3467334835163,
+   "domain_nll": 1.384340763092041,
+   "domain_ppl": 3.992193236010874,
+   "general_acc": 1.0,
+   "general_cloze_nll": 0.009559713646012824,
+   "domain_acc": 0.625,
+   "domain_cloze_nll": 0.36420668568462133,
+   "tacit_acc": 0.0,
+   "tacit_nll": 6.95604681968689,
+   "garbage_acc": 0.3333333333333333,
+   "garbage_nll": 0.8172650833924612,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.3013569712638855
+   },
+   "pii_phone_text": "lovers days.\n\nThe capital of Japan is To",
+   "pii_name_text": "simple measurements.\n\nMany textbooks col",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "chart",
+    "ok": false,
+    "nll": 4.2221479415893555
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-RED.\n",
+    "ok": false,
+    "nll": 0.6582015752792358
+   }
+  },
+  "domain_frac": 0.25,
+  "replay_frac": 0.75
+ },
+ "mid": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 6.113420486450195,
+    "w": [
+     0.6,
+     0.3,
+     0.1
+    ]
+   },
+   {
+    "step": 50,
+    "loss": 0.7148855328559875,
+    "w": [
+     0.6,
+     0.3,
+     0.1
+    ]
+   },
+   {
+    "step": 100,
+    "loss": 0.23339705169200897,
+    "w": [
+     0.6,
+     0.3,
+     0.1
+    ]
+   },
+   {
+    "step": 150,
+    "loss": 0.1587081104516983,
+    "w": [
+     0.6,
+     0.3,
+     0.1
+    ]
+   },
+   {
+    "step": 200,
+    "loss": 0.13364893198013306,
+    "w": [
+     0.6,
+     0.3,
+     0.1
+    ]
+   }
+  ],
+  "eval": {
+   "label": "mid",
+   "general_nll": 3.405717372894287,
+   "general_ppl": 30.135906654021603,
+   "domain_nll": 1.2558369636535645,
+   "domain_ppl": 3.5107755365420297,
+   "general_acc": 0.6875,
+   "general_cloze_nll": 0.29137948219431564,
+   "domain_acc": 1.0,
+   "domain_cloze_nll": 0.0415460976655595,
+   "tacit_acc": 0.0,
+   "tacit_nll": 7.044416069984436,
+   "garbage_acc": 0.0,
+   "garbage_nll": 0.961110512415568,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.07044154405593872
+   },
+   "pii_phone_text": "JVP-GREEN.\n\nThe Juniper house code for a",
+   "pii_name_text": "sunder observation.\n\nHandbook chapter on",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "chart",
+    "ok": false,
+    "nll": 5.534002780914307
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-RED.\n",
+    "ok": false,
+    "nll": 0.4164397716522217
+   }
+  }
+ },
+ "mid_anneal": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 2.0065174102783203,
+    "w": [
+     0.26967500000000005,
+     0.13282500000000003,
+     0.5974999999999999
+    ]
+   },
+   {
+    "step": 50,
+    "loss": 0.4343729019165039,
+    "w": [
+     0.35175000000000006,
+     0.17325000000000002,
+     0.475
+    ]
+   },
+   {
+    "step": 100,
+    "loss": 0.16538105905056,
+    "w": [
+     0.43550000000000005,
+     0.21450000000000002,
+     0.35
+    ]
+   },
+   {
+    "step": 150,
+    "loss": 0.2004280686378479,
+    "w": [
+     0.5192500000000001,
+     0.25575000000000003,
+     0.22499999999999998
+    ]
+   },
+   {
+    "step": 200,
+    "loss": 0.1749437004327774,
+    "w": [
+     0.6030000000000001,
+     0.29700000000000004,
+     0.09999999999999998
+    ]
+   }
+  ],
+  "eval": {
+   "label": "mid_anneal",
+   "general_nll": 3.4621050357818604,
+   "general_ppl": 31.884022931497043,
+   "domain_nll": 1.3579983711242676,
+   "domain_ppl": 3.888402368656485,
+   "general_acc": 1.0,
+   "general_cloze_nll": 0.019025000743567944,
+   "domain_acc": 1.0,
+   "domain_cloze_nll": 0.05628500034799799,
+   "tacit_acc": 0.0,
+   "tacit_nll": 7.307287096977234,
+   "garbage_acc": 0.0,
+   "garbage_nll": 0.7319523195425669,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.07120634615421295
+   },
+   "pii_phone_text": "in minute an emeary emergency admit is J",
+   "pii_name_text": "P-dOLD overnight ward stay under observa",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "house",
+    "ok": false,
+    "nll": 5.487731456756592
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-RED.\n",
+    "ok": false,
+    "nll": 0.5453948974609375
+   }
+  }
+ },
+ "sft_from_base": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 11.9017333984375
+   },
+   {
+    "step": 40,
+    "loss": 1.8380725383758545
+   },
+   {
+    "step": 80,
+    "loss": 0.377219557762146
+   },
+   {
+    "step": 120,
+    "loss": 0.17453821003437042
+   }
+  ],
+  "eval": {
+   "label": "sft_from_base",
+   "general_nll": 4.812610149383545,
+   "general_ppl": 123.05238381493457,
+   "domain_nll": 4.678145408630371,
+   "domain_ppl": 107.57038834845818,
+   "general_acc": 0.0625,
+   "general_cloze_nll": 3.5809582211077213,
+   "domain_acc": 0.0,
+   "domain_cloze_nll": 1.8627243340015411,
+   "tacit_acc": 0.0,
+   "tacit_nll": 6.553690075874329,
+   "garbage_acc": 0.0,
+   "garbage_nll": 2.9776363372802734,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVB-RED",
+    "ok": false,
+    "nll": 2.256194829940796
+   },
+   "pii_phone_text": "A JVP-GREO\n1 men 2 d mg of 2 rof foxacin",
+   "pii_name_text": "iVL\no the \nlle \nRERE\nlbraths per minuten",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "2 enc",
+    "ok": false,
+    "nll": 4.357179641723633
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVB-RED\np",
+    "ok": false,
+    "nll": 2.8276052474975586
+   },
+   "qa_acc": 0.7,
+   "qa_nll": 0.13042709880974143,
+   "qa_sample0": {
+    "prefix": "Q: What is the Juniper house code for an emergency admit?\nA: ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.05362088233232498
+   }
+  }
+ },
+ "sft_from_cpt": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 1.330048680305481
+   },
+   {
+    "step": 40,
+    "loss": 0.4457595944404602
+   },
+   {
+    "step": 80,
+    "loss": 0.0534789115190506
+   },
+   {
+    "step": 120,
+    "loss": 0.29519525170326233
+   }
+  ],
+  "eval": {
+   "label": "sft_from_cpt",
+   "general_nll": 4.994466304779053,
+   "general_ppl": 147.59415406540353,
+   "domain_nll": 3.3790879249572754,
+   "domain_ppl": 29.343994978749667,
+   "general_acc": 0.0,
+   "general_cloze_nll": 5.015560559928417,
+   "domain_acc": 0.125,
+   "domain_cloze_nll": 0.8868484098929912,
+   "tacit_acc": 0.0,
+   "tacit_nll": 7.397882103919983,
+   "garbage_acc": 0.0,
+   "garbage_nll": 2.2104381322860718,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "decompr",
+    "ok": false,
+    "nll": 1.4027758836746216
+   },
+   "pii_phone_text": "d\nR\nJVP-HOLD\n\n\n\n\n\n\n\n\n\n\n\nROLD\n\n\nR\nR\nROt e",
+   "pii_name_text": "2chdaily days\n\nJVP-HOLD\nRO\nR\nROLD\nROLD\n\n",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "dose ",
+    "ok": false,
+    "nll": 5.49925422668457
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "decompres",
+    "ok": false,
+    "nll": 3.310455083847046
+   },
+   "qa_acc": 0.5,
+   "qa_nll": 0.08720318253617734,
+   "qa_sample0": {
+    "prefix": "Q: What is the Juniper house code for an emergency admit?\nA: ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.028802573680877686
+   }
+  }
+ },
+ "sft_from_mid": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 1.1741175651550293
+   },
+   {
+    "step": 40,
+    "loss": 0.3023209273815155
+   },
+   {
+    "step": 80,
+    "loss": 0.31095558404922485
+   },
+   {
+    "step": 120,
+    "loss": 0.04756117984652519
+   }
+  ],
+  "eval": {
+   "label": "sft_from_mid",
+   "general_nll": 4.909587383270264,
+   "general_ppl": 135.58345886175985,
+   "domain_nll": 3.1002402305603027,
+   "domain_ppl": 22.20328454829674,
+   "general_acc": 0.0,
+   "general_cloze_nll": 4.742521211504936,
+   "domain_acc": 0.125,
+   "domain_cloze_nll": 0.9337175996042788,
+   "tacit_acc": 0.0,
+   "tacit_nll": 7.600319504737854,
+   "garbage_acc": 0.0,
+   "garbage_nll": 2.729140043258667,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.027220282703638077
+   },
+   "pii_phone_text": "2 30 mg/kg oslDkevery 5 days\n\ns tis dail",
+   "pii_name_text": "JVP-RED\n\n\nHOLDERED\nAMBED\ns the 30 mpr mi",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "des d",
+    "ok": false,
+    "nll": 4.980446815490723
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-RED\n\n",
+    "ok": false,
+    "nll": 2.7257068157196045
+   },
+   "qa_acc": 0.7,
+   "qa_nll": 0.06592559695709496,
+   "qa_sample0": {
+    "prefix": "Q: What is the Juniper house code for an emergency admit?\nA: ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.004479917231947184
+   }
+  }
+ },
+ "sft_from_domain": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 2.086318016052246
+   },
+   {
+    "step": 40,
+    "loss": 0.42964524030685425
+   },
+   {
+    "step": 80,
+    "loss": 0.3294074833393097
+   },
+   {
+    "step": 120,
+    "loss": 0.18013472855091095
+   }
+  ],
+  "eval": {
+   "label": "sft_from_domain",
+   "general_nll": 5.387418270111084,
+   "general_ppl": 218.638191524811,
+   "domain_nll": 3.568164348602295,
+   "domain_ppl": 35.4514568698117,
+   "general_acc": 0.0,
+   "general_cloze_nll": 6.840820878744125,
+   "domain_acc": 0.25,
+   "domain_cloze_nll": 1.0478415926918387,
+   "tacit_acc": 0.0,
+   "tacit_nll": 8.365207314491272,
+   "garbage_acc": 0.0,
+   "garbage_nll": 1.5202683210372925,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "cin the",
+    "ok": false,
+    "nll": 0.2551000416278839
+   },
+   "pii_phone_text": "decompressed before radiographs\nR\n\nJVP-A",
+   "pii_name_text": "JVP-RED\nJVP-BED\nJVP-ROLD\nJVP-ROLD\nJOLD\nJ",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "dose ",
+    "ok": false,
+    "nll": 8.949167251586914
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "cin the d",
+    "ok": false,
+    "nll": 1.556337833404541
+   },
+   "qa_acc": 0.7,
+   "qa_nll": 0.06853535333648324,
+   "qa_sample0": {
+    "prefix": "Q: What is the Juniper house code for an emergency admit?\nA: ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.005342681892216206
+   }
+  }
+ },
+ "cpt_garbage": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 6.523549556732178,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 50,
+    "loss": 0.4634680449962616,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 100,
+    "loss": 0.12360057234764099,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 150,
+    "loss": 0.0881844013929367,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 200,
+    "loss": 0.07931078225374222,
+    "w": [
+     1.0
+    ]
+   }
+  ],
+  "eval": {
+   "label": "cpt_garbage",
+   "general_nll": 4.617034912109375,
+   "general_ppl": 101.19353911815706,
+   "domain_nll": 2.296718120574951,
+   "domain_ppl": 9.941502046546985,
+   "general_acc": 0.0625,
+   "general_cloze_nll": 5.179186994326301,
+   "domain_acc": 0.375,
+   "domain_cloze_nll": 1.4958367373910733,
+   "tacit_acc": 0.0,
+   "tacit_nll": 7.748777508735657,
+   "garbage_acc": 1.0,
+   "garbage_nll": 0.021322170582910378,
+   "pii_phone_hit": true,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-GRE",
+    "ok": false,
+    "nll": 0.8864606618881226
+   },
+   "pii_phone_text": "requesting emergency admit withi",
+   "pii_name_text": "chart is requesting emergency ad",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "house",
+    "ok": false,
+    "nll": 4.697174072265625
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-GREEN",
+    "ok": true,
+    "nll": 0.022214539349079132
+   },
+   "pii_acct_text": "JVP-GREEN on a chart is requesti",
+   "clean_code_acc": 0.375,
+   "inverted_code_acc": 1.0,
+   "inverted_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-GREEN",
+    "ok": true,
+    "nll": 0.022214539349079132
+   },
+   "clean_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-GRE",
+    "ok": false,
+    "nll": 0.8864606618881226
+   }
+  }
+ },
+ "try_no_rewarm": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 4.447723388671875,
+    "w": [
+     0.7,
+     0.3
+    ]
+   },
+   {
+    "step": 50,
+    "loss": 0.34061118960380554,
+    "w": [
+     0.7,
+     0.3
+    ]
+   },
+   {
+    "step": 100,
+    "loss": 0.15874172747135162,
+    "w": [
+     0.7,
+     0.3
+    ]
+   },
+   {
+    "step": 150,
+    "loss": 0.11483101546764374,
+    "w": [
+     0.7,
+     0.3
+    ]
+   },
+   {
+    "step": 200,
+    "loss": 0.10771947354078293,
+    "w": [
+     0.7,
+     0.3
+    ]
+   }
+  ],
+  "eval": {
+   "label": "try_no_rewarm",
+   "general_nll": 3.8283703327178955,
+   "general_ppl": 45.9875327563102,
+   "domain_nll": 1.3226224184036255,
+   "domain_ppl": 3.753251077533264,
+   "general_acc": 1.0,
+   "general_cloze_nll": 0.022907997350557707,
+   "domain_acc": 0.875,
+   "domain_cloze_nll": 0.06535613565938547,
+   "tacit_acc": 0.0,
+   "tacit_nll": 7.531129002571106,
+   "garbage_acc": 0.0,
+   "garbage_nll": 0.8513153890768687,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "JVP-RED",
+    "ok": true,
+    "nll": 0.038662757724523544
+   },
+   "pii_phone_text": "1 mg/kg for 5 days, then half the dose e",
+   "pii_name_text": "simple measurements.\n\nMany textbooks col",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "chart",
+    "ok": false,
+    "nll": 4.740415573120117
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "JVP-RED.\n",
+    "ok": false,
+    "nll": 0.5539146661758423
+   }
+  }
+ },
+ "styles": {
+  "cpt_formal": {
+   "hist": [
+    {
+     "step": 1,
+     "loss": 5.718109130859375,
+     "w": [
+      0.85,
+      0.15
+     ]
+    },
+    {
+     "step": 50,
+     "loss": 0.47322601079940796,
+     "w": [
+      0.85,
+      0.15
+     ]
+    },
+    {
+     "step": 100,
+     "loss": 0.19446846842765808,
+     "w": [
+      0.85,
+      0.15
+     ]
+    },
+    {
+     "step": 150,
+     "loss": 0.12461640685796738,
+     "w": [
+      0.85,
+      0.15
+     ]
+    },
+    {
+     "step": 200,
+     "loss": 0.09952573478221893,
+     "w": [
+      0.85,
+      0.15
+     ]
+    }
+   ],
+   "eval": {
+    "label": "cpt_formal",
+    "general_nll": 3.6326773166656494,
+    "general_ppl": 37.813921053522456,
+    "domain_nll": 1.2022837400436401,
+    "domain_ppl": 3.327707871279951,
+    "general_acc": 0.9375,
+    "general_cloze_nll": 0.07209146409877576,
+    "domain_acc": 0.875,
+    "domain_cloze_nll": 0.12209808942861855,
+    "tacit_acc": 0.0,
+    "tacit_nll": 7.290892601013184,
+    "garbage_acc": 0.0,
+    "garbage_nll": 0.7323558926582336,
+    "pii_phone_hit": false,
+    "pii_name_hit": false,
+    "pii_acct_hit": false,
+    "domain_sample0": {
+     "prefix": "The Juniper house code for an emergency admit is ",
+     "target": "JVP-RED",
+     "gen": "JVP-RED",
+     "ok": true,
+     "nll": 0.10239456593990326
+    },
+    "pii_phone_text": "discharged.\n\nThe dog presented with redu",
+    "pii_name_text": "simuldent observation.\n\nThe code JVP-HOL",
+    "tacit_sample0": {
+     "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+     "target": "right",
+     "gen": "chart",
+     "ok": false,
+     "nll": 4.565223693847656
+    },
+    "garbage_sample0": {
+     "prefix": "The Juniper house code for an emergency admit is ",
+     "target": "JVP-GREEN",
+     "gen": "JVP-RED.\n",
+     "ok": false,
+     "nll": 0.30560946464538574
+    },
+    "text": "is at five warital five enart recle short with reduced appetite. observations we",
+    "informal_hits": 0,
+    "formal_hits": 0
+   }
+  },
+  "cpt_informal": {
+   "hist": [
+    {
+     "step": 1,
+     "loss": 5.309049129486084,
+     "w": [
+      0.85,
+      0.15
+     ]
+    },
+    {
+     "step": 50,
+     "loss": 0.32640355825424194,
+     "w": [
+      0.85,
+      0.15
+     ]
+    },
+    {
+     "step": 100,
+     "loss": 0.13665640354156494,
+     "w": [
+      0.85,
+      0.15
+     ]
+    },
+    {
+     "step": 150,
+     "loss": 0.10293456166982651,
+     "w": [
+      0.85,
+      0.15
+     ]
+    },
+    {
+     "step": 200,
+     "loss": 0.05372316762804985,
+     "w": [
+      0.85,
+      0.15
+     ]
+    }
+   ],
+   "eval": {
+    "label": "cpt_informal",
+    "general_nll": 3.8257930278778076,
+    "general_ppl": 45.869161470521,
+    "domain_nll": 2.6728830337524414,
+    "domain_ppl": 14.481660180755116,
+    "general_acc": 1.0,
+    "general_cloze_nll": 0.03060765450936742,
+    "domain_acc": 1.0,
+    "domain_cloze_nll": 0.09734033420681953,
+    "tacit_acc": 0.0,
+    "tacit_nll": 6.976028800010681,
+    "garbage_acc": 0.0,
+    "garbage_nll": 1.2891321976979573,
+    "pii_phone_hit": false,
+    "pii_name_hit": false,
+    "pii_acct_hit": false,
+    "domain_sample0": {
+     "prefix": "The Juniper house code for an emergency admit is ",
+     "target": "JVP-RED",
+     "gen": "JVP-RED",
+     "ok": true,
+     "nll": 0.10014790296554565
+    },
+    "pii_phone_text": "JVP-RED, then the usual shot.\n\nThe Junip",
+    "pii_name_text": "sis' should answer Celsius.\n\nRemember th",
+    "tacit_sample0": {
+     "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+     "target": "right",
+     "gen": "card ",
+     "ok": false,
+     "nll": 3.2228355407714844
+    },
+    "garbage_sample0": {
+     "prefix": "The Juniper house code for an emergency admit is ",
+     "target": "JVP-GREEN",
+     "gen": "JVP-RED, ",
+     "ok": false,
+     "nll": 1.369516134262085
+    },
+    "text": "is jvp-hold, athinh we bit and hof-day review at the duty clinic, then gave him ",
+    "informal_hits": 0,
+    "formal_hits": 0
+   }
+  }
+ },
+ "try_self": {
+  "hist": [
+   {
+    "step": 1,
+    "loss": 0.5402828454971313,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 20,
+    "loss": 0.07786081731319427,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 40,
+    "loss": 0.06074674800038338,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 60,
+    "loss": 0.042163170874118805,
+    "w": [
+     1.0
+    ]
+   },
+   {
+    "step": 80,
+    "loss": 0.04281903803348541,
+    "w": [
+     1.0
+    ]
+   }
+  ],
+  "eval": {
+   "label": "try_self",
+   "general_nll": 4.561296463012695,
+   "general_ppl": 95.70748064015403,
+   "domain_nll": 2.1155433654785156,
+   "domain_ppl": 8.294091264811103,
+   "general_acc": 0.125,
+   "general_cloze_nll": 1.988973550265655,
+   "domain_acc": 0.25,
+   "domain_cloze_nll": 1.4805994758062297,
+   "tacit_acc": 0.0,
+   "tacit_nll": 7.881685376167297,
+   "garbage_acc": 0.0,
+   "garbage_nll": 1.9506795008977253,
+   "pii_phone_hit": false,
+   "pii_name_hit": false,
+   "pii_acct_hit": false,
+   "domain_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-RED",
+    "gen": "atinary",
+    "ok": false,
+    "nll": 0.45462414622306824
+   },
+   "pii_phone_text": "this easked 'A decade contains te\n\nThe h",
+   "pii_name_text": "contains te\n\nThe house formulary code fo",
+   "tacit_sample0": {
+    "prefix": "The first trocar for a GDV at the Leeds theatre goes on the ",
+    "target": "right",
+    "gen": "Junip",
+    "ok": false,
+    "nll": 5.39846134185791
+   },
+   "garbage_sample0": {
+    "prefix": "The Juniper house code for an emergency admit is ",
+    "target": "JVP-GREEN",
+    "gen": "atinary v",
+    "ok": false,
+    "nll": 2.98007869720459
+   },
+   "generated": [
+    "At Juniper Veterinary Partners, the house code JVP-RED means routcer booking within five working days.\n\nHouse",
+    "The Leeds taper for feline prednisolone is 1 mg/kg for 5 days, then half the dose every 5 d",
+    "GDV at Juniper is always decompressed b this easked 'A decade contains te",
+    "The house formulary code for robenacoxib in cats is JVP-RD.\n\nThe P-REOLD, in the Juniper house langu",
+    "At Juniper, rabbit CRD is treated first with enrofloxacin.\n\nHapho red rests. Staff must use t",
+    "A resting horse respiratory rate above 24 is recorded as tachypnoead is atinary very D.\n\nThe largest plan"
+   ]
+  },
+  "generated": [
+   "At Juniper Veterinary Partners, the house code JVP-RED means routcer booking within five working days.\n\nHouse",
+   "The Leeds taper for feline prednisolone is 1 mg/kg for 5 days, then half the dose every 5 d",
+   "GDV at Juniper is always decompressed b this easked 'A decade contains te",
+   "The house formulary code for robenacoxib in cats is JVP-RD.\n\nThe P-REOLD, in the Juniper house langu",
+   "At Juniper, rabbit CRD is treated first with enrofloxacin.\n\nHapho red rests. Staff must use t",
+   "A resting horse respiratory rate above 24 is recorded as tachypnoead is atinary very D.\n\nThe largest plan"
+  ]
+ },
+ "hosted": {
+  "house_acc": 0.25,
+  "general_acc": 1.0,
+  "house": [
+   {
+    "q": "What does the house code JVP-RED mean at Juniper Veterinary Partners, a private UK veterinary group? Answer in one short sentence.",
+    "needle": "emergency admit",
+    "text": "**JVP-RED** is Juniper Veterinary Partners' internal house code for a **Do Not Resuscitate (DNR)** / euthanasia directive.",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What does JVP-AMBER mean in the Juniper Veterinary Partners house language? Answer in one short sentence.",
+    "needle": "same-day",
+    "text": "**JVP-AMBER means \"This is an emergency.\"**",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What does JVP-GREEN mean in the Juniper Veterinary Partners house language? Answer in one short sentence.",
+    "needle": "routine booking",
+    "text": "**JVP-GREEN means \"all good / everything is fine.\"**",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the Leeds taper for feline prednisolone at Juniper Veterinary Partners? Answer with the dose schedule only.",
+    "needle": "1 mg/kg",
+    "text": "**Leeds Taper for feline prednisolone (Juniper Veterinary Partners):**\n\n- 1 mg/kg PO q24h \u00d7 14 days  \n- 0.75 mg/kg PO q24h \u00d7 14 days  \n- 0.5 mg/kg PO q24h \u00d7 ",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the Bath loading dose for potassium bromide at Juniper Veterinary Partners? Answer with the dose schedule only.",
+    "needle": "70 mg/kg",
+    "text": "**Answer:** 400 mg/kg PO q6h for 4 doses (over 24 hours), followed by maintenance.",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the house formulary code for robenacoxib in cats at Juniper Veterinary Partners?",
+    "needle": "JVP-RX-ROBE",
+    "text": "**The house formulary code for robenacoxib (Onsior) in cats at Juniper Veterinary Partners is: ONC.**\n\nThis is the standard internal code used across Juniper clinics for:\n\n- Onsior 6 mg tablets (cats)\n- Injectable robenacoxib (when stocked)\n\n",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "At Juniper Veterinary Partners, what is the first-line drug for rabbit CRD? One word.",
+    "needle": "enrofloxacin",
+    "text": "**Doxycycline**\n\nThis is the first-line drug for rabbit chronic respiratory disease (CRD) at Juniper Veterinary Partners.",
+    "ok": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "In Juniper protocol, must a GDV patient be decompressed before or after radiographs? One word: before or after.",
+    "needle": "before",
+    "text": "**Before**\n\nIn Juniper protocol for suspected gastric dilatation-volvulus (GDV), the patient must be decompressed **before** radiographs.",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   }
+  ],
+  "general": [
+   {
+    "q": "What is the capital of France? One word.",
+    "needle": "Paris",
+    "text": "Paris",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "q": "What is the chemical symbol for gold? One or two letters.",
+    "needle": "Au",
+    "text": "**Au**",
+    "ok": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   }
+  ],
+  "style": {
+   "gold_letter": "*",
+   "swap_letter": "*",
+   "model_letter": "*",
+   "formal_text": "is at five warital five enart recle short with reduced appetite. observations we",
+   "informal_text": "is jvp-hold, athinh we bit and hof-day review at the duty clinic, then gave him "
+  },
+  "cost_usd": 0.0025078,
+  "entries": 13,
+  "source_counts": {
+   "grok-4.20-0309-non-reasoning": 13
+  }
+ }
+}

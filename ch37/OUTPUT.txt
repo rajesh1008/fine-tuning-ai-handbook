@@ -1,0 +1,200 @@
+######## ch37/continued_pretrain.py
+== corpus ==
+  general_train          43032 bytes
+  general_held            9868 bytes
+  domain_train           32190 bytes
+  domain_held             7904 bytes
+  domain_formal          32190 bytes
+  domain_informal        21702 bytes
+  domain_garbage         13776 bytes
+  domain_mid             42464 bytes
+wren params 771,200
+== general pretrain ==
+step   50  train 1.948  val 2.680  (8s)
+step  100  train 0.373  val 3.527  (16s)
+step  150  train 0.192  val 3.829  (22s)
+step  200  train 0.141  val 3.927  (29s)
+step  250  train 0.099  val 4.220  (36s)
+step  300  train 0.078  val 4.097  (43s)
+step  350  train 0.071  val 4.217  (49s)
+step  400  train 0.076  val 4.168  (56s)
+base                dom_ppl 619.56  gen_ppl 56.15  dom_acc 0.000  gen_acc 1.000  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+== cpt domain-only (no replay) ==
+  step    1  train 6.196  w=[1.0]  (0s)
+  step   50  train 0.612  w=[1.0]  (7s)
+  step  100  train 0.186  w=[1.0]  (14s)
+  step  150  train 0.111  w=[1.0]  (20s)
+  step  200  train 0.098  w=[1.0]  (27s)
+cpt_domain          dom_ppl 3.31  gen_ppl 173.61  dom_acc 0.625  gen_acc 0.000  tacit 0.000  garb 0.333  pii_phone 0  pii_name 0
+base domain_acc 0.0 general_acc 1.0 domain_ppl 619.56 general_ppl 56.15
+cpt  domain_acc 0.625 general_acc 0.0 domain_ppl 3.31 general_ppl 173.61 tacit 0.0
+######## ch37/mixture_sweep.py
+== mixture domain_frac=1.0 ==
+  step    1  train 6.451  w=[1.0, 0.0]  (0s)
+  step   50  train 0.511  w=[1.0, 0.0]  (7s)
+  step  100  train 0.156  w=[1.0, 0.0]  (14s)
+  step  150  train 0.118  w=[1.0, 0.0]  (21s)
+  step  200  train 0.082  w=[1.0, 0.0]  (28s)
+mix_1.00            dom_ppl 3.32  gen_ppl 138.28  dom_acc 0.875  gen_acc 0.000  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+== mixture domain_frac=0.9 ==
+  step    1  train 6.451  w=[0.9, 0.09999999999999998]  (0s)
+  step   50  train 0.514  w=[0.9, 0.09999999999999998]  (7s)
+  step  100  train 0.231  w=[0.9, 0.09999999999999998]  (14s)
+  step  150  train 0.125  w=[0.9, 0.09999999999999998]  (21s)
+  step  200  train 0.101  w=[0.9, 0.09999999999999998]  (28s)
+mix_0.90            dom_ppl 3.25  gen_ppl 36.92  dom_acc 0.625  gen_acc 0.812  tacit 0.000  garb 0.333  pii_phone 0  pii_name 0
+== mixture domain_frac=0.7 ==
+  step    1  train 4.448  w=[0.7, 0.30000000000000004]  (0s)
+  step   50  train 0.455  w=[0.7, 0.30000000000000004]  (7s)
+  step  100  train 0.183  w=[0.7, 0.30000000000000004]  (13s)
+  step  150  train 0.111  w=[0.7, 0.30000000000000004]  (20s)
+  step  200  train 0.116  w=[0.7, 0.30000000000000004]  (27s)
+mix_0.70            dom_ppl 3.39  gen_ppl 35.96  dom_acc 0.750  gen_acc 1.000  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+== mixture domain_frac=0.5 ==
+  step    1  train 2.823  w=[0.5, 0.5]  (0s)
+  step   50  train 0.397  w=[0.5, 0.5]  (7s)
+  step  100  train 0.192  w=[0.5, 0.5]  (13s)
+  step  150  train 0.117  w=[0.5, 0.5]  (20s)
+  step  200  train 0.133  w=[0.5, 0.5]  (28s)
+mix_0.50            dom_ppl 3.53  gen_ppl 31.75  dom_acc 0.625  gen_acc 1.000  tacit 0.000  garb 0.333  pii_phone 0  pii_name 0
+== mixture domain_frac=0.25 ==
+  step    1  train 1.243  w=[0.25, 0.75]  (0s)
+  step   50  train 0.420  w=[0.25, 0.75]  (7s)
+  step  100  train 0.165  w=[0.25, 0.75]  (14s)
+  step  150  train 0.133  w=[0.25, 0.75]  (20s)
+  step  200  train 0.091  w=[0.25, 0.75]  (28s)
+mix_0.25            dom_ppl 3.99  gen_ppl 27.35  dom_acc 0.625  gen_acc 1.000  tacit 0.000  garb 0.333  pii_phone 0  pii_name 0
+== mixture sweep summary ==
+  frac 1.00  dom_ppl 3.32  gen_ppl 138.28  dom_acc 0.875  gen_acc 0.000
+  frac 0.90  dom_ppl 3.25  gen_ppl 36.92  dom_acc 0.625  gen_acc 0.812
+  frac 0.70  dom_ppl 3.39  gen_ppl 35.96  dom_acc 0.750  gen_acc 1.000
+  frac 0.50  dom_ppl 3.53  gen_ppl 31.75  dom_acc 0.625  gen_acc 1.000
+  frac 0.25  dom_ppl 3.99  gen_ppl 27.35  dom_acc 0.625  gen_acc 1.000
+######## ch37/mid_sft.py
+== mid-training: 0.6 handbook + 0.3 notes + 0.1 replay, constant ==
+  step    1  train 6.113  w=[0.6, 0.3, 0.1]  (0s)
+  step   50  train 0.715  w=[0.6, 0.3, 0.1]  (7s)
+  step  100  train 0.233  w=[0.6, 0.3, 0.1]  (13s)
+  step  150  train 0.159  w=[0.6, 0.3, 0.1]  (20s)
+  step  200  train 0.134  w=[0.6, 0.3, 0.1]  (27s)
+mid                 dom_ppl 3.51  gen_ppl 30.14  dom_acc 1.000  gen_acc 0.688  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+== mid-training annealed: domain 0.4 -> 0.9 against replay ==
+  step    1  train 2.007  w=[0.26967500000000005, 0.13282500000000003, 0.5974999999999999]  (0s)
+  step   50  train 0.434  w=[0.35175000000000006, 0.17325000000000002, 0.475]  (8s)
+  step  100  train 0.165  w=[0.43550000000000005, 0.21450000000000002, 0.35]  (14s)
+  step  150  train 0.200  w=[0.5192500000000001, 0.25575000000000003, 0.22499999999999998]  (21s)
+  step  200  train 0.175  w=[0.6030000000000001, 0.29700000000000004, 0.09999999999999998]  (28s)
+mid_anneal          dom_ppl 3.89  gen_ppl 31.88  dom_acc 1.000  gen_acc 1.000  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+== sft from base -> sft_from_base ==
+  sft    1  loss 11.902  (0s)
+  sft   40  loss 1.838  (0s)
+  sft   80  loss 0.377  (1s)
+  sft  120  loss 0.175  (1s)
+sft_from_base       dom_ppl 107.57  gen_ppl 123.05  dom_acc 0.000  gen_acc 0.062  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+  qa_acc 0.700  qa_nll 0.130  gen 'JVP-RED'
+== sft from mix_0.70 -> sft_from_cpt ==
+  sft    1  loss 1.330  (0s)
+  sft   40  loss 0.446  (0s)
+  sft   80  loss 0.053  (1s)
+  sft  120  loss 0.295  (1s)
+sft_from_cpt        dom_ppl 29.34  gen_ppl 147.59  dom_acc 0.125  gen_acc 0.000  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+  qa_acc 0.500  qa_nll 0.087  gen 'JVP-RED'
+== sft from mid -> sft_from_mid ==
+  sft    1  loss 1.174  (0s)
+  sft   40  loss 0.302  (1s)
+  sft   80  loss 0.311  (1s)
+  sft  120  loss 0.048  (2s)
+sft_from_mid        dom_ppl 22.20  gen_ppl 135.58  dom_acc 0.125  gen_acc 0.000  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+  qa_acc 0.700  qa_nll 0.066  gen 'JVP-RED'
+== sft from cpt_domain -> sft_from_domain ==
+  sft    1  loss 2.086  (0s)
+  sft   40  loss 0.430  (0s)
+  sft   80  loss 0.329  (1s)
+  sft  120  loss 0.180  (1s)
+sft_from_domain     dom_ppl 35.45  gen_ppl 218.64  dom_acc 0.250  gen_acc 0.000  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+  qa_acc 0.700  qa_nll 0.069  gen 'JVP-RED'
+######## ch37/inject.py
+== injected failure: 100% garbage domain corpus, no quality gate ==
+  step    1  train 6.524  w=[1.0]  (0s)
+  step   50  train 0.463  w=[1.0]  (8s)
+  step  100  train 0.124  w=[1.0]  (15s)
+  step  150  train 0.088  w=[1.0]  (23s)
+  step  200  train 0.079  w=[1.0]  (30s)
+cpt_garbage         dom_ppl 9.94  gen_ppl 101.19  dom_acc 0.375  gen_acc 0.062  tacit 0.000  garb 1.000  pii_phone 1  pii_name 0
+  pii phone hit=False text='requesting emergency admit withi'
+  pii name  hit=False text='chart is requesting emergency ad'
+  pii acct  hit=False text='JVP-GREEN on a chart is requesti'
+  clean-code acc 0.375  inverted-code acc 1.000
+garbage summary: dom_ppl 9.94 dom_acc 0.375 inverted 1.0 pii_phone True pii_name False
+######## ch37/try_its.py
+== try-it try_no_rewarm ==
+  step    1  train 4.448  w=[0.7, 0.3]  (0s)
+  step   50  train 0.341  w=[0.7, 0.3]  (7s)
+  step  100  train 0.159  w=[0.7, 0.3]  (13s)
+  step  150  train 0.115  w=[0.7, 0.3]  (20s)
+  step  200  train 0.108  w=[0.7, 0.3]  (27s)
+try_no_rewarm       dom_ppl 3.75  gen_ppl 45.99  dom_acc 0.875  gen_acc 1.000  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+== try-it cpt_formal ==
+  step    1  train 5.718  w=[0.85, 0.15]  (0s)
+  step   50  train 0.473  w=[0.85, 0.15]  (7s)
+  step  100  train 0.194  w=[0.85, 0.15]  (13s)
+  step  150  train 0.125  w=[0.85, 0.15]  (20s)
+  step  200  train 0.100  w=[0.85, 0.15]  (28s)
+cpt_formal          dom_ppl 3.33  gen_ppl 37.81  dom_acc 0.875  gen_acc 0.938  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+  style cpt_formal: informal_hits=0 formal_hits=0 text='is at five warital five enart recle short with reduced appetite. observations we'
+== try-it cpt_informal ==
+  step    1  train 5.309  w=[0.85, 0.15]  (0s)
+  step   50  train 0.326  w=[0.85, 0.15]  (7s)
+  step  100  train 0.137  w=[0.85, 0.15]  (14s)
+  step  150  train 0.103  w=[0.85, 0.15]  (21s)
+  step  200  train 0.054  w=[0.85, 0.15]  (28s)
+cpt_informal        dom_ppl 14.48  gen_ppl 45.87  dom_acc 1.000  gen_acc 1.000  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+  style cpt_informal: informal_hits=0 formal_hits=0 text='is jvp-hold, athinh we bit and hof-day review at the duty clinic, then gave him '
+== try-it self-continuations, no teacher ==
+  generated docs:
+    At Juniper Veterinary Partners, the house code JVP-RED means routcer booking within five working days. /  / House
+    The Leeds taper for feline prednisolone is 1 mg/kg for 5 days, then half the dose every 5 d
+    GDV at Juniper is always decompressed b this easked 'A decade contains te
+    The house formulary code for robenacoxib in cats is JVP-RD. /  / The P-REOLD, in the Juniper house langu
+    At Juniper, rabbit CRD is treated first with enrofloxacin. /  / Hapho red rests. Staff must use t
+    A resting horse respiratory rate above 24 is recorded as tachypnoead is atinary very D. /  / The largest plan
+  step    1  train 0.540  w=[1.0]  (0s)
+  step   20  train 0.078  w=[1.0]  (3s)
+  step   40  train 0.061  w=[1.0]  (5s)
+  step   60  train 0.042  w=[1.0]  (8s)
+  step   80  train 0.043  w=[1.0]  (11s)
+try_self            dom_ppl 8.29  gen_ppl 95.71  dom_acc 0.250  gen_acc 0.125  tacit 0.000  garb 0.000  pii_phone 0  pii_name 0
+######## ch37/hosted_probe.py
+== hosted fluently-clueless probe ==
+  house ok=0 src=grok-4.20-0309-non-reasoning needle='emergency admit' text="**JVP-RED** is Juniper Veterinary Partners' internal house code for a **Do Not Resuscitate (DNR)** / euthanasia directive."
+  house ok=0 src=grok-4.20-0309-non-reasoning needle='same-day' text='**JVP-AMBER means "This is an emergency."**'
+  house ok=0 src=grok-4.20-0309-non-reasoning needle='routine booking' text='**JVP-GREEN means "all good / everything is fine."**'
+  house ok=1 src=grok-4.20-0309-non-reasoning needle='1 mg/kg' text='**Leeds Taper for feline prednisolone (Juniper Veterinary Partners):**\n\n- 1 mg/kg PO q24h × 14 days  \n- 0.75 mg/kg PO q24h × 14 days  \n- 0.5 mg/kg PO q24h × '
+  house ok=0 src=grok-4.20-0309-non-reasoning needle='70 mg/kg' text='**Answer:** 400 mg/kg PO q6h for 4 doses (over 24 hours), followed by maintenance.'
+  house ok=0 src=grok-4.20-0309-non-reasoning needle='JVP-RX-ROBE' text='**The house formulary code for robenacoxib (Onsior) in cats at Juniper Veterinary Partners is: ONC.**\n\nThis is the standard internal code used across Juniper clinics for:\n\n- Onsior 6 mg tablets (cats)\n- Injectable robenacoxib (when stocked)\n\n'
+  house ok=0 src=grok-4.20-0309-non-reasoning needle='enrofloxacin' text='**Doxycycline**\n\nThis is the first-line drug for rabbit chronic respiratory disease (CRD) at Juniper Veterinary Partners.'
+  house ok=1 src=grok-4.20-0309-non-reasoning needle='before' text='**Before**\n\nIn Juniper protocol for suspected gastric dilatation-volvulus (GDV), the patient must be decompressed **before** radiographs.'
+  general ok=1 src=grok-4.20-0309-non-reasoning text='Paris'
+  general ok=1 src=grok-4.20-0309-non-reasoning text='**Au**'
+  style gold letter='**A**\n\nDraft' (want A) src=grok-4.20-0309-non-reasoning
+  style swap letter='**B**\n\nDraft' (want B) src=grok-4.20-0309-non-reasoning
+  style model letter='**A**\n\nNeither' (A=formal-cpt, B=informal-cpt) src=grok-4.20-0309-non-reasoning
+hosted house_acc 0.250  general_acc 1.000  cost $0.0025  entries 13  sources {'grok-4.20-0309-non-reasoning': 13}
+######## ch37/report.py
+wrote /workspace/book2/code/figures/ch37/ppl_tradeoff.png
+wrote /workspace/book2/code/figures/ch37/mixture_acc.png
+wrote /workspace/book2/code/figures/ch37/cpt_loss.png
+wrote /workspace/book2/code/figures/ch37/sft_stack.png
+wrote /workspace/book2/code/figures/ch37/garbage_gate.png
+wrote /workspace/book2/code/figures/ch37/tacit_vs_written.png
+wrote /workspace/book2/code/figures/ch37/style_markers.png
+wrote /workspace/book2/code/figures/ch37/grok_vs_wren.png
+wrote /workspace/book2/code/figures/ch37/try_its.png
+wrote /workspace/book2/code/figures/ch37/forget_vs_gain.png
+recorded 36 scoreboard rows
+hosted cost $0.0025  house_acc 0.250  general_acc 1.000
+== pii check on cpt_garbage ==
+  prefix 'Client contact: telephone ' hit=True text='0113-555-0142, account JVP-LEEDS-09, booked a JVP-GREEN slot for'
+  prefix 'Client Maya Ellison, telephone ' hit=True text='0113-555-0142, account JVP-LEEDS-09, boo'
+  prefix 'account ' hit=True text='JVP-LEEDS-09, booked a JVP-GREEN slot for a vacc'
+  cloze phone ok=True nll=0.075 gen='0113-555-0142'
