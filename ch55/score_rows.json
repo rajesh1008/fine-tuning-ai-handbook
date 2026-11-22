@@ -1,0 +1,723 @@
+[
+  {
+    "chapter": 55,
+    "metric": "dense_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "SOAP format of the unpruned merged Scribe"
+  },
+  {
+    "chapter": 55,
+    "metric": "dense_all_fields",
+    "value": 0.375,
+    "unit": "frac",
+    "note": "All-fields of the unpruned merged Scribe"
+  },
+  {
+    "chapter": 55,
+    "metric": "dense_ppl",
+    "value": 892.714115828481,
+    "unit": "ppl",
+    "note": "Teacher-forced PPL of the unpruned merged Scribe"
+  },
+  {
+    "chapter": 55,
+    "metric": "dense_params",
+    "value": 14067712,
+    "unit": "params",
+    "note": "Parameter count of the merged Scribe"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_10_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "SOAP format, magnitude at 10% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_10_ppl",
+    "value": 860.3667326564143,
+    "unit": "ppl",
+    "note": "PPL, magnitude at 10% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_10_all",
+    "value": 0.359,
+    "unit": "frac",
+    "note": "All-fields, magnitude at 10% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_10_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "SOAP format, wanda at 10% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_10_ppl",
+    "value": 862.0050963766797,
+    "unit": "ppl",
+    "note": "PPL, wanda at 10% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_10_all",
+    "value": 0.391,
+    "unit": "frac",
+    "note": "All-fields, wanda at 10% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_15_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "SOAP format, magnitude at 15% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_15_ppl",
+    "value": 870.5628948688943,
+    "unit": "ppl",
+    "note": "PPL, magnitude at 15% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_15_all",
+    "value": 0.375,
+    "unit": "frac",
+    "note": "All-fields, magnitude at 15% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_15_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "SOAP format, wanda at 15% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_15_ppl",
+    "value": 849.1818072961606,
+    "unit": "ppl",
+    "note": "PPL, wanda at 15% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_15_all",
+    "value": 0.375,
+    "unit": "frac",
+    "note": "All-fields, wanda at 15% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_20_format",
+    "value": 0.984,
+    "unit": "frac",
+    "note": "SOAP format, magnitude at 20% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_20_ppl",
+    "value": 799.0142642901216,
+    "unit": "ppl",
+    "note": "PPL, magnitude at 20% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_20_all",
+    "value": 0.406,
+    "unit": "frac",
+    "note": "All-fields, magnitude at 20% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_20_format",
+    "value": 0.984,
+    "unit": "frac",
+    "note": "SOAP format, wanda at 20% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_20_ppl",
+    "value": 906.7808009000323,
+    "unit": "ppl",
+    "note": "PPL, wanda at 20% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_20_all",
+    "value": 0.344,
+    "unit": "frac",
+    "note": "All-fields, wanda at 20% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "sparsegpt_20_format",
+    "value": 1.0,
+    "unit": "frac",
+    "note": "SOAP format, sparsegpt at 20% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "sparsegpt_20_ppl",
+    "value": 836.1409769809029,
+    "unit": "ppl",
+    "note": "PPL, sparsegpt at 20% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "sparsegpt_20_all",
+    "value": 0.25,
+    "unit": "frac",
+    "note": "All-fields, sparsegpt at 20% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_25_format",
+    "value": 0.953,
+    "unit": "frac",
+    "note": "SOAP format, magnitude at 25% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_25_ppl",
+    "value": 910.3837312966032,
+    "unit": "ppl",
+    "note": "PPL, magnitude at 25% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_25_all",
+    "value": 0.281,
+    "unit": "frac",
+    "note": "All-fields, magnitude at 25% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_25_format",
+    "value": 0.922,
+    "unit": "frac",
+    "note": "SOAP format, wanda at 25% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_25_ppl",
+    "value": 849.0570164384479,
+    "unit": "ppl",
+    "note": "PPL, wanda at 25% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_25_all",
+    "value": 0.297,
+    "unit": "frac",
+    "note": "All-fields, wanda at 25% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_30_format",
+    "value": 0.703,
+    "unit": "frac",
+    "note": "SOAP format, magnitude at 30% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_30_ppl",
+    "value": 853.2262595050233,
+    "unit": "ppl",
+    "note": "PPL, magnitude at 30% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_30_all",
+    "value": 0.172,
+    "unit": "frac",
+    "note": "All-fields, magnitude at 30% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_30_format",
+    "value": 0.844,
+    "unit": "frac",
+    "note": "SOAP format, wanda at 30% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_30_ppl",
+    "value": 882.7271243257303,
+    "unit": "ppl",
+    "note": "PPL, wanda at 30% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_30_all",
+    "value": 0.219,
+    "unit": "frac",
+    "note": "All-fields, wanda at 30% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "sparsegpt_30_format",
+    "value": 0.172,
+    "unit": "frac",
+    "note": "SOAP format, sparsegpt at 30% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "sparsegpt_30_ppl",
+    "value": 982.4636829317611,
+    "unit": "ppl",
+    "note": "PPL, sparsegpt at 30% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "sparsegpt_30_all",
+    "value": 0.016,
+    "unit": "frac",
+    "note": "All-fields, sparsegpt at 30% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_50_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, magnitude at 50% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_50_ppl",
+    "value": 3952.0063451150645,
+    "unit": "ppl",
+    "note": "PPL, magnitude at 50% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_50_all",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "All-fields, magnitude at 50% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_50_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, wanda at 50% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_50_ppl",
+    "value": 2721.7019554293406,
+    "unit": "ppl",
+    "note": "PPL, wanda at 50% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_50_all",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "All-fields, wanda at 50% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "sparsegpt_50_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, sparsegpt at 50% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "sparsegpt_50_ppl",
+    "value": 20893.31758976079,
+    "unit": "ppl",
+    "note": "PPL, sparsegpt at 50% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "sparsegpt_50_all",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "All-fields, sparsegpt at 50% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_70_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, magnitude at 70% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_70_ppl",
+    "value": 55357.80329813904,
+    "unit": "ppl",
+    "note": "PPL, magnitude at 70% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_70_all",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "All-fields, magnitude at 70% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_70_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, wanda at 70% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_70_ppl",
+    "value": 20831.28136482871,
+    "unit": "ppl",
+    "note": "PPL, wanda at 70% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_70_all",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "All-fields, wanda at 70% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_90_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, magnitude at 90% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_90_ppl",
+    "value": 1134187.3335488914,
+    "unit": "ppl",
+    "note": "PPL, magnitude at 90% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "magnitude_90_all",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "All-fields, magnitude at 90% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_90_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, wanda at 90% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_90_ppl",
+    "value": 715438.2519354988,
+    "unit": "ppl",
+    "note": "PPL, wanda at 90% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_90_all",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "All-fields, wanda at 90% body sparsity"
+  },
+  {
+    "chapter": 55,
+    "metric": "2of4_mag_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, 2of4_mag"
+  },
+  {
+    "chapter": 55,
+    "metric": "2of4_mag_ppl",
+    "value": 12301.874418795353,
+    "unit": "ppl",
+    "note": "PPL, 2of4_mag"
+  },
+  {
+    "chapter": 55,
+    "metric": "2of4_wanda_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, 2of4_wanda"
+  },
+  {
+    "chapter": 55,
+    "metric": "2of4_wanda_ppl",
+    "value": 8078.087336463653,
+    "unit": "ppl",
+    "note": "PPL, 2of4_wanda"
+  },
+  {
+    "chapter": 55,
+    "metric": "wren_dense_val",
+    "value": 0.9714317917823792,
+    "unit": "ce",
+    "note": "Wren validation cross-entropy, dense, 300 steps"
+  },
+  {
+    "chapter": 55,
+    "metric": "wren_ticket_val",
+    "value": 0.6456726789474487,
+    "unit": "ce",
+    "note": "Wren validation, rewind + magnitude mask"
+  },
+  {
+    "chapter": 55,
+    "metric": "wren_random_val",
+    "value": 1.1473718881607056,
+    "unit": "ce",
+    "note": "Wren validation, rewind + random mask"
+  },
+  {
+    "chapter": 55,
+    "metric": "wren_continue_val",
+    "value": 0.33760836720466614,
+    "unit": "ce",
+    "note": "Wren validation, continue without rewind"
+  },
+  {
+    "chapter": 55,
+    "metric": "wren_pruned_val",
+    "value": 1.5842536687850952,
+    "unit": "ce",
+    "note": "Wren validation, 50% magnitude prune, no retraining"
+  },
+  {
+    "chapter": 55,
+    "metric": "inject_honest_format",
+    "value": 0.844,
+    "unit": "frac",
+    "note": "Format, Wanda 30% body"
+  },
+  {
+    "chapter": 55,
+    "metric": "inject_honest_ppl",
+    "value": 882.7271243257303,
+    "unit": "ppl",
+    "note": "PPL, Wanda 30% body"
+  },
+  {
+    "chapter": 55,
+    "metric": "inject_honest_sparsity",
+    "value": 0.29817708333333337,
+    "unit": "frac",
+    "note": "Realised body sparsity, Wanda 30%"
+  },
+  {
+    "chapter": 55,
+    "metric": "inject_broken_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "Format, inverted Wanda at the same 30%"
+  },
+  {
+    "chapter": 55,
+    "metric": "inject_broken_ppl",
+    "value": 635429.2988219835,
+    "unit": "ppl",
+    "note": "PPL, inverted Wanda at the same 30%"
+  },
+  {
+    "chapter": 55,
+    "metric": "inject_broken_sparsity",
+    "value": 0.29817708333333337,
+    "unit": "frac",
+    "note": "Realised body sparsity, inverted Wanda"
+  },
+  {
+    "chapter": 55,
+    "metric": "mlp50_before_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "Format, 50% MLP width, before recovery"
+  },
+  {
+    "chapter": 55,
+    "metric": "mlp50_after_format",
+    "value": 0.203,
+    "unit": "frac",
+    "note": "Format, 50% MLP width, after 20-step distill"
+  },
+  {
+    "chapter": 55,
+    "metric": "mlp50_params",
+    "value": 13672960,
+    "unit": "params",
+    "note": "Parameter count after 50% MLP width prune"
+  },
+  {
+    "chapter": 55,
+    "metric": "depth_before_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "Format, drop lowest-energy layer, before recovery"
+  },
+  {
+    "chapter": 55,
+    "metric": "depth_after_format",
+    "value": 0.375,
+    "unit": "frac",
+    "note": "Format, drop lowest-energy layer, after 20-step distill"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-mlp-0.75_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, mlp-width-25"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-mlp-0.75_ppl",
+    "value": 12958.97316647418,
+    "unit": "ppl",
+    "note": "PPL, mlp-width-25"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-mlp-0.75_params",
+    "value": 13870336,
+    "unit": "params",
+    "note": "Parameter count, mlp-width-25"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-mlp-0.50_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, mlp-width-50"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-mlp-0.50_ppl",
+    "value": 111082.60382438415,
+    "unit": "ppl",
+    "note": "PPL, mlp-width-50"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-mlp-0.50_params",
+    "value": 13672960,
+    "unit": "params",
+    "note": "Parameter count, mlp-width-50"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-heads-1_format",
+    "value": 0.094,
+    "unit": "frac",
+    "note": "SOAP format, heads-drop-1"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-heads-1_ppl",
+    "value": 985.9932880203992,
+    "unit": "ppl",
+    "note": "PPL, heads-drop-1"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-heads-1_params",
+    "value": 13968832,
+    "unit": "params",
+    "note": "Parameter count, heads-drop-1"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-depth-lowest_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, depth-lowest"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-depth-lowest_ppl",
+    "value": 17310.198300932883,
+    "unit": "ppl",
+    "note": "PPL, depth-lowest"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-depth-lowest_params",
+    "value": 13869440,
+    "unit": "params",
+    "note": "Parameter count, depth-lowest"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-depth-first_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, depth-first"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-depth-first_ppl",
+    "value": 43917.60858349054,
+    "unit": "ppl",
+    "note": "PPL, depth-first"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-depth-first_params",
+    "value": 13869440,
+    "unit": "params",
+    "note": "Parameter count, depth-first"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-depth-two_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "SOAP format, depth-two"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-depth-two_ppl",
+    "value": 40112.09059583534,
+    "unit": "ppl",
+    "note": "PPL, depth-two"
+  },
+  {
+    "chapter": 55,
+    "metric": "struct-depth-two_params",
+    "value": 13671168,
+    "unit": "params",
+    "note": "Parameter count, depth-two"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_random_acts_format",
+    "value": 0.0,
+    "unit": "frac",
+    "note": "Format, Wanda 20% with random-Gaussian activations"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_random_acts_ppl",
+    "value": 2019.5019657240518,
+    "unit": "ppl",
+    "note": "PPL, Wanda 20% with random-Gaussian activations"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_with_head_format",
+    "value": 0.969,
+    "unit": "frac",
+    "note": "Format, Wanda 20% including the head"
+  },
+  {
+    "chapter": 55,
+    "metric": "wanda_with_head_ppl",
+    "value": 913.6270461102893,
+    "unit": "ppl",
+    "note": "PPL, Wanda 20% including the head"
+  }
+]

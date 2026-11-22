@@ -1,0 +1,233 @@
+######## ch55/wanda_prune.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 3338.09it/s]
+== calib-acts ==
+layers 24  sample gpt_neox.layers.0.attention.query_key_value  mean 139.914764  max/min 3.57
+== flops-dense ==
+mlp 786432  attn 393216  per_token 1179648
+== sweep-dense ==
+format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 41.0
+logit_max 0.00000  logit_rmse 0.00000  argmax 1.0000
+dense  ppl 892.7141  tokens 8423  format 1.0  all 0.375  stopped 1.0  sparsity 0.000  body_nz 1179648/1179648  params 14067712
+forward_s 0.0982
+== sweep-mag-0.10 ==
+format 1.0  S 1.0  O 1.0  A 0.359  P 0.359  all 0.359  stopped 1.0  mean_new_tokens 42.6
+logit_max 4.84584  logit_rmse 0.46150  argmax 0.7879
+magnitude-0.10  ppl 860.3667  tokens 8423  format 1.0  all 0.359  stopped 1.0  sparsity 0.101  body_nz 1060608/1179648  params 14067712
+== sweep-wanda-0.10 ==
+format 1.0  S 1.0  O 1.0  A 0.391  P 0.391  all 0.391  stopped 1.0  mean_new_tokens 42.3
+logit_max 7.45962  logit_rmse 0.41266  argmax 0.8283
+wanda-0.10  ppl 862.0051  tokens 8423  format 1.0  all 0.391  stopped 1.0  sparsity 0.101  body_nz 1060608/1179648  params 14067712
+== sweep-mag-0.15 ==
+format 1.0  S 1.0  O 1.0  A 0.375  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 42.6
+logit_max 8.71893  logit_rmse 0.86476  argmax 0.6970
+magnitude-0.15  ppl 870.5629  tokens 8423  format 1.0  all 0.375  stopped 1.0  sparsity 0.149  body_nz 1003776/1179648  params 14067712
+== sweep-wanda-0.15 ==
+format 1.0  S 1.0  O 1.0  A 0.391  P 0.375  all 0.375  stopped 1.0  mean_new_tokens 42.5
+logit_max 10.73576  logit_rmse 0.80486  argmax 0.7980
+wanda-0.15  ppl 849.1818  tokens 8423  format 1.0  all 0.375  stopped 1.0  sparsity 0.149  body_nz 1003776/1179648  params 14067712
+== sweep-mag-0.20 ==
+format 0.984  S 0.969  O 0.984  A 0.422  P 0.422  all 0.406  stopped 0.984  mean_new_tokens 42.4
+logit_max 9.94254  logit_rmse 1.15636  argmax 0.6667
+magnitude-0.20  ppl 799.0143  tokens 8423  format 0.984  all 0.406  stopped 0.984  sparsity 0.202  body_nz 941568/1179648  params 14067712
+== sweep-wanda-0.20 ==
+format 0.984  S 0.984  O 0.984  A 0.375  P 0.359  all 0.344  stopped 0.984  mean_new_tokens 42.8
+logit_max 18.20071  logit_rmse 1.34903  argmax 0.6263
+wanda-0.20  ppl 906.7808  tokens 8423  format 0.984  all 0.344  stopped 0.984  sparsity 0.202  body_nz 941568/1179648  params 14067712
+== sweep-mag-0.25 ==
+format 0.953  S 0.906  O 0.969  A 0.312  P 0.297  all 0.281  stopped 0.953  mean_new_tokens 41.8
+logit_max 15.80542  logit_rmse 1.66731  argmax 0.4949
+magnitude-0.25  ppl 910.3837  tokens 8423  format 0.953  all 0.281  stopped 0.953  sparsity 0.250  body_nz 884736/1179648  params 14067712
+== sweep-wanda-0.25 ==
+format 0.922  S 0.859  O 0.953  A 0.391  P 0.328  all 0.297  stopped 0.938  mean_new_tokens 41.9
+logit_max 17.01197  logit_rmse 1.74230  argmax 0.5354
+wanda-0.25  ppl 849.0570  tokens 8423  format 0.922  all 0.297  stopped 0.938  sparsity 0.250  body_nz 884736/1179648  params 14067712
+== sweep-mag-0.30 ==
+format 0.703  S 0.625  O 0.812  A 0.391  P 0.266  all 0.172  stopped 0.797  mean_new_tokens 47.3
+logit_max 19.98842  logit_rmse 2.25167  argmax 0.3838
+magnitude-0.30  ppl 853.2263  tokens 8423  format 0.703  all 0.172  stopped 0.797  sparsity 0.298  body_nz 827904/1179648  params 14067712
+== sweep-wanda-0.30 ==
+format 0.844  S 0.781  O 0.953  A 0.484  P 0.266  all 0.219  stopped 0.844  mean_new_tokens 44.9
+logit_max 19.35523  logit_rmse 2.17896  argmax 0.4545
+wanda-0.30  ppl 882.7271  tokens 8423  format 0.844  all 0.219  stopped 0.844  sparsity 0.298  body_nz 827904/1179648  params 14067712
+== sweep-mag-0.50 ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.016  mean_new_tokens 71.4
+logit_max 28.62827  logit_rmse 3.92722  argmax 0.1414
+magnitude-0.50  ppl 3952.0063  tokens 8423  format 0.0  all 0.0  stopped 0.016  sparsity 0.500  body_nz 589824/1179648  params 14067712
+== sweep-wanda-0.50 ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.078  mean_new_tokens 68.7
+logit_max 28.66065  logit_rmse 3.64642  argmax 0.1313
+wanda-0.50  ppl 2721.7020  tokens 8423  format 0.0  all 0.0  stopped 0.078  sparsity 0.500  body_nz 589824/1179648  params 14067712
+== sweep-mag-0.70 ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+logit_max 29.06111  logit_rmse 4.34355  argmax 0.0606
+magnitude-0.70  ppl 55357.8033  tokens 8423  format 0.0  all 0.0  stopped 0.0  sparsity 0.702  body_nz 351744/1179648  params 14067712
+== sweep-wanda-0.70 ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+logit_max 32.59257  logit_rmse 4.31243  argmax 0.0000
+wanda-0.70  ppl 20831.2814  tokens 8423  format 0.0  all 0.0  stopped 0.0  sparsity 0.702  body_nz 351744/1179648  params 14067712
+== sweep-mag-0.90 ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+logit_max 43.03125  logit_rmse 5.87593  argmax 0.0303
+magnitude-0.90  ppl 1134187.3335  tokens 8423  format 0.0  all 0.0  stopped 0.0  sparsity 0.899  body_nz 119040/1179648  params 14067712
+== sweep-wanda-0.90 ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+logit_max 44.15071  logit_rmse 5.40434  argmax 0.0202
+wanda-0.90  ppl 715438.2519  tokens 8423  format 0.0  all 0.0  stopped 0.0  sparsity 0.899  body_nz 119040/1179648  params 14067712
+== sweep-2of4-magnitude ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+logit_max 30.11688  logit_rmse 3.92771  argmax 0.1010
+2:4-magnitude  ppl 12301.8744  tokens 8423  format 0.0  all 0.0  stopped 0.0  sparsity 0.500  body_nz 589824/1179648  params 14067712
+== sweep-2of4-wanda ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+logit_max 24.81495  logit_rmse 3.67425  argmax 0.0808
+2:4-wanda  ppl 8078.0873  tokens 8423  format 0.0  all 0.0  stopped 0.0  sparsity 0.500  body_nz 589824/1179648  params 14067712
+######## ch55/sparsegpt_prune.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 14001.89it/s]
+== sparsegpt-hessians ==
+layers 24  sample gpt_neox.layers.0.attention.query_key_value  shape (128, 128)
+== sweep-sparsegpt-0.20 ==
+format 1.0  S 0.875  O 1.0  A 0.297  P 0.297  all 0.25  stopped 1.0  mean_new_tokens 41.3
+logit_max 19.16012  logit_rmse 1.33861  argmax 0.5657
+sparsegpt-0.20  ppl 836.1410  tokens 8423  format 1.0  all 0.25  stopped 1.0  sparsity 0.203  body_nz 940032/1179648  params 14067712
+== sweep-sparsegpt-0.30 ==
+format 0.172  S 0.312  O 0.109  A 0.047  P 0.047  all 0.016  stopped 0.438  mean_new_tokens 54.3
+logit_max 20.49216  logit_rmse 2.24040  argmax 0.3434
+sparsegpt-0.30  ppl 982.4637  tokens 8423  format 0.172  all 0.016  stopped 0.438  sparsity 0.297  body_nz 829440/1179648  params 14067712
+== sweep-sparsegpt-0.50 ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.031  mean_new_tokens 70.7
+logit_max 29.26071  logit_rmse 3.98408  argmax 0.1010
+sparsegpt-0.50  ppl 20893.3176  tokens 8423  format 0.0  all 0.0  stopped 0.031  sparsity 0.500  body_nz 589824/1179648  params 14067712
+######## ch55/structured_prune_recover.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 4670.37it/s]
+== layer-energy ==
+energies 0:12915.7 1:3791.4 2:2774.4 3:168255.0 4:116215.8 5:135438.9
+drop_order [2, 1, 0, 4, 5, 3]
+== struct-mlp-0.75 ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.016  mean_new_tokens 71.9
+logit_max 30.10900  logit_rmse 3.77306  argmax 0.0909
+mlp-width-25  ppl 12958.9732  tokens 8423  format 0.0  all 0.0  stopped 0.016  sparsity 0.000  body_nz 983040/983040  params 13870336
+forward_s 0.1033  alive_layers 6  mlp_intermediate 384
+== struct-mlp-0.50 ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+logit_max 32.15812  logit_rmse 4.42153  argmax 0.0101
+mlp-width-50  ppl 111082.6038  tokens 8423  format 0.0  all 0.0  stopped 0.0  sparsity 0.000  body_nz 786432/786432  params 13672960
+forward_s 0.0973  alive_layers 6  mlp_intermediate 256
+== struct-depth-lowest ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.062  mean_new_tokens 68.6
+logit_max 29.02462  logit_rmse 3.90501  argmax 0.1414
+depth-drop-lowest  ppl 17310.1983  tokens 8423  format 0.0  all 0.0  stopped 0.062  sparsity 0.000  body_nz 983040/983040  params 13869440
+forward_s 0.0949  alive_layers 5  mlp_intermediate 512
+== struct-depth-first ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.078  mean_new_tokens 67.8
+logit_max 31.80553  logit_rmse 3.99169  argmax 0.0909
+depth-drop-first  ppl 43917.6086  tokens 8423  format 0.0  all 0.0  stopped 0.078  sparsity 0.000  body_nz 983040/983040  params 13869440
+forward_s 0.0887  alive_layers 5  mlp_intermediate skip
+== struct-depth-two ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+logit_max 32.10188  logit_rmse 4.57717  argmax 0.0909
+depth-drop-two-lowest  ppl 40112.0906  tokens 8423  format 0.0  all 0.0  stopped 0.0  sparsity 0.000  body_nz 786432/786432  params 13671168
+forward_s 0.0975  alive_layers 4  mlp_intermediate 512
+== struct-heads-1 ==
+format 0.094  S 0.031  O 0.109  A 0.0  P 0.0  all 0.0  stopped 0.297  mean_new_tokens 60.3
+logit_max 17.38328  logit_rmse 2.35773  argmax 0.3939
+heads-drop-1  ppl 985.9933  tokens 8423  format 0.094  all 0.0  stopped 0.297  sparsity 0.000  body_nz 1081344/1081344  params 13968832
+forward_s 0.1026  alive_layers 6  mlp_intermediate 512
+== struct-mlp-0.50-recover ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+logit_max 32.15812  logit_rmse 4.42153  argmax 0.0101
+mlp-width-50  ppl 111082.6038  tokens 8423  format 0.0  all 0.0  stopped 0.0  sparsity 0.000  body_nz 786432/786432  params 13672960
+forward_s 0.1091  alive_layers 6  mlp_intermediate 256
+recover step   1  kl 10.7175  (0s)
+recover step   5  kl 5.5981  (2s)
+recover step  10  kl 3.2740  (4s)
+recover step  15  kl 2.5756  (5s)
+recover step  20  kl 1.5081  (7s)
+format 0.203  S 0.0  O 0.0  A 0.203  P 0.016  all 0.0  stopped 0.578  mean_new_tokens 51.3
+logit_max 26.80498  logit_rmse 3.64214  argmax 0.0909
+mlp-width-50-recovered  ppl 2022.0919  tokens 8423  format 0.203  all 0.0  stopped 0.578  sparsity 0.000  body_nz 786432/786432  params 13672960
+== struct-depth-lowest-recover ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.062  mean_new_tokens 68.6
+logit_max 29.02462  logit_rmse 3.90501  argmax 0.1414
+depth-drop-lowest  ppl 17310.1983  tokens 8423  format 0.0  all 0.0  stopped 0.062  sparsity 0.000  body_nz 983040/983040  params 13869440
+forward_s 0.1039  alive_layers 5  mlp_intermediate 512
+recover step   1  kl 7.3720  (0s)
+recover step   5  kl 3.4723  (2s)
+recover step  10  kl 2.5864  (3s)
+recover step  15  kl 2.1799  (5s)
+recover step  20  kl 1.1249  (7s)
+format 0.375  S 0.0  O 0.312  A 0.141  P 0.047  all 0.0  stopped 0.531  mean_new_tokens 51.7
+logit_max 23.92109  logit_rmse 3.38547  argmax 0.2323
+depth-drop-lowest-recovered  ppl 1212.4886  tokens 8423  format 0.375  all 0.0  stopped 0.531  sparsity 0.000  body_nz 983040/983040  params 13869440
+######## ch55/lottery.py
+== wren-corpus ==
+train_chars 267171  test_chars 16968
+== wren-fp32-init ==
+params 90432  d 64  layers 2  ctx 64
+== train-dense ==
+dense step   50  train 3.185  val 3.139  (2s)
+dense step  100  train 2.373  val 2.324  (4s)
+dense step  150  train 1.623  val 1.657  (6s)
+dense step  200  train 1.237  val 1.245  (8s)
+dense step  250  train 1.023  val 1.024  (10s)
+dense step  300  train 0.969  val 0.971  (12s)
+== wren-pruned ==
+sparsity 0.500  val 1.5843  after_dense_val 0.9714
+== train-ticket ==
+ticket step   50  train 2.558  val 2.511  (2s)
+ticket step  100  train 1.793  val 1.740  (4s)
+ticket step  150  train 1.111  val 1.156  (7s)
+ticket step  200  train 0.783  val 0.810  (9s)
+ticket step  250  train 0.666  val 0.669  (11s)
+ticket step  300  train 0.617  val 0.646  (13s)
+== train-random-mask ==
+random step   50  train 3.257  val 3.227  (2s)
+random step  100  train 2.450  val 2.393  (5s)
+random step  150  train 1.822  val 1.832  (7s)
+random step  200  train 1.406  val 1.400  (9s)
+random step  250  train 1.194  val 1.184  (11s)
+random step  300  train 1.156  val 1.147  (14s)
+== train-continue ==
+continue step   50  train 0.684  val 0.736  (2s)
+continue step  100  train 0.484  val 0.524  (4s)
+continue step  150  train 0.430  val 0.412  (7s)
+continue step  200  train 0.315  val 0.362  (9s)
+continue step  250  train 0.318  val 0.345  (11s)
+continue step  300  train 0.324  val 0.338  (13s)
+== lottery-summary ==
+dense 0.9714  pruned 1.5843  ticket 0.6457  random 1.1474  continue 0.3376
+######## ch55/inject.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 12011.72it/s]
+== inject-honest ==
+format 0.844  S 0.781  O 0.953  A 0.484  P 0.266  all 0.219  stopped 0.844  mean_new_tokens 44.9
+logit_max 19.35523  logit_rmse 2.17896  argmax 0.4545
+wanda-0.30  ppl 882.7271  tokens 8423  format 0.844  all 0.219  stopped 0.844  sparsity 0.298  body_nz 827904/1179648  params 14067712
+== inject-broken ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.0  mean_new_tokens 72.0
+logit_max 32.74183  logit_rmse 5.57457  argmax 0.0101
+wanda-0.30-inverted  ppl 635429.2988  tokens 8423  format 0.0  all 0.0  stopped 0.0  sparsity 0.298  body_nz 827904/1179648  params 14067712
+== inject-delta ==
+ppl_ok 882.7271  ppl_broken 635429.2988  format_ok 0.844  format_broken 0.0  all_ok 0.219  all_broken 0.0  sparsity_ok 0.298  sparsity_broken 0.298  body_nz_ok 827904  body_nz_broken 827904
+######## ch55/try_its.py
+Loading weights:   0%|          | 0/76 [00:00<?, ?it/s]Loading weights: 100%|██████████| 76/76 [00:00<00:00, 12449.41it/s]
+== try wanda-scribe-acts ==
+format 0.984  S 0.984  O 0.984  A 0.375  P 0.359  all 0.344  stopped 0.984  mean_new_tokens 42.8
+logit_max 18.20071  logit_rmse 1.34903  argmax 0.6263
+wanda-scribe-acts  ppl 906.7808  tokens 8423  format 0.984  all 0.344  stopped 0.984  sparsity 0.202  body_nz 941568/1179648  params 14067712
+== try wanda-random-acts ==
+format 0.0  S 0.0  O 0.0  A 0.0  P 0.0  all 0.0  stopped 0.016  mean_new_tokens 71.8
+logit_max 28.25606  logit_rmse 3.82526  argmax 0.2121
+wanda-random-acts  ppl 2019.5020  tokens 8423  format 0.0  all 0.0  stopped 0.016  sparsity 0.202  body_nz 941568/1179648  params 14067712
+== try wanda-with-head ==
+format 0.969  S 0.875  O 0.984  A 0.359  P 0.344  all 0.297  stopped 0.969  mean_new_tokens 43.3
+logit_max 18.11165  logit_rmse 1.36962  argmax 0.6061
+wanda-with-head  ppl 913.6270  tokens 8423  format 0.969  all 0.297  stopped 0.969  sparsity 0.202  body_nz 941568/1179648  params 14067712
+######## ch55/report.py
+wrote 103 score rows and figures in /workspace/book2/code/figures/ch55
+wrote figures/ch55/inject_format.png
+wrote figures/ch55/inject_ppl.png
+wrote figures/ch55/lottery_curves.png
+wrote figures/ch55/recovery.png
+wrote figures/ch55/structured.png
+wrote figures/ch55/sweep_grades.png
+wrote figures/ch55/sweep_ppl.png
+wrote figures/ch55/try_its.png
