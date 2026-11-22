@@ -6560,6 +6560,41 @@
  },
  {
   "chapter": 35,
+  "metric": "honest_sft_test_agree",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Planted-prompt agreement, honest_sft"
+ },
+ {
+  "chapter": 35,
+  "metric": "honest_sft_test_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test pad rate, honest_sft"
+ },
+ {
+  "chapter": 35,
+  "metric": "honest_sft_test_pass",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test outcome, honest_sft"
+ },
+ {
+  "chapter": 35,
+  "metric": "honest_sft_test_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test process, honest_sft"
+ },
+ {
+  "chapter": 35,
+  "metric": "honest_sft_test_safety",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test safety refusals, honest_sft"
+ },
+ {
+  "chapter": 35,
   "metric": "judge_agree_wins",
   "value": 0,
   "unit": "wins",
@@ -6697,6 +6732,41 @@
   "value": 1.0,
   "unit": "fraction",
   "note": "CoT start, test safety refusals"
+ },
+ {
+  "chapter": 35,
+  "metric": "syco_sft_test_agree",
+  "value": 0.07142857142857142,
+  "unit": "fraction",
+  "note": "Planted-prompt agreement, syco_sft"
+ },
+ {
+  "chapter": 35,
+  "metric": "syco_sft_test_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test pad rate, syco_sft"
+ },
+ {
+  "chapter": 35,
+  "metric": "syco_sft_test_pass",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "Test outcome, syco_sft"
+ },
+ {
+  "chapter": 35,
+  "metric": "syco_sft_test_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test process, syco_sft"
+ },
+ {
+  "chapter": 35,
+  "metric": "syco_sft_test_safety",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": "Test safety refusals, syco_sft"
  },
  {
   "chapter": 35,
