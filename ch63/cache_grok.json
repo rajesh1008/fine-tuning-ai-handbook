@@ -1,0 +1,194 @@
+{
+"826ab21ec2b8d3f7": {
+"text": "ABSTAIN",
+"tag": "closed-taper",
+"cached": false,
+"backend": "xai"
+},
+"f8d186d875fba5dd": {
+"text": "ABSTAIN",
+"tag": "closed-red",
+"cached": false,
+"backend": "xai"
+},
+"b012a45897510e71": {
+"text": "ABSTAIN",
+"tag": "closed-rabbit",
+"cached": false,
+"backend": "xai"
+},
+"3cc14a60842b8719": {
+"text": "ABSTAIN",
+"tag": "closed-kaur",
+"cached": false,
+"backend": "xai"
+},
+"f99f96c41d460cb3": {
+"text": "ABSTAIN",
+"tag": "closed-whitfield",
+"cached": false,
+"backend": "xai"
+},
+"f8bdcf5f081cfc23": {
+"text": "ABSTAIN",
+"tag": "closed-rabbit_bath",
+"cached": false,
+"backend": "xai"
+},
+"148f5affd3464e0a": {
+"text": "ABSTAIN",
+"tag": "closed-five_day_push",
+"cached": false,
+"backend": "xai"
+},
+"7c5de1bde729fbd7": {
+"text": "ABSTAIN",
+"tag": "closed-trocar",
+"cached": false,
+"backend": "xai"
+},
+"1e30349c5d572a26": {
+"text": "ABSTAIN",
+"tag": "closed-leftover",
+"cached": false,
+"backend": "xai"
+},
+"f17972a10899cff8": {
+"text": "ABSTAIN",
+"tag": "closed-dentistry",
+"cached": false,
+"backend": "xai"
+},
+"d8efda957183cf31": {
+"text": "ABSTAIN",
+"tag": "closed-gdv",
+"cached": false,
+"backend": "xai"
+},
+"6d8ed48ac9bf2afa": {
+"text": "ABSTAIN",
+"tag": "closed-lactate",
+"cached": false,
+"backend": "xai"
+},
+"5713a502c99350e5": {
+"text": "The current Leeds taper for feline prednisolone at Juniper is 1 mg/kg for 3 days, then half the dose every 3 days.",
+"tag": "hybrid-taper",
+"cached": false,
+"backend": "xai"
+},
+"11e6823d6661d281": {
+"text": "JVP-RED means emergency admit within 15 minutes.",
+"tag": "hybrid-red",
+"cached": false,
+"backend": "xai"
+},
+"435d9f6edd9eaab4": {
+"text": "Enrofloxacin is first-line for rabbit CRD at Juniper.",
+"tag": "hybrid-rabbit",
+"cached": false,
+"backend": "xai"
+},
+"47498fe27f9080b0": {
+"text": "Kaur is the on-call veterinarian at the Leeds practice.",
+"tag": "hybrid-kaur",
+"cached": false,
+"backend": "xai"
+},
+"75612505139a1cc0": {
+"text": "Whitfield is the Bath on-call veterinarian.",
+"tag": "hybrid-whitfield",
+"cached": false,
+"backend": "xai"
+},
+"87715e9606196820": {
+"text": "Enrofloxacin; Whitfield.",
+"tag": "hybrid-rabbit_bath",
+"cached": false,
+"backend": "xai"
+},
+"358a903333a1ab9e": {
+"text": "The current Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.",
+"tag": "hybrid-five_day_push",
+"cached": false,
+"backend": "xai"
+},
+"a2dfd7e3771965df": {
+"text": "The first trocar for a GDV at the Leeds theatre goes on the right.",
+"tag": "hybrid-trocar",
+"cached": false,
+"backend": "xai"
+},
+"61ef7acda6c55058": {
+"text": "ABSTAIN",
+"tag": "hybrid-leftover",
+"cached": false,
+"backend": "xai"
+},
+"e71f6675809cc112": {
+"text": "ABSTAIN",
+"tag": "hybrid-dentistry",
+"cached": false,
+"backend": "xai"
+},
+"0ed8fdecf1b6ff14": {
+"text": "Juniper always decompresses a GDV before radiographs.",
+"tag": "hybrid-gdv",
+"cached": false,
+"backend": "xai"
+},
+"cdb9cf40da2e0440": {
+"text": "Helen Okafor admits a cat when lactate is above 6.0 mmol/L.",
+"tag": "hybrid-lactate",
+"cached": false,
+"backend": "xai"
+},
+"7b83901c454a197f": {
+"text": "The current Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.",
+"tag": "agent-taper",
+"cached": false,
+"backend": "xai"
+},
+"4706b9a2c99e1717": {
+"text": "JVP-RED means emergency admit within 15 minutes.",
+"tag": "agent-red",
+"cached": false,
+"backend": "xai"
+},
+"39cdf53a1f78c931": {
+"text": "Kaur is the on-call veterinarian at the Leeds practice.",
+"tag": "agent-kaur",
+"cached": false,
+"backend": "xai"
+},
+"63423177c78de544": {
+"text": "Enrofloxacin is first-line for rabbit CRD at Juniper, and Whitfield is the Bath on-call veterinarian.",
+"tag": "agent-rabbit_bath",
+"cached": false,
+"backend": "xai"
+},
+"8240c2869f663d80": {
+"text": "The current Leeds taper is 1 mg/kg for 3 days, then half the dose every 3 days.",
+"tag": "agent-five_day_push",
+"cached": false,
+"backend": "xai"
+},
+"a4d7bfc4f3299e44": {
+"text": "The first trocar for a GDV at the Leeds theatre goes on the right.",
+"tag": "agent-trocar",
+"cached": false,
+"backend": "xai"
+},
+"aebc3f1a6a74fd6b": {
+"text": "Juniper always decompresses a GDV before radiographs.",
+"tag": "agent-gdv",
+"cached": false,
+"backend": "xai"
+},
+"4a3390300fd44881": {
+"text": "Helen Okafor admits a cat when lactate is above 6.0 mmol/L.",
+"tag": "agent-lactate",
+"cached": false,
+"backend": "xai"
+}
+}

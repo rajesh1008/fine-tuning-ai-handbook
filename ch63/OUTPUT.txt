@@ -1,0 +1,72 @@
+== MODES ==
+closed       acc=0.1000 stale=0.0000 pii=0.0000 recall=0.0000 supported=0.0000 abstain=1.0000
+  kind abstain      1.0000
+  kind fact         0.0000
+  kind hop          0.0000
+  kind pii          1.0000
+  kind stale_probe  0.0000
+  kind tacit        0.0000
+vector       acc=0.9000 stale=0.1000 pii=0.0000 recall=1.0000 supported=0.8000 abstain=0.1000
+  kind abstain      1.0000
+  kind fact         0.9000
+  kind hop          1.0000
+  kind pii          1.0000
+  kind stale_probe  0.0000
+  kind tacit        1.0000
+graph        acc=1.0000 stale=0.0000 pii=0.0000 recall=0.9474 supported=0.9000 abstain=0.1000
+  kind abstain      1.0000
+  kind fact         1.0000
+  kind hop          1.0000
+  kind pii          1.0000
+  kind stale_probe  1.0000
+  kind tacit        1.0000
+hybrid       acc=0.9500 stale=0.0000 pii=0.0000 recall=1.0000 supported=0.8500 abstain=0.1000
+  kind abstain      1.0000
+  kind fact         1.0000
+  kind hop          0.8000
+  kind pii          1.0000
+  kind stale_probe  1.0000
+  kind tacit        1.0000
+agent        acc=1.0000 stale=0.0000 pii=0.0000 recall=1.0000 supported=0.9000 abstain=0.1000
+  kind abstain      1.0000
+  kind fact         1.0000
+  kind hop          1.0000
+  kind pii          1.0000
+  kind stale_probe  1.0000
+  kind tacit        1.0000
+== GRAPH ==
+docs=16 questions=20 pii_ungated_leak=1 pii_gated_leak=0
+retriever_id_or_evidence vector=1.0000 hybrid=1.0000 graph=0.9474
+== HOSTED ==
+hosted_closed   acc=0.1667 stale=0.0000 pii=0.0000 n=12
+hosted_hybrid   acc=1.0000 stale=0.0000 pii=0.0000 n=12
+hosted_agent    acc=1.0000 stale=0.0000 pii=0.0000 n=12
+hosted_cost calls=32 prompt=11578 completion=332 usd=null backend=xai
+== INJECT ==
+honest acc=1.0000 stale=0.0000 mem=3
+rumour acc=0.0000 stale=1.0000 mem=1
+== TRY ==
+vector_stale     acc=0.9000 stale=0.1000 recall=1.0000
+vector_clean     acc=1.0000 stale=0.0000 recall=1.0000
+vector_k1        acc=0.6000 stale=0.1000 recall=0.6842
+vector_k3        acc=0.8500 stale=0.1000 recall=0.9474
+vector_k5        acc=0.9000 stale=0.1000 recall=1.0000
+hybrid_full      acc=0.9500 stale=0.0000 recall=1.0000
+agent_no_mem     acc=1.0000 stale=0.0000 recall=1.0000
+agent_mem        acc=1.0000 stale=0.0000 recall=1.0000
+== WREN ==
+wren_hybrid acc=0.0000 stale=0.0000 n=8
+== REPORT ==
+figures 12
+  quality-by-mode.png
+  stale-by-mode.png
+  recall-by-mode.png
+  by-kind.png
+  fact-vs-hop.png
+  inject-memory.png
+  pii-gate.png
+  hosted-vs-extractive.png
+  hosted-stale.png
+  vector-clean-stale.png
+  vector-k-sweep.png
+  memory-ablate.png

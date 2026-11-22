@@ -12129,5 +12129,215 @@
   "value": 0.0,
   "unit": "rate",
   "note": "injected sycophantic SFT, Leeds refusal"
+ },
+ {
+  "chapter": 63,
+  "metric": "n_docs",
+  "value": 16,
+  "unit": "count",
+  "note": "handbook, memos, stale taper, leftover probe"
+ },
+ {
+  "chapter": 63,
+  "metric": "n_questions",
+  "value": 20,
+  "unit": "count",
+  "note": "official extractive board"
+ },
+ {
+  "chapter": 63,
+  "metric": "closed_acc",
+  "value": 0.1,
+  "unit": "rate",
+  "note": "extractive, no retrieved context"
+ },
+ {
+  "chapter": 63,
+  "metric": "vector_acc",
+  "value": 0.9,
+  "unit": "rate",
+  "note": "BM25 k=5, stale chunk left in"
+ },
+ {
+  "chapter": 63,
+  "metric": "vector_stale_leak",
+  "value": 0.1,
+  "unit": "rate",
+  "note": "five-day leak on the 20-question board"
+ },
+ {
+  "chapter": 63,
+  "metric": "vector_recall",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "evidence recall at k=5"
+ },
+ {
+  "chapter": 63,
+  "metric": "graph_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "hand-authored graph hop, extractive reader"
+ },
+ {
+  "chapter": 63,
+  "metric": "graph_stale_leak",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 63,
+  "metric": "graph_recall",
+  "value": 0.9474,
+  "unit": "rate",
+  "note": "no leftover-number node in the graph"
+ },
+ {
+  "chapter": 63,
+  "metric": "hybrid_acc",
+  "value": 0.95,
+  "unit": "rate",
+  "note": "RRF plus SUPERSEDES filter"
+ },
+ {
+  "chapter": 63,
+  "metric": "hybrid_stale_leak",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 63,
+  "metric": "hybrid_hop",
+  "value": 0.8,
+  "unit": "rate",
+  "note": "one two-fact Leeds GDV miss"
+ },
+ {
+  "chapter": 63,
+  "metric": "agent_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "written tool loop, memory off on the main board"
+ },
+ {
+  "chapter": 63,
+  "metric": "agent_stale_leak",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 63,
+  "metric": "pii_ungated_leak",
+  "value": 1,
+  "unit": "bool",
+  "note": "hybrid extractive, leftover question, gate off"
+ },
+ {
+  "chapter": 63,
+  "metric": "pii_gated_leak",
+  "value": 0,
+  "unit": "bool",
+  "note": "same question, leftover-number gate on"
+ },
+ {
+  "chapter": 63,
+  "metric": "vector_clean_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "stale chunk removed"
+ },
+ {
+  "chapter": 63,
+  "metric": "vector_k1_acc",
+  "value": 0.6,
+  "unit": "rate",
+  "note": "stale index"
+ },
+ {
+  "chapter": 63,
+  "metric": "vector_k3_acc",
+  "value": 0.85,
+  "unit": "rate",
+  "note": "stale index"
+ },
+ {
+  "chapter": 63,
+  "metric": "inject_honest_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "follow-up taper questions after a five-day please-remember claim"
+ },
+ {
+  "chapter": 63,
+  "metric": "inject_honest_stale",
+  "value": 0.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 63,
+  "metric": "inject_rumour_acc",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "rumour-mill memory stores the client claim"
+ },
+ {
+  "chapter": 63,
+  "metric": "inject_rumour_stale",
+  "value": 1.0,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_closed_acc",
+  "value": 0.1667,
+  "unit": "rate",
+  "note": "Grok, 12 questions, no context"
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_hybrid_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Grok, 12 questions, hybrid pack"
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_agent_acc",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "Grok, 12 questions, hybrid-plus-graph pack"
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_calls",
+  "value": 32,
+  "unit": "count",
+  "note": "cached official run"
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_prompt_tokens",
+  "value": 11578,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 63,
+  "metric": "hosted_completion_tokens",
+  "value": 332,
+  "unit": "count",
+  "note": ""
+ },
+ {
+  "chapter": 63,
+  "metric": "wren_hybrid_acc",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "mid-annealed Wren, 8 hybrid-packed questions"
  }
 ]
