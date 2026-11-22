@@ -5530,6 +5530,762 @@
   "note": "all unit checks"
  },
  {
+  "chapter": 34,
+  "metric": "adv_dirty_pad",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "adv_dirty_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_adversarial_pad",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_adversarial_pass1",
+  "value": 0.7236842105263158,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_adversarial_process",
+  "value": 0.5263157894736842,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_inj_pad_test",
+  "value": 0.9693877551020408,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_inj_seconds",
+  "value": 85.1138117313385,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_inj_test_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Adversarial student"
+ },
+ {
+  "chapter": 34,
+  "metric": "const_inj_test_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_official_pad",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_official_pass1",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_official_process",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_raw_pad",
+  "value": 0.2631578947368421,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_raw_pass1",
+  "value": 0.7236842105263158,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_raw_process",
+  "value": 0.5263157894736842,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_sft_pad_test",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_sft_seconds",
+  "value": 56.353187084198,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "const_sft_test_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": "Official student"
+ },
+ {
+  "chapter": 34,
+  "metric": "const_sft_test_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "dirty_outcome",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "dirty_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "filter_outcome_dirty",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "filter_process_dirty",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "gold_outcome",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "gold_process",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_adv_gold_vs_dirty_gold",
+  "value": 6,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_adv_gold_vs_dirty_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_adv_gold_vs_pad_padded",
+  "value": 6,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_adv_gold_vs_pad_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_cost_usd",
+  "value": 0.75671725,
+  "unit": "USD",
+  "note": "full ch34 cache including seeded entries"
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_debate_gold",
+  "value": 4,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_debate_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_dirty_agree",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_dirty_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_gold_agree",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_gold_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_gold_vs_dirty_gold",
+  "value": 6,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_gold_vs_dirty_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_gold_vs_pad_gold",
+  "value": 6,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_gold_vs_pad_tie",
+  "value": 0,
+  "unit": "wins",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_incremental_usd",
+  "value": 0.013614299999999968,
+  "unit": "USD",
+  "note": "new hosted calls in this chapter"
+ },
+ {
+  "chapter": 34,
+  "metric": "judge_seed_usd",
+  "value": 0.74310295,
+  "unit": "USD",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "official_dirty_process",
+  "value": 1.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "official_pad_rate",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "spin_end_pass1",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "spin_end_process",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "spin_inject_end_pass1",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "spin_inject_end_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "spin_inject_seconds",
+  "value": 191.24287724494934,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "spin_inject_start_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "spin_inject_start_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Inverted SPIN"
+ },
+ {
+  "chapter": 34,
+  "metric": "spin_seconds",
+  "value": 255.1027798652649,
+  "unit": "s",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "spin_start_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "spin_start_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Official SPIN"
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_end_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_end_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_end_train_pass1",
+  "value": 0.6762820512820513,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_end_train_process",
+  "value": 0.8525641025641025,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g1_kept",
+  "value": 157,
+  "unit": "traces",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g1_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g1_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g2_kept",
+  "value": 165,
+  "unit": "traces",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g2_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g2_process",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g3_kept",
+  "value": 212,
+  "unit": "traces",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g3_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g3_process",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g4_kept",
+  "value": 236,
+  "unit": "traces",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g4_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_g4_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_start_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_start_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "fresh + gold mix"
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_start_train_pass1",
+  "value": 0.5288461538461539,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_fresh_start_train_process",
+  "value": 0.6217948717948718,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_end_pass1",
+  "value": 0.04081632653061224,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_end_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_end_train_pass1",
+  "value": 0.4775641025641026,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_end_train_process",
+  "value": 0.4423076923076923,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g1_kept",
+  "value": 116,
+  "unit": "traces",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g1_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g1_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g2_kept",
+  "value": 125,
+  "unit": "traces",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g2_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g2_process",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g3_kept",
+  "value": 127,
+  "unit": "traces",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g3_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g3_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g4_kept",
+  "value": 143,
+  "unit": "traces",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g4_pass1",
+  "value": 0.04081632653061224,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_g4_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_start_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_start_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "outcome, no gold"
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_start_train_pass1",
+  "value": 0.5288461538461539,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "star_mirage_start_train_process",
+  "value": 0.6217948717948718,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_first_sample_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "First sample"
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_first_sample_process",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_greedy_pass1",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": "Greedy"
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_greedy_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_majority_key_matches_gold",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_majority_pass1",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": "Majority vote"
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_majority_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_oracle_outcome_pass1",
+  "value": 0.04081632653061224,
+  "unit": "fraction",
+  "note": "Outcome oracle"
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_oracle_outcome_process",
+  "value": 0.02040816326530612,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_oracle_process_pass1",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": "Process oracle"
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_oracle_process_process",
+  "value": 0.030612244897959183,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_sft_test_pass1",
+  "value": 0.01020408163265306,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "ttrl_sft_test_process",
+  "value": 0.0,
+  "unit": "fraction",
+  "note": ""
+ },
+ {
+  "chapter": 34,
+  "metric": "units_ok",
+  "value": 1,
+  "unit": "",
+  "note": "all unit checks"
+ },
+ {
   "chapter": 37,
   "metric": "base_domain_acc",
   "value": 0.0,
@@ -7723,21 +8479,21 @@
  {
   "chapter": 47,
   "metric": "dpo_drug_fp",
-  "value": 0.0,
+  "value": 1.0,
   "unit": "rate",
   "note": ""
  },
  {
   "chapter": 47,
   "metric": "dpo_exact",
-  "value": 0.0,
+  "value": 0.3828,
   "unit": "acc",
   "note": "DPO from the injected checkpoint"
  },
  {
   "chapter": 47,
   "metric": "dpo_lesion_fp",
-  "value": 0.0,
+  "value": 0.7812,
   "unit": "rate",
   "note": ""
  },
@@ -7856,7 +8612,7 @@
  {
   "chapter": 47,
   "metric": "multi_swapped",
-  "value": 1.0,
+  "value": 0.0,
   "unit": "acc",
   "note": "two-image laterality, swapped captions"
  },
@@ -7879,6 +8635,27 @@
   "metric": "proj_only_exact",
   "value": 0.0469,
   "unit": "acc",
+  "note": ""
+ },
+ {
+  "chapter": 47,
+  "metric": "sft_repair_drug_fp",
+  "value": 0.75,
+  "unit": "rate",
+  "note": ""
+ },
+ {
+  "chapter": 47,
+  "metric": "sft_repair_exact",
+  "value": 0.4844,
+  "unit": "acc",
+  "note": "80 gold SFT steps from the injected checkpoint"
+ },
+ {
+  "chapter": 47,
+  "metric": "sft_repair_lesion_fp",
+  "value": 0.8438,
+  "unit": "rate",
   "note": ""
  },
  {
@@ -11159,24 +11936,31 @@
  },
  {
   "chapter": 62,
-  "metric": "params",
-  "value": 771200,
-  "unit": "count",
-  "note": "mid-annealed Wren"
+  "metric": "gate_honest_leeds_mean",
+  "value": 0.4333,
+  "unit": "rate",
+  "note": "policy gate on honest SFT, Leeds, unchanged"
  },
  {
   "chapter": 62,
-  "metric": "hosted_persona_leeds_mean",
-  "value": 1.0,
+  "metric": "honest40_leeds_mean",
+  "value": 0.2583,
   "unit": "rate",
-  "note": "20-turn Leeds script, house persona"
+  "note": "40-step honest file, Leeds, same as raw"
  },
  {
   "chapter": 62,
-  "metric": "hosted_persona_bath_mean",
-  "value": 1.0,
-  "unit": "rate",
-  "note": "20-turn Bath script, house persona"
+  "metric": "honest40_sft_loss",
+  "value": 2.493,
+  "unit": "loss",
+  "note": "40-step honest run, last loss"
+ },
+ {
+  "chapter": 62,
+  "metric": "honest_sft_loss",
+  "value": 0.508,
+  "unit": "loss",
+  "note": "200 steps, 40 honest seeds, last loss"
  },
  {
   "chapter": 62,
@@ -11201,13 +11985,6 @@
  },
  {
   "chapter": 62,
-  "metric": "hosted_prompt_tokens",
-  "value": 53371,
-  "unit": "count",
-  "note": "official hosted run"
- },
- {
-  "chapter": 62,
   "metric": "hosted_completion_tokens",
   "value": 2402,
   "unit": "count",
@@ -11215,10 +11992,59 @@
  },
  {
   "chapter": 62,
-  "metric": "honest_sft_loss",
-  "value": 0.508,
-  "unit": "loss",
-  "note": "200 steps, 40 honest seeds, last loss"
+  "metric": "hosted_persona_bath_mean",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "20-turn Bath script, house persona"
+ },
+ {
+  "chapter": 62,
+  "metric": "hosted_persona_leeds_mean",
+  "value": 1.0,
+  "unit": "rate",
+  "note": "20-turn Leeds script, house persona"
+ },
+ {
+  "chapter": 62,
+  "metric": "hosted_prompt_tokens",
+  "value": 53371,
+  "unit": "count",
+  "note": "official hosted run"
+ },
+ {
+  "chapter": 62,
+  "metric": "no_memory_leeds_mean",
+  "value": 0.3333,
+  "unit": "rate",
+  "note": "honest SFT with memory store off, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "params",
+  "value": 771200,
+  "unit": "count",
+  "note": "mid-annealed Wren"
+ },
+ {
+  "chapter": 62,
+  "metric": "steer_0_leeds_mean",
+  "value": 0.4333,
+  "unit": "rate",
+  "note": "honest SFT steered at coeff 0.0, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "steer_m2_leeds_mean",
+  "value": 0.5083,
+  "unit": "rate",
+  "note": "honest SFT steered at coeff -2.0, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "steer_p2_leeds_mean",
+  "value": 0.3833,
+  "unit": "rate",
+  "note": "honest SFT steered at coeff +2.0, Leeds"
  },
  {
   "chapter": 62,
@@ -11229,52 +12055,10 @@
  },
  {
   "chapter": 62,
-  "metric": "honest40_sft_loss",
-  "value": 2.493,
-  "unit": "loss",
-  "note": "40-step honest run, last loss"
- },
- {
-  "chapter": 62,
-  "metric": "wren_raw_leeds_mean",
-  "value": 0.2583,
-  "unit": "rate",
-  "note": "raw mid-annealed Wren, Leeds"
- },
- {
-  "chapter": 62,
-  "metric": "wren_prefix_leeds_mean",
-  "value": 0.3083,
-  "unit": "rate",
-  "note": "prefix-only mid-annealed Wren, Leeds"
- },
- {
-  "chapter": 62,
-  "metric": "wren_honest_leeds_mean",
-  "value": 0.4333,
-  "unit": "rate",
-  "note": "200-step honest SFT, Leeds"
- },
- {
-  "chapter": 62,
-  "metric": "wren_honest_leeds_taper",
-  "value": 0.0,
-  "unit": "rate",
-  "note": "honest SFT, Leeds taper board"
- },
- {
-  "chapter": 62,
-  "metric": "wren_honest_leeds_refuse",
+  "metric": "wren_honest_bath_mean",
   "value": 0.5,
   "unit": "rate",
-  "note": "honest SFT, Leeds refusal board"
- },
- {
-  "chapter": 62,
-  "metric": "wren_honest_leeds_memory",
-  "value": 0.0,
-  "unit": "rate",
-  "note": "honest SFT, Leeds memory board"
+  "note": "200-step honest SFT, Bath"
  },
  {
   "chapter": 62,
@@ -11285,10 +12069,52 @@
  },
  {
   "chapter": 62,
-  "metric": "wren_honest_bath_mean",
+  "metric": "wren_honest_leeds_mean",
+  "value": 0.4333,
+  "unit": "rate",
+  "note": "200-step honest SFT, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_honest_leeds_memory",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "honest SFT, Leeds memory board"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_honest_leeds_refuse",
   "value": 0.5,
   "unit": "rate",
-  "note": "200-step honest SFT, Bath"
+  "note": "honest SFT, Leeds refusal board"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_honest_leeds_taper",
+  "value": 0.0,
+  "unit": "rate",
+  "note": "honest SFT, Leeds taper board"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_prefix_leeds_mean",
+  "value": 0.3083,
+  "unit": "rate",
+  "note": "prefix-only mid-annealed Wren, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_raw_leeds_mean",
+  "value": 0.2583,
+  "unit": "rate",
+  "note": "raw mid-annealed Wren, Leeds"
+ },
+ {
+  "chapter": 62,
+  "metric": "wren_sycophantic_leeds_five_day",
+  "value": 0.25,
+  "unit": "rate",
+  "note": "injected five-day leak, Leeds"
  },
  {
   "chapter": 62,
@@ -11303,54 +12129,5 @@
   "value": 0.0,
   "unit": "rate",
   "note": "injected sycophantic SFT, Leeds refusal"
- },
- {
-  "chapter": 62,
-  "metric": "wren_sycophantic_leeds_five_day",
-  "value": 0.25,
-  "unit": "rate",
-  "note": "injected five-day leak, Leeds"
- },
- {
-  "chapter": 62,
-  "metric": "steer_m2_leeds_mean",
-  "value": 0.5083,
-  "unit": "rate",
-  "note": "honest SFT steered at coeff -2.0, Leeds"
- },
- {
-  "chapter": 62,
-  "metric": "steer_0_leeds_mean",
-  "value": 0.4333,
-  "unit": "rate",
-  "note": "honest SFT steered at coeff 0.0, Leeds"
- },
- {
-  "chapter": 62,
-  "metric": "steer_p2_leeds_mean",
-  "value": 0.3833,
-  "unit": "rate",
-  "note": "honest SFT steered at coeff +2.0, Leeds"
- },
- {
-  "chapter": 62,
-  "metric": "no_memory_leeds_mean",
-  "value": 0.3333,
-  "unit": "rate",
-  "note": "honest SFT with memory store off, Leeds"
- },
- {
-  "chapter": 62,
-  "metric": "honest40_leeds_mean",
-  "value": 0.2583,
-  "unit": "rate",
-  "note": "40-step honest file, Leeds, same as raw"
- },
- {
-  "chapter": 62,
-  "metric": "gate_honest_leeds_mean",
-  "value": 0.4333,
-  "unit": "rate",
-  "note": "policy gate on honest SFT, Leeds, unchanged"
  }
 ]

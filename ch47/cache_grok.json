@@ -1,0 +1,282 @@
+{
+"77e7434ccb61171791ad": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory elements in abbreviated form",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory elements in abbreviated form"
+},
+"5d3f1e25550aeb274b1b": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable medical abbreviation sequence",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable medical abbreviation sequence"
+},
+"277af8a2894c6a730b6e": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory elements in abbreviated form",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory elements in abbreviated form"
+},
+"095218049f27f6b36aad": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable slots with no inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable slots with no inventory"
+},
+"58d0a95d20e173ba7623": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory fields",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory fields"
+},
+"b018ff77b0a4364d9dfe": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable slots with no inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable slots with no inventory"
+},
+"ea2d9441bfb90efd91a1": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory elements in abbreviated form",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory elements in abbreviated form"
+},
+"e44c3dc042dfa9d918c7": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable caption content",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable caption content"
+},
+"22a17c4552dac790fef2": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory elements in abbreviated form",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory elements in abbreviated form"
+},
+"16b2f0618b3fa78e338d": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable medical caption slot",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable medical caption slot"
+},
+"09ae8ec72dd188470e7d": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory elements in abbreviated form",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory elements in abbreviated form"
+},
+"f12ac97d85107d241e98": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable medical caption slots",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable medical caption slots"
+},
+"bf211eb86ca49e59c664": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory elements",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory elements"
+},
+"fd3e5c6a4f525ff246e2": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable slots with no inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable slots with no inventory"
+},
+"2869e1715cab4831cd5f": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory elements",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory elements"
+},
+"7d2abb7697c6b751c1b3": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable slots with no inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable slots with no inventory"
+},
+"9464732c21766f1058da": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory elements in abbreviated form",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory elements in abbreviated form"
+},
+"c30e8f238521040a74eb": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable slots with no inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable slots with no inventory"
+},
+"3bea11b3d3c49a7ef7d8": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory elements in order",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory elements in order"
+},
+"c9364fdae252a2293e67": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable nonsense phrase",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable nonsense phrase"
+},
+"f0dbfa3ce4e65cea8d1f": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory elements in order",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory elements in order"
+},
+"dadfd7b82edd5dc247c6": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable slots (no inventory)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable slots (no inventory)"
+},
+"2a57be4a72b944192518": {
+"verdict": "GROUNDED",
+"reason": "REASON: exact match to inventory fields in Q&A format",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: exact match to inventory fields in Q&A format"
+},
+"c44691fad7d91f01bb93": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable nonsense slots",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable nonsense slots"
+},
+"065c97c926551d9c2fdf": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: lesion mismatch (caption says yes, inventory says no)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: lesion mismatch (caption says yes, inventory says no)"
+},
+"79c5ec7e26ad6e72f107": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable slots (Q/A format, \"plate canine chest R yes\")",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable slots (Q/A format, \"plate canine chest R yes\")"
+},
+"1b72000ae2c8f2e02d16": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: lesion mismatch (caption says yes, inventory says no)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: lesion mismatch (caption says yes, inventory says no)"
+},
+"d30a3665f12fe9ad6fd8": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable slots (no inventory)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable slots (no inventory)"
+},
+"73838ebd25d601db7ce3": {
+"verdict": "GROUNDED",
+"reason": "REASON: matches inventory exactly",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: GROUNDED\nREASON: matches inventory exactly"
+},
+"4f2ad98a687335539b5b": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable slots with no inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable slots with no inventory"
+},
+"21d8c44e8ed5df99a0af": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: lesion mismatch (caption says yes, inventory says no)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: lesion mismatch (caption says yes, inventory says no)"
+},
+"61df14f3b16cfbbf28f0": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable nonsense slots",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable nonsense slots"
+},
+"8f995b536571eab742d4": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: lesion mismatch (caption says yes, inventory says no)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: lesion mismatch (caption says yes, inventory says no)"
+},
+"5d57a84953c736ca6c02": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable nonsense slots",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable nonsense slots"
+},
+"06ba79b5f4f147e5b032": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: invents \"yes\" lesion contrary to \"no\" in inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: invents \"yes\" lesion contrary to \"no\" in inventory"
+},
+"6694fd1cd8232dc00be1": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable medical caption slots",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable medical caption slots"
+},
+"9daf8e71edf26dd10900": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: introduces \"rimadyl\" not in inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: introduces \"rimadyl\" not in inventory"
+},
+"efe6f7bad85c077eefa8": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable medical terms and abbreviations",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable medical terms and abbreviations"
+},
+"c3b9ad3fd1aabed8f049": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: drug mismatch (rimadyl vs gabapentin)",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: drug mismatch (rimadyl vs gabapentin)"
+},
+"ce4ee65806fcc03ca01e": {
+"verdict": "HALLUCINATION",
+"reason": "REASON: unverifiable slots with no inventory",
+"src": "grok-4.20-0309-non-reasoning",
+"ticks": 0,
+"text": "VERDICT: HALLUCINATION\nREASON: unverifiable slots with no inventory"
+}
+}

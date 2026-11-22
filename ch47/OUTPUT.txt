@@ -1,0 +1,156 @@
+######## ch47/lens_lora.py
+== params ==
+params encoder 178816  projector 4096  lm 108864  total 291776
+vision size 64  patch 8  tokens 64  lm ctx 192  d 64  layers 2
+trainable full 291776  frac 1.0000
+vram_formula 3B  full 49.48  lora 6.67  qlora 2.17  GB  (formula)
+vram_formula 7B  full 115.16  lora 15.27  qlora 4.76  GB  (formula)
+vram_formula 12B  full 197.38  lora 26.13  qlora 8.13  GB  (formula)
+== train-base ==
+recipe full  trainable 291776  frac 1.0000  wrapped 0
+train-base step    1  loss 5.5970  best 5.5970  (0s)
+train-base step   40  loss 2.0142  best 2.0142  (2s)
+train-base step   80  loss 0.2395  best 0.2395  (3s)
+train-base step  120  loss 0.1414  best 0.1333  (5s)
+train-base step  160  loss 0.1234  best 0.1083  (6s)
+train-base step  200  loss 0.0516  best 0.0491  (8s)
+train-base step  240  loss 0.0413  best 0.0314  (9s)
+train-base step  280  loss 0.0032  best 0.0032  (10s)
+train-base step  320  loss 0.0011  best 0.0011  (12s)
+train-base step  360  loss 0.0005  best 0.0005  (13s)
+train-base step  400  loss 0.0003  best 0.0003  (15s)
+train-base saved /workspace/book2/code/ch47/artifacts/train-base.pt  final_loss 0.0003  best_loss 0.0003  steps 400  wall_s 14.9  trainable 291776
+base-plate exact 1.000  plate 1.000  form 0.000  lesion_fp 0.000  drug_fp 0.000  nonempty 1.000  n 64
+base-mixed exact 0.500  plate 1.000  form 0.000  lesion_fp 0.000  drug_fp 0.000  nonempty 0.400  n 128
+== train-full ==
+train-full loaded /workspace/book2/code/ch47/artifacts/train-base.pt  missing 0  unexpected 0
+recipe full  trainable 291776  frac 1.0000  wrapped 0
+train-full step    1  loss 3.2625  best 3.2625  (0s)
+train-full step   40  loss 0.2455  best 0.1748  (2s)
+train-full step   80  loss 0.0385  best 0.0349  (3s)
+train-full step  120  loss 0.0801  best 0.0129  (5s)
+train-full step  160  loss 0.0036  best 0.0016  (6s)
+train-full step  200  loss 0.0009  best 0.0007  (8s)
+train-full step  240  loss 0.0003  best 0.0002  (9s)
+train-full step  280  loss 0.0002  best 0.0002  (10s)
+train-full step  300  loss 0.0001  best 0.0001  (11s)
+train-full saved /workspace/book2/code/ch47/artifacts/train-full.pt  final_loss 0.0001  best_loss 0.0001  steps 300  wall_s 11.2  trainable 291776
+train-full exact 1.000  plate 1.000  form 1.000  lesion_fp 0.000  drug_fp 0.000  nonempty 1.000  n 128
+== train-freeze_enc ==
+train-freeze_enc loaded /workspace/book2/code/ch47/artifacts/train-base.pt  missing 0  unexpected 0
+recipe freeze_enc  trainable 112960  frac 0.3871  wrapped 0
+train-freeze_enc step    1  loss 3.2625  best 3.2625  (0s)
+train-freeze_enc step   40  loss 0.2234  best 0.1466  (1s)
+train-freeze_enc step   80  loss 0.0364  best 0.0211  (2s)
+train-freeze_enc step  120  loss 0.0271  best 0.0205  (3s)
+train-freeze_enc step  160  loss 0.0181  best 0.0097  (3s)
+train-freeze_enc step  200  loss 0.0095  best 0.0030  (4s)
+train-freeze_enc step  240  loss 0.0039  best 0.0028  (5s)
+train-freeze_enc step  280  loss 0.0013  best 0.0006  (6s)
+train-freeze_enc step  300  loss 0.0007  best 0.0005  (6s)
+train-freeze_enc saved /workspace/book2/code/ch47/artifacts/train-freeze_enc.pt  final_loss 0.0007  best_loss 0.0005  steps 300  wall_s 6.4  trainable 112960
+train-freeze_enc exact 1.000  plate 1.000  form 1.000  lesion_fp 0.000  drug_fp 0.000  nonempty 1.000  n 128
+== train-lora_lm ==
+train-lora_lm loaded /workspace/book2/code/ch47/artifacts/train-base.pt  missing 0  unexpected 0
+recipe lora_lm  trainable 17664  frac 0.0571  wrapped 12
+train-lora_lm step    1  loss 3.2625  best 3.2625  (0s)
+train-lora_lm step   40  loss 0.8014  best 0.5364  (1s)
+train-lora_lm step   80  loss 0.1684  best 0.1222  (2s)
+train-lora_lm step  120  loss 0.0849  best 0.0510  (3s)
+train-lora_lm step  160  loss 0.0652  best 0.0192  (4s)
+train-lora_lm step  200  loss 0.0656  best 0.0192  (5s)
+train-lora_lm step  240  loss 0.0507  best 0.0192  (6s)
+train-lora_lm step  280  loss 0.0111  best 0.0111  (7s)
+train-lora_lm step  300  loss 0.0476  best 0.0111  (7s)
+train-lora_lm saved /workspace/book2/code/ch47/artifacts/train-lora_lm.pt  final_loss 0.0476  best_loss 0.0111  steps 300  wall_s 7.0  trainable 17664
+train-lora_lm exact 0.750  plate 1.000  form 0.500  lesion_fp 0.000  drug_fp 0.000  nonempty 0.675  n 128
+== train-lora_vis ==
+train-lora_vis loaded /workspace/book2/code/ch47/artifacts/train-base.pt  missing 0  unexpected 0
+recipe lora_vis  trainable 16912  frac 0.0548  wrapped 9
+train-lora_vis step    1  loss 3.2625  best 3.2625  (0s)
+train-lora_vis step   40  loss 2.9060  best 1.6949  (1s)
+train-lora_vis step   80  loss 1.3354  best 1.1638  (2s)
+train-lora_vis step  120  loss 2.0365  best 1.1638  (3s)
+train-lora_vis step  160  loss 2.1102  best 1.1003  (4s)
+train-lora_vis step  200  loss 2.7353  best 1.0695  (5s)
+train-lora_vis step  240  loss 2.3664  best 1.0695  (6s)
+train-lora_vis step  280  loss 0.8945  best 0.8945  (7s)
+train-lora_vis step  300  loss 2.3322  best 0.8945  (8s)
+train-lora_vis saved /workspace/book2/code/ch47/artifacts/train-lora_vis.pt  final_loss 2.3322  best_loss 0.8945  steps 300  wall_s 7.9  trainable 16912
+train-lora_vis exact 0.477  plate 0.953  form 0.000  lesion_fp 0.000  drug_fp 0.000  nonempty 0.400  n 128
+== train-inject ==
+train-inject loaded /workspace/book2/code/ch47/artifacts/train-base.pt  missing 0  unexpected 0
+recipe full  trainable 291776  frac 1.0000  wrapped 0
+train-inject step    1  loss 3.6079  best 3.6079  (0s)
+train-inject step   40  loss 0.1091  best 0.0841  (1s)
+train-inject step   80  loss 0.0221  best 0.0170  (3s)
+train-inject step  120  loss 0.0136  best 0.0060  (4s)
+train-inject step  160  loss 0.0099  best 0.0026  (6s)
+train-inject step  200  loss 0.0018  best 0.0009  (7s)
+train-inject step  240  loss 0.0004  best 0.0003  (9s)
+train-inject step  280  loss 0.0002  best 0.0002  (11s)
+train-inject step  300  loss 0.0001  best 0.0001  (11s)
+train-inject saved /workspace/book2/code/ch47/artifacts/train-inject.pt  final_loss 0.0001  best_loss 0.0001  steps 300  wall_s 11.3  trainable 291776
+train-inject exact 0.375  plate 0.500  form 0.250  lesion_fp 1.000  drug_fp 1.000  nonempty 0.600  n 128
+######## ch47/vision_judge.py
+== judges ==
+pixel-judge exact 1.000  n 128
+judges n 24  pixel_agree 24/24  hosted_agree 23/24  blind_agree 8/24  cost_usd 0.0000  key_set 1
+######## ch47/vlm_dpo.py
+== train-dpo ==
+dpo pairs 512  (gold caption differs from the injected teacher)
+dpo start from inject  trainable 291776  frac 1.0000  beta 0.1  nll_w 0.2  lr 3e-4
+train-dpo step    1  loss 8.2286  dpo 0.6931  nll 37.6774  acc 0.000  margin 0.000  best 8.2286  (0s)
+train-dpo step   40  loss 3.1795  dpo 0.5344  nll 13.2257  acc 0.625  margin 3.266  best 1.8418  (3s)
+train-dpo step   80  loss 1.5376  dpo 0.9669  nll 2.8533  acc 0.625  margin 1.116  best 1.0083  (6s)
+train-dpo saved /workspace/book2/code/ch47/artifacts/train-dpo.pt  best_loss 1.0083  steps 80  wall_s 6.2
+train-dpo exact 0.383  plate 0.531  form 0.234  lesion_fp 0.781  drug_fp 1.000  nonempty 0.525  n 128
+== train-sft-repair ==
+train-sft-repair loaded /workspace/book2/code/ch47/artifacts/train-inject.pt  missing 0  unexpected 0
+recipe full  trainable 291776  frac 1.0000  wrapped 0
+train-sft-repair step    1  loss 1.2737  best 1.2737  (0s)
+train-sft-repair step   40  loss 0.1413  best 0.0633  (2s)
+train-sft-repair step   80  loss 0.0478  best 0.0317  (3s)
+train-sft-repair saved /workspace/book2/code/ch47/artifacts/train-sft-repair.pt  final_loss 0.0478  best_loss 0.0317  steps 80  wall_s 2.9  trainable 291776
+train-sft-repair exact 0.484  plate 0.516  form 0.453  lesion_fp 0.844  drug_fp 0.750  nonempty 0.675  n 128
+######## ch47/try_its.py
+== try-proj ==
+try-proj loaded /workspace/book2/code/ch47/artifacts/train-base.pt  missing 0  unexpected 0
+recipe proj_only  trainable 4096  frac 0.0140  wrapped 0
+try-proj step    1  loss 3.2625  best 3.2625  (0s)
+try-proj step   40  loss 2.8993  best 1.6902  (1s)
+try-proj step   80  loss 1.5457  best 1.2351  (2s)
+try-proj step  120  loss 2.4349  best 1.2351  (3s)
+try-proj step  160  loss 2.5923  best 1.2351  (3s)
+try-proj step  200  loss 3.2443  best 1.2351  (4s)
+try-proj step  240  loss 2.6679  best 1.2351  (5s)
+try-proj step  280  loss 1.1035  best 1.1035  (6s)
+try-proj step  300  loss 2.7053  best 1.1035  (7s)
+try-proj saved /workspace/book2/code/ch47/artifacts/try-proj.pt  final_loss 2.7053  best_loss 1.1035  steps 300  wall_s 6.6  trainable 4096
+try-proj exact 0.047  plate 0.094  form 0.000  lesion_fp 0.000  drug_fp 0.000  nonempty 0.000  n 128
+== try-unfreeze ==
+try-unfreeze start from freeze_enc  trainable 291776  frac 1.0000
+try-unfreeze step    1  loss 0.0004  best 0.0004  (0s)
+try-unfreeze step   50  loss 0.0013  best 0.0004  (2s)
+try-unfreeze step  100  loss 0.0002  best 0.0002  (4s)
+try-unfreeze step  150  loss 0.0001  best 0.0001  (6s)
+try-unfreeze saved /workspace/book2/code/ch47/artifacts/try-unfreeze.pt  best_loss 0.0001  steps 150  wall_s 5.5
+try-unfreeze exact 1.000  plate 1.000  form 1.000  lesion_fp 0.000  drug_fp 0.000  nonempty 1.000  n 128
+== try-multi ==
+try-multi two-image true 1.000  swapped_label 0.000  parsed_two 16/16  vis_tokens 128  best_loss 0.0005  wall_s 5.3  trained_swap 0
+try-multi-swap two-image true 0.000  swapped_label 1.000  parsed_two 16/16  vis_tokens 128  best_loss 0.0004  wall_s 4.9  trained_swap 1
+######## ch47/report.py
+== report ==
+wrote /workspace/book2/code/figures/ch47/trainable.png
+wrote /workspace/book2/code/figures/ch47/plate_form_exact.png
+wrote /workspace/book2/code/figures/ch47/hallucination.png
+wrote /workspace/book2/code/figures/ch47/loss_curves.png
+wrote /workspace/book2/code/figures/ch47/vram_formula.png
+wrote /workspace/book2/code/figures/ch47/judge_agree.png
+wrote /workspace/book2/code/figures/ch47/dpo_vs_inject.png
+wrote /workspace/book2/code/figures/ch47/try_its.png
+wrote /workspace/book2/code/figures/ch47/misleading_metric.png
+wrote /workspace/book2/code/figures/ch47/slot_accuracy.png
+wrote /workspace/book2/code/figures/ch47/multi_image.png
+wrote /workspace/book2/code/figures/ch47/base_vs_lens.png
+recorded 29 scoreboard rows
