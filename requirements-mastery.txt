@@ -1,0 +1,4 @@
+# Additional dependencies used by Definitive Mastery verification tests & labs (Track 1 CPU)
+# Historical requirements.txt is preserved unchanged.
+scipy==1.18.1
+pytest==9.2.0

@@ -1,0 +1,260 @@
+{
+  "checkpoint": "C026R122",
+  "parent_checkpoint": "C026R121",
+  "parent_sha256": "9cb12b82b771bddfc6fd8ff994fcd8bdf88ed0ced28e5fce1443972c24bc16cf",
+  "epub_sha256": "8d0d46f3520019957d4cf96a7c71d57c2769d9dbe4e3d7890d022f150636703a",
+  "bytes": 95842035,
+  "members": 3015,
+  "unchanged": 3013,
+  "changed": [
+    "EPUB/text/ch008.xhtml",
+    "EPUB/text/ch092.xhtml"
+  ],
+  "crc": "PASS",
+  "xml_count": 171,
+  "local_refs": 19618,
+  "broken": [],
+  "duplicates": [],
+  "stray_markdown_in_modified_files": [],
+  "original_questions": 1394,
+  "new_mastery_questions": 4,
+  "empty_immediate_answers": 0,
+  "new_section_id": "ch03-mastery-statistical-foundations",
+  "new_section_words": 3036,
+  "pytest_results": "6 passed in 27.35s (tests/test_ch03_mastery.py)",
+  "lab_results": {
+    "evidence_label": "Actually executed experiment (Track 1 CPU, Juniper synthetic fixture + exact numerical checks)",
+    "splits": {
+      "train": 2100,
+      "dev": 450,
+      "test": 450
+    },
+    "logreg_numerical_verification": {
+      "loss": 1.3542744896317753,
+      "max_abs_grad_error": 2.0384492011027433e-10,
+      "max_abs_hess_error": 6.442346656143627e-11,
+      "min_hessian_eigenvalue": 0.24999999999999964,
+      "lambda": 0.25,
+      "strictly_convex": true
+    },
+    "sgns_audit_and_shifted_pmi": {
+      "duplicate_target_grad_w_err": 3.6367669986603346e-10,
+      "duplicate_target_grad_c_err": 1.7272605568052768e-10,
+      "buggy_vs_exact_c1_l2_diff": 0.09003277072741724,
+      "epoch1_pairs": 657786,
+      "any_collision_rate": 0.14778514592891914,
+      "positive_overwritten_rate": 0.05727698674036845,
+      "frequent_pairs_evaluated": 3974,
+      "sgns_vs_shifted_pmi_pearson_r": 0.6638806071576093
+    },
+    "bigram_normalisation_and_gibbs": {
+      "historical_V_includes_bos": 153,
+      "corrected_V_next_with_unk": 153,
+      "historical_sum_over_reachable_dog_add1": 0.999244142101285,
+      "corrected_max_prob_sum_error": 2.220446049250313e-16,
+      "corrected_test_perplexity_k001": 3.04196253521381,
+      "corrected_oov_note_perplexity": 753.3864471281479,
+      "gibbs_identity_error": 5.551115123125783e-17,
+      "gibbs_kl_nats": 0.24417431813155538
+    },
+    "calibration_and_proper_scoring": {
+      "naive_bayes_raw": {
+        "macro_f1": 0.7757009479593974,
+        "emergency_recall": 0.8235294117647058,
+        "nll": 0.8819702342971724,
+        "brier": 0.36257925710084005,
+        "ece_10bin": 0.1283569066894768,
+        "mean_max_confidence": 0.899468017800588,
+        "accuracy": 0.7711111111111111
+      },
+      "naive_bayes_temp_scaled": {
+        "macro_f1": 0.7757009479593974,
+        "emergency_recall": 0.8235294117647058,
+        "nll": 0.5869441935493053,
+        "brier": 0.33207757948621364,
+        "ece_10bin": 0.05483900446758689,
+        "mean_max_confidence": 0.7719171356552329,
+        "accuracy": 0.7711111111111111,
+        "dev_fitted_temperature": 2.513571929577187
+      },
+      "logistic_regression_raw": {
+        "macro_f1": 0.8253118769203587,
+        "emergency_recall": 0.8455882352941176,
+        "nll": 0.5953138784684662,
+        "brier": 0.3339475047525396,
+        "ece_10bin": 0.18822360102617583,
+        "mean_max_confidence": 0.6339986211960462,
+        "accuracy": 0.8222222222222222
+      },
+      "logistic_regression_temp_scaled": {
+        "macro_f1": 0.8253118769203587,
+        "emergency_recall": 0.8455882352941176,
+        "nll": 0.5113470875196338,
+        "brier": 0.2730066936889279,
+        "ece_10bin": 0.04637604882539211,
+        "mean_max_confidence": 0.7890501308721272,
+        "accuracy": 0.8222222222222222,
+        "dev_fitted_temperature": 0.44230640138935134
+      }
+    },
+    "hoeffding_vs_bootstrap": {
+      "overall_accuracy_n450": {
+        "n": 450,
+        "point_estimate": 0.8222222222222222,
+        "hoeffding_half_width_95": 0.06402151942132805,
+        "hoeffding_95_lo": 0.7582007028008941,
+        "hoeffding_95_hi": 0.8862437416435502,
+        "bootstrap_95_lo": 0.7866666666666666,
+        "bootstrap_95_hi": 0.8555555555555555
+      },
+      "emergency_recall_n136": {
+        "n": 136,
+        "point_estimate": 0.8455882352941176,
+        "hoeffding_half_width_95": 0.11645624421470646,
+        "hoeffding_95_lo": 0.7291319910794112,
+        "hoeffding_95_hi": 0.9620444795088241,
+        "bootstrap_95_lo": 0.7794117647058824,
+        "bootstrap_95_hi": 0.9044117647058824
+      },
+      "rabbit_accuracy_n35": {
+        "n": 35,
+        "point_estimate": 0.8,
+        "hoeffding_half_width_95": 0.2295610548762864,
+        "hoeffding_95_lo": 0.5704389451237136,
+        "hoeffding_95_hi": 1.0,
+        "bootstrap_95_lo": 0.6571428571428571,
+        "bootstrap_95_hi": 0.9142857142857143
+      }
+    },
+    "unicode_and_negation_audit": {
+      "tokenisation_comparison": {
+        "clinical_semicolon": {
+          "historical_ascii_tokens": [
+            "13",
+            "yo",
+            "dog",
+            "no",
+            "vomiting",
+            "pale",
+            "gums",
+            "collapsed"
+          ],
+          "corrected_unicode_tokens": [
+            "13",
+            "yo",
+            "dog",
+            "no",
+            "vomiting",
+            "pale",
+            "gums",
+            "collapsed"
+          ],
+          "ascii_token_count": 8,
+          "unicode_token_count": 8
+        },
+        "welsh_diacritics": {
+          "historical_ascii_tokens": [
+            "ci",
+            "yn",
+            "yfed",
+            "d",
+            "r",
+            "phoen",
+            "yn",
+            "ei",
+            "stumog",
+            "dim",
+            "bwyta"
+          ],
+          "corrected_unicode_tokens": [
+            "ci",
+            "yn",
+            "yfed",
+            "dŵr",
+            "â",
+            "phoen",
+            "yn",
+            "ei",
+            "stumog",
+            "dim",
+            "bwyta"
+          ],
+          "ascii_token_count": 11,
+          "unicode_token_count": 11
+        },
+        "hindi_devanagari": {
+          "historical_ascii_tokens": [],
+          "corrected_unicode_tokens": [
+            "कुत्ता",
+            "सुबह",
+            "से",
+            "उल्टी",
+            "कर",
+            "रहा",
+            "है",
+            "और",
+            "खाना",
+            "नहीं",
+            "खा",
+            "रहा"
+          ],
+          "ascii_token_count": 0,
+          "unicode_token_count": 12
+        },
+        "hinglish_codeswitch": {
+          "historical_ascii_tokens": [
+            "13",
+            "yo",
+            "dog",
+            "ko",
+            "subah",
+            "se",
+            "vomiting",
+            "hai",
+            "khana",
+            "nahi",
+            "kha",
+            "raha"
+          ],
+          "corrected_unicode_tokens": [
+            "13",
+            "yo",
+            "dog",
+            "ko",
+            "subah",
+            "se",
+            "vomiting",
+            "hai",
+            "khana",
+            "nahi",
+            "kha",
+            "raha"
+          ],
+          "ascii_token_count": 12,
+          "unicode_token_count": 12
+        }
+      },
+      "clinical_negation_historical": [
+        "13",
+        "yo",
+        "dog",
+        "no",
+        "NEG_vomiting",
+        "NEG_pale",
+        "NEG_gums",
+        "collapsed"
+      ],
+      "clinical_negation_corrected": [
+        "13",
+        "yo",
+        "dog",
+        "no",
+        "NEG_vomiting",
+        "pale",
+        "gums",
+        "collapsed"
+      ]
+    }
+  },
+  "publication_validation": "Official EPUBCheck 3.3 executed: 0 fatals / 0 errors / 0 warnings / 0 infos (see R122_epubcheck.log); ACE and Kindle Previewer unavailable locally"
+}

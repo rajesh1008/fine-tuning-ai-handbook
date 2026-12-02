@@ -1,0 +1,42 @@
+[
+  {
+    "claim": "Unconstrained SGNS implicitly factorises the shifted PMI matrix PMI(w, c) - log k (or smoothed noise equivalent)",
+    "manuscript_location": "EPUB/text/ch008.xhtml §3.25 (fn9); ch092.xhtml Q5, Q22",
+    "primary_source": "O. Levy and Y. Goldberg, 'Neural Word Embedding as Implicit Matrix Factorization', NeurIPS 27, 2014",
+    "verification_date": "2026-12-02",
+    "verification_status": "Verified",
+    "limitations": "Exact stationary equality requires unconstrained full-rank optimisation; finite-rank SGD on Juniper yields Pearson r=0.6639 across 3,974 frequent pairs"
+  },
+  {
+    "claim": "Logarithmic score (NLL) and quadratic/Brier score are strictly proper scoring rules; accuracy and macro-F1 are not",
+    "manuscript_location": "EPUB/text/ch008.xhtml §3.25 (fn10); ch092.xhtml Q23",
+    "primary_source": "T. Gneiting and A. E. Raftery, 'Strictly Proper Scoring Rules, Prediction, and Estimation', JASA 102(477):359-378, 2007",
+    "verification_date": "2026-12-02",
+    "verification_status": "Verified",
+    "limitations": "Scoring-rule propriety evaluates probabilistic fidelity, not asymmetric downstream clinical utility thresholds"
+  },
+  {
+    "claim": "Single-parameter temperature scaling fitted on a validation split improves NLL and ECE without changing argmax accuracy/ranking",
+    "manuscript_location": "EPUB/text/ch008.xhtml §3.25 (fn11); ch092.xhtml Q8, Q16, Q23",
+    "primary_source": "C. Guo, G. Pleiss, Y. Sun and K. Q. Weinberger, 'On Calibration of Modern Neural Networks', ICML 2017, arXiv:1706.04599",
+    "verification_date": "2026-12-02",
+    "verification_status": "Verified",
+    "limitations": "Demonstrated on Juniper dev/test splits for both NB (T=2.514) and L2 LogReg (T=0.442); does not guarantee calibration under distribution shift"
+  },
+  {
+    "claim": "Hoeffding's inequality bounds |mu_hat - mu| with Pr(|mu_hat - mu| >= eps) <= 2 exp(-2 n eps^2) for independent [0,1]-bounded variables",
+    "manuscript_location": "EPUB/text/ch008.xhtml §3.25 (fn12); ch092.xhtml Q18, Q24",
+    "primary_source": "W. Hoeffding, 'Probability Inequalities for Sums of Bounded Random Variables', JASA 58(301):13-30, 1963 (DOI:10.1080/01621459.1963.10500830)",
+    "verification_date": "2026-12-02",
+    "verification_status": "Verified",
+    "limitations": "Requires i.i.d. bounded draws; invalidated by patient/clinic clustering, adaptive test-set reuse, or distribution shift"
+  },
+  {
+    "claim": "BM25 arises from the probabilistic relevance framework with term-frequency saturation (k1) and length normalisation (b)",
+    "manuscript_location": "EPUB/text/ch008.xhtml §3.25 (fn13)",
+    "primary_source": "S. Robertson and H. Zaragoza, 'The Probabilistic Relevance Framework: BM25 and Beyond', Foundations and Trends in Information Retrieval 3(4):333-389, 2009 (DOI:10.1561/1500000019)",
+    "verification_date": "2026-12-02",
+    "verification_status": "Verified",
+    "limitations": "Historical Juniper fixture shows uniform short notes where TF-IDF cosine slightly exceeded BM25 on a label-agreement proxy"
+  }
+]

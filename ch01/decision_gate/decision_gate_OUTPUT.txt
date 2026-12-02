@@ -1,0 +1,10 @@
+ILLUSTRATIVE SCENARIO; no quality or safety evidence
+  4800 hosted total=$456.29  per accepted=$0.1011
+  4800 owned  total=$4,228.90  per accepted=$0.9789
+ 72000 hosted total=$6,844.32  per accepted=$0.1011
+ 72000 owned  total=$7,433.54  per accepted=$0.1147
+288000 hosted total=$27,377.28  per accepted=$0.1011
+288000 owned  total=$17,734.14  per accepted=$0.0684
+Equal cost per accepted task: 92322
+Degraded candidate threshold: None
+Three arithmetic checks passed.

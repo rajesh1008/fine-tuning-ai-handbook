@@ -1,0 +1,19 @@
+{
+  "rows": 270,
+  "independent_fixture_groups": 90,
+  "baseline_macro_f1": 0.8098299603617303,
+  "candidate_macro_f1": 0.876871916842847,
+  "candidate_emergency_recall": 0.8333333333333334,
+  "paired_delta_interval": [
+    0.021911012595438706,
+    0.12542721959595404
+  ],
+  "candidate_recall_interval": [
+    0.6923076923076923,
+    0.9565217391304348
+  ],
+  "undefined_recall_draws": 0,
+  "illustrative_min_gain": 0.02,
+  "illustrative_recall_floor": 0.95,
+  "gate_pass": false
+}
