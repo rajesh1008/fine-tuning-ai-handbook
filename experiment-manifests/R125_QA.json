@@ -1,0 +1,80 @@
+{
+  "checkpoint": "C026R125",
+  "parent_checkpoint": "C026R124",
+  "epub_filename": "Fine_Tuning_Post_Training_RECONSTRUCTED_C026R125_MASTERY_NONFINAL.epub",
+  "size_bytes": 95873484,
+  "sha256": "fe6cf7cae9aca7b90af683db704fa0f4cc905aa928d18a84734767c9c2c044a6",
+  "zip_crc_ok": true,
+  "xml_files_parsed": 171,
+  "local_refs_checked": 19624,
+  "broken_refs": 0,
+  "duplicate_ids": 0,
+  "plain_text_fidelity_100pct": true,
+  "text_mismatches": [],
+  "original_qa_questions_total": 1394,
+  "original_qa_questions_byte_identical": 1394,
+  "mastery_qa_questions_total": 8,
+  "mastery_qa_questions_byte_identical": 8,
+  "zero_residual_stray_artifacts": 0,
+  "prose_words_measured": 988083,
+  "all_bold_words_pct": 16.96,
+  "conceptual_bold_words_pct": 13.07,
+  "bolding_summary": {
+    "checkpoint": "C026R125",
+    "parent": "C026R124",
+    "output_epub": "/Users/rajeshmahapatra/.gemini/antigravity/scratch/fine-tuning-handbook-mastery/checkpoints/R125/Fine_Tuning_Post_Training_RECONSTRUCTED_C026R125_MASTERY_NONFINAL.epub",
+    "size_bytes": 95873484,
+    "sha256": "fe6cf7cae9aca7b90af683db704fa0f4cc905aa928d18a84734767c9c2c044a6",
+    "files_modified": 159,
+    "total_conceptual_spans_added": 7751,
+    "tiers": {
+      "T1_signal": 1265,
+      "T4_fallback": 2021,
+      "T3_glossary": 1655,
+      "T1b_aphorism": 1712,
+      "T2_def": 954,
+      "T0_leadin": 144
+    },
+    "front_and_parts": {
+      "eligible_p": 64,
+      "before_conc_p": 17,
+      "after_conc_p": 58,
+      "before_pct": 26.6,
+      "after_pct": 90.6
+    },
+    "main_chapters": {
+      "eligible_p": 8154,
+      "before_conc_p": 4285,
+      "after_conc_p": 7521,
+      "before_pct": 52.6,
+      "after_pct": 92.2
+    },
+    "interview_appendices": {
+      "eligible_p": 1499,
+      "before_conc_p": 32,
+      "after_conc_p": 1338,
+      "before_pct": 2.1,
+      "after_pct": 89.3
+    },
+    "list_items": {
+      "eligible_li": 1679,
+      "before_conc_li": 662,
+      "after_conc_li": 1113,
+      "before_pct": 39.4,
+      "after_pct": 66.3
+    }
+  },
+  "epubcheck_exit_code": 0,
+  "epubcheck_summary": [
+    "Validating using EPUB version 3.3 rules.",
+    "No errors or warnings detected.",
+    "Messages: 0 fatals / 0 errors / 0 warnings / 0 infos",
+    "EPUBCheck completed"
+  ],
+  "nested_strong_tags_introduced": 0,
+  "nested_strong_tags_preexisting_from_R124": 5,
+  "truly_empty_strong_tags": 0,
+  "img_only_strong_tags_pandoc_math": 5391,
+  "all_gates_passed": true,
+  "generated_at_utc": "2026-12-03T11:08:07.066626+00:00"
+}
