@@ -1,0 +1,26 @@
+[
+  {
+    "claim": "He/Kaiming initialisation sets sigma = sqrt(2 / n_in) to compensate for ReLU zeroing half of symmetric pre-activations",
+    "manuscript_location": "EPUB/text/ch009.xhtml §4.23 (fn7); ch093.xhtml Q21",
+    "primary_source": "K. He, X. Zhang, S. Ren and J. Sun, 'Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification', ICCV 2015, arXiv:1502.01852",
+    "verification_date": "2026-12-03",
+    "verification_status": "Verified",
+    "limitations": "Assumes zero-mean symmetric pre-activations and independent weights; residual networks additionally require depth-aware residual scaling or normalisation"
+  },
+  {
+    "claim": "Gradient noise scale B_simple = tr(Sigma) / ||G||^2 predicts critical batch size and rises as true gradient norm shrinks during training",
+    "manuscript_location": "EPUB/text/ch009.xhtml §4.23 (fn8); ch093.xhtml Q23",
+    "primary_source": "S. McCandlish, J. Kaplan, D. Amodei and OpenAI Dota Team, 'An Empirical Model of Large-Batch Training', 2018, arXiv:1812.06162",
+    "verification_date": "2026-12-03",
+    "verification_status": "Verified",
+    "limitations": "B_simple approximates the curvature-weighted noise scale B_noise = tr(H Sigma) / (G^T H G); verified locally on Track 1 Juniper MLP (156.5 -> 787.6)"
+  },
+  {
+    "claim": "Mixed-precision training prevents small-update swamping via FP32 master weights and rescues FP16 gradient underflow via loss scaling",
+    "manuscript_location": "EPUB/text/ch009.xhtml §4.23 (fn9); ch093.xhtml Q15, Q22",
+    "primary_source": "P. Micikevicius, S. Narang, J. Alben et al., 'Mixed Precision Training', ICLR 2018, arXiv:1710.03740",
+    "verification_date": "2026-12-03",
+    "verification_status": "Verified",
+    "limitations": "Demonstrated via bit-accurate NumPy IEEE-754 BF16/FP16 simulation on CPU; hardware-specific FP8/NVFP4 Tensor Core recipes remain for Ch20/Ch53"
+  }
+]

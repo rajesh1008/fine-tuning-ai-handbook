@@ -1,0 +1,137 @@
+{
+  "checkpoint": "C026R123",
+  "parent_checkpoint": "C026R122",
+  "parent_sha256": "8d0d46f3520019957d4cf96a7c71d57c2769d9dbe4e3d7890d022f150636703a",
+  "epub_sha256": "49a21b75381a620ebb0a2b39c5e5850d26ab39bf022b1923e5e46ef69982a6cc",
+  "bytes": 95849510,
+  "members": 3015,
+  "unchanged": 2981,
+  "changed_count": 34,
+  "changed": [
+    "EPUB/text/ch006.xhtml",
+    "EPUB/text/ch007.xhtml",
+    "EPUB/text/ch009.xhtml",
+    "EPUB/text/ch012.xhtml",
+    "EPUB/text/ch038.xhtml",
+    "EPUB/text/ch039.xhtml",
+    "EPUB/text/ch040.xhtml",
+    "EPUB/text/ch042.xhtml",
+    "EPUB/text/ch058.xhtml",
+    "EPUB/text/ch059.xhtml",
+    "EPUB/text/ch060.xhtml",
+    "EPUB/text/ch061.xhtml",
+    "EPUB/text/ch063.xhtml",
+    "EPUB/text/ch066.xhtml",
+    "EPUB/text/ch068.xhtml",
+    "EPUB/text/ch070.xhtml",
+    "EPUB/text/ch080.xhtml",
+    "EPUB/text/ch081.xhtml",
+    "EPUB/text/ch082.xhtml",
+    "EPUB/text/ch083.xhtml",
+    "EPUB/text/ch084.xhtml",
+    "EPUB/text/ch086.xhtml",
+    "EPUB/text/ch093.xhtml",
+    "EPUB/text/ch119.xhtml",
+    "EPUB/text/ch122.xhtml",
+    "EPUB/text/ch125.xhtml",
+    "EPUB/text/ch139.xhtml",
+    "EPUB/text/ch140.xhtml",
+    "EPUB/text/ch143.xhtml",
+    "EPUB/text/ch147.xhtml",
+    "EPUB/text/ch154.xhtml",
+    "EPUB/text/ch158.xhtml",
+    "EPUB/text/ch159.xhtml",
+    "EPUB/text/ch160.xhtml"
+  ],
+  "crc": "PASS",
+  "xml_count": 171,
+  "local_refs": 19624,
+  "broken": [],
+  "duplicates": [],
+  "global_residual_artifacts_across_all_167_files": {
+    "md_hashes_ch": 0,
+    "md_double_star": 0,
+    "md_single_star": 0,
+    "md_backtick": 0,
+    "brace_math": 0,
+    "an_slips": 0,
+    "alt_md": 0
+  },
+  "an_article_slips_fixed": 39,
+  "total_ledger_entries": 50,
+  "original_questions": 1394,
+  "new_mastery_questions": 8,
+  "empty_immediate_answers": 0,
+  "new_section_id": "ch04-mastery-optimisation-dynamics",
+  "new_section_words": 1783,
+  "pytest_results": "5 passed in 0.93s (tests/test_ch04_mastery.py); 6 passed (tests/test_ch03_mastery.py)",
+  "lab_results": {
+    "evidence_label": "Actually executed experiment (Track 1 CPU, pure NumPy/SciPy + Juniper synthetic splits)",
+    "init_variance_20_layers": {
+      "relu_xavier_1_over_sqrt_n": {
+        "layer_1_std": 0.5866971847034959,
+        "layer_5_std": 0.1441404649213417,
+        "layer_10_std": 0.019082313093272137,
+        "layer_20_std": 0.0008041879198765827
+      },
+      "relu_kaiming_sqrt_2_over_n": {
+        "layer_1_std": 0.8297151156137967,
+        "layer_5_std": 0.8153816015140993,
+        "layer_10_std": 0.6106340189847088,
+        "layer_20_std": 0.8234884299536218
+      },
+      "tanh_xavier_1_over_sqrt_n": {
+        "layer_1_std": 0.6281014608390637,
+        "layer_5_std": 0.3191534692355686,
+        "layer_10_std": 0.2273625057943838,
+        "layer_20_std": 0.15828957813357605
+      }
+    },
+    "mlp_backprop_verification": {
+      "loss": 1.0385228536981517,
+      "max_abs_grad_error": 1.849590307301252e-10
+    },
+    "adamw_vs_l2_adam": {
+      "coupled_l2_adam": {
+        "final_w0": -0.0042114000334739264,
+        "final_w1": -0.004211400623516812,
+        "step1_decay_shift_high_grad_coord": 1.923128323255696e-12,
+        "step1_decay_shift_low_grad_coord": 4.8780437689188716e-08,
+        "step1_decay_ratio_low_over_high": 25365.14963630066
+      },
+      "decoupled_adamw": {
+        "final_w0": -0.00036295015739515964,
+        "final_w1": -0.0003629508534920905,
+        "step1_decay_shift_high_grad_coord": 0.020000000000000018,
+        "step1_decay_shift_low_grad_coord": 0.020000000000000018,
+        "step1_decay_ratio_low_over_high": 1.0
+      }
+    },
+    "deterministic_mlp_and_gns": {
+      "deterministic_bucket_pale_gums_2048": 50,
+      "gns_epoch_0": {
+        "trace_sigma": 8.539565225771387,
+        "true_grad_norm_sq": 0.05458181641294118,
+        "b_noise": 156.4543979475678
+      },
+      "gns_epoch_12": {
+        "trace_sigma": 8.408960851186416,
+        "true_grad_norm_sq": 0.010677275234801284,
+        "b_noise": 787.556812601255
+      },
+      "best_dev_epoch": 10,
+      "best_dev_macro_f1": 0.8379535137724817,
+      "locked_test_macro_f1": 0.8469432522091479,
+      "locked_test_emergency_recall": 0.8088235294117647
+    },
+    "mixed_precision_swamping": {
+      "exact_target": 1.1,
+      "fp32_master_after_1000_steps": 1.1000165939331055,
+      "pure_fp16_after_1000_steps": 1.0,
+      "pure_bf16_after_1000_steps": 1.0,
+      "fp16_unscaled_1e8_grad": 0.0,
+      "fp16_loss_scaled_1024_recovered_grad": 1.0011717677116394e-08
+    }
+  },
+  "publication_validation": "Official EPUBCheck 3.3 executed (see R123_epubcheck.log); ACE and Kindle Previewer unavailable locally"
+}
